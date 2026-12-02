@@ -5,7 +5,9 @@ dist/
 collect/*_daily.json
 collect/neodata_*.json
 collect/warehouse_*.json
-collect/opinions_*.json
+# collect/opinions_*.json 已解禁入库（2026-12-02）：本机长期累积观点库是情绪总量的数据源，
+# 若继续排除，CI 干净检出只能现抓少量观点，导致 GitHub 离线版情绪总量远小于 WorkBuddy 在线版。
+# 由 collect/sync_websearch_to_github.py 在每次开机抓取后安全同步。
 collect/inventory_*.json
 collect/ima_push_*.json
 # 运行生成的状态文件（不应入库，避免本地 / GitHub 互推冲突）

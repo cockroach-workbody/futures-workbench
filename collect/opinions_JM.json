@@ -1,0 +1,4647 @@
+{
+  "code": "JM",
+  "as_of": "2026-11-24",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货资讯 / 金十期货 + 多源保留",
+  "views": [
+    {
+      "institution": "新世纪期货",
+      "date": "近期",
+      "stance": "neutral",
+      "title": "焦煤锚定现货价格拐点",
+      "summary": "煤焦钢产业链处于敏感节点,焦炭提涨落地但钢厂盈利率降至低位,蒙煤通关恢复预期增强,弱预期压制显现;焦煤现货价格为风向标,节前基本面偏强,40日线或有支撑。",
+      "url": "https://www.mysteel.com/hot/476482.html"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-11-24",
+      "stance": "bullish",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "国内焦煤供应仍维持偏紧，主产地日产量略增、蒙煤通关量偏低；煤矿复产和蒙煤通关恢复空间存在不确定性；铁水产量对煤焦需求仍有支撑，多煤焦空铁矿套利持有。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-24",
+      "stance": "bullish",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "焦煤产量连续第五周未见修复，仍处低位；甘其毛都蒙煤通关量均值仅500-650车低位，供给端偏紧；焦煤、焦炭库存低位持续走低，下游钢厂、焦化厂压低采购，后续供给未修复时补库压力可能加大；盘面深贴水、估值低，低产量低库存低发运叠加补库叙事提供向上反弹补贴水的高赔率；但保供压力下低产量持续性不确定、蒙煤通关修复不确定、钢材需求疲弱和铁水走低限制资金入场，胜率偏低；策略上相对于继续做空，更倾向在当前位置寻找反弹机会；若宏观风偏显著走低则转为观望。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "国内煤矿产量仍处低位，蒙煤通关消息反复；焦煤总库存小幅累积，基差处高位；焦化厂、钢厂低利润压制上涨空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "供需双弱叠加库存累积，盘面缺乏上行驱动；焦企利润亏损，钢厂利润承压，补库需求走弱；蒙煤成交冷清，口岸库存持续累积；国内煤矿增产趋势仍未逆转。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "盘面超跌反弹，后续有贴水收缩、下游补库预期、边际增量减缓等支撑；年末整体处于低位区间，盘面估值偏低；现货端交易冷清、流拍率上升，矿山与港口累库；蒙煤通关回升若持续，或使焦煤波动中枢下移。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "煤矿以安全生产为主，安全生产前提下推动复工复产，原煤及焦煤生产供应小幅回升；中蒙口岸通关量继续恢复但仍处低位，进口补充有限；焦企现货生产亏损扩大，焦企利润不佳对焦煤需求有负面影响，多以消化库存和刚需采购为主；焦煤总库存去库，但矿山原煤、精煤库存增加且港口库存累库，短期盘面预计震荡运行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "矿难影响国内煤炭供给下降，复产进程弱于预期；蒙煤通关低位、口岸库存低，整体库存下降；盘面期货价格明显低于现货；保供政策出台、复产将加速，焦煤现货下跌，但期货价格低。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "短期双焦矛盾不突出，供给端提供支撑、需求端制约反弹高度，整体以宽幅震荡看待；焦煤“复产不复量”格局未打破，煤矿实际复产进度偏缓，安监形势仍严，11—12月产量恢复空间有限；蒙煤通关车次处于相对低位，11—12月回升空间有限且不确定性较大，供给增量更多停留在预期层面；铁水产量延续季节性下降，钢厂盈利率低位，原料采购意愿偏弱、冬储补库尚未启动，需求端缺乏实质支撑；焦煤现货近期偏弱，竞拍价格普遍下跌，预计下周震荡偏弱但降幅收窄，未来1—2周下游冬储逐步启动或带来一定支撑；中长期对2027年供给回升预期趋于一致，对远月合约形成压制，季度以上周期方向偏空。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "一德期货：双焦处供应偏紧与需求承压博弈，短期波段参与",
+      "summary": "10月宏观数据走弱叠加外围加息预期、需求负反馈向上传导，煤焦夜盘走跌；双焦处供应现实偏紧与需求承压博弈、仍在前期震荡区间，关注供应扰动及冬储启动时点，短期波段参与。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "广发期货：供需双弱叠加库存累积，焦煤反弹后择机布空",
+      "summary": "供需双弱叠加库存累积、盘面缺乏上行驱动，短期以震荡偏弱为主；操作建议观望、反弹后择机布空，重点跟踪蒙煤通关恢复节奏及冬储启动情况。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "光大期货：现货补跌与流拍抬升拖累，焦煤震荡偏弱",
+      "summary": "山西停产煤矿降至41座、复产加快但产量释放不及预期；现货补跌与流拍率抬升是主要拖累，安监约束下产量低位与口岸缩量仅缓和下跌斜率，预计短期焦煤盘面震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "大越期货：复产不复量格局未破，构成焦煤下方缓冲",
+      "summary": "安监检查偏严、部分复产矿井低负荷运转，产量释放不及预期，复产不复量格局尚未打破；名义复产与实际出量脱节构成焦煤下方最直接的缓冲。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "中信期货：弱预期压制与基本面支撑并存，焦煤震荡为主",
+      "summary": "蒙煤通关恢复预期减弱、山西复产边际放缓，现实基本面尚可；中长期供应恢复逻辑仍在、需求边际转弱，盘面估值已处低位，焦煤预计震荡运行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "中信建投期货：焦煤01合约压力1480-1530，支撑1250-1300",
+      "summary": "满都拉通关受限、甘其毛都通关有所改善但仍未到1000车以上，供给端略微偏紧格局未变；给出焦煤01合约上方压力1480-1530元/吨、下方支撑1250-1300元/吨区间参考。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "东吴期货：保供复产压制反弹，逢高偏空不追空",
+      "summary": "铁水连续第五周回落、钢厂按需采购主动压价；焦煤受保供复产压制反弹乏力，中期铁水下行叠加焦煤复产施压，反弹逢高偏空、不追空。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "国信期货：终端需求走弱负反馈延续，焦煤盘面承压下行",
+      "summary": "钢厂盈利率仍处低位、焦钢企业主动去库、原料刚需随用随采，冬储补库停留预期阶段未实质启动；低库存与深贴水对下方有缓冲，但负反馈延续、盘面承压下行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "正信期货：盘面估值较低，焦煤下行空间有限",
+      "summary": "煤矿复产增产保供方向不变，但产量增量与蒙煤通车实际恢复有待观察；钢材进入淡季，市场关注政策预期及11月中下旬可能启动的原料冬储，盘面估值较低、下行空间有限。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1697645.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "焦煤弱势整理 关注1400一线支撑",
+      "summary": "焦煤主力2701震荡运行、站稳1400一线；山西竞拍价持续下跌、矿端销售压力传导，焦企亏损限产采购弱、冬储补库未启动，期价弱势整理波动加剧。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "焦煤弱势整理 关注1400一线支撑",
+      "summary": "焦煤主力2701震荡运行、站稳1400一线；山西竞拍价持续下跌、矿端销售压力传导，焦企亏损限产采购弱、冬储补库未启动，期价弱势整理波动加剧。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "焦煤弱势整理 关注1400一线支撑",
+      "summary": "焦煤主力2701震荡运行、站稳1400一线；山西竞拍价持续下跌、矿端销售压力传导，焦企亏损限产采购弱、冬储补库未启动，期价弱势整理波动加剧。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "焦煤弱势整理 关注1400一线支撑",
+      "summary": "焦煤主力2701震荡运行、站稳1400一线；山西竞拍价持续下跌、矿端销售压力传导，焦企亏损限产采购弱、冬储补库未启动，期价弱势整理波动加剧。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "华宝期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "复产节奏偏缓 期价震荡运行",
+      "summary": "山西复产持续推进但节奏偏缓，蒙煤通关处同期低位；深贴水与低库存限制下行，预计低位区间震荡、反弹有限。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848231022102/index.phtml",
+      "source": "新浪财经/华宝期货"
+    },
+    {
+      "institution": "华宝期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "复产节奏偏缓 期价震荡运行",
+      "summary": "山西复产持续推进但节奏偏缓，蒙煤通关处同期低位；深贴水与低库存限制下行，预计低位区间震荡、反弹有限。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848231022102/index.phtml",
+      "source": "新浪财经/华宝期货"
+    },
+    {
+      "institution": "华宝期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "复产节奏偏缓 期价震荡运行",
+      "summary": "山西复产持续推进但节奏偏缓，蒙煤通关处同期低位；深贴水与低库存限制下行，预计低位区间震荡、反弹有限。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848231022102/index.phtml",
+      "source": "新浪财经/华宝期货"
+    },
+    {
+      "institution": "华宝期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "复产节奏偏缓 期价震荡运行",
+      "summary": "山西复产持续推进但节奏偏缓，蒙煤通关处同期低位；深贴水与低库存限制下行，预计低位区间震荡、反弹有限。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848231022102/index.phtml",
+      "source": "新浪财经/华宝期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤下跌空间有限 宽幅震荡运行",
+      "summary": "上周煤矿产量继续回落、蒙煤通关低位徘徊、总库存小幅累积；国内增产保供与通关恢复预期令情绪偏弱，但基差高位、下跌空间有限，宽幅震荡为主。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤上行受限 宽幅震荡运行",
+      "summary": "焦煤国产及进口恢复节奏偏缓慢，短期修复焦煤价格承压预期，但中长期供应恢复逻辑仍在、需求边际转弱，上行受限，宽幅震荡运行为主。",
+      "url": "https://www.nzfco.com/research/topics/30424",
+      "source": "宁证期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "双焦区间震荡偏强 关注复产与通关信号",
+      "summary": "若复产与通关继续低于预期，偏紧现实形成支撑；深贴水与焦企亏损形成下方缓冲。本周双焦区间震荡、重心略偏强，建议回调做多。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026111617583897383885",
+      "source": "腾讯证券/长安期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "双焦供需两弱 涨跌两难宽幅震荡",
+      "summary": "焦煤坑口报价下调、竞拍流拍增加，双焦供需两弱、涨跌两难，短期受超跌与情绪修复驱动反弹，但原料成本松动压制反弹空间，倾向宽幅震荡。",
+      "url": "https://www.7hcn.com/article/486470-1.html",
+      "source": "七禾网/东吴期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤供应小幅回落 盘面震荡运行",
+      "summary": "国务院安委会对11个市级政府安全生产约谈、内蒙探讨取消煤矿夜班生产，原煤及焦煤生产小幅回落；焦炭第三轮提降落地、焦企刚需采买，预计焦煤震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤下跌空间有限 宽幅震荡运行",
+      "summary": "上周煤矿产量继续回落、蒙煤通关低位徘徊、总库存小幅累积；国内增产保供与通关恢复预期令情绪偏弱，但基差高位、下跌空间有限，宽幅震荡为主。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤上行受限 宽幅震荡运行",
+      "summary": "焦煤国产及进口恢复节奏偏缓慢，短期修复焦煤价格承压预期，但中长期供应恢复逻辑仍在、需求边际转弱，上行受限，宽幅震荡运行为主。",
+      "url": "https://www.nzfco.com/research/topics/30424",
+      "source": "宁证期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "双焦区间震荡偏强 关注复产与通关信号",
+      "summary": "若复产与通关继续低于预期，偏紧现实形成支撑；深贴水与焦企亏损形成下方缓冲。本周双焦区间震荡、重心略偏强，建议回调做多。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026111617583897383885",
+      "source": "腾讯证券/长安期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "双焦供需两弱 涨跌两难宽幅震荡",
+      "summary": "焦煤坑口报价下调、竞拍流拍增加，双焦供需两弱、涨跌两难，短期受超跌与情绪修复驱动反弹，但原料成本松动压制反弹空间，倾向宽幅震荡。",
+      "url": "https://www.7hcn.com/article/486470-1.html",
+      "source": "七禾网/东吴期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤供应小幅回落 盘面震荡运行",
+      "summary": "国务院安委会对11个市级政府安全生产约谈、内蒙探讨取消煤矿夜班生产，原煤及焦煤生产小幅回落；焦炭第三轮提降落地、焦企刚需采买，预计焦煤震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤下跌空间有限 宽幅震荡运行",
+      "summary": "上周煤矿产量继续回落、蒙煤通关低位徘徊、总库存小幅累积；国内增产保供与通关恢复预期令情绪偏弱，但基差高位、下跌空间有限，宽幅震荡为主。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤上行受限 宽幅震荡运行",
+      "summary": "焦煤国产及进口恢复节奏偏缓慢，短期修复焦煤价格承压预期，但中长期供应恢复逻辑仍在、需求边际转弱，上行受限，宽幅震荡运行为主。",
+      "url": "https://www.nzfco.com/research/topics/30424",
+      "source": "宁证期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "双焦区间震荡偏强 关注复产与通关信号",
+      "summary": "若复产与通关继续低于预期，偏紧现实形成支撑；深贴水与焦企亏损形成下方缓冲。本周双焦区间震荡、重心略偏强，建议回调做多。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026111617583897383885",
+      "source": "腾讯证券/长安期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "双焦供需两弱 涨跌两难宽幅震荡",
+      "summary": "焦煤坑口报价下调、竞拍流拍增加，双焦供需两弱、涨跌两难，短期受超跌与情绪修复驱动反弹，但原料成本松动压制反弹空间，倾向宽幅震荡。",
+      "url": "https://www.7hcn.com/article/486470-1.html",
+      "source": "七禾网/东吴期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤供应小幅回落 盘面震荡运行",
+      "summary": "国务院安委会对11个市级政府安全生产约谈、内蒙探讨取消煤矿夜班生产，原煤及焦煤生产小幅回落；焦炭第三轮提降落地、焦企刚需采买，预计焦煤震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤下跌空间有限 宽幅震荡运行",
+      "summary": "上周煤矿产量继续回落、蒙煤通关低位徘徊、总库存小幅累积；国内增产保供与通关恢复预期令情绪偏弱，但基差高位、下跌空间有限，宽幅震荡为主。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤上行受限 宽幅震荡运行",
+      "summary": "焦煤国产及进口恢复节奏偏缓慢，短期修复焦煤价格承压预期，但中长期供应恢复逻辑仍在、需求边际转弱，上行受限，宽幅震荡运行为主。",
+      "url": "https://www.nzfco.com/research/topics/30424",
+      "source": "宁证期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "双焦区间震荡偏强 关注复产与通关信号",
+      "summary": "若复产与通关继续低于预期，偏紧现实形成支撑；深贴水与焦企亏损形成下方缓冲。本周双焦区间震荡、重心略偏强，建议回调做多。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN2026111617583897383885",
+      "source": "腾讯证券/长安期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "双焦供需两弱 涨跌两难宽幅震荡",
+      "summary": "焦煤坑口报价下调、竞拍流拍增加，双焦供需两弱、涨跌两难，短期受超跌与情绪修复驱动反弹，但原料成本松动压制反弹空间，倾向宽幅震荡。",
+      "url": "https://www.7hcn.com/article/486470-1.html",
+      "source": "七禾网/东吴期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "焦煤供应小幅回落 盘面震荡运行",
+      "summary": "国务院安委会对11个市级政府安全生产约谈、内蒙探讨取消煤矿夜班生产，原煤及焦煤生产小幅回落；焦炭第三轮提降落地、焦企刚需采买，预计焦煤震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "中金财富期货：需求负反馈压制，供应弹性不确定，高波动延续",
+      "summary": "当前价格受到需求负反馈压制，但煤矿停产和蒙古局部运输扰动又提高了供应弹性的不确定性，预计高波动态势延续。",
+      "url": "https://www.quheqihuo.com/news/202611164502017.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "国信期货：低库存深贴水提供缓冲，估值修复驱动反弹",
+      "summary": "宏观稳增长政策预期延续、黑色板块情绪边际回暖；冬储补库窗口临近、盘面深度贴水叠加下游原料库存偏低，估值修复成为本轮反弹主要驱动；但现货延续弱势、进口煤补充明显、远期保供增量预期对上方反弹空间形成压制。",
+      "url": "https://www.quheqihuo.com/news/202611164502017.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "光大期货：焦企刚需采买，预计焦煤盘面震荡运行",
+      "summary": "焦炭现货生产亏损小幅扩大，焦企利润不佳以及北方环保监管对焦炉开工有负面影响，焦企对于焦煤刚需采买，预计短期焦煤盘面呈现震荡运行态势。",
+      "url": "https://www.quheqihuo.com/news/202611164502017.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "中金财富期货：需求负反馈压制，供应弹性不确定，高波动延续",
+      "summary": "当前价格受到需求负反馈压制，但煤矿停产和蒙古局部运输扰动又提高了供应弹性的不确定性，预计高波动态势延续。",
+      "url": "https://www.quheqihuo.com/news/202611164502017.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "国信期货：低库存深贴水提供缓冲，估值修复驱动反弹",
+      "summary": "宏观稳增长政策预期延续、黑色板块情绪边际回暖；冬储补库窗口临近、盘面深度贴水叠加下游原料库存偏低，估值修复成为本轮反弹主要驱动；但现货延续弱势、进口煤补充明显、远期保供增量预期对上方反弹空间形成压制。",
+      "url": "https://www.quheqihuo.com/news/202611164502017.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "光大期货：焦企刚需采买，预计焦煤盘面震荡运行",
+      "summary": "焦炭现货生产亏损小幅扩大，焦企利润不佳以及北方环保监管对焦炉开工有负面影响，焦企对于焦煤刚需采买，预计短期焦煤盘面呈现震荡运行态势。",
+      "url": "https://www.quheqihuo.com/news/202611164502017.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "兴业期货：焦煤短线调整为谨慎看涨，中长期驱动向下",
+      "summary": "焦煤期货深度贴水或通过现货补跌、期货震荡反弹修复；短线观点由震荡调整为谨慎看涨，关注1500附近阻力，中长期价格驱动向下。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "开源证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "开源证券：2026年炼焦煤供需转为短缺，看好煤价中枢抬升",
+      "summary": "2026年炼焦煤供需由盈余2375万吨转为短缺627万吨，2027年仍维持紧平衡，看好煤价中枢抬升。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国投证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "国投证券：2026年焦煤缺口1547万吨，京唐港主焦煤均价看至2089元/吨",
+      "summary": "2026年焦煤缺口1547万吨，京唐港主焦煤均价看至2089元/吨；2027年转松、均价下修至2063元/吨。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "浙商证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "浙商证券：保供推进但四季度供给仍偏紧，焦煤弹性大于动力煤",
+      "summary": "保供推进但四季度供给仍偏紧，焦煤弹性大于动力煤，看好四季度表现。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东方证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "东方证券：焦化厂与钢厂焦煤库存接近历史同期最低，现货反弹可期",
+      "summary": "焦化厂与钢厂焦煤库存接近历史同期最低，铁水回落已被交易，现货价格反弹可期。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "银河期货：供给宽松预期已提前计价，下方有支撑上方有弹性",
+      "summary": "供给宽松预期已提前计价，下行空间受限；上行弹性系于低库存脉冲式补库，下方有支撑、上方有弹性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "方正中期期货：基差回归或预示单边下跌结束，震荡区间1300-1330支撑",
+      "summary": "基差回归或预示单边下跌结束，库存偏低但需求偏弱；震荡区间1300-1330支撑、1460-1470压力。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰海通",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "国泰海通：冬储集中补库渐近尾声，供需紧张缓解，中性偏谨慎",
+      "summary": "冬储集中补库渐近尾声，9月原煤产量回升，供需紧张程度有望缓解，中性偏谨慎。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "新湖期货：双焦进入冬储兑现时间，焦煤回调短多",
+      "summary": "焦煤进入冬储兑现期，期货盘面提前计价大部分铁水下行和供应修复负反馈，估值已进入中性区间，下周开始兑现冬储预期仍有修复基差驱动，建议回调短多；中期供需双弱未改，估值反弹到上月高位或有套保盘介入，需快速切回高空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=f680a267c043831aaf5404515e06981d",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "开源证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "开源证券：2026年炼焦煤供需转为短缺，看好煤价中枢抬升",
+      "summary": "2026年炼焦煤供需由盈余2375万吨转为短缺627万吨，2027年仍维持紧平衡，看好煤价中枢抬升。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国投证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "国投证券：2026年焦煤缺口1547万吨，京唐港主焦煤均价看至2089元/吨",
+      "summary": "2026年焦煤缺口1547万吨，京唐港主焦煤均价看至2089元/吨；2027年转松、均价下修至2063元/吨。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "浙商证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "浙商证券：保供推进但四季度供给仍偏紧，焦煤弹性大于动力煤",
+      "summary": "保供推进但四季度供给仍偏紧，焦煤弹性大于动力煤，看好四季度表现。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东方证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "东方证券：焦化厂与钢厂焦煤库存接近历史同期最低，现货反弹可期",
+      "summary": "焦化厂与钢厂焦煤库存接近历史同期最低，铁水回落已被交易，现货价格反弹可期。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "银河期货：供给宽松预期已提前计价，下方有支撑上方有弹性",
+      "summary": "供给宽松预期已提前计价，下行空间受限；上行弹性系于低库存脉冲式补库，下方有支撑、上方有弹性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "方正中期期货：基差回归或预示单边下跌结束，震荡区间1300-1330支撑",
+      "summary": "基差回归或预示单边下跌结束，库存偏低但需求偏弱；震荡区间1300-1330支撑、1460-1470压力。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰海通",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "国泰海通：冬储集中补库渐近尾声，供需紧张缓解，中性偏谨慎",
+      "summary": "冬储集中补库渐近尾声，9月原煤产量回升，供需紧张程度有望缓解，中性偏谨慎。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P6XXKHXFGX0V46HBFR93E6",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "新湖期货：双焦进入冬储兑现时间，焦煤回调短多",
+      "summary": "焦煤进入冬储兑现期，期货盘面提前计价大部分铁水下行和供应修复负反馈，估值已进入中性区间，下周开始兑现冬储预期仍有修复基差驱动，建议回调短多；中期供需双弱未改，估值反弹到上月高位或有套保盘介入，需快速切回高空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=f680a267c043831aaf5404515e06981d",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "供应端山西前期复产较快，后续仍有小幅增产空间，但临近年底部分矿减产，供应仍偏紧；蒙煤有增量预期但通关仍在低位；需求端下游采购积极性偏弱，以压价采购和刚需采购为主，补库意愿不强；矿端签单一般，库存压力逐渐增大；焦钢企库存偏低但冬储性价比一般，补库力度预计不强；焦煤当前矛盾不突出，向上价格弹性偏弱，基差维持深贴水。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "焦煤内外供应仍处同期偏低水平，现货价格虽有走弱，但基差仍处同期高位，盘面估值偏低、仍有向上弹性；9月下旬多部门联合部署煤炭稳产保供，四季度存在供应边际回升预期；当前钢厂利润处于历史低位，后市大概率通过高炉减产应对，双焦基本面存在走弱预期。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "第三轮降价落地后 焦企盈利转弱(焦煤部分)",
+      "summary": "国产煤供应恢复偏慢,蒙煤通关回落,焦煤短期观点维持震荡,长期趋势向下;关注铁水减产、冬储补库、煤矿复产节奏。",
+      "url": "https://futures.eastmoney.com/a/202611133930360967.html",
+      "source": "兴业期货/东方财富"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "焦煤基本面中性偏空 深贴水",
+      "summary": "供应端山西复产“复产不复量”、蒙煤通关639车低位；需求端铁水230.69万吨四连降、钢厂盈利率仅11.26%、环保限产压制、第三轮提降酝酿；总库存去化、下游库存历史低位，盘面深贴水，基本面中性偏空。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-13%2Fdoc-iniyqnec1276382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "焦煤基本面中性偏空 深贴水",
+      "summary": "山西复产“复产不复量”、蒙煤通关639车低位；铁水230.69万吨四连降、钢厂盈利率仅11.26%、环保限产压制、第三轮提降酝酿；盘面深贴水、基本面中性偏空。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-13%2Fdoc-iniyqnec1276382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "焦煤基本面中性偏空 深贴水",
+      "summary": "山西复产“复产不复量”、蒙煤通关639车低位；铁水230.69万吨四连降、钢厂盈利率仅11.26%、环保限产压制、第三轮提降酝酿；盘面深贴水、基本面中性偏空。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-13%2Fdoc-iniyqnec1276382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "焦煤基本面中性偏空 深贴水",
+      "summary": "山西复产“复产不复量”、蒙煤通关639车低位；铁水230.69万吨四连降、钢厂盈利率仅11.26%、环保限产压制、第三轮提降酝酿；盘面深贴水、基本面中性偏空。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-13%2Fdoc-iniyqnec1276382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "焦煤基本面中性偏空 深贴水",
+      "summary": "山西复产“复产不复量”、蒙煤通关639车低位；铁水230.69万吨四连降、钢厂盈利率仅11.26%、环保限产压制、第三轮提降酝酿；盘面深贴水、基本面中性偏空。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-13%2Fdoc-iniyqnec1276382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "焦煤基本面中性偏空 深贴水",
+      "summary": "山西复产“复产不复量”、蒙煤通关639车低位；铁水230.69万吨四连降、钢厂盈利率仅11.26%、环保限产压制、第三轮提降酝酿；盘面深贴水、基本面中性偏空。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-13%2Fdoc-iniyqnec1276382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "焦煤基本面中性偏空 深贴水",
+      "summary": "山西复产“复产不复量”、蒙煤通关639车低位；铁水230.69万吨四连降、钢厂盈利率仅11.26%、环保限产压制、第三轮提降酝酿；盘面深贴水、基本面中性偏空。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-13%2Fdoc-iniyqnec1276382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "焦煤下行空间有限 冬储或带来止跌回暖",
+      "summary": "焦煤复产速度偏慢、年末安检趋严，后期供应提升有限甚至12月回落；中间商及下游库存不高，若冬储集中出现仍有止跌回暖预期。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4MDY5NDMyMg==&mid=2247823758&idx=5&sn=eb45c3b3814ee80f67baf88f1f8e5b1f",
+      "source": "华夏时报/一德期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "焦煤下行空间有限 冬储或带来止跌回暖",
+      "summary": "焦煤复产速度偏慢、年末安检趋严，后期供应提升有限甚至12月回落；中间商及下游库存不高，若冬储集中出现仍有止跌回暖预期。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4MDY5NDMyMg==&mid=2247823758&idx=5&sn=eb45c3b3814ee80f67baf88f1f8e5b1f",
+      "source": "华夏时报/一德期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "焦煤下行空间有限 冬储或带来止跌回暖",
+      "summary": "焦煤复产速度偏慢、年末安检趋严，后期供应提升有限甚至12月回落；中间商及下游库存不高，若冬储集中出现仍有止跌回暖预期。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4MDY5NDMyMg==&mid=2247823758&idx=5&sn=eb45c3b3814ee80f67baf88f1f8e5b1f",
+      "source": "华夏时报/一德期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "焦煤下行空间有限 冬储或带来止跌回暖",
+      "summary": "焦煤复产速度偏慢、年末安检趋严，后期供应提升有限甚至12月回落；中间商及下游库存不高，若冬储集中出现仍有止跌回暖预期。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg4MDY5NDMyMg==&mid=2247823758&idx=5&sn=eb45c3b3814ee80f67baf88f1f8e5b1f",
+      "source": "华夏时报/一德期货"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "保供预期压制上方空间 短期焦煤震荡下行为主",
+      "summary": "受稳产保供影响煤矿产量抬升速率增加，铁水持续下降、需求乏力，周内现货竞拍价格环比下行；焦煤供应紧张继续缓解，盘面贴水、蒙煤通关不稳，价格大概率震荡下行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/国投安信期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤短期维持1350-1450区间低位震荡",
+      "summary": "年末产能任务约束下产地煤矿复产斜率放缓，蒙煤通关维持同期低位；保供预期压制上方空间但供应放量缓慢形成短期支撑，短期维持1350-1450区间低位震荡，中长期原料供应逐步宽松。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/一德期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤后市推演存两条路径",
+      "summary": "若四季度焦煤复产持续不及预期叠加冬储预期提前发酵，盘面不排除开启第二波反弹；若供给端国内外正常释放甚至超预期，焦煤将继续成为黑色系领跌品种。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/新世纪期货"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "保供预期压制上方空间 短期焦煤震荡下行为主",
+      "summary": "受稳产保供影响煤矿产量抬升速率增加，铁水持续下降、需求乏力，周内现货竞拍价格环比下行；焦煤供应紧张继续缓解，盘面贴水、蒙煤通关不稳，价格大概率震荡下行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/国投安信期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤短期维持1350-1450区间低位震荡",
+      "summary": "年末产能任务约束下产地煤矿复产斜率放缓，蒙煤通关维持同期低位；保供预期压制上方空间但供应放量缓慢形成短期支撑，短期维持1350-1450区间低位震荡，中长期原料供应逐步宽松。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/一德期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤后市推演存两条路径",
+      "summary": "若四季度焦煤复产持续不及预期叠加冬储预期提前发酵，盘面不排除开启第二波反弹；若供给端国内外正常释放甚至超预期，焦煤将继续成为黑色系领跌品种。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/新世纪期货"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "保供预期压制上方空间 短期焦煤震荡下行为主",
+      "summary": "受稳产保供影响煤矿产量抬升速率增加，铁水持续下降、需求乏力，周内现货竞拍价格环比下行；焦煤供应紧张继续缓解，盘面贴水、蒙煤通关不稳，价格大概率震荡下行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/国投安信期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤后市推演存两条路径",
+      "summary": "若四季度焦煤复产持续不及预期叠加冬储预期提前发酵，盘面不排除开启第二波反弹；若供给端国内外正常释放甚至超预期，焦煤将继续成为黑色系领跌品种。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/新世纪期货"
+    },
+    {
+      "institution": "兰格钢铁网",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "焦煤放量领跌 供给宽松主导",
+      "summary": "焦煤放量领跌黑色系，蒙煤口岸通关持续恢复、国内主产区产量边际修复，前期偏紧预期持续修正，反弹缺少驱动，短期震荡偏弱看待。",
+      "url": "https://finance.sina.com.cn/money/future/indu/2026-11-12/doc-iniynpnv1142957.shtml",
+      "source": "新浪财经/兰格钢铁网"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "保供预期压制上方空间 短期焦煤震荡下行为主",
+      "summary": "受稳产保供影响煤矿产量抬升速率增加，铁水持续下降、需求乏力，周内现货竞拍价格环比下行；焦煤供应紧张继续缓解，盘面贴水、蒙煤通关不稳，价格大概率震荡下行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/国投安信期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤后市推演存两条路径",
+      "summary": "若四季度焦煤复产持续不及预期叠加冬储预期提前发酵，盘面不排除开启第二波反弹；若供给端国内外正常释放甚至超预期，焦煤将继续成为黑色系领跌品种。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/新世纪期货"
+    },
+    {
+      "institution": "兰格钢铁网",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "焦煤放量领跌 供给宽松主导",
+      "summary": "焦煤放量领跌黑色系，蒙煤口岸通关持续恢复、国内主产区产量边际修复，前期偏紧预期持续修正，反弹缺少驱动，短期震荡偏弱看待。",
+      "url": "https://finance.sina.com.cn/money/future/indu/2026-11-12/doc-iniynpnv1142957.shtml",
+      "source": "新浪财经/兰格钢铁网"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "保供预期压制上方空间 短期焦煤震荡下行为主",
+      "summary": "受稳产保供影响煤矿产量抬升速率增加，铁水持续下降、需求乏力，周内现货竞拍价格环比下行；焦煤供应紧张继续缓解，盘面贴水、蒙煤通关不稳，价格大概率震荡下行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/国投安信期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤后市推演存两条路径",
+      "summary": "若四季度焦煤复产持续不及预期叠加冬储预期提前发酵，盘面不排除开启第二波反弹；若供给端国内外正常释放甚至超预期，焦煤将继续成为黑色系领跌品种。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/新世纪期货"
+    },
+    {
+      "institution": "兰格钢铁网",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "焦煤放量领跌 供给宽松主导",
+      "summary": "焦煤放量领跌黑色系，蒙煤口岸通关持续恢复、国内主产区产量边际修复，前期偏紧预期持续修正，反弹缺少驱动，短期震荡偏弱看待。",
+      "url": "https://finance.sina.com.cn/money/future/indu/2026-11-12/doc-iniynpnv1142957.shtml",
+      "source": "新浪财经/兰格钢铁网"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "保供预期压制上方空间 短期焦煤震荡下行为主",
+      "summary": "受稳产保供影响煤矿产量抬升速率增加，铁水持续下降、需求乏力，周内现货竞拍价格环比下行；焦煤供应紧张继续缓解，盘面贴水、蒙煤通关不稳，价格大概率震荡下行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/国投安信期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "焦煤后市推演存两条路径",
+      "summary": "若四季度焦煤复产持续不及预期叠加冬储预期提前发酵，盘面不排除开启第二波反弹；若供给端国内外正常释放甚至超预期，焦煤将继续成为黑色系领跌品种。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185030.shtml",
+      "source": "新浪财经/新世纪期货"
+    },
+    {
+      "institution": "兰格钢铁网",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "焦煤放量领跌 供给宽松主导",
+      "summary": "焦煤放量领跌黑色系，蒙煤口岸通关持续恢复、国内主产区产量边际修复，前期偏紧预期持续修正，反弹缺少驱动，短期震荡偏弱看待。",
+      "url": "https://finance.sina.com.cn/money/future/indu/2026-11-12/doc-iniynpnv1142957.shtml",
+      "source": "新浪财经/兰格钢铁网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤总库存压力尚可 对价格压制有限",
+      "summary": "总库存压力尚可，对价格压制有限。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤阶段性低位 短期基差或有修复",
+      "summary": "当前价格已运行至阶段性低位，短期基差或有修复，中期仍需关注下游补库情况，谨慎操作为宜。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤下行空间计价充分 下方有支撑上方有弹性",
+      "summary": "下行空间受计价充分所限，上行弹性则系于低库存下的脉冲式补库，预计价格结构呈现下方有支撑、上方有弹性的格局。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤供给边际回升 整体区间震荡",
+      "summary": "供给边际回升，价格整体区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤总库存压力尚可 对价格压制有限",
+      "summary": "总库存压力尚可，对价格压制有限。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤阶段性低位 短期基差或有修复",
+      "summary": "价格已运行至阶段性低位，短期基差或有修复，中期仍需关注下游补库情况，谨慎操作为宜。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "下行空间计价充分 下方有支撑上方有弹性",
+      "summary": "下行空间受计价充分所限，上行弹性系于低库存下的脉冲式补库，预计呈现下方有支撑、上方有弹性格局。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤供给边际回升 整体区间震荡",
+      "summary": "供给边际回升，价格整体区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤总库存压力尚可 对价格压制有限",
+      "summary": "总库存压力尚可，对价格压制有限。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤阶段性低位 短期基差或有修复",
+      "summary": "价格已运行至阶段性低位，短期基差或有修复，中期仍需关注下游补库情况，谨慎操作为宜。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "下行空间计价充分 下方有支撑上方有弹性",
+      "summary": "下行空间受计价充分所限，上行弹性系于低库存下的脉冲式补库，预计呈现下方有支撑、上方有弹性格局。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤供给边际回升 整体区间震荡",
+      "summary": "供给边际回升，价格整体区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤总库存压力尚可 对价格压制有限",
+      "summary": "总库存压力尚可，对价格压制有限。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤阶段性低位 短期基差或有修复",
+      "summary": "价格已运行至阶段性低位，短期基差或有修复，中期仍需关注下游补库情况，谨慎操作为宜。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "下行空间计价充分 下方有支撑上方有弹性",
+      "summary": "下行空间受计价充分所限，上行弹性系于低库存下的脉冲式补库，预计呈现下方有支撑、上方有弹性格局。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤供给边际回升 整体区间震荡",
+      "summary": "供给边际回升，价格整体区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤总库存压力尚可 对价格压制有限",
+      "summary": "总库存压力尚可，对价格压制有限。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤阶段性低位 短期基差或有修复",
+      "summary": "价格已运行至阶段性低位，短期基差或有修复，中期仍需关注下游补库情况，谨慎操作为宜。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "下行空间计价充分 下方有支撑上方有弹性",
+      "summary": "下行空间受计价充分所限，上行弹性系于低库存下的脉冲式补库，预计呈现下方有支撑、上方有弹性格局。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤供给边际回升 整体区间震荡",
+      "summary": "供给边际回升，价格整体区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤总库存压力尚可 对价格压制有限",
+      "summary": "总库存压力尚可，对价格压制有限。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤阶段性低位 短期基差或有修复",
+      "summary": "价格已运行至阶段性低位，短期基差或有修复，中期仍需关注下游补库情况，谨慎操作为宜。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "下行空间计价充分 下方有支撑上方有弹性",
+      "summary": "下行空间受计价充分所限，上行弹性系于低库存下的脉冲式补库，预计呈现下方有支撑、上方有弹性格局。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤供给边际回升 整体区间震荡",
+      "summary": "供给边际回升，价格整体区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤总库存压力尚可 对价格压制有限",
+      "summary": "总库存压力尚可，对价格压制有限。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤阶段性低位 短期基差或有修复",
+      "summary": "价格已运行至阶段性低位，短期基差或有修复，中期仍需关注下游补库情况，谨慎操作为宜。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "下行空间计价充分 下方有支撑上方有弹性",
+      "summary": "下行空间受计价充分所限，上行弹性系于低库存下的脉冲式补库，预计呈现下方有支撑、上方有弹性格局。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "焦煤供给边际回升 整体区间震荡",
+      "summary": "供给边际回升，价格整体区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611114501265.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "永安研究丨周度综述20261111(焦煤焦炭)",
+      "summary": "焦煤现货继续补跌、竞拍流拍增多;复产已有推进但初期负荷偏低;未来三个月维持反弹偏空,盘面调整后不宜追空,等反弹后现货成交弱、矿山累库配合。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzE5MTA0Mjc2OQ==&mid=2247526559&idx=1&sn=4ce6ee962a07189501e08a78120a8e65&chksm=979d74bad26b59146d7425696215c84278b29b5ac3ec8d981ba64c4bef22ea61d00b428bb3c2#rd",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略-20261110",
+      "summary": "焦煤:通关反复,震荡偏弱。",
+      "url": "https://reportify.cn/reports/1317477098163671040",
+      "source": "Reportify"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略-20261110",
+      "summary": "焦煤:通关反复,震荡偏弱。",
+      "url": "https://reportify.cn/reports/1317477098163671040",
+      "source": "Reportify"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略-20261110",
+      "summary": "焦煤:通关反复,震荡偏弱。",
+      "url": "https://reportify.cn/reports/1317477098163671040",
+      "source": "Reportify"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "缺乏需求引擎 焦煤价格重心下移（日期依页面内容推断，约11月上旬）",
+      "summary": "国内煤炭稳产保供政策加码，蒙煤通关量有望在11月回补，焦煤交易逻辑转向远期供应恢复；钢厂盈利率边际修复但仍处低位，焦企提涨未获回应，缺乏需求引擎下焦煤盘面仍可能走弱。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "保供压力影响焦煤价格下跌 高位空单持有（日期依页面内容推断，约11月上旬）",
+      "summary": "山西产地现货持稳、蒙煤小幅上涨，本周原煤和精煤产量环比回落、焦煤总库存周环比下降；产业端维持近紧远松预期，短期受补库和低库存支撑，远端受保供预期影响，建议高位空单持有、反弹试空为主。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "缺乏需求引擎 焦煤价格重心下移",
+      "summary": "国内煤炭稳产保供政策加码、蒙煤通关量有望11月回补，逻辑转向远期供应恢复；钢厂盈利率低位、焦企提涨未获回应，缺乏需求引擎下盘面仍可能走弱。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "保供压力影响 高位空单持有",
+      "summary": "产业端维持近紧远松预期，短期受补库和低库存支撑、远端受保供预期影响，建议高位空单持有、反弹试空为主。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "需求与情绪拖累 仍存下行空间",
+      "summary": "短期国内炼焦煤市场受需求与情绪拖累，价格易跌难涨、仍存下行空间，重点关注冬储补库启动节奏及焦钢博弈走向。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529269.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "缺乏需求引擎 焦煤价格重心下移",
+      "summary": "国内煤炭稳产保供政策加码、蒙煤通关量有望11月回补，逻辑转向远期供应恢复；钢厂盈利率低位、焦企提涨未获回应，缺乏需求引擎下盘面仍可能走弱。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "保供压力影响 高位空单持有",
+      "summary": "产业端维持近紧远松预期，短期受补库和低库存支撑、远端受保供预期影响，建议高位空单持有、反弹试空为主。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "需求与情绪拖累 仍存下行空间",
+      "summary": "短期国内炼焦煤市场受需求与情绪拖累，价格易跌难涨、仍存下行空间，重点关注冬储补库启动节奏及焦钢博弈走向。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529269.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "缺乏需求引擎 焦煤价格重心下移",
+      "summary": "国内煤炭稳产保供政策加码、蒙煤通关量有望11月回补，逻辑转向远期供应恢复；钢厂盈利率低位、焦企提涨未获回应，缺乏需求引擎下盘面仍可能走弱。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "保供压力影响 高位空单持有",
+      "summary": "产业端维持近紧远松预期，短期受补库和低库存支撑、远端受保供预期影响，建议高位空单持有、反弹试空为主。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "需求与情绪拖累 仍存下行空间",
+      "summary": "短期国内炼焦煤市场受需求与情绪拖累，价格易跌难涨、仍存下行空间，重点关注冬储补库启动节奏及焦钢博弈走向。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529269.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "缺乏需求引擎 焦煤价格重心下移",
+      "summary": "国内煤炭稳产保供政策加码、蒙煤通关量有望11月回补，逻辑转向远期供应恢复；钢厂盈利率低位、焦企提涨未获回应，缺乏需求引擎下盘面仍可能走弱。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "保供压力影响 高位空单持有",
+      "summary": "产业端维持近紧远松预期，短期受补库和低库存支撑、远端受保供预期影响，建议高位空单持有、反弹试空为主。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "需求与情绪拖累 仍存下行空间",
+      "summary": "短期国内炼焦煤市场受需求与情绪拖累，价格易跌难涨、仍存下行空间，重点关注冬储补库启动节奏及焦钢博弈走向。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529269.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "缺乏需求引擎 焦煤价格重心下移",
+      "summary": "国内煤炭稳产保供政策加码、蒙煤通关量有望11月回补，逻辑转向远期供应恢复；钢厂盈利率低位、焦企提涨未获回应，缺乏需求引擎下盘面仍可能走弱。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "保供压力影响 高位空单持有",
+      "summary": "产业端维持近紧远松预期，短期受补库和低库存支撑、远端受保供预期影响，建议高位空单持有、反弹试空为主。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "需求与情绪拖累 仍存下行空间",
+      "summary": "短期国内炼焦煤市场受需求与情绪拖累，价格易跌难涨、仍存下行空间，重点关注冬储补库启动节奏及焦钢博弈走向。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529269.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "缺乏需求引擎 焦煤价格重心下移",
+      "summary": "国内煤炭稳产保供政策加码、蒙煤通关量有望11月回补，逻辑转向远期供应恢复；钢厂盈利率低位、焦企提涨未获回应，缺乏需求引擎下盘面仍可能走弱。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "保供压力影响 高位空单持有",
+      "summary": "产业端维持近紧远松预期，短期受补库和低库存支撑、远端受保供预期影响，建议高位空单持有、反弹试空为主。",
+      "url": "https://www.mysteel.com/hot/43929.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "需求与情绪拖累 仍存下行空间",
+      "summary": "短期国内炼焦煤市场受需求与情绪拖累，价格易跌难涨、仍存下行空间，重点关注冬储补库启动节奏及焦钢博弈走向。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529269.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "方正中期期货-焦煤焦炭日度策略报告-261109",
+      "summary": "国内煤矿复产和蒙煤通关恢复有序进行,但短期效果不明显;需求压力致铁水持续下降、供应增量预期无法证伪,11月反弹幅度或有限。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2a8f7d7217a541f062389afd3de5d945",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "方正中期期货-焦煤焦炭日度策略报告-261109",
+      "summary": "国内煤矿复产和蒙煤通关恢复有序进行,但短期效果不明显;需求压力致铁水持续下降、供应增量预期无法证伪,11月反弹幅度或有限。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2a8f7d7217a541f062389afd3de5d945",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "方正中期期货-焦煤焦炭日度策略报告-261109",
+      "summary": "国内煤矿复产和蒙煤通关恢复有序进行,但短期效果不明显;需求压力致铁水持续下降、供应增量预期无法证伪,11月反弹幅度或有限。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2a8f7d7217a541f062389afd3de5d945",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "深贴水+低通关 伺机抓取反弹",
+      "summary": "焦煤产量连续三周未修复、蒙煤通关维持600-650车低位，盘面对保供与通关回升已充分定价，深贴水压缩下跌空间并给予向上修复空间，倾向当前位置抓取反弹。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "多空反复拉锯 JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，但反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "深贴水+低通关 伺机抓取反弹",
+      "summary": "焦煤产量连续三周未修复、蒙煤通关维持600-650车低位，盘面对保供与通关回升已充分定价，深贴水压缩下跌空间并给予向上修复空间，倾向当前位置抓取反弹。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "多空反复拉锯 JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，但反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "深贴水+低通关 伺机抓取反弹",
+      "summary": "焦煤产量连续三周未修复、蒙煤通关维持600-650车低位，盘面对保供与通关回升已充分定价，深贴水压缩下跌空间并给予向上修复空间，倾向当前位置抓取反弹。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "深贴水+低通关 伺机抓取反弹",
+      "summary": "焦煤产量连续三周未修复、蒙煤通关维持600-650车低位，盘面对保供与通关回升已充分定价，深贴水压缩下跌空间并给予向上修复空间，倾向当前位置抓取反弹。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "深贴水+低通关 伺机抓取反弹",
+      "summary": "焦煤产量连续三周未修复、蒙煤通关维持600-650车低位，盘面对保供与通关回升已充分定价，深贴水压缩下跌空间并给予向上修复空间，倾向当前位置抓取反弹。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "深贴水+低通关 伺机抓取反弹",
+      "summary": "焦煤产量连续三周未修复、蒙煤通关维持600-650车低位，盘面对保供与通关回升已充分定价，深贴水压缩下跌空间并给予向上修复空间，倾向当前位置抓取反弹。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤伺机抓取反弹行情 更具性价比",
+      "summary": "焦煤倾向于在当前位置寻找机会抓取一段可能的反弹行情，更具性价比及更大概率；钢联口径焦煤产量连续第三周未修复，蒙煤通关均值仍处600-650车低位，盘面深度贴水压缩下跌空间并给予向上修复空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/五矿期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤短期窄幅波动 建议JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/信达期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 反弹空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/国信期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤本周观点维持震荡",
+      "summary": "煤炭实际产量仅温和修复，本周产能利用率与产量环比双双下滑；终端需求疲软，焦钢企业利润偏低，四季度生产易降难升，本周焦煤观点维持震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/兴业期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤价格或暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，供应恢复方向明确但实际复产节奏与增量释放偏温和。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/大越期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤基差高位 期货下跌空间有限",
+      "summary": "焦煤市场情绪偏弱，但基差处于高位，预计期货下跌空间有限，重点关注国内煤矿复产情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/长江期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤主力宽幅震荡 运行区间1300-1500",
+      "summary": "焦煤主力宽幅震荡，运行区间1300-1500，整体重心企稳回升但反弹持续性需观察。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/南华期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤方面：震荡",
+      "summary": "焦煤方面维持震荡判断，供需多空交织。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/华泰期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤盘面呈现震荡运行态势",
+      "summary": "预计短期焦煤盘面呈现震荡运行态势，产量回升与需求偏弱相互制衡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/光大期货"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行，需求端铁水回落压制明显。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/中原期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦基本面存在走弱预期",
+      "summary": "双焦基本面存在走弱预期，后市重点关注铁水产量走势以及供应恢复情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/申银万国期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤伺机抓取反弹行情 更具性价比",
+      "summary": "焦煤倾向于在当前位置寻找机会抓取一段可能的反弹行情，更具性价比及更大概率；钢联口径焦煤产量连续第三周未修复，蒙煤通关均值仍处600-650车低位，盘面深度贴水压缩下跌空间并给予向上修复空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/五矿期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤短期窄幅波动 建议JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/信达期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 反弹空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/国信期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤本周观点维持震荡",
+      "summary": "煤炭实际产量仅温和修复，本周产能利用率与产量环比双双下滑；终端需求疲软，焦钢企业利润偏低，四季度生产易降难升，本周焦煤观点维持震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/兴业期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤价格或暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，供应恢复方向明确但实际复产节奏与增量释放偏温和。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/大越期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤基差高位 期货下跌空间有限",
+      "summary": "焦煤市场情绪偏弱，但基差处于高位，预计期货下跌空间有限，重点关注国内煤矿复产情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/长江期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤主力宽幅震荡 运行区间1300-1500",
+      "summary": "焦煤主力宽幅震荡，运行区间1300-1500，整体重心企稳回升但反弹持续性需观察。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/南华期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤方面：震荡",
+      "summary": "焦煤方面维持震荡判断，供需多空交织。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/华泰期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤盘面呈现震荡运行态势",
+      "summary": "预计短期焦煤盘面呈现震荡运行态势，产量回升与需求偏弱相互制衡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/光大期货"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行，需求端铁水回落压制明显。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/中原期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦基本面存在走弱预期",
+      "summary": "双焦基本面存在走弱预期，后市重点关注铁水产量走势以及供应恢复情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/申银万国期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤伺机抓取反弹行情 更具性价比",
+      "summary": "焦煤倾向于在当前位置寻找机会抓取一段可能的反弹行情，更具性价比及更大概率；钢联口径焦煤产量连续第三周未修复，蒙煤通关均值仍处600-650车低位，盘面深度贴水压缩下跌空间并给予向上修复空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/五矿期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤短期窄幅波动 建议JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/信达期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 反弹空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/国信期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤本周观点维持震荡",
+      "summary": "煤炭实际产量仅温和修复，本周产能利用率与产量环比双双下滑；终端需求疲软，焦钢企业利润偏低，四季度生产易降难升，本周焦煤观点维持震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/兴业期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤价格或暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，供应恢复方向明确但实际复产节奏与增量释放偏温和。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/大越期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤基差高位 期货下跌空间有限",
+      "summary": "焦煤市场情绪偏弱，但基差处于高位，预计期货下跌空间有限，重点关注国内煤矿复产情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/长江期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤主力宽幅震荡 运行区间1300-1500",
+      "summary": "焦煤主力宽幅震荡，运行区间1300-1500，整体重心企稳回升但反弹持续性需观察。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/南华期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤方面：震荡",
+      "summary": "焦煤方面维持震荡判断，供需多空交织。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/华泰期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤盘面呈现震荡运行态势",
+      "summary": "预计短期焦煤盘面呈现震荡运行态势，产量回升与需求偏弱相互制衡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/光大期货"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行，需求端铁水回落压制明显。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/中原期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤伺机抓取反弹行情 更具性价比",
+      "summary": "焦煤倾向于在当前位置寻找机会抓取一段可能的反弹行情，更具性价比及更大概率；钢联口径焦煤产量连续第三周未修复，蒙煤通关均值仍处600-650车低位，盘面深度贴水压缩下跌空间并给予向上修复空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/五矿期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤短期窄幅波动 建议JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/信达期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 反弹空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/国信期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤本周观点维持震荡",
+      "summary": "煤炭实际产量仅温和修复，本周产能利用率与产量环比双双下滑；终端需求疲软，焦钢企业利润偏低，四季度生产易降难升，本周焦煤观点维持震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/兴业期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤价格或暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，供应恢复方向明确但实际复产节奏与增量释放偏温和。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/大越期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤基差高位 期货下跌空间有限",
+      "summary": "焦煤市场情绪偏弱，但基差处于高位，预计期货下跌空间有限，重点关注国内煤矿复产情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/长江期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤主力宽幅震荡 运行区间1300-1500",
+      "summary": "焦煤主力宽幅震荡，运行区间1300-1500，整体重心企稳回升但反弹持续性需观察。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/南华期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤方面：震荡",
+      "summary": "焦煤方面维持震荡判断，供需多空交织。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/华泰期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤盘面呈现震荡运行态势",
+      "summary": "预计短期焦煤盘面呈现震荡运行态势，产量回升与需求偏弱相互制衡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/光大期货"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行，需求端铁水回落压制明显。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/中原期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤伺机抓取反弹行情 更具性价比",
+      "summary": "焦煤倾向于在当前位置寻找机会抓取一段可能的反弹行情，更具性价比及更大概率；钢联口径焦煤产量连续第三周未修复，蒙煤通关均值仍处600-650车低位，盘面深度贴水压缩下跌空间并给予向上修复空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/五矿期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤短期窄幅波动 建议JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/信达期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 反弹空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/国信期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤本周观点维持震荡",
+      "summary": "煤炭实际产量仅温和修复，本周产能利用率与产量环比双双下滑；终端需求疲软，焦钢企业利润偏低，四季度生产易降难升，本周焦煤观点维持震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/兴业期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤价格或暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，供应恢复方向明确但实际复产节奏与增量释放偏温和。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/大越期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤基差高位 期货下跌空间有限",
+      "summary": "焦煤市场情绪偏弱，但基差处于高位，预计期货下跌空间有限，重点关注国内煤矿复产情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/长江期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤主力宽幅震荡 运行区间1300-1500",
+      "summary": "焦煤主力宽幅震荡，运行区间1300-1500，整体重心企稳回升但反弹持续性需观察。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/南华期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤方面：震荡",
+      "summary": "焦煤方面维持震荡判断，供需多空交织。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/华泰期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤盘面呈现震荡运行态势",
+      "summary": "预计短期焦煤盘面呈现震荡运行态势，产量回升与需求偏弱相互制衡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/光大期货"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行，需求端铁水回落压制明显。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/中原期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤伺机抓取反弹行情 更具性价比",
+      "summary": "焦煤倾向于在当前位置寻找机会抓取一段可能的反弹行情，更具性价比及更大概率；钢联口径焦煤产量连续第三周未修复，蒙煤通关均值仍处600-650车低位，盘面深度贴水压缩下跌空间并给予向上修复空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/五矿期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤短期窄幅波动 建议JM01多单轻仓持有",
+      "summary": "焦煤短期窄幅波动、多空反复拉锯，建议JM01多单轻仓持有。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/信达期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "焦煤低位小幅反弹 反弹空间谨慎看待",
+      "summary": "焦煤低位小幅反弹，反弹空间谨慎看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/国信期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤本周观点维持震荡",
+      "summary": "煤炭实际产量仅温和修复，本周产能利用率与产量环比双双下滑；终端需求疲软，焦钢企业利润偏低，四季度生产易降难升，本周焦煤观点维持震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/兴业期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤价格或暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，供应恢复方向明确但实际复产节奏与增量释放偏温和。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/大越期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤基差高位 期货下跌空间有限",
+      "summary": "焦煤市场情绪偏弱，但基差处于高位，预计期货下跌空间有限，重点关注国内煤矿复产情况。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/长江期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤主力宽幅震荡 运行区间1300-1500",
+      "summary": "焦煤主力宽幅震荡，运行区间1300-1500，整体重心企稳回升但反弹持续性需观察。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/南华期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "焦煤方面：震荡",
+      "summary": "焦煤方面维持震荡判断，供需多空交织。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/华泰期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "预计短期焦煤盘面呈现震荡运行态势",
+      "summary": "预计短期焦煤盘面呈现震荡运行态势，产量回升与需求偏弱相互制衡。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/光大期货"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "双焦略显承压 弱势震荡运行",
+      "summary": "双焦略显承压，弱势震荡运行，需求端铁水回落压制明显。",
+      "url": "https://licai.cofool.com/user/guide_view_3527660.html",
+      "source": "叩富网/中原期货"
+    },
+    {
+      "institution": "中州期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "中州期货：利空已较多反映，煤焦进入基差收敛阶段",
+      "summary": "前期供应恢复和需求走弱的利空已在盘面得到较多反映，蒙煤通关短期大幅增加仍有难度，推动期货继续下破前低的新增利空有限；随着现货补跌、期货反弹，煤焦进入基差收敛阶段。",
+      "url": "https://m.quheqihuo.com/news/202611094500765.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "申银万国期货：钢厂利润历史低位，双焦基本面走弱预期",
+      "summary": "当前钢厂利润处历史低位水平，后市大概率通过高炉减产应对，因此双焦基本面存在走弱预期，焦煤反弹高度受限。",
+      "url": "https://m.quheqihuo.com/news/202611094500765.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "瑞达期货：供给恢复预期压制焦煤反弹高度",
+      "summary": "焦煤供给恢复预期持续压制盘面反弹高度，在蒙煤通关与国内复产推进背景下，反弹空间有限。",
+      "url": "https://m.quheqihuo.com/news/202611094500765.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "黑色系|煤炭供应恢复偏慢 煤焦价格下行压力有所减轻",
+      "summary": "国产煤复产易达产难、产能利用率环比下滑;蒙煤通关低位;焦钢低利润、需求疲软;下游存冬储补库需求,焦煤维持震荡。",
+      "url": "https://futures.eastmoney.com/a/202611093925770052.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "南华期货煤焦产业周报:双焦超跌反弹,焦炭去库领涨20261108",
+      "summary": "焦煤产量稳定但库存累库、下游购买意愿弱;蒙煤通关增量边际利空减弱,冬储预期升温带来估值修复,但铁水走弱,宽幅震荡。",
+      "url": "https://www.fxbaogao.com/detail/5859630",
+      "source": "发现报告"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "南华期货煤焦产业周报:双焦超跌反弹,焦炭去库领涨20261108",
+      "summary": "焦煤产量稳定但库存累库、下游购买意愿弱;蒙煤通关增量边际利空减弱,冬储预期升温带来估值修复,但铁水走弱,宽幅震荡。",
+      "url": "https://www.fxbaogao.com/detail/5859630",
+      "source": "发现报告"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "南华期货煤焦产业周报:双焦超跌反弹,焦炭去库领涨20261108",
+      "summary": "焦煤产量稳定但库存累库、下游购买意愿弱;蒙煤通关增量边际利空减弱,冬储预期升温带来估值修复,但铁水走弱,宽幅震荡。",
+      "url": "https://www.fxbaogao.com/detail/5859630",
+      "source": "发现报告"
+    },
+    {
+      "institution": "混沌天成",
+      "date": "2026-11-07",
+      "stance": "bearish",
+      "title": "双焦周报:煤矿复产趋势不稳定,双焦盘面继续震荡",
+      "summary": "焦煤产量超预期下降但汾渭回升、市场情绪波动;焦煤供需逐步趋向宽松,仍建议逢高空;风险为政策落实不及预期。",
+      "url": "https://finance.sina.cn/futuremarket/qszx/2026-11-07/detail-inixxqms4482803.d.html?vt=4&cid=76576&node_id=76576",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "煤焦：短期供应偏紧与保供预期交织 区间操作",
+      "summary": "产地复产节奏偏慢、安监常态化下短期供应存在缺口，但铁水连续回落、补库力度不足，保供预期压制上方空间，短期区间操作、中长期原料供应逐步宽松。",
+      "url": "https://guba.eastmoney.com/news,fdcejmm,1792874537,d.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "煤焦：短期供应偏紧与保供预期交织 区间操作",
+      "summary": "产地复产节奏偏慢、安监常态化下短期供应存在缺口，但铁水连续回落、补库力度不足，保供预期压制上方空间，短期区间操作、中长期原料供应逐步宽松。",
+      "url": "https://guba.eastmoney.com/news,fdcejmm,1792874537,d.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "煤焦：短期供应偏紧与保供预期交织 区间操作",
+      "summary": "产地复产节奏偏慢、安监常态化下短期供应存在缺口，但铁水连续回落、补库力度不足，保供预期压制上方空间，短期区间操作、中长期原料供应逐步宽松。",
+      "url": "https://guba.eastmoney.com/news,fdcejmm,1792874537,d.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "煤焦：短期供应偏紧与保供预期交织 区间操作",
+      "summary": "产地复产节奏偏慢、安监常态化下短期供应存在缺口，但铁水连续回落、补库力度不足，保供预期压制上方空间，短期区间操作、中长期原料供应逐步宽松。",
+      "url": "https://guba.eastmoney.com/news,fdcejmm,1792874537,d.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "煤焦：短期供应偏紧与保供预期交织 区间操作",
+      "summary": "产地复产节奏偏慢、安监常态化下短期供应存在缺口，但铁水连续回落、补库力度不足，保供预期压制上方空间，短期区间操作、中长期原料供应逐步宽松。",
+      "url": "https://guba.eastmoney.com/news,fdcejmm,1792874537,d.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "焦煤:供应恢复缓慢限制下行空间",
+      "summary": "国产煤供应恢复偏慢、盘面深度贴水，限制近月向下空间，焦煤观点维持震荡，关注煤矿复产与蒙煤通关节奏。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-06/detail-inixucsy5093438.d.html",
+      "source": "兴业期货/新浪财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "焦煤:深贴水逻辑带动反弹",
+      "summary": "现货整体偏强、盘面深度贴水存强修复动力，安监常态化使矿井复产不复量，低硫主焦结构性缺口仍存，依托贴水延续反弹。",
+      "url": "https://www.163.com/dy/article/LB1R8SF305568W0A.html",
+      "source": "国信期货/网易财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "黑色建材日报:双焦宏观情绪向好,盘面震荡向上",
+      "summary": "焦煤供需缺口改善、库存回升，但保供与安监并举下强预期弱现实碰撞，短期情绪向好、中长期维持宽幅震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=4c80c368d2f753c9a52bb24e27b549ce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "焦煤:供应恢复缓慢限制下行空间",
+      "summary": "国产煤供应恢复偏慢、盘面深度贴水，限制近月向下空间，焦煤观点维持震荡，关注煤矿复产与蒙煤通关节奏。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-06/detail-inixucsy5093438.d.html",
+      "source": "兴业期货/新浪财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "焦煤:深贴水逻辑带动反弹",
+      "summary": "现货整体偏强、盘面深度贴水存强修复动力，安监常态化使矿井复产不复量，低硫主焦结构性缺口仍存，依托贴水延续反弹。",
+      "url": "https://www.163.com/dy/article/LB1R8SF305568W0A.html",
+      "source": "国信期货/网易财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "黑色建材日报:双焦宏观情绪向好,盘面震荡向上",
+      "summary": "焦煤供需缺口改善、库存回升，但保供与安监并举下强预期弱现实碰撞，短期情绪向好、中长期维持宽幅震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=4c80c368d2f753c9a52bb24e27b549ce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "焦煤:供应恢复缓慢限制下行空间",
+      "summary": "国产煤供应恢复偏慢、盘面深度贴水，限制近月向下空间，焦煤观点维持震荡，关注煤矿复产与蒙煤通关节奏。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-06/detail-inixucsy5093438.d.html",
+      "source": "兴业期货/新浪财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "焦煤:深贴水逻辑带动反弹",
+      "summary": "现货整体偏强、盘面深度贴水存强修复动力，安监常态化使矿井复产不复量，低硫主焦结构性缺口仍存，依托贴水延续反弹。",
+      "url": "https://www.163.com/dy/article/LB1R8SF305568W0A.html",
+      "source": "国信期货/网易财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "黑色建材日报:双焦宏观情绪向好,盘面震荡向上",
+      "summary": "焦煤供需缺口改善、库存回升，但保供与安监并举下强预期弱现实碰撞，短期情绪向好、中长期维持宽幅震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=4c80c368d2f753c9a52bb24e27b549ce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "南华期货：保供复产逻辑交易充分，贴水带来估值修复动力",
+      "summary": "保供复产逻辑此前已交易较为充分，蒙煤通关增量边际利空效应重新走弱，盘面贴水现货带来估值修复动力。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铜冠金源期货：长治延安大矿停产减仓，焦煤现货仍偏弱",
+      "summary": "长治延安等地大矿停产减仓，本周焦煤产量数据下滑，需求偏弱压制，焦煤现货仍偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "申银万国期货：供应边际回升预期与高基差支撑，双焦基本面存走弱预期",
+      "summary": "当前焦煤内外供应仍处同期偏低水平，但稳产保供叠加蒙煤通关恢复预期使四季度存在供应边际回升预期，钢厂利润历史低位或高炉减产，双焦基本面存在走弱预期，但高基差能为盘面提供向上弹性。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "大越期货：复产预期升温需求走弱，预计焦煤暂稳运行",
+      "summary": "山西停产煤矿复产节奏加快、保供导向清晰，供给宽松预期持续升温；铁水产量延续回落、下游全面按需采购、大规模冬储补库尚未启动，预计短期焦煤价格或暂稳运行。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "南华期货：保供复产逻辑交易充分，贴水带来估值修复动力",
+      "summary": "保供复产逻辑此前已交易较为充分，蒙煤通关增量边际利空效应重新走弱，盘面贴水现货带来估值修复动力。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铜冠金源期货：长治延安大矿停产减仓，焦煤现货仍偏弱",
+      "summary": "长治延安等地大矿停产减仓，本周焦煤产量数据下滑，需求偏弱压制，焦煤现货仍偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "申银万国期货：供应边际回升预期与高基差支撑，双焦基本面存走弱预期",
+      "summary": "当前焦煤内外供应仍处同期偏低水平，但稳产保供叠加蒙煤通关恢复预期使四季度存在供应边际回升预期，钢厂利润历史低位或高炉减产，双焦基本面存在走弱预期，但高基差能为盘面提供向上弹性。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "大越期货：复产预期升温需求走弱，预计焦煤暂稳运行",
+      "summary": "山西停产煤矿复产节奏加快、保供导向清晰，供给宽松预期持续升温；铁水产量延续回落、下游全面按需采购、大规模冬储补库尚未启动，预计短期焦煤价格或暂稳运行。",
+      "url": "https://www.quheqihuo.com/news/202611064500491.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "市场提前博弈冬储预期 双焦期价迎来修复反弹",
+      "summary": "焦煤深贴水修复为核心驱动,安监常态化、矿井复产不复量,低硫主焦结构性缺口仍存,钢厂提前博弈冬储,延续反弹。",
+      "url": "https://www.163.com/dy/article/LB1R8SF305568W0A.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "黑色建材策略日报:风险偏好切换驱动低位反弹,供需双弱限制上方空间",
+      "summary": "焦煤复产边际放缓、蒙煤通关仍受限,现货回调而盘面宽幅拉锯;中长期供应恢复逻辑仍在,预计震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b681297176bd0b6ba8b3b6b93a08423a",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "焦煤：供需偏弱矛盾不突出，冬储前弹性有限",
+      "summary": "现货市场偏弱运行，煤矿签单一般，部分价格承压下调，线上竞拍跌多涨少；供应端山西维持有序复产，但受产能限制、安监、井下原因影响复产偏慢；蒙煤年内有增量预期，但目前通关仍在低位；下游焦钢企补库积极性较弱，冬储补库还未放量；整体供需偏弱但矛盾不突出，若11月中下旬铁水回落有限且下游补库，可关注上行驱动。",
+      "url": "https://futures.eastmoney.com/a/202611043922062429.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "焦煤：供需偏弱矛盾不突出，冬储前弹性有限",
+      "summary": "现货市场偏弱运行，煤矿签单一般，部分价格承压下调，线上竞拍跌多涨少；供应端山西维持有序复产，但受产能限制、安监、井下原因影响复产偏慢；蒙煤年内有增量预期，但目前通关仍在低位；下游焦钢企补库积极性较弱，冬储补库还未放量；整体供需偏弱但矛盾不突出，若11月中下旬铁水回落有限且下游补库，可关注上行驱动。",
+      "url": "https://futures.eastmoney.com/a/202611043922062429.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：焦煤复产边际放缓 盘面宽幅拉锯",
+      "summary": "焦煤复产边际放缓、蒙煤通关仍受限，现货回调而盘面宽幅拉锯；短期基本面尚可，但中长期供应恢复逻辑仍在，弱预期压制与基本面支撑下预计震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=aeef88916416663173150c3adb0a421e",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "观投研（安致远）",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "焦煤低位反弹 高度受限",
+      "summary": "支撑来自情绪修复、盘面深贴水与冬储补库预期，压制来自保供复产、进口通关恢复与铁水回落，矿山库存转向去化前仍以震荡修复为主。",
+      "url": "https://www.sohu.com/a/1097622909_556848",
+      "source": "搜狐/观投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：焦煤复产边际放缓 盘面宽幅拉锯",
+      "summary": "焦煤复产边际放缓、蒙煤通关仍受限，现货回调而盘面宽幅拉锯；短期基本面尚可，但中长期供应恢复逻辑仍在，弱预期压制与基本面支撑下预计震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=aeef88916416663173150c3adb0a421e",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "观投研（安致远）",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "焦煤低位反弹 高度受限",
+      "summary": "支撑来自情绪修复、盘面深贴水与冬储补库预期，压制来自保供复产、进口通关恢复与铁水回落，矿山库存转向去化前仍以震荡修复为主。",
+      "url": "https://www.sohu.com/a/1097622909_556848",
+      "source": "搜狐/观投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：焦煤复产边际放缓 盘面宽幅拉锯",
+      "summary": "焦煤复产边际放缓、蒙煤通关仍受限，现货回调而盘面宽幅拉锯；短期基本面尚可，但中长期供应恢复逻辑仍在，弱预期压制与基本面支撑下预计震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=aeef88916416663173150c3adb0a421e",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "观投研（安致远）",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "焦煤低位反弹 高度受限",
+      "summary": "支撑来自情绪修复、盘面深贴水与冬储补库预期，压制来自保供复产、进口通关恢复与铁水回落，矿山库存转向去化前仍以震荡修复为主。",
+      "url": "https://www.sohu.com/a/1097622909_556848",
+      "source": "搜狐/观投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：焦煤复产边际放缓 盘面宽幅拉锯",
+      "summary": "焦煤复产边际放缓、蒙煤通关仍受限，现货回调而盘面宽幅拉锯；短期基本面尚可，但中长期供应恢复逻辑仍在，弱预期压制与基本面支撑下预计震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=aeef88916416663173150c3adb0a421e",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "观投研（安致远）",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "焦煤低位反弹 高度受限",
+      "summary": "支撑来自情绪修复、盘面深贴水与冬储补库预期，压制来自保供复产、进口通关恢复与铁水回落，矿山库存转向去化前仍以震荡修复为主。",
+      "url": "https://www.sohu.com/a/1097622909_556848",
+      "source": "搜狐/观投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：焦煤复产边际放缓 盘面宽幅拉锯",
+      "summary": "焦煤复产边际放缓、蒙煤通关仍受限，现货回调而盘面宽幅拉锯；短期基本面尚可，但中长期供应恢复逻辑仍在，弱预期压制与基本面支撑下预计震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=aeef88916416663173150c3adb0a421e",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "观投研（安致远）",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "焦煤低位反弹 高度受限",
+      "summary": "支撑来自情绪修复、盘面深贴水与冬储补库预期，压制来自保供复产、进口通关恢复与铁水回落，矿山库存转向去化前仍以震荡修复为主。",
+      "url": "https://www.sohu.com/a/1097622909_556848",
+      "source": "搜狐/观投研"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "焦煤供需偏弱 中期承压",
+      "summary": "山西煤矿复产稳步推进、供给缓慢修复，蒙煤通关发运平稳；焦企利润承压按需采购，线上竞拍流拍率升至23.5%、成交价普跌，铁水延续微降，焦煤总库存微增，供需偏弱、中期承压。",
+      "url": "https://www.quheqihuo.com/news/202611054500222.html",
+      "source": "曲合网/瑞达期货"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "焦煤供需偏弱 中期承压",
+      "summary": "山西煤矿复产稳步推进、供给缓慢修复，蒙煤通关发运平稳；焦企利润承压按需采购，线上竞拍流拍率升至23.5%、成交价普跌，铁水延续微降，焦煤总库存微增，供需偏弱、中期承压。",
+      "url": "https://www.quheqihuo.com/news/202611054500222.html",
+      "source": "曲合网/瑞达期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：焦煤现实尚可但中长期供应恢复",
+      "summary": "短期焦煤基本面尚可，但中长期焦煤供应恢复逻辑仍在，则在弱预期压制和基本面支撑的作用下，焦煤预计震荡运行为主；淡季开启，焦炭供需皆走弱，矛盾有限、库存低位，预计价格跟随焦煤波动。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：焦煤现实尚可但中长期供应恢复",
+      "summary": "短期焦煤基本面尚可，但中长期焦煤供应恢复逻辑仍在，则在弱预期压制和基本面支撑的作用下，焦煤预计震荡运行为主；淡季开启，焦炭供需皆走弱，矛盾有限、库存低位，预计价格跟随焦煤波动。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：焦煤震荡偏弱",
+      "summary": "焦煤供需宽松、保供复产与蒙煤增量压制上方反弹空间，深贴水限制深跌，整体维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：焦煤震荡偏弱",
+      "summary": "焦煤供需宽松、保供复产与蒙煤增量压制上方反弹空间，深贴水限制深跌，整体维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：焦煤震荡偏弱",
+      "summary": "焦煤供需宽松、保供复产与蒙煤增量压制上方反弹空间，深贴水限制深跌，整体维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：焦煤震荡偏弱",
+      "summary": "焦煤供需宽松、保供复产与蒙煤增量压制上方反弹空间，深贴水限制深跌，整体维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：焦煤震荡偏弱",
+      "summary": "焦煤供需宽松、保供复产与蒙煤增量压制上方反弹空间，深贴水限制深跌，整体维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:焦煤中长期震荡偏弱",
+      "summary": "焦煤受煤矿复产与蒙煤通关预期改善压制，中长期供应恢复逻辑仍在，弱预期与基本面支撑作用下预计震荡运行为主、重心下移。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "bullish",
+      "title": "中辉黑色日度研究报告(煤炭)",
+      "summary": "前期价格已至阶段性低位，短期基差或有修复，中期仍需关注下游补库，煤炭谨慎看多。",
+      "url": "https://www.fxbaogao.com/detail/5837261",
+      "source": "中辉期货/发现报告"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "焦煤方面:蒙煤通关修复,延续震荡偏弱",
+      "summary": "蒙煤通关修复至830车、11月煤矿集中复产预期强，供应紧缺边际改善，焦煤延续震荡偏弱走势。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "广发期货/我的钢铁网"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "复产节奏受安监约束 双焦短期震荡偏弱运行",
+      "summary": "山西复产方向明确但安监制约实际产出，蒙煤通关不及预期，焦煤现货阴跌，短期双焦有望震荡偏弱运行。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-04%2Fdoc-inixprny9450034.shtml",
+      "source": "中衍期货/新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "11月4日矿钢煤焦日报(焦煤)",
+      "summary": "中蒙口岸通关提量目标集中落地、国内煤矿复产，焦企亏损下采购限刚需，冬储未启，短期焦煤震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-04/doc-inixprpe1716022.shtml",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:焦煤中长期震荡偏弱",
+      "summary": "焦煤受煤矿复产与蒙煤通关预期改善压制，中长期供应恢复逻辑仍在，弱预期与基本面支撑作用下预计震荡运行为主、重心下移。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "bullish",
+      "title": "中辉黑色日度研究报告(煤炭)",
+      "summary": "前期价格已至阶段性低位，短期基差或有修复，中期仍需关注下游补库，煤炭谨慎看多。",
+      "url": "https://www.fxbaogao.com/detail/5837261",
+      "source": "中辉期货/发现报告"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "焦煤方面:蒙煤通关修复,延续震荡偏弱",
+      "summary": "蒙煤通关修复至830车、11月煤矿集中复产预期强，供应紧缺边际改善，焦煤延续震荡偏弱走势。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "广发期货/我的钢铁网"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "复产节奏受安监约束 双焦短期震荡偏弱运行",
+      "summary": "山西复产方向明确但安监制约实际产出，蒙煤通关不及预期，焦煤现货阴跌，短期双焦有望震荡偏弱运行。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-04%2Fdoc-inixprny9450034.shtml",
+      "source": "中衍期货/新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "11月4日矿钢煤焦日报(焦煤)",
+      "summary": "中蒙口岸通关提量目标集中落地、国内煤矿复产，焦企亏损下采购限刚需，冬储未启，短期焦煤震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-04/doc-inixprpe1716022.shtml",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:焦煤中长期震荡偏弱",
+      "summary": "焦煤受煤矿复产与蒙煤通关预期改善压制，中长期供应恢复逻辑仍在，弱预期与基本面支撑作用下预计震荡运行为主、重心下移。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "bullish",
+      "title": "中辉黑色日度研究报告(煤炭)",
+      "summary": "前期价格已至阶段性低位，短期基差或有修复，中期仍需关注下游补库，煤炭谨慎看多。",
+      "url": "https://www.fxbaogao.com/detail/5837261",
+      "source": "中辉期货/发现报告"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "焦煤方面:蒙煤通关修复,延续震荡偏弱",
+      "summary": "蒙煤通关修复至830车、11月煤矿集中复产预期强，供应紧缺边际改善，焦煤延续震荡偏弱走势。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "广发期货/我的钢铁网"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "复产节奏受安监约束 双焦短期震荡偏弱运行",
+      "summary": "山西复产方向明确但安监制约实际产出，蒙煤通关不及预期，焦煤现货阴跌，短期双焦有望震荡偏弱运行。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-04%2Fdoc-inixprny9450034.shtml",
+      "source": "中衍期货/新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "11月4日矿钢煤焦日报(焦煤)",
+      "summary": "中蒙口岸通关提量目标集中落地、国内煤矿复产，焦企亏损下采购限刚需，冬储未启，短期焦煤震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-04/doc-inixprpe1716022.shtml",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略",
+      "summary": "焦煤:震荡偏弱。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略",
+      "summary": "焦煤:震荡偏弱。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略",
+      "summary": "焦煤:震荡偏弱。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报:反弹驱动不足,短期震荡偏弱",
+      "summary": "短期焦煤基本面尚可,但中长期供应恢复逻辑仍在,弱预期与基本面支撑下预计震荡运行。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "紫金天风期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "焦煤：维持前期供需偏弱格局，矛盾不突出",
+      "summary": "现货偏弱运行。供应山西有序复产但因产能限制、安监、井下原因复产偏慢；蒙煤年内增量预期但通关仍低位；需求中游及下游焦钢企暂缓采购，认为性价比不佳；矿端签单一般部分库存压力。焦煤维持前期供需偏弱格局，矛盾不突出，冬储补库未放量；若11月中下旬铁水回落有限且下游开始补库可重新关注上行驱动，但价格弹性不强。",
+      "url": "https://futures.eastmoney.com/a/202611043922062429.html",
+      "source": "东方财富期货资讯"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "焦煤：逢高空",
+      "summary": "中长期矛盾：房地产和基建需求弱，未来经济转向高质量发展对基础钢材需求持续走弱，钢材供需偏宽松。当前煤矿复产有波折但增产大方向确定，焦煤供需逐步趋向宽松，建议逢高空。",
+      "url": "https://futures.eastmoney.com/a/202611043920932986.html",
+      "source": "东方财富期货资讯"
+    },
+    {
+      "institution": "方正中期",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤焦炭日度策略：焦煤仍有压力，关注支撑",
+      "summary": "甘其毛都口岸通关有增长预期，盘面继续承压回落；11月份国内煤炭产量仍有增长预期，动力煤价格也同步下降，焦煤现货的尾部风险尚未消除，11月预计仍有压力；下方关注1300-1330元/吨支撑，上方关注1460-1470元/吨压力。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "方正中期",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤焦炭日度策略：焦煤仍有压力，关注支撑",
+      "summary": "甘其毛都口岸通关有增长预期，盘面继续承压回落；11月份国内煤炭产量仍有增长预期，动力煤价格也同步下降，焦煤现货的尾部风险尚未消除，11月预计仍有压力；下方关注1300-1330元/吨支撑，上方关注1460-1470元/吨压力。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤空头情绪逐步消化 维持观望",
+      "summary": "山西煤矿继续复产、蒙煤通关回升预期强烈，铁水环比回落、下游主动补库意愿偏弱；期价相对现货大幅贴水提供支撑，下行趋势或转为低位震荡，维持观望、谨慎追涨杀跌。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤焦炭日度策略：焦煤承压回落 逢高试空",
+      "summary": "甘其毛都口岸通关有增长预期、11月国内煤炭产量仍有增长预期，焦煤现货尾部风险尚未消除，短期预计仍有压力，可逢高试空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤焦炭：需求边际放缓 盘面低位震荡",
+      "summary": "安监常态化下矿井复产不复量、低硫主焦结构性缺口仍存提供底部支撑，但钢厂亏损铁水低位、主动补库意愿偏弱，现货底部支撑尚存而需求偏弱，盘面低位震荡。",
+      "url": "https://futures.eastmoney.com/a/202611033919617122.html",
+      "source": "国信期货/东方财富"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤空头情绪逐步消化 维持观望",
+      "summary": "山西煤矿继续复产、蒙煤通关回升预期强烈，铁水环比回落、下游主动补库意愿偏弱；期价相对现货大幅贴水提供支撑，下行趋势或转为低位震荡，维持观望、谨慎追涨杀跌。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤焦炭日度策略：焦煤承压回落 逢高试空",
+      "summary": "甘其毛都口岸通关有增长预期、11月国内煤炭产量仍有增长预期，焦煤现货尾部风险尚未消除，短期预计仍有压力，可逢高试空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤焦炭：需求边际放缓 盘面低位震荡",
+      "summary": "安监常态化下矿井复产不复量、低硫主焦结构性缺口仍存提供底部支撑，但钢厂亏损铁水低位、主动补库意愿偏弱，现货底部支撑尚存而需求偏弱，盘面低位震荡。",
+      "url": "https://futures.eastmoney.com/a/202611033919617122.html",
+      "source": "国信期货/东方财富"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤空头情绪逐步消化 维持观望",
+      "summary": "山西煤矿继续复产、蒙煤通关回升预期强烈，铁水环比回落、下游主动补库意愿偏弱；期价相对现货大幅贴水提供支撑，下行趋势或转为低位震荡，维持观望、谨慎追涨杀跌。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤焦炭日度策略：焦煤承压回落 逢高试空",
+      "summary": "甘其毛都口岸通关有增长预期、11月国内煤炭产量仍有增长预期，焦煤现货尾部风险尚未消除，短期预计仍有压力，可逢高试空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤焦炭：需求边际放缓 盘面低位震荡",
+      "summary": "安监常态化下矿井复产不复量、低硫主焦结构性缺口仍存提供底部支撑，但钢厂亏损铁水低位、主动补库意愿偏弱，现货底部支撑尚存而需求偏弱，盘面低位震荡。",
+      "url": "https://futures.eastmoney.com/a/202611033919617122.html",
+      "source": "国信期货/东方财富"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤：复产缓慢+蒙煤不畅 震荡运行",
+      "summary": "国内焦煤产量恢复节奏偏缓慢，蒙煤进口恢复不畅，价格获底部支撑；但中长期供应恢复逻辑仍在、需求边际转弱，焦煤供需趋于宽松，弱预期与基本面支撑下预计震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤：复产保供方向不变 偏空思路",
+      "summary": "煤矿复产增产保供方向不变，蒙煤通车实际恢复有待观察；钢材终端需求进入淡季、下游支撑偏弱，焦煤基本面仍偏空，前期空单暂继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤空头情绪逐步消化 维持观望",
+      "summary": "山西煤矿继续复产、蒙煤通关回升预期强烈，铁水环比回落、下游主动补库意愿偏弱；期价相对现货大幅贴水提供支撑，下行趋势或转为低位震荡，维持观望、谨慎追涨杀跌。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤焦炭日度策略：焦煤承压回落 逢高试空",
+      "summary": "甘其毛都口岸通关有增长预期、11月国内煤炭产量仍有增长预期，焦煤现货尾部风险尚未消除，短期预计仍有压力，可逢高试空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤焦炭：需求边际放缓 盘面低位震荡",
+      "summary": "安监常态化下矿井复产不复量、低硫主焦结构性缺口仍存提供底部支撑，但钢厂亏损铁水低位、主动补库意愿偏弱，现货底部支撑尚存而需求偏弱，盘面低位震荡。",
+      "url": "https://futures.eastmoney.com/a/202611033919617122.html",
+      "source": "国信期货/东方财富"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤：复产缓慢+蒙煤不畅 震荡运行",
+      "summary": "国内焦煤产量恢复节奏偏缓慢，蒙煤进口恢复不畅，价格获底部支撑；但中长期供应恢复逻辑仍在、需求边际转弱，焦煤供需趋于宽松，弱预期与基本面支撑下预计震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤：复产保供方向不变 偏空思路",
+      "summary": "煤矿复产增产保供方向不变，蒙煤通车实际恢复有待观察；钢材终端需求进入淡季、下游支撑偏弱，焦煤基本面仍偏空，前期空单暂继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤空头情绪逐步消化 维持观望",
+      "summary": "山西煤矿继续复产、蒙煤通关回升预期强烈，铁水环比回落、下游主动补库意愿偏弱；期价相对现货大幅贴水提供支撑，下行趋势或转为低位震荡，维持观望、谨慎追涨杀跌。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤焦炭日度策略：焦煤承压回落 逢高试空",
+      "summary": "甘其毛都口岸通关有增长预期、11月国内煤炭产量仍有增长预期，焦煤现货尾部风险尚未消除，短期预计仍有压力，可逢高试空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤焦炭：需求边际放缓 盘面低位震荡",
+      "summary": "安监常态化下矿井复产不复量、低硫主焦结构性缺口仍存提供底部支撑，但钢厂亏损铁水低位、主动补库意愿偏弱，现货底部支撑尚存而需求偏弱，盘面低位震荡。",
+      "url": "https://futures.eastmoney.com/a/202611033919617122.html",
+      "source": "国信期货/东方财富"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤：复产缓慢+蒙煤不畅 震荡运行",
+      "summary": "国内焦煤产量恢复节奏偏缓慢，蒙煤进口恢复不畅，价格获底部支撑；但中长期供应恢复逻辑仍在、需求边际转弱，焦煤供需趋于宽松，弱预期与基本面支撑下预计震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤：复产保供方向不变 偏空思路",
+      "summary": "煤矿复产增产保供方向不变，蒙煤通车实际恢复有待观察；钢材终端需求进入淡季、下游支撑偏弱，焦煤基本面仍偏空，前期空单暂继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "双焦短期震荡调整(焦煤)",
+      "summary": "保供发力使供给修复、蒙煤通关缓慢回升，焦企利润偏低、采购放缓，焦煤总库存微增但焦钢库存回落，短期震荡调整。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "瑞达期货/我的钢铁网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "铁水产量预期下滑,关注焦煤供应恢复情况",
+      "summary": "复产预期主导盘面，若煤矿复产缓慢则价格中枢上移、若稳步推进则下移，后续追踪产量与蒙煤通关周度数据。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=9e4c5fbb344ae7058ac74cfa2b0a6406",
+      "source": "迈科期货/慧博投研"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤:空头情绪逐步消化",
+      "summary": "山西继续复产但样本产量环比回落、矿山去库，蒙煤回升预期强；期价大幅贴水、基差支撑，下行趋势或转为低位震荡，维持观望。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "山金期货/网易财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "黑色建材日报:双焦通关预期扰动,盘面承压下行",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，保供与安监政策碰撞，短期维持宽幅震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=934fea9c49e177d2c4fe1541b0b40a6e",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "双焦短期震荡调整(焦煤)",
+      "summary": "保供发力使供给修复、蒙煤通关缓慢回升，焦企利润偏低、采购放缓，焦煤总库存微增但焦钢库存回落，短期震荡调整。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "瑞达期货/我的钢铁网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "铁水产量预期下滑,关注焦煤供应恢复情况",
+      "summary": "复产预期主导盘面，若煤矿复产缓慢则价格中枢上移、若稳步推进则下移，后续追踪产量与蒙煤通关周度数据。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=9e4c5fbb344ae7058ac74cfa2b0a6406",
+      "source": "迈科期货/慧博投研"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤:空头情绪逐步消化",
+      "summary": "山西继续复产但样本产量环比回落、矿山去库，蒙煤回升预期强；期价大幅贴水、基差支撑，下行趋势或转为低位震荡，维持观望。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "山金期货/网易财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "黑色建材日报:双焦通关预期扰动,盘面承压下行",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，保供与安监政策碰撞，短期维持宽幅震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=934fea9c49e177d2c4fe1541b0b40a6e",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "双焦短期震荡调整(焦煤)",
+      "summary": "保供发力使供给修复、蒙煤通关缓慢回升，焦企利润偏低、采购放缓，焦煤总库存微增但焦钢库存回落，短期震荡调整。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "瑞达期货/我的钢铁网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "铁水产量预期下滑,关注焦煤供应恢复情况",
+      "summary": "复产预期主导盘面，若煤矿复产缓慢则价格中枢上移、若稳步推进则下移，后续追踪产量与蒙煤通关周度数据。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=9e4c5fbb344ae7058ac74cfa2b0a6406",
+      "source": "迈科期货/慧博投研"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤:空头情绪逐步消化",
+      "summary": "山西继续复产但样本产量环比回落、矿山去库，蒙煤回升预期强；期价大幅贴水、基差支撑，下行趋势或转为低位震荡，维持观望。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "山金期货/网易财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "黑色建材日报:双焦通关预期扰动,盘面承压下行",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，保供与安监政策碰撞，短期维持宽幅震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=934fea9c49e177d2c4fe1541b0b40a6e",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "方正中期期货-焦煤焦炭日度策略报告-261103",
+      "summary": "甘其毛都口岸通关有增长预期,11月国内煤炭产量仍有增长预期,焦煤现货尾部风险未消除;下方关注1300-1330支撑、上方1460-1470压力。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "方正中期期货-焦煤焦炭日度策略报告-261103",
+      "summary": "甘其毛都口岸通关有增长预期,11月国内煤炭产量仍有增长预期,焦煤现货尾部风险未消除;下方关注1300-1330支撑、上方1460-1470压力。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "方正中期期货-焦煤焦炭日度策略报告-261103",
+      "summary": "甘其毛都口岸通关有增长预期,11月国内煤炭产量仍有增长预期,焦煤现货尾部风险未消除;下方关注1300-1330支撑、上方1460-1470压力。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6afa6063397dafc22b399fa8e376dbb4",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "增仓7854手、资金流入 焦煤却跌了",
+      "summary": "国内焦煤产量恢复缓慢、蒙煤进口不畅,价格获底部支撑;但中长期供应恢复逻辑仍在、需求边际转弱,预计震荡运行为主。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "宁证期货/曲合网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "增仓7854手、资金流入 焦煤却跌了",
+      "summary": "双焦基本面存在走弱预期,但高基差亦能为盘面提供向上弹性。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "申银万国期货/曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "增仓7854手、资金流入 焦煤却跌了",
+      "summary": "焦煤盘面贴水,蒙煤通关维持700车左右,进口煤影响有限,价格大概率震荡下行为主。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "国投期货/曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "增仓7854手、资金流入 焦煤却跌了",
+      "summary": "煤矿复产增产保供方向不变,蒙煤通车实际恢复待观察,钢材淡季需求偏弱,基本面偏空,前期空单暂继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "正信期货/曲合网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "增仓7854手、资金流入 焦煤却跌了",
+      "summary": "预计短期焦煤价格或暂稳运行。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "大越期货/曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "增仓7854手、资金流入 焦煤却跌了",
+      "summary": "焦企亏损采购限定刚需,焦煤累库压力由矿端向下游转移,复产兑现与现货补跌形成共振,短期震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "光大期货/曲合网"
+    },
+    {
+      "institution": "华创期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "增仓下跌,焦煤还没见底?",
+      "summary": "精煤减量有限、铁水回落、港口累库共振偏空,但估值支撑、连续下跌后不宜过度追空,关注1300支撑1450压力。",
+      "url": "https://finance.sina.com.cn/stock/relnews/hk/2026-11-03/doc-inixnits6617508.shtml.md",
+      "source": "华创期货/新浪财经"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤产量恢复缓慢 中长期供需趋于宽松",
+      "summary": "国内焦煤产量恢复节奏偏缓慢、蒙煤进口恢复不畅提供底部支撑，但中长期焦煤供应恢复逻辑仍在、需求端面临边际转弱预期，焦煤供需仍将趋于宽松，预计震荡运行为主。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "双焦基本面走弱预期 高基差提供向上弹性",
+      "summary": "双焦基本面存在走弱预期，但目前高基差亦能为盘面提供向上弹性。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤盘面贴水 价格震荡下行为主",
+      "summary": "焦煤盘面贴水，蒙煤通关数维持700左右水平、进口煤影响相对有限；持续关注焦煤产量数据，价格大概率震荡下行为主。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦煤复产增产保供方向不变 偏弱预期持续",
+      "summary": "煤矿复产增产保供方向不变，实际释放的产量增量、蒙煤通车数恢复情况均有待观察；钢材终端需求进入淡季、下游支撑偏弱，焦煤基本面仍偏空，前期空单暂继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤短期或暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "焦企亏损采购刚需 焦煤震荡偏弱",
+      "summary": "焦企在亏损状态下采购严格限定于刚需，主动补库意愿不足，焦煤累库压力由矿端向中下游转移，复产兑现与现货补跌形成共振，预计短期焦煤盘面震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "产量恢复缓慢 中长期供需趋于宽松",
+      "summary": "国内产量恢复偏慢、蒙煤进口恢复不畅提供底部支撑，但中长期供应恢复逻辑仍在、需求边际转弱，供需趋于宽松，震荡运行为主。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "双焦基本面走弱预期 高基差提供弹性",
+      "summary": "双焦基本面存在走弱预期，但目前高基差亦能为盘面提供向上弹性。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "复产增产保供方向不变 偏弱预期持续",
+      "summary": "煤矿复产增产保供方向不变，蒙煤通车恢复待观察；钢材终端进入淡季、下游支撑偏弱，焦煤基本面偏空，前期空单暂继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "产量恢复缓慢 中长期供需趋于宽松",
+      "summary": "国内产量恢复偏慢、蒙煤进口恢复不畅提供底部支撑，但中长期供应恢复逻辑仍在、需求边际转弱，供需趋于宽松，震荡运行为主。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "双焦基本面走弱预期 高基差提供弹性",
+      "summary": "双焦基本面存在走弱预期，但目前高基差亦能为盘面提供向上弹性。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "复产增产保供方向不变 偏弱预期持续",
+      "summary": "煤矿复产增产保供方向不变，蒙煤通车恢复待观察；钢材终端进入淡季、下游支撑偏弱，焦煤基本面偏空，前期空单暂继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611034499706.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "焦煤预期偏弱但供应恢复缓慢(螺纹钢淡季累库压力显现)",
+      "summary": "山西停产煤矿32座、产能4260万吨,实际产量恢复低于预期;蒙煤通关近五年低位;焦煤预期偏弱但供应恢复缓慢+深贴水限制近月向下空间,维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswa2304358.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "宁证期货:焦煤预计震荡运行(2026-11-02)",
+      "summary": "国内焦煤产量恢复节奏偏缓、蒙煤进口恢复不畅提供底部支撑,但中长期供应恢复逻辑仍在、需求边际转弱,供需趋于宽松,弱预期与基本面支撑下预计震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261102/c681350699.shtml"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "正信期货:焦煤维持偏空(2026-11-02)",
+      "summary": "煤矿产量增量有限短期难快速下跌,但复产增产保供方向不变、蒙煤通关改善,炼焦煤供应回升预期增强,钢厂大面积亏损、焦企转亏,维持偏空、前期空单持有。",
+      "url": "https://m.10jqka.com.cn/20261102/c681350699.shtml"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "上海中期期货早盘短评:焦煤低位整理(20261102)",
+      "summary": "焦煤主力震荡运行、冲高回落,暂获1400一线支撑;山西复产推进但产量恢复滞后,竞拍流拍率上升,铁水下降、下游补库意愿一般,短期低位整理。",
+      "url": "https://m.10jqka.com.cn/20261102/c681334345.shtml"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "双焦:焦煤承压偏弱、焦炭跟随",
+      "summary": "JM2701运行区间1350—1500元/吨，若蒙煤恢复超1100车且铁水跌破228万吨则看至1300，以区间思路对待。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuez9331751.shtml",
+      "source": "长安期货/新浪财经"
+    },
+    {
+      "institution": "矿权资源网",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "十一月钢市——双焦震荡偏弱",
+      "summary": "11月焦煤现货重心倾向震荡下移，供应恢复对价格约束更突出，冬储采购为缓和压力的主要需求变量。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhwzk3083312.shtml.md",
+      "source": "矿权资源网/新浪财经"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "双焦:焦煤承压偏弱、焦炭跟随",
+      "summary": "JM2701运行区间1350—1500元/吨，若蒙煤恢复超1100车且铁水跌破228万吨则看至1300，以区间思路对待。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuez9331751.shtml",
+      "source": "长安期货/新浪财经"
+    },
+    {
+      "institution": "矿权资源网",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "十一月钢市——双焦震荡偏弱",
+      "summary": "11月焦煤现货重心倾向震荡下移，供应恢复对价格约束更突出，冬储采购为缓和压力的主要需求变量。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhwzk3083312.shtml.md",
+      "source": "矿权资源网/新浪财经"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "双焦:焦煤承压偏弱、焦炭跟随",
+      "summary": "JM2701运行区间1350—1500元/吨，若蒙煤恢复超1100车且铁水跌破228万吨则看至1300，以区间思路对待。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuez9331751.shtml",
+      "source": "长安期货/新浪财经"
+    },
+    {
+      "institution": "矿权资源网",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "十一月钢市——双焦震荡偏弱",
+      "summary": "11月焦煤现货重心倾向震荡下移，供应恢复对价格约束更突出，冬储采购为缓和压力的主要需求变量。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhwzk3083312.shtml.md",
+      "source": "矿权资源网/新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "商品研究晨报-黑色成材观点与策略",
+      "summary": "焦煤:宽幅震荡(趋势强度0),整体判断横盘。",
+      "url": "https://reportify.cn/reports/1314601134903660544",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "天风能源",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "天风能源:焦煤结构性缺口短期难修复(20261101)",
+      "summary": "焦煤供给缺口难完全修复,山西较难恢复至矿难前水平、蒙煤通关短期难恢复;钢材产量调控去产能博弈严重,主焦煤结构性紧缺格局中短期难有效解决,支撑煤价。",
+      "url": "https://news.qq.com/rain/a/20261101A05GDI00"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：保供政策发力 双焦震荡偏弱",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，但保供与安监并举下强预期与弱现实碰撞、需求疲软，短期焦煤维持宽幅震荡，后期关注煤矿复产与提产情况。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=f298151c0eca9716a8602614cecf02b2",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "煤焦周报：煤焦向下空间有限 多单轻仓持有",
+      "summary": "价格回到行情起点、继续向下阻力较大，深贴水下游接货意愿较高，从盈亏比看做多性价比更高，建议JM01多单轻仓持有。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=3b5946f518f8cf4ffc59e7575f3d485b",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：保供政策发力 双焦震荡偏弱",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，但保供与安监并举下强预期与弱现实碰撞、需求疲软，短期焦煤维持宽幅震荡，后期关注煤矿复产与提产情况。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=f298151c0eca9716a8602614cecf02b2",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "煤焦周报：煤焦向下空间有限 多单轻仓持有",
+      "summary": "价格回到行情起点、继续向下阻力较大，深贴水下游接货意愿较高，从盈亏比看做多性价比更高，建议JM01多单轻仓持有。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=3b5946f518f8cf4ffc59e7575f3d485b",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：保供政策发力 双焦震荡偏弱",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，但保供与安监并举下强预期与弱现实碰撞、需求疲软，短期焦煤维持宽幅震荡，后期关注煤矿复产与提产情况。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=f298151c0eca9716a8602614cecf02b2",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "煤焦周报：煤焦向下空间有限 多单轻仓持有",
+      "summary": "价格回到行情起点、继续向下阻力较大，深贴水下游接货意愿较高，从盈亏比看做多性价比更高，建议JM01多单轻仓持有。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=3b5946f518f8cf4ffc59e7575f3d485b",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：保供政策发力 双焦震荡偏弱",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，但保供与安监并举下强预期与弱现实碰撞、需求疲软，短期焦煤维持宽幅震荡，后期关注煤矿复产与提产情况。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=f298151c0eca9716a8602614cecf02b2",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "煤焦周报：煤焦向下空间有限 多单轻仓持有",
+      "summary": "价格回到行情起点、继续向下阻力较大，深贴水下游接货意愿较高，从盈亏比看做多性价比更高，建议JM01多单轻仓持有。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=3b5946f518f8cf4ffc59e7575f3d485b",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：保供政策发力 双焦震荡偏弱",
+      "summary": "焦煤供需缺口改善、库存较前期低点回升，但保供与安监并举下强预期与弱现实碰撞、需求疲软，短期焦煤维持宽幅震荡，后期关注煤矿复产与提产情况。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=f298151c0eca9716a8602614cecf02b2",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "煤焦周报：煤焦向下空间有限 多单轻仓持有",
+      "summary": "价格回到行情起点、继续向下阻力较大，深贴水下游接货意愿较高，从盈亏比看做多性价比更高，建议JM01多单轻仓持有。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=3b5946f518f8cf4ffc59e7575f3d485b",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "光大期货双焦月报(焦煤)",
+      "summary": "多部门促煤矿复产、产量回升，中蒙通关逐步回升，焦企转亏使焦煤需求边际走弱，预计短期焦煤盘面震荡偏弱。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=72153f4e8035c966e3fe8d4da72a2789",
+      "source": "光大期货/慧博投研"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "光大期货双焦月报(焦煤)",
+      "summary": "多部门促煤矿复产、产量回升，中蒙通关逐步回升，焦企转亏使焦煤需求边际走弱，预计短期焦煤盘面震荡偏弱。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=72153f4e8035c966e3fe8d4da72a2789",
+      "source": "光大期货/慧博投研"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "光大期货双焦月报(焦煤)",
+      "summary": "多部门促煤矿复产、产量回升，中蒙通关逐步回升，焦企转亏使焦煤需求边际走弱，预计短期焦煤盘面震荡偏弱。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=72153f4e8035c966e3fe8d4da72a2789",
+      "source": "光大期货/慧博投研"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "南华期货-煤焦产业周报:消息扰动无法形成逻辑趋势,双焦区间调整-261101",
+      "summary": "焦煤端山西煤矿复产推进但部分完成月度任务后停产拖累,产量边际回落;保供增产预期基本兑现于盘面,基差较大,短期预计区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=005f1ef27a9a6f82ca110135104f7710",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "南华期货-煤焦产业周报:消息扰动无法形成逻辑趋势,双焦区间调整-261101",
+      "summary": "焦煤端山西煤矿复产推进但部分完成月度任务后停产拖累,产量边际回落;保供增产预期基本兑现于盘面,基差较大,短期预计区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=005f1ef27a9a6f82ca110135104f7710",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "南华期货-煤焦产业周报:消息扰动无法形成逻辑趋势,双焦区间调整-261101",
+      "summary": "焦煤端山西煤矿复产推进但部分完成月度任务后停产拖累,产量边际回落;保供增产预期基本兑现于盘面,基差较大,短期预计区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=005f1ef27a9a6f82ca110135104f7710",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报:保供政策发力,双焦震荡偏弱",
+      "summary": "焦煤供需缺口改善、库存回升,保供与安监碰撞,短期宽幅震荡,后期关注煤矿复产和提产情况。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=f298151c0eca9716a8602614cecf02b2",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "煤焦周报:煤焦向下空间有限,多单轻仓持有",
+      "summary": "价格回到行情起点,继续向下阻力大;深贴水下下游接货意愿高、做多性价比更高,JM01多单轻仓持有,等待新催化。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=3b5946f518f8cf4ffc59e7575f3d485b",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "南华期货:煤炭保供推进,双焦反弹受阻(中期偏空)",
+      "summary": "中期11月双焦或进入下行趋势,逻辑在供给端系统性放量(山西增产、蒙煤降价、大秦线检修结束)叠加需求端负反馈深化(钢厂淡季)。",
+      "url": "https://www.fxbaogao.com/detail/5772925"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "焦煤焦炭：短期低位震荡 中期维持偏空基调",
+      "summary": "山西矿井复产提速、蒙煤通关改善趋势明确，炼焦煤供给增量预期上行，叠加钢厂普遍亏损，基本面偏弱格局延续，维持偏空基调；深贴水提供支撑、短期转入低位震荡。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNzU5MjA0NA==&mid=2247507427&idx=4&sn=24ac45b5324c74c1fbf46a4c3170d1a0&chksm=c3be05fff002cf4894af625d67c1a68df9b1a5d99cd9f1ecd23a0ea01537d803b5b4d146a22b#rd",
+      "source": "华安期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "双焦11月报：供给恢复逻辑已基本交易 关注预期差反弹",
+      "summary": "双焦处于预期宽松、现实偏紧的错位格局，盘面已提前计价供给宽松，冬储刚性补库脉冲存在，继续追空性价比不足，预计震荡偏强、可左侧轻仓试多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8d429f5a1e91a8d5522646b2e2f3d5cd",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "焦煤焦炭：短期低位震荡 中期维持偏空基调",
+      "summary": "山西矿井复产提速、蒙煤通关改善趋势明确，炼焦煤供给增量预期上行，叠加钢厂普遍亏损，基本面偏弱格局延续，维持偏空基调；深贴水提供支撑、短期转入低位震荡。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNzU5MjA0NA==&mid=2247507427&idx=4&sn=24ac45b5324c74c1fbf46a4c3170d1a0&chksm=c3be05fff002cf4894af625d67c1a68df9b1a5d99cd9f1ecd23a0ea01537d803b5b4d146a22b#rd",
+      "source": "华安期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "双焦11月报：供给恢复逻辑已基本交易 关注预期差反弹",
+      "summary": "双焦处于预期宽松、现实偏紧的错位格局，盘面已提前计价供给宽松，冬储刚性补库脉冲存在，继续追空性价比不足，预计震荡偏强、可左侧轻仓试多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8d429f5a1e91a8d5522646b2e2f3d5cd",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "焦煤焦炭：短期低位震荡 中期维持偏空基调",
+      "summary": "山西矿井复产提速、蒙煤通关改善趋势明确，炼焦煤供给增量预期上行，叠加钢厂普遍亏损，基本面偏弱格局延续，维持偏空基调；深贴水提供支撑、短期转入低位震荡。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNzU5MjA0NA==&mid=2247507427&idx=4&sn=24ac45b5324c74c1fbf46a4c3170d1a0&chksm=c3be05fff002cf4894af625d67c1a68df9b1a5d99cd9f1ecd23a0ea01537d803b5b4d146a22b#rd",
+      "source": "华安期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "双焦11月报：供给恢复逻辑已基本交易 关注预期差反弹",
+      "summary": "双焦处于预期宽松、现实偏紧的错位格局，盘面已提前计价供给宽松，冬储刚性补库脉冲存在，继续追空性价比不足，预计震荡偏强、可左侧轻仓试多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8d429f5a1e91a8d5522646b2e2f3d5cd",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "焦煤焦炭：短期低位震荡 中期维持偏空基调",
+      "summary": "山西矿井复产提速、蒙煤通关改善趋势明确，炼焦煤供给增量预期上行，叠加钢厂普遍亏损，基本面偏弱格局延续，维持偏空基调；深贴水提供支撑、短期转入低位震荡。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNzU5MjA0NA==&mid=2247507427&idx=4&sn=24ac45b5324c74c1fbf46a4c3170d1a0&chksm=c3be05fff002cf4894af625d67c1a68df9b1a5d99cd9f1ecd23a0ea01537d803b5b4d146a22b#rd",
+      "source": "华安期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "双焦11月报：供给恢复逻辑已基本交易 关注预期差反弹",
+      "summary": "双焦处于预期宽松、现实偏紧的错位格局，盘面已提前计价供给宽松，冬储刚性补库脉冲存在，继续追空性价比不足，预计震荡偏强、可左侧轻仓试多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8d429f5a1e91a8d5522646b2e2f3d5cd",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "焦煤焦炭：短期低位震荡 中期维持偏空基调",
+      "summary": "山西矿井复产提速、蒙煤通关改善趋势明确，炼焦煤供给增量预期上行，叠加钢厂普遍亏损，基本面偏弱格局延续，维持偏空基调；深贴水提供支撑、短期转入低位震荡。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNzU5MjA0NA==&mid=2247507427&idx=4&sn=24ac45b5324c74c1fbf46a4c3170d1a0&chksm=c3be05fff002cf4894af625d67c1a68df9b1a5d99cd9f1ecd23a0ea01537d803b5b4d146a22b#rd",
+      "source": "华安期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "双焦11月报：供给恢复逻辑已基本交易 关注预期差反弹",
+      "summary": "双焦处于预期宽松、现实偏紧的错位格局，盘面已提前计价供给宽松，冬储刚性补库脉冲存在，继续追空性价比不足，预计震荡偏强、可左侧轻仓试多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8d429f5a1e91a8d5522646b2e2f3d5cd",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "双焦11月报:供给恢复逻辑已基本交易,关注预期差带来的反弹机会",
+      "summary": "双焦'预期宽松、现实偏紧',盘面已计价供给宽松,冬储刚性补库脉冲,下行空间有限,不建议追空,可左侧轻仓试多,多焦煤空焦炭。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8d429f5a1e91a8d5522646b2e2f3d5cd",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "创元研究",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "焦煤期货：弱稳震荡",
+      "summary": "弱需求与保供复产下,随着基差修复,预计进一步大幅反弹难持续,料后市或弱稳震荡;山西停产32座/3580万吨持平无复产,蒙煤通关担忧,竞拍流拍率高。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg2NDc1NzIxNg==&mid=2247507766&idx=1&sn=be24e9d18abd1dbdb54d68bc5c0d947b&chksm=cfda8c26a74bc671a635a4284c00784cb9ea86b2c9b406855c3b51cd587207fa7c5a21135e9b#rd"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-10-28",
+      "stance": "bearish",
+      "title": "双焦大跌后下方还有多少空间(金十期货)",
+      "summary": "焦煤面临供给增加压力,若煤矿复产逐步落地焦煤价格或考验四季度蒙煤长协仓单成本附近,盘面价格或震荡偏弱运行。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1130795"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "焦煤：修复基差难趋势涨、弱稳",
+      "summary": "山西停产煤矿复产、蒙煤通关回升，供给边际宽松；焦化按需采购、铁水高位回落；保供政策落地，修复基差难趋势涨，弱稳运行。",
+      "url": "https://www.163.com/dy/article/LAB6EJ3P05568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "焦煤：修复基差难趋势涨、弱稳",
+      "summary": "山西停产煤矿复产、蒙煤通关回升，供给边际宽松；焦化按需采购、铁水高位回落；保供政策落地，修复基差难趋势涨，弱稳运行。",
+      "url": "https://www.163.com/dy/article/LAB6EJ3P05568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "焦煤：修复基差难趋势涨、弱稳",
+      "summary": "山西停产煤矿复产、蒙煤通关回升，供给边际宽松；焦化按需采购、铁水高位回落；保供政策落地，修复基差难趋势涨，弱稳运行。",
+      "url": "https://www.163.com/dy/article/LAB6EJ3P05568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "焦煤：修复基差难趋势涨、弱稳",
+      "summary": "山西停产煤矿复产、蒙煤通关回升，供给边际宽松；焦化按需采购、铁水高位回落；保供政策落地，修复基差难趋势涨，弱稳运行。",
+      "url": "https://www.163.com/dy/article/LAB6EJ3P05568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "焦煤：修复基差难趋势涨、弱稳",
+      "summary": "山西停产煤矿复产、蒙煤通关回升，供给边际宽松；焦化按需采购、铁水高位回落；保供政策落地，修复基差难趋势涨，弱稳运行。",
+      "url": "https://www.163.com/dy/article/LAB6EJ3P05568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "焦煤：修复基差难趋势涨、弱稳",
+      "summary": "山西停产煤矿复产、蒙煤通关回升，供给边际宽松；焦化按需采购、铁水高位回落；保供政策落地，修复基差难趋势涨，弱稳运行。",
+      "url": "https://www.163.com/dy/article/LAB6EJ3P05568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "金十期货研究院",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "焦煤：在冬储补库驱动下基差存在修复空间",
+      "summary": "焦企前期补库结束叠加利润承压，采购趋谨慎，煤矿出货走弱；焦炭两轮提降落地后焦企利润回盈亏线，主动限产增加，钢厂刚需采购，铁水小幅回落。短期煤焦震荡为主，若煤矿复产不及预期、蒙煤通关持续偏低，冬储补库驱动下基差存修复空间，可留意近月低多机会；但保供增产与蒙煤通关修复预期压制反弹高度。",
+      "url": "https://qihuo.jin10.com/flashDetail.html?id=20261028091005684800",
+      "source": "金十期货"
+    },
+    {
+      "institution": "今日智库",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "炼焦煤震荡偏弱运行",
+      "summary": "山西停产煤矿持续减少、产量恢复但区域分化,安监严峻压制产出;蒙煤通关仅小幅回升;线上竞拍跌多涨少,下游压价刚需拿货,短期主产地炼焦煤价格呈震荡偏弱运行。",
+      "url": "https://www.china5e.com/news/news-1211085-1.html"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "黑色金属日报：焦煤震荡下行",
+      "summary": "煤矿产量抬升速率增加,铁水小幅下降、需求乏力;炼焦煤总库存小幅抬升;焦煤供应紧张稍有缓解、下游铁水偏弱、钢厂利润低位,盘面贴水,价格大概率震荡下行。",
+      "url": "https://www.fxbaogao.com/detail/5809624"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "双焦周度跟踪：焦煤短期震荡运行",
+      "summary": "山西主产地煤矿复产稳步推进但受安监与资源约束,产量修复节奏偏慢、增量有限;供应恢复预期被盘面计价充分、估值低位,悲观预期压制与基本面支撑下焦煤预计震荡运行。",
+      "url": "https://www.nzfco.com/research/topics/30328"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤谨慎看空",
+      "summary": "国内煤矿开工率继续回升,部分煤矿节后集中复产;近期竞拍成交改善、现货降幅收窄,口岸实际通关仍低位;短期蒙煤通关回升预期扰动,价格已至阶段性低位,谨慎看空为宜。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=771b010265008b961f11d13405f37d02"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：有效供给收缩、供需由松转紧",
+      "summary": "国内有效供给收缩推动炼焦煤供需由松转紧，2026年供需缺口明显扩大，对焦煤价格形成支撑。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：基差高位、下跌空间有限",
+      "summary": "当下焦煤基差处于高位，预计期货下跌空间有限；煤矿产量增幅放缓，保供与蒙煤通关恢复预期使情绪转弱，但高基差约束下方。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：估值便宜、注意反弹修复风险",
+      "summary": "焦煤盘面估值已相对便宜，相较于继续追空，更建议注意价格向上反弹修复风险；下游库存、蒙煤口岸监管库存偏低及盘面大幅贴水为空头继续发力的最大风险。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：遇支撑反弹、轻仓试多",
+      "summary": "焦煤遇支撑反弹但风险并未完全释放，可轻仓试多但注意控制仓位。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：由谨慎看跌调整为震荡",
+      "summary": "本周将焦煤观点由谨慎看跌调整为震荡，认为多空交织下短期低位震荡。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：预计短期暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，等待进一步方向指引。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：短期维持震荡运行",
+      "summary": "焦煤短期维持震荡运行，方向性驱动不足。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：复产推进、近强远弱",
+      "summary": "煤矿复产持续推进、供应边际宽松但达产偏慢、增量有限；现货止跌反弹，但盘面受保供预期压制、近强远弱，预计震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：估值中性偏低、低位寻底",
+      "summary": "焦煤估值中性偏低、反弹缺乏驱动，短期延续低位震荡寻底。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：谨慎看空、关注补库",
+      "summary": "焦煤谨慎看空，短期基差或有修复，中期仍需关注下游补库情况。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：盘面维持偏弱震荡",
+      "summary": "盘面维持偏弱震荡，反弹空间受限。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：震荡偏弱运行",
+      "summary": "焦炭首轮提涨暂无钢厂回应、落地受阻，钢厂采购维持低库存刚需压价，保供复产与蒙煤通关恢复定价延续，预计短期焦煤盘面呈现震荡偏弱运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：短期看空、空单持有",
+      "summary": "焦煤短期看空，建议空单持有，关注供给恢复与铁水变化。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：有效供给收缩、供需由松转紧",
+      "summary": "国内有效供给收缩推动炼焦煤供需由松转紧，2026年供需缺口明显扩大，对焦煤价格形成支撑。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：基差高位、下跌空间有限",
+      "summary": "当下焦煤基差处于高位，预计期货下跌空间有限；煤矿产量增幅放缓，保供与蒙煤通关恢复预期使情绪转弱，但高基差约束下方。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：估值便宜、注意反弹修复风险",
+      "summary": "焦煤盘面估值已相对便宜，相较于继续追空，更建议注意价格向上反弹修复风险；下游库存、蒙煤口岸监管库存偏低及盘面大幅贴水为空头继续发力的最大风险。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：遇支撑反弹、轻仓试多",
+      "summary": "焦煤遇支撑反弹但风险并未完全释放，可轻仓试多但注意控制仓位。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：由谨慎看跌调整为震荡",
+      "summary": "本周将焦煤观点由谨慎看跌调整为震荡，认为多空交织下短期低位震荡。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：预计短期暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，等待进一步方向指引。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：短期维持震荡运行",
+      "summary": "焦煤短期维持震荡运行，方向性驱动不足。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：复产推进、近强远弱",
+      "summary": "煤矿复产持续推进、供应边际宽松但达产偏慢、增量有限；现货止跌反弹，但盘面受保供预期压制、近强远弱，预计震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：估值中性偏低、低位寻底",
+      "summary": "焦煤估值中性偏低、反弹缺乏驱动，短期延续低位震荡寻底。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：谨慎看空、关注补库",
+      "summary": "焦煤谨慎看空，短期基差或有修复，中期仍需关注下游补库情况。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：盘面维持偏弱震荡",
+      "summary": "盘面维持偏弱震荡，反弹空间受限。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：震荡偏弱运行",
+      "summary": "焦炭首轮提涨暂无钢厂回应、落地受阻，钢厂采购维持低库存刚需压价，保供复产与蒙煤通关恢复定价延续，预计短期焦煤盘面呈现震荡偏弱运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：短期看空、空单持有",
+      "summary": "焦煤短期看空，建议空单持有，关注供给恢复与铁水变化。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：有效供给收缩、供需由松转紧",
+      "summary": "国内有效供给收缩推动炼焦煤供需由松转紧，2026年供需缺口明显扩大，对焦煤价格形成支撑。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：基差高位、下跌空间有限",
+      "summary": "当下焦煤基差处于高位，预计期货下跌空间有限；煤矿产量增幅放缓，保供与蒙煤通关恢复预期使情绪转弱，但高基差约束下方。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：估值便宜、注意反弹修复风险",
+      "summary": "焦煤盘面估值已相对便宜，相较于继续追空，更建议注意价格向上反弹修复风险；下游库存、蒙煤口岸监管库存偏低及盘面大幅贴水为空头继续发力的最大风险。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：遇支撑反弹、轻仓试多",
+      "summary": "焦煤遇支撑反弹但风险并未完全释放，可轻仓试多但注意控制仓位。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：由谨慎看跌调整为震荡",
+      "summary": "本周将焦煤观点由谨慎看跌调整为震荡，认为多空交织下短期低位震荡。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：预计短期暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，等待进一步方向指引。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：短期维持震荡运行",
+      "summary": "焦煤短期维持震荡运行，方向性驱动不足。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：复产推进、近强远弱",
+      "summary": "煤矿复产持续推进、供应边际宽松但达产偏慢、增量有限；现货止跌反弹，但盘面受保供预期压制、近强远弱，预计震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：估值中性偏低、低位寻底",
+      "summary": "焦煤估值中性偏低、反弹缺乏驱动，短期延续低位震荡寻底。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：谨慎看空、关注补库",
+      "summary": "焦煤谨慎看空，短期基差或有修复，中期仍需关注下游补库情况。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：盘面维持偏弱震荡",
+      "summary": "盘面维持偏弱震荡，反弹空间受限。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：震荡偏弱运行",
+      "summary": "焦炭首轮提涨暂无钢厂回应、落地受阻，钢厂采购维持低库存刚需压价，保供复产与蒙煤通关恢复定价延续，预计短期焦煤盘面呈现震荡偏弱运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：短期看空、空单持有",
+      "summary": "焦煤短期看空，建议空单持有，关注供给恢复与铁水变化。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：有效供给收缩、供需由松转紧",
+      "summary": "国内有效供给收缩推动炼焦煤供需由松转紧，2026年供需缺口明显扩大，对焦煤价格形成支撑。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：基差高位、下跌空间有限",
+      "summary": "当下焦煤基差处于高位，预计期货下跌空间有限；煤矿产量增幅放缓，保供与蒙煤通关恢复预期使情绪转弱，但高基差约束下方。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：估值便宜、注意反弹修复风险",
+      "summary": "焦煤盘面估值已相对便宜，相较于继续追空，更建议注意价格向上反弹修复风险；下游库存、蒙煤口岸监管库存偏低及盘面大幅贴水为空头继续发力的最大风险。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：遇支撑反弹、轻仓试多",
+      "summary": "焦煤遇支撑反弹但风险并未完全释放，可轻仓试多但注意控制仓位。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：由谨慎看跌调整为震荡",
+      "summary": "本周将焦煤观点由谨慎看跌调整为震荡，认为多空交织下短期低位震荡。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：预计短期暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，等待进一步方向指引。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：短期维持震荡运行",
+      "summary": "焦煤短期维持震荡运行，方向性驱动不足。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：复产推进、近强远弱",
+      "summary": "煤矿复产持续推进、供应边际宽松但达产偏慢、增量有限；现货止跌反弹，但盘面受保供预期压制、近强远弱，预计震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：估值中性偏低、低位寻底",
+      "summary": "焦煤估值中性偏低、反弹缺乏驱动，短期延续低位震荡寻底。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：谨慎看空、关注补库",
+      "summary": "焦煤谨慎看空，短期基差或有修复，中期仍需关注下游补库情况。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：盘面维持偏弱震荡",
+      "summary": "盘面维持偏弱震荡，反弹空间受限。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：震荡偏弱运行",
+      "summary": "焦炭首轮提涨暂无钢厂回应、落地受阻，钢厂采购维持低库存刚需压价，保供复产与蒙煤通关恢复定价延续，预计短期焦煤盘面呈现震荡偏弱运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：短期看空、空单持有",
+      "summary": "焦煤短期看空，建议空单持有，关注供给恢复与铁水变化。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：有效供给收缩、供需由松转紧",
+      "summary": "国内有效供给收缩推动炼焦煤供需由松转紧，2026年供需缺口明显扩大，对焦煤价格形成支撑。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：基差高位、下跌空间有限",
+      "summary": "当下焦煤基差处于高位，预计期货下跌空间有限；煤矿产量增幅放缓，保供与蒙煤通关恢复预期使情绪转弱，但高基差约束下方。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：估值便宜、注意反弹修复风险",
+      "summary": "焦煤盘面估值已相对便宜，相较于继续追空，更建议注意价格向上反弹修复风险；下游库存、蒙煤口岸监管库存偏低及盘面大幅贴水为空头继续发力的最大风险。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：遇支撑反弹、轻仓试多",
+      "summary": "焦煤遇支撑反弹但风险并未完全释放，可轻仓试多但注意控制仓位。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：由谨慎看跌调整为震荡",
+      "summary": "本周将焦煤观点由谨慎看跌调整为震荡，认为多空交织下短期低位震荡。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：预计短期暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，等待进一步方向指引。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：短期维持震荡运行",
+      "summary": "焦煤短期维持震荡运行，方向性驱动不足。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：复产推进、近强远弱",
+      "summary": "煤矿复产持续推进、供应边际宽松但达产偏慢、增量有限；现货止跌反弹，但盘面受保供预期压制、近强远弱，预计震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：估值中性偏低、低位寻底",
+      "summary": "焦煤估值中性偏低、反弹缺乏驱动，短期延续低位震荡寻底。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：谨慎看空、关注补库",
+      "summary": "焦煤谨慎看空，短期基差或有修复，中期仍需关注下游补库情况。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：盘面维持偏弱震荡",
+      "summary": "盘面维持偏弱震荡，反弹空间受限。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：震荡偏弱运行",
+      "summary": "焦炭首轮提涨暂无钢厂回应、落地受阻，钢厂采购维持低库存刚需压价，保供复产与蒙煤通关恢复定价延续，预计短期焦煤盘面呈现震荡偏弱运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：短期看空、空单持有",
+      "summary": "焦煤短期看空，建议空单持有，关注供给恢复与铁水变化。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：有效供给收缩、供需由松转紧",
+      "summary": "国内有效供给收缩推动炼焦煤供需由松转紧，2026年供需缺口明显扩大，对焦煤价格形成支撑。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：基差高位、下跌空间有限",
+      "summary": "当下焦煤基差处于高位，预计期货下跌空间有限；煤矿产量增幅放缓，保供与蒙煤通关恢复预期使情绪转弱，但高基差约束下方。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：估值便宜、注意反弹修复风险",
+      "summary": "焦煤盘面估值已相对便宜，相较于继续追空，更建议注意价格向上反弹修复风险；下游库存、蒙煤口岸监管库存偏低及盘面大幅贴水为空头继续发力的最大风险。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "焦煤：遇支撑反弹、轻仓试多",
+      "summary": "焦煤遇支撑反弹但风险并未完全释放，可轻仓试多但注意控制仓位。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：由谨慎看跌调整为震荡",
+      "summary": "本周将焦煤观点由谨慎看跌调整为震荡，认为多空交织下短期低位震荡。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：预计短期暂稳运行",
+      "summary": "预计短期焦煤价格或暂稳运行，等待进一步方向指引。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：短期维持震荡运行",
+      "summary": "焦煤短期维持震荡运行，方向性驱动不足。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：复产推进、近强远弱",
+      "summary": "煤矿复产持续推进、供应边际宽松但达产偏慢、增量有限；现货止跌反弹，但盘面受保供预期压制、近强远弱，预计震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "焦煤：估值中性偏低、低位寻底",
+      "summary": "焦煤估值中性偏低、反弹缺乏驱动，短期延续低位震荡寻底。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：谨慎看空、关注补库",
+      "summary": "焦煤谨慎看空，短期基差或有修复，中期仍需关注下游补库情况。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：盘面维持偏弱震荡",
+      "summary": "盘面维持偏弱震荡，反弹空间受限。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：震荡偏弱运行",
+      "summary": "焦炭首轮提涨暂无钢厂回应、落地受阻，钢厂采购维持低库存刚需压价，保供复产与蒙煤通关恢复定价延续，预计短期焦煤盘面呈现震荡偏弱运行。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "焦煤：短期看空、空单持有",
+      "summary": "焦煤短期看空，建议空单持有，关注供给恢复与铁水变化。",
+      "url": "https://m.10jqka.com.cn/20261026/c681080077.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "焦炭焦煤周报:供给边际改善-261025",
+      "summary": "煤矿开工率低位边际升高、蒙煤通车低位回升,钢厂铁水维持韧性但盈利率偏低,预计短期焦煤、焦炭宽幅震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=69732ba599dfbcf19712309ac020d533"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-25",
+      "stance": "bullish",
+      "title": "煤焦周报：焦煤供给约束多单持有",
+      "summary": "焦煤矿山开工继续回升但幅度回落;蒙煤通关600-800车区间,竞拍成交率回落;现货暂稳,建议JM01多单轻仓持有、择机加仓,供给现实偏紧支撑近月交割溢价。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6536dbf5f1c55455a4abe772b6ea3381"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-24",
+      "stance": "neutral",
+      "title": "焦煤焦炭周度策略：遇支撑反弹",
+      "summary": "保供持续推进、焦煤周度产量恢复,钢厂铁水下降,供需偏紧缓解;盘面连续下跌后估值压力不大,短期或反复,焦煤遇支撑可轻仓试多,下方关注1300-1330支撑、上方1560-1580压力。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=0fa66aa948b4ff0145167028a7eef407"
+    },
+    {
+      "institution": "上海东亚期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "焦煤焦炭产业周报-261023",
+      "summary": "复产兑现主导下行,但精煤库存大降、现货不宽裕与期货深贴水共同约束下方空间,短期偏弱运行;关注山西实际产量与蒙煤通关增量。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=4dad72fba47ad7e02e9e235b1e711c22"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "焦煤焦炭周度报告-261023",
+      "summary": "焦煤具备供给增量有限带来的支撑,但保供预期叠加下游需求偏弱约束上方空间;后续关键矛盾看蒙煤通关量、国内矿山复产提速及铁水能否止跌企稳。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=41a961bc5acba70f2638b6ae0d628cdc"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "低估值高基差支撑下跌空间有限",
+      "summary": "煤矿复产提速但受安监与井下约束产量仍低位,蒙煤通关未实质回升、口岸库存偏低;近两周盘面充分反映复产利空,高基差支撑下继续大幅下探空间受限,预计低位区间震荡。",
+      "url": "https://finance.eastmoney.com/a/202610233905222717.html"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "焦煤：低估值高基差、下跌空间有限",
+      "summary": "前期利空已充分消化，期价处阶段性低位、估值偏低且基差偏高，现货托底使继续大幅下探空间有限；但复产与蒙煤通关恢复预期及铁水回落压制上行，预计低位区间震荡运行。",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261023/4485273_1.html",
+      "source": "新华财经"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "焦煤：低估值高基差、下跌空间有限",
+      "summary": "前期利空已充分消化，期价处阶段性低位、估值偏低且基差偏高，现货托底使继续大幅下探空间有限；但复产与蒙煤通关恢复预期及铁水回落压制上行，预计低位区间震荡运行。",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261023/4485273_1.html",
+      "source": "新华财经"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "焦煤：低估值高基差、下跌空间有限",
+      "summary": "前期利空已充分消化，期价处阶段性低位、估值偏低且基差偏高，现货托底使继续大幅下探空间有限；但复产与蒙煤通关恢复预期及铁水回落压制上行，预计低位区间震荡运行。",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261023/4485273_1.html",
+      "source": "新华财经"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "焦煤：低估值高基差、下跌空间有限",
+      "summary": "前期利空已充分消化，期价处阶段性低位、估值偏低且基差偏高，现货托底使继续大幅下探空间有限；但复产与蒙煤通关恢复预期及铁水回落压制上行，预计低位区间震荡运行。",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261023/4485273_1.html",
+      "source": "新华财经"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "焦煤：低估值高基差、下跌空间有限",
+      "summary": "前期利空已充分消化，期价处阶段性低位、估值偏低且基差偏高，现货托底使继续大幅下探空间有限；但复产与蒙煤通关恢复预期及铁水回落压制上行，预计低位区间震荡运行。",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261023/4485273_1.html",
+      "source": "新华财经"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "焦煤：低估值高基差、下跌空间有限",
+      "summary": "前期利空已充分消化，期价处阶段性低位、估值偏低且基差偏高，现货托底使继续大幅下探空间有限；但复产与蒙煤通关恢复预期及铁水回落压制上行，预计低位区间震荡运行。",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261023/4485273_1.html",
+      "source": "新华财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-21",
+      "stance": "bearish",
+      "title": "焦煤焦炭日报：反弹高空",
+      "summary": "国内矿山复产验收加速但量级有限,蒙煤通关700-800车,海煤到港回落,总供应偏低但环比增;需求端铁水10月预期缓慢下行,中期四季度供增需减格局明显,操作上建议反弹高空。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=6a0b830af0b559f3b078c52fc0de615b"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "供应增长叠加库存累库焦煤趋势偏弱",
+      "summary": "预计短期焦煤、焦炭宽幅震荡运行;开工率低位回升,蒙煤甘其毛都通关边际回升,钢厂铁水小幅变化、利润较差;发改委等推进煤炭稳产保供,供给端事件放大价格弹性。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-20%2Fdoc-inivwcmp5820418.shtml"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-10-20",
+      "stance": "bearish",
+      "title": "焦煤短期趋势偏弱",
+      "summary": "山西停产煤矿数量下降、样本煤矿日产恢复,与复产增产政策形成共振;短期趋势偏弱,但快速下跌后需警惕现货与期货价格背离。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-20%2Fdoc-inivwcmp5820418.shtml"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-10-20",
+      "stance": "bearish",
+      "title": "焦煤焦炭震荡偏弱看待",
+      "summary": "现实与预期兑现效果主导,山西复产保供论调再现,矿山缓慢复产,供应增长叠加库存累库形成利空引发超跌,后续或提前定价淡季弱需求预期形成进一步压力。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-20%2Fdoc-inivwcmp5820418.shtml"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-19",
+      "stance": "neutral",
+      "title": "复产不复量冬储托底双焦暂稳",
+      "summary": "安监高压下煤矿'复产不复量'实际增量有限;蒙煤口岸库存历史低位,冬储预期形成心理支撑;钢厂亏损超九成、铁水回落压制刚需,多空交织预计短期焦煤暂稳运行。",
+      "url": "https://www.toutiao.com/article/7698253917934600730/"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-19",
+      "stance": "bearish",
+      "title": "保供预期负反馈焦煤增仓破前低",
+      "summary": "多部门召开复产增产保供推进会强化供应回升预期,压制盘面;旺季尾声下游负反馈压力累积,焦炭二轮提降后焦企盈利转负;供需两端承压,追空需谨慎关注修复风险。",
+      "url": "https://news.smm.cn/news/104166415"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-10-19",
+      "stance": "neutral",
+      "title": "市场情绪转弱焦煤短期低位震荡",
+      "summary": "国内煤矿产量低位回升,保供推进会致市场情绪转弱;当下焦煤基差高位,预计期货下跌空间有限、短期震荡运行,重点关注国内煤矿复产情况。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-19/doc-inivtuen0879840.shtml"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-19",
+      "stance": "neutral",
+      "title": "焦煤盘面低位震荡",
+      "summary": "安监常态化管控延续,矿井复产不复量,低硫主焦煤仍存结构性缺口,矿端低库存支撑现货;保供远期增量预期压制上方,钢厂亏损、铁水偏弱,短期盘面低位震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-19/doc-inivtuen0879840.shtml"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-10",
+      "stance": "neutral",
+      "title": "焦煤逢低做多但空间谨慎",
+      "summary": "焦煤产量受'反内卷'、查超产影响受压制,进口煤有一定补充,供给端有政策托底;钢材需求有韧性但无亮点,建议逢低做多为主,但对上涨空间持谨慎态度。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-10/doc-iniutkci2145363.shtml"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-10-10",
+      "stance": "bearish",
+      "title": "焦煤弱势调整为主",
+      "summary": "蒙煤通关节后缓慢恢复,国内产量在刚性低位,保供推进尚未落实真实产量;下游需求不温不火,焦炭首轮提降落地,钢厂盈利及开工下调,后续焦煤弱势调整为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-10/doc-iniutkci2145363.shtml"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-09",
+      "stance": "neutral",
+      "title": "复产预期仍待验证焦煤增仓反弹",
+      "summary": "节前保供通知放大供应恢复预期,盘面大幅减仓下行;国庆期间国产供应不增反降,蒙煤通关低位,焦煤刚需支撑仍在;中期受供给端政策影响上方承压,盘面缺乏持续上行驱动。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=40f08c6678128153bdf19d25a4df88d2"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-10-07",
+      "stance": "neutral",
+      "title": "节后工业品市场观点：钢厂减产与双焦价格波动",
+      "summary": "钢厂盈利差开启减产周期施压双焦现货;焦炭首轮提降落地仍有续降预期但深贴水保护;高基差下双焦期货震荡对待,方向待新驱动。",
+      "url": ""
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-09-28",
+      "stance": "neutral",
+      "title": "双焦：保供能够兑现吗？",
+      "summary": "四季度核心矛盾在于保供政策兑现效果;当前盘面已计入相当程度复产预期,估值(基差)层面有利于多头,行情下行空间打开需保供'超预期合格'驱动,重点关注政策发力效果。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=0ca8095860e4f4f64c7d47aa706b2a8d"
+    }
+  ]
+}

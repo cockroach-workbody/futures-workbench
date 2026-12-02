@@ -1,0 +1,4191 @@
+{
+  "code": "I",
+  "as_of": "2026-11-24",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货资讯 + 多源保留",
+  "views": [
+    {
+      "institution": "中信建投期货",
+      "date": "近期",
+      "stance": "bearish",
+      "title": "1.7亿吨库存压顶,铁矿石市场为何现过山车行情",
+      "summary": "2026年铁矿石市场供给高于需求,预计全年港口铁矿库存有所累积;普氏61%指数主要运行区间85-110美元,价格中枢90-95美元,下半年或下探80-85美元。",
+      "url": "https://www.cnenergynews.cn/article/4QKAxPCL7YA"
+    },
+    {
+      "institution": "华宝期货",
+      "date": "近期",
+      "stance": "neutral",
+      "title": "华宝期货钢铁产业链周报",
+      "summary": "铁矿石:供需双弱格局下基本面整体偏空,短期受钢厂盈利环比修复及港口去库支撑,盘面或维持震荡。",
+      "url": "https://www.fxbaogao.com/detail/5804012"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "近期",
+      "stance": "bearish",
+      "title": "国泰君安证券:铁矿石周度报告投资分析",
+      "summary": "铁矿石基本面继续转弱;铁水进一步降至233.79万吨,钢厂盈利率维持低位,需求负反馈继续兑现;47港库存维持1.72亿吨高位;下跌驱动:主流矿供应高位、钢厂低利润、节后补库结束及铁水回落。",
+      "url": "https://fxbaogao.com/detail/5737287"
+    },
+    {
+      "institution": "南华期货",
+      "date": "近期",
+      "stance": "neutral",
+      "title": "南华期货铁矿石2026年四季度展望:供给宽松 运费支撑",
+      "summary": "四季度价格区间震荡为主,10月震荡,11-12月以弱反弹为主;10月预计690-725波动,11-12月不建议持有空单,下跌空间更窄,反弹高点参考760。",
+      "url": "https://fxbaogao.com/detail/5732958"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "海外发运显著增加，中长期供应偏宽松格局未扭转；港口库存处于历史同期高位且继续累库，对矿价形成压制；铁水产量连续回落、钢厂盈利率低位、淡季与环保限产预期增强产业链负反馈；短期到港量减少、冬储补库空间及成本支撑限制下跌空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "铁水日产量降至230万吨以下，盈利钢厂占比小幅回落，矿石需求端短期尚未看到好转；矿山进入年底冲量阶段，全球铁矿石发运量环比回升50万吨，到港量环比回落53.4万吨；按发货量推算，未来1-2周到港量仍有进一步回落可能，继续关注钢厂利润和铁水日产量。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "海外发运总量延续宽松，澳洲小幅回落但巴西明显回升，澳巴整体发运仍处相对高位；国内日均铁水产量降至229.57万吨，环比继续下滑，钢厂盈利率回落、高炉生产积极性偏弱；钢材进入传统淡季，终端需求对钢厂生产支撑减弱，后续铁水仍有下降可能；港口库存累积压力拖累价格，钢厂进口矿库存止跌回升；美国通胀压力反复、市场预期美联储12月加息，商品风险偏好回落。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "高炉盈利率低位，日均铁水产量持续走低；到港量高位，总库存环比增加，供需格局宽松；钢厂低库存下潜在补库需求提供下方支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "发运维持高位，后期到港预计整体平稳有增；需求端逐步走低，港口铁矿库存预估小幅增库；铁矿石中长期依然偏弱，短期大幅下跌后或有维稳。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "全球发运环比回升且仍处偏高水平，供应偏宽松；铁水产量延续下降，钢厂盈利率继续转差；港口库存去化主要因钢厂低库存补库，全口径库存小幅累库；淡季供需宽松格局维持，宏观政策缺乏预期支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "供给充足，发运量累计同比维持偏高水平；铁水持续下滑，但港口库存小幅回落、低价钢厂有补库；矿价连续下跌后近期将有支撑，但宽松格局下反弹空间有限；盘面钢厂利润低位，铁矿估值处于低位。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "全球发运量周环比回升，澳洲、巴西增加，非主流发运量增加，到港量高位回落；247样本日均铁水230.32万吨、环比下降0.37万吨，钢厂盈利率仍偏弱，进口矿日耗下滑；45港库存环比增加187.72万吨，港口库存增长；钢厂进口矿库存下降、可用天数下滑；成材利润稍增，废铁价差略增，海运费有所回升，下游利润稍回升；11月铁水持续下滑，但成交量已经开始回升，铁矿短期过快下跌后或将略有企稳。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "全球发运回升至高位，非主流矿贡献主要增量，供应端压力持续释放；铁水产量连续回落至低位，钢厂盈利水平同步走弱，需求下行趋势未改；港口库存小幅去化但同比仍高，钢厂进口矿库存增加，总体库存水平仍处高位；供需格局仍偏宽松，短期矿价预计延续震荡偏弱运行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "冠通期货：铁矿中长期供需宽松，弱势下行",
+      "summary": "铁矿主力收654元/吨，下方短期支撑640附近、上方压力670附近，震荡偏弱下行；中长期铁矿供需仍偏宽松，下游需求减弱、供需压力仍在，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "宏观和商品整体持续回落，宏观与资金对矿价走弱起主导作用；供应宽松格局暂未改变，进口铁矿港口高库存延续，年底港口库存有望延续高位运行；国内终端总用钢需求延续走弱，建筑用钢回落，制造业用钢虽有结构性好转但10月增速放缓且制造业投资超预期走弱，对矿价形成压制；9-10月国内出口持续超预期，铁元素直接净出口与间接出口持续贡献增量，对需求形成一定支撑；矿价底部市场博弈加大，宏观和资金影响较大，预计宽幅震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "铁矿石机构观点(奇货可查)",
+      "summary": "矿石产能增加较为确定，未来仍将加速，西芒杜是重要新增力量；新增产能现金成本低，未来钢材需求难有大的起色；矿石库存较高，远月贴水小；总体供过于求，保持空头思维，但需关注阶段性季节性反复。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "中辉期货：铁水再降库存增加，经济数据偏弱市场悲观",
+      "summary": "铁水产量再降、钢厂库存减少、港口库存增加，供需中性；中东局势缓和、海运费有下降预期对矿价形成压力；10月经济数据偏弱、市场氛围偏悲观。",
+      "url": "https://m.quheqihuo.com/news/202611194502787.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "西南期货：供需格局偏弱，铁矿价格或延续弱势",
+      "summary": "全国铁水日产量持续回落、需求下降构成利空；1-10月铁矿进口量同比增长3.1%，港口库存持续回升处近五年同期最高，库存压力加大，铁矿价格或延续弱势。",
+      "url": "https://m.quheqihuo.com/news/202611194502787.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "国都期货：铁矿供需双弱延续宽松，以偏弱思路对待",
+      "summary": "铁矿供需双弱延续宽松，五大材供需双降、总库存去化放缓；操作上以偏弱运行思路对待，前期空单可继续持有，反弹至91-92美元区间可轻仓试空、严格止损。",
+      "url": "https://m.quheqihuo.com/news/202611194502787.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "宁证期货：发运到港有望高位叠加铁水回落，逢高做空",
+      "summary": "进入11-12月铁矿发运到港有望保持高位，叠加铁水回落供需压力渐显；短期澳洲港口检修及海运费变动有扰动，中长期供需宽松下维持震荡偏弱，关注逢高做空机会。",
+      "url": "https://m.quheqihuo.com/news/202611194502787.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "仟盛论期",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "铁矿2701延续跌势 收640.5元/吨",
+      "summary": "周二铁矿石期货价格延续跌势，12701合约收于640.5元/吨、跌幅2.44%；全球发运总量环比回升，巴西发运小幅回落、澳洲及非主流矿发运增加，47港到港小幅下降。",
+      "url": "https://gubaf10.eastmoney.com/news,fdceim,1797418407.html",
+      "source": "东方财富股吧/仟盛论期"
+    },
+    {
+      "institution": "仟盛论期",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "铁矿2701延续跌势 收640.5元/吨",
+      "summary": "周二铁矿石期货价格延续跌势，12701合约收于640.5元/吨、跌幅2.44%；全球发运总量环比回升，巴西发运小幅回落、澳洲及非主流矿发运增加，47港到港小幅下降。",
+      "url": "https://gubaf10.eastmoney.com/news,fdceim,1797418407.html",
+      "source": "东方财富股吧/仟盛论期"
+    },
+    {
+      "institution": "仟盛论期",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "铁矿2701延续跌势 收640.5元/吨",
+      "summary": "周二铁矿石期货价格延续跌势，12701合约收于640.5元/吨、跌幅2.44%；全球发运总量环比回升，巴西发运小幅回落、澳洲及非主流矿发运增加，47港到港小幅下降。",
+      "url": "https://gubaf10.eastmoney.com/news,fdceim,1797418407.html",
+      "source": "东方财富股吧/仟盛论期"
+    },
+    {
+      "institution": "仟盛论期",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "铁矿2701延续跌势 收640.5元/吨",
+      "summary": "周二铁矿石期货价格延续跌势，12701合约收于640.5元/吨、跌幅2.44%；全球发运总量环比回升，巴西发运小幅回落、澳洲及非主流矿发运增加，47港到港小幅下降。",
+      "url": "https://gubaf10.eastmoney.com/news,fdceim,1797418407.html",
+      "source": "东方财富股吧/仟盛论期"
+    },
+    {
+      "institution": "仟盛论期",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "铁矿2701延续跌势 收640.5元/吨",
+      "summary": "周二铁矿石期货价格延续跌势，12701合约收于640.5元/吨、跌幅2.44%；全球发运总量环比回升，巴西发运小幅回落、澳洲及非主流矿发运增加，47港到港小幅下降。",
+      "url": "https://gubaf10.eastmoney.com/news,fdceim,1797418407.html",
+      "source": "东方财富股吧/仟盛论期"
+    },
+    {
+      "institution": "仟盛论期",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "铁矿2701延续跌势 收640.5元/吨",
+      "summary": "周二铁矿石期货价格延续跌势，12701合约收于640.5元/吨、跌幅2.44%；全球发运总量环比回升，巴西发运小幅回落、澳洲及非主流矿发运增加，47港到港小幅下降。",
+      "url": "https://gubaf10.eastmoney.com/news,fdceim,1797418407.html",
+      "source": "东方财富股吧/仟盛论期"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "光大期货：矿钢煤焦日报，铁矿石短期或延续偏弱震荡",
+      "summary": "铁矿石主力i2701创近三年多价格新低，港口现货持续下跌；10月我国生铁日均产量203.45万吨、环比大降14.35万吨创年内新低，铁水大幅回落、需求前景低迷，预计短期铁矿石盘面或延续偏弱震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm7009028.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "光大期货：矿钢煤焦日报，铁矿石短期或延续偏弱震荡",
+      "summary": "铁矿石主力i2701创近三年多价格新低，港口现货持续下跌；10月我国生铁日均产量203.45万吨、环比大降14.35万吨创年内新低，铁水大幅回落、需求前景低迷，预计短期铁矿石盘面或延续偏弱震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm7009028.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "瑞达期货：进入淡季铁水产量下调，铁矿需求走弱",
+      "summary": "进入淡季，钢材需求收缩叠加钢厂利润偏低，铁水产量下调影响铁矿现货需求，现货询货积极性一般，叠加多地启动重污染天气应急响应，采购以刚需补库为主。",
+      "url": "https://www.quheqihuo.com/news/202611184502527.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "南华期货：供给充足铁水偏低，矿价偏弱震荡反弹有限",
+      "summary": "供给充足、发运量累计同比维持偏高，铁水跌至近期偏低水平，叠加北方环保限产影响，铁矿供需总体偏弱，预计矿价近期继续偏弱震荡、反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611184502527.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "光大期货：铁水大幅回落，铁矿盘面延续偏弱震荡",
+      "summary": "铁水产量大幅回落，铁矿石需求前景低迷，预计短期铁矿石盘面或延续偏弱震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611184502527.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "铜冠金源期货：海外发运大增供应压力持续，铁矿震荡偏弱",
+      "summary": "供应端本周海外发运大幅增加、到港环比小降，供应压力持续；需求端钢厂亏损严重、铁水产量低位、按需采购为主，铁矿预计震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611184502527.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "东吴期货：发运放量港口累库，反弹逢高承压",
+      "summary": "短期区间震荡偏弱，发运放量、港口累库、现货走弱、铁水下行多重压制，破位后或有技术性反抽但上方承压；中期供应宽松、需求走弱压力未消，反弹逢高承压。",
+      "url": "https://www.quheqihuo.com/news/202611184502527.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中长期供需偏宽松 弱势下行",
+      "summary": "铁矿主力2701收于648元/吨、增仓下挫，支撑620、压力670，震荡偏弱下行；中长期供需偏宽松、下游需求减弱，供需压力仍在，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "矿价再创年度新低 短期延续偏空",
+      "summary": "铁矿主力2701大幅调整、回落至650下方再创年度新低；全球发运处近三年同期低位但47港库存累库至1.77亿吨，预计矿价短期弱势震荡偏空。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "铁矿多重压力 短期震荡偏弱运行",
+      "summary": "海外发运维持高位、国内铁水产量降至230.32万吨持续下降、港口库存累积，叠加外部风险偏好下降；短期维持震荡偏弱运行。",
+      "url": "https://futures.eastmoney.com/a/202611173932524038.html",
+      "source": "东方财富/五矿期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中期维持偏空 逢高做空",
+      "summary": "铁矿I2701跌至650以下，本轮下跌由基本面恶化驱动；铁水回落、港口累库，中期维持偏空，维持逢高做空思路但当前位置不宜盲目追空。",
+      "url": "https://m.jrj.com.cn/madapter/24h/2026/11/17084759163087.shtml",
+      "source": "金融界/国泰君安期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿供给维持高位 需求依旧疲软",
+      "summary": "供需矛盾仍存，铁矿供给维持较高水平、需求疲软，后期铁水产量仍有下滑预期，高库存不断压低矿价反弹高度。",
+      "url": "https://news.10jqka.com.cn/20261117/c681887634.shtml",
+      "source": "同花顺/华泰期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中长期供需偏宽松 弱势下行",
+      "summary": "铁矿主力2701收于648元/吨、增仓下挫，支撑620、压力670，震荡偏弱下行；中长期供需偏宽松、下游需求减弱，供需压力仍在，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "矿价再创年度新低 短期延续偏空",
+      "summary": "铁矿主力2701大幅调整、回落至650下方再创年度新低；全球发运处近三年同期低位但47港库存累库至1.77亿吨，预计矿价短期弱势震荡偏空。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "铁矿多重压力 短期震荡偏弱运行",
+      "summary": "海外发运维持高位、国内铁水产量降至230.32万吨持续下降、港口库存累积，叠加外部风险偏好下降；短期维持震荡偏弱运行。",
+      "url": "https://futures.eastmoney.com/a/202611173932524038.html",
+      "source": "东方财富/五矿期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中期维持偏空 逢高做空",
+      "summary": "铁矿I2701跌至650以下，本轮下跌由基本面恶化驱动；铁水回落、港口累库，中期维持偏空，维持逢高做空思路但当前位置不宜盲目追空。",
+      "url": "https://m.jrj.com.cn/madapter/24h/2026/11/17084759163087.shtml",
+      "source": "金融界/国泰君安期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿供给维持高位 需求依旧疲软",
+      "summary": "供需矛盾仍存，铁矿供给维持较高水平、需求疲软，后期铁水产量仍有下滑预期，高库存不断压低矿价反弹高度。",
+      "url": "https://news.10jqka.com.cn/20261117/c681887634.shtml",
+      "source": "同花顺/华泰期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中长期供需偏宽松 弱势下行",
+      "summary": "铁矿主力2701收于648元/吨、增仓下挫，支撑620、压力670，震荡偏弱下行；中长期供需偏宽松、下游需求减弱，供需压力仍在，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "矿价再创年度新低 短期延续偏空",
+      "summary": "铁矿主力2701大幅调整、回落至650下方再创年度新低；全球发运处近三年同期低位但47港库存累库至1.77亿吨，预计矿价短期弱势震荡偏空。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "铁矿多重压力 短期震荡偏弱运行",
+      "summary": "海外发运维持高位、国内铁水产量降至230.32万吨持续下降、港口库存累积，叠加外部风险偏好下降；短期维持震荡偏弱运行。",
+      "url": "https://futures.eastmoney.com/a/202611173932524038.html",
+      "source": "东方财富/五矿期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中期维持偏空 逢高做空",
+      "summary": "铁矿I2701跌至650以下，本轮下跌由基本面恶化驱动；铁水回落、港口累库，中期维持偏空，维持逢高做空思路但当前位置不宜盲目追空。",
+      "url": "https://m.jrj.com.cn/madapter/24h/2026/11/17084759163087.shtml",
+      "source": "金融界/国泰君安期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿供给维持高位 需求依旧疲软",
+      "summary": "供需矛盾仍存，铁矿供给维持较高水平、需求疲软，后期铁水产量仍有下滑预期，高库存不断压低矿价反弹高度。",
+      "url": "https://news.10jqka.com.cn/20261117/c681887634.shtml",
+      "source": "同花顺/华泰期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中长期供需偏宽松 弱势下行",
+      "summary": "铁矿主力2701收于648元/吨、增仓下挫，支撑620、压力670，震荡偏弱下行；中长期供需偏宽松、下游需求减弱，供需压力仍在，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "矿价再创年度新低 短期延续偏空",
+      "summary": "铁矿主力2701大幅调整、回落至650下方再创年度新低；全球发运处近三年同期低位但47港库存累库至1.77亿吨，预计矿价短期弱势震荡偏空。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884103.shtml",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "铁矿多重压力 短期震荡偏弱运行",
+      "summary": "海外发运维持高位、国内铁水产量降至230.32万吨持续下降、港口库存累积，叠加外部风险偏好下降；短期维持震荡偏弱运行。",
+      "url": "https://futures.eastmoney.com/a/202611173932524038.html",
+      "source": "东方财富/五矿期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿中期维持偏空 逢高做空",
+      "summary": "铁矿I2701跌至650以下，本轮下跌由基本面恶化驱动；铁水回落、港口累库，中期维持偏空，维持逢高做空思路但当前位置不宜盲目追空。",
+      "url": "https://m.jrj.com.cn/madapter/24h/2026/11/17084759163087.shtml",
+      "source": "金融界/国泰君安期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿供给维持高位 需求依旧疲软",
+      "summary": "供需矛盾仍存，铁矿供给维持较高水平、需求疲软，后期铁水产量仍有下滑预期，高库存不断压低矿价反弹高度。",
+      "url": "https://news.10jqka.com.cn/20261117/c681887634.shtml",
+      "source": "同花顺/华泰期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "晨间策略：铁矿盘面短期震荡为主",
+      "summary": "本期全球发运量环比大幅增加但略低于去年同期；到港量环比小幅下滑仍处相对偏高；钢厂利润低、铁水继续下滑，未来仍有减产空间；海运费和油价高位阶段成本支撑仍存，预计短期震荡为主。",
+      "url": "https://t.10jqka.com.cn/pid_726839289.shtml",
+      "source": "同花顺/国投期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "黑色系汇编：铁矿弱势下行",
+      "summary": "铁矿石2701合约日内延续弱势下行收648元/吨，下方支撑620、上方压力670，震荡偏弱下行；中长期供需仍偏宽松，下游需求减弱，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "晨间策略：铁矿盘面短期震荡为主",
+      "summary": "本期全球发运量环比大幅增加但略低于去年同期；到港量环比小幅下滑仍处相对偏高；钢厂利润低、铁水继续下滑，未来仍有减产空间；海运费和油价高位阶段成本支撑仍存，预计短期震荡为主。",
+      "url": "https://t.10jqka.com.cn/pid_726839289.shtml",
+      "source": "同花顺/国投期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "黑色系汇编：铁矿弱势下行",
+      "summary": "铁矿石2701合约日内延续弱势下行收648元/吨，下方支撑620、上方压力670，震荡偏弱下行；中长期供需仍偏宽松，下游需求减弱，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "晨间策略：铁矿盘面短期震荡为主",
+      "summary": "本期全球发运量环比大幅增加但略低于去年同期；到港量环比小幅下滑仍处相对偏高；钢厂利润低、铁水继续下滑，未来仍有减产空间；海运费和油价高位阶段成本支撑仍存，预计短期震荡为主。",
+      "url": "https://t.10jqka.com.cn/pid_726839289.shtml",
+      "source": "同花顺/国投期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "黑色系汇编：铁矿弱势下行",
+      "summary": "铁矿石2701合约日内延续弱势下行收648元/吨，下方支撑620、上方压力670，震荡偏弱下行；中长期供需仍偏宽松，下游需求减弱，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "永安研究",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿基本面中性 矿价震荡偏弱",
+      "summary": "铁矿基本面中性，港口现货成交清淡、补库时间未到，预计矿价震荡偏弱。",
+      "url": "https://jinguxun.com/article/news/11093853",
+      "source": "金股讯/永安研究"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "晨间策略：铁矿盘面短期震荡为主",
+      "summary": "本期全球发运量环比大幅增加但略低于去年同期；到港量环比小幅下滑仍处相对偏高；钢厂利润低、铁水继续下滑，未来仍有减产空间；海运费和油价高位阶段成本支撑仍存，预计短期震荡为主。",
+      "url": "https://t.10jqka.com.cn/pid_726839289.shtml",
+      "source": "同花顺/国投期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "黑色系汇编：铁矿弱势下行",
+      "summary": "铁矿石2701合约日内延续弱势下行收648元/吨，下方支撑620、上方压力670，震荡偏弱下行；中长期供需仍偏宽松，下游需求减弱，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "永安研究",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿基本面中性 矿价震荡偏弱",
+      "summary": "铁矿基本面中性，港口现货成交清淡、补库时间未到，预计矿价震荡偏弱。",
+      "url": "https://jinguxun.com/article/news/11093853",
+      "source": "金股讯/永安研究"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "晨间策略：铁矿盘面短期震荡为主",
+      "summary": "本期全球发运量环比大幅增加但略低于去年同期；到港量环比小幅下滑仍处相对偏高；钢厂利润低、铁水继续下滑，未来仍有减产空间；海运费和油价高位阶段成本支撑仍存，预计短期震荡为主。",
+      "url": "https://t.10jqka.com.cn/pid_726839289.shtml",
+      "source": "同花顺/国投期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "黑色系汇编：铁矿弱势下行",
+      "summary": "铁矿石2701合约日内延续弱势下行收648元/吨，下方支撑620、上方压力670，震荡偏弱下行；中长期供需仍偏宽松，下游需求减弱，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "永安研究",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿基本面中性 矿价震荡偏弱",
+      "summary": "铁矿基本面中性，港口现货成交清淡、补库时间未到，预计矿价震荡偏弱。",
+      "url": "https://jinguxun.com/article/news/11093853",
+      "source": "金股讯/永安研究"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "晨间策略：铁矿盘面短期震荡为主",
+      "summary": "本期全球发运量环比大幅增加但略低于去年同期；到港量环比小幅下滑仍处相对偏高；钢厂利润低、铁水继续下滑，未来仍有减产空间；海运费和油价高位阶段成本支撑仍存，预计短期震荡为主。",
+      "url": "https://t.10jqka.com.cn/pid_726839289.shtml",
+      "source": "同花顺/国投期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "黑色系汇编：铁矿弱势下行",
+      "summary": "铁矿石2701合约日内延续弱势下行收648元/吨，下方支撑620、上方压力670，震荡偏弱下行；中长期供需仍偏宽松，下游需求减弱，弱势下行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848214781002/index.phtml",
+      "source": "新浪财经/冠通期货"
+    },
+    {
+      "institution": "永安研究",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铁矿基本面中性 矿价震荡偏弱",
+      "summary": "铁矿基本面中性，港口现货成交清淡、补库时间未到，预计矿价震荡偏弱。",
+      "url": "https://jinguxun.com/article/news/11093853",
+      "source": "金股讯/永安研究"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "宝城期货：矿市基本面延续偏弱，矿价继续承压",
+      "summary": "铁矿石需求趋弱运行，供应压力未解，矿市基本面延续偏弱态势，产业逻辑主导下矿价继续承压、偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611174502269.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "瑞达期货：淡季需求收缩叠加西芒杜投产，供应宽松压制矿价",
+      "summary": "进入淡季，钢材需求收缩、钢厂利润偏低，铁水产量下调影响铁矿石现货需求，叠加西芒杜北部矿山建成投产，铁矿石供应维持宽松对矿价构成压力。",
+      "url": "https://www.quheqihuo.com/news/202611174502269.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "国投期货：预计铁矿盘面短期走势震荡为主",
+      "summary": "需求已显乏力，预计铁矿盘面短期走势震荡为主。",
+      "url": "https://www.quheqihuo.com/news/202611174502269.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "宝城期货：矿市基本面延续偏弱，矿价继续承压",
+      "summary": "铁矿石需求趋弱运行，供应压力未解，矿市基本面延续偏弱态势，产业逻辑主导下矿价继续承压、偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611174502269.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "瑞达期货：淡季需求收缩叠加西芒杜投产，供应宽松压制矿价",
+      "summary": "进入淡季，钢材需求收缩、钢厂利润偏低，铁水产量下调影响铁矿石现货需求，叠加西芒杜北部矿山建成投产，铁矿石供应维持宽松对矿价构成压力。",
+      "url": "https://www.quheqihuo.com/news/202611174502269.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "国投期货：预计铁矿盘面短期走势震荡为主",
+      "summary": "需求已显乏力，预计铁矿盘面短期走势震荡为主。",
+      "url": "https://www.quheqihuo.com/news/202611174502269.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "铁矿供需宽松 短期震荡运行",
+      "summary": "高炉盈利率仅11.26%、铁水持续下滑、到港量仍高、港口库存累积；供需格局宽松、中长线压力较大，下方支撑在于钢厂低库存补库需求，短期震荡。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "铁矿偏弱运行思路 空单可持有",
+      "summary": "铁矿供需双弱延续宽松，47港库存大幅累库至1.77亿吨创新高；以偏弱运行思路对待，前期空单可继续持有，反弹至91-92美元可轻仓试空。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MjcxNjgzOA==&mid=2656148356&idx=1&sn=b37cb37fbd81dcfde5e5fc228b59bffd&chksm=858f7529c16ca3ada5c4fecbcac6f887184f5535d52a740a1de1a15dd03870701958a2a22a05#rd",
+      "source": "微信公众号/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "矿价上行乏力 震荡偏弱运行",
+      "summary": "铁水产量连续五周下降、钢厂盈利低位、需求缺乏向上驱动；港口库存延续累积且绝对水平抬高，供需宽松格局未变，预计震荡偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "铁矿供需宽松 短期震荡运行",
+      "summary": "高炉盈利率仅11.26%、铁水持续下滑、到港量仍高、港口库存累积；供需格局宽松、中长线压力较大，下方支撑在于钢厂低库存补库需求，短期震荡。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "铁矿偏弱运行思路 空单可持有",
+      "summary": "铁矿供需双弱延续宽松，47港库存大幅累库至1.77亿吨创新高；以偏弱运行思路对待，前期空单可继续持有，反弹至91-92美元可轻仓试空。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MjcxNjgzOA==&mid=2656148356&idx=1&sn=b37cb37fbd81dcfde5e5fc228b59bffd&chksm=858f7529c16ca3ada5c4fecbcac6f887184f5535d52a740a1de1a15dd03870701958a2a22a05#rd",
+      "source": "微信公众号/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "矿价上行乏力 震荡偏弱运行",
+      "summary": "铁水产量连续五周下降、钢厂盈利低位、需求缺乏向上驱动；港口库存延续累积且绝对水平抬高，供需宽松格局未变，预计震荡偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "铁矿供需宽松 短期震荡运行",
+      "summary": "高炉盈利率仅11.26%、铁水持续下滑、到港量仍高、港口库存累积；供需格局宽松、中长线压力较大，下方支撑在于钢厂低库存补库需求，短期震荡。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "铁矿偏弱运行思路 空单可持有",
+      "summary": "铁矿供需双弱延续宽松，47港库存大幅累库至1.77亿吨创新高；以偏弱运行思路对待，前期空单可继续持有，反弹至91-92美元可轻仓试空。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MjcxNjgzOA==&mid=2656148356&idx=1&sn=b37cb37fbd81dcfde5e5fc228b59bffd&chksm=858f7529c16ca3ada5c4fecbcac6f887184f5535d52a740a1de1a15dd03870701958a2a22a05#rd",
+      "source": "微信公众号/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "矿价上行乏力 震荡偏弱运行",
+      "summary": "铁水产量连续五周下降、钢厂盈利低位、需求缺乏向上驱动；港口库存延续累积且绝对水平抬高，供需宽松格局未变，预计震荡偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "铁矿供需宽松 短期震荡运行",
+      "summary": "高炉盈利率仅11.26%、铁水持续下滑、到港量仍高、港口库存累积；供需格局宽松、中长线压力较大，下方支撑在于钢厂低库存补库需求，短期震荡。",
+      "url": "https://www.cjfco.com.cn/main/a/20261116/83536.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "铁矿偏弱运行思路 空单可持有",
+      "summary": "铁矿供需双弱延续宽松，47港库存大幅累库至1.77亿吨创新高；以偏弱运行思路对待，前期空单可继续持有，反弹至91-92美元可轻仓试空。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MjcxNjgzOA==&mid=2656148356&idx=1&sn=b37cb37fbd81dcfde5e5fc228b59bffd&chksm=858f7529c16ca3ada5c4fecbcac6f887184f5535d52a740a1de1a15dd03870701958a2a22a05#rd",
+      "source": "微信公众号/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "矿价上行乏力 震荡偏弱运行",
+      "summary": "铁水产量连续五周下降、钢厂盈利低位、需求缺乏向上驱动；港口库存延续累积且绝对水平抬高，供需宽松格局未变，预计震荡偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsti1361728.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "宏观情绪放大基本面压力 盘面偏弱震荡",
+      "summary": "铁矿主力收648元/吨收跌3.21%；全球发运环比增452.9万吨，45港库存连续第三周累库，铁水五连降，钢厂按需采购，铁水短期仍有下行压力，港口高库存需时间消化，盘面偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261117/c681883250.shtml",
+      "source": "同花顺/中航期货"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "宏观情绪放大基本面压力 盘面偏弱震荡",
+      "summary": "铁矿主力收648元/吨收跌3.21%；全球发运环比增452.9万吨，45港库存连续第三周累库，铁水五连降，钢厂按需采购，铁水短期仍有下行压力，港口高库存需时间消化，盘面偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261117/c681883250.shtml",
+      "source": "同花顺/中航期货"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "宏观情绪放大基本面压力 盘面偏弱震荡",
+      "summary": "铁矿主力收648元/吨收跌3.21%；全球发运环比增452.9万吨，45港库存连续第三周累库，铁水五连降，钢厂按需采购，铁水短期仍有下行压力，港口高库存需时间消化，盘面偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261117/c681883250.shtml",
+      "source": "同花顺/中航期货"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "宏观情绪放大基本面压力 盘面偏弱震荡",
+      "summary": "铁矿主力收648元/吨收跌3.21%；全球发运环比增452.9万吨，45港库存连续第三周累库，铁水五连降，钢厂按需采购，铁水短期仍有下行压力，港口高库存需时间消化，盘面偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261117/c681883250.shtml",
+      "source": "同花顺/中航期货"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "宏观情绪放大基本面压力 盘面偏弱震荡",
+      "summary": "铁矿主力收648元/吨收跌3.21%；全球发运环比增452.9万吨，45港库存连续第三周累库，铁水五连降，钢厂按需采购，铁水短期仍有下行压力，港口高库存需时间消化，盘面偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261117/c681883250.shtml",
+      "source": "同花顺/中航期货"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "宏观情绪放大基本面压力 盘面偏弱震荡",
+      "summary": "铁矿主力收648元/吨收跌3.21%；全球发运环比增452.9万吨，45港库存连续第三周累库，铁水五连降，钢厂按需采购，铁水短期仍有下行压力，港口高库存需时间消化，盘面偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261117/c681883250.shtml",
+      "source": "同花顺/中航期货"
+    },
+    {
+      "institution": "金信期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "金信期货：供强需弱，铁矿石盘面偏空思路看待",
+      "summary": "全球发运处历史同期高位，需求端铁水四连降、近九成钢厂亏损，库存历史高位持续累库；盘面贴近非主流矿成本线有托底，但基本面供强需弱、震荡偏弱，技术上偏空。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqw8843444.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "东海期货：供应阶段性回落，短期铁矿区间震荡为主",
+      "summary": "钢厂亏损幅度收窄、铁水处下降通道但1-2周见底；本周全球发运量环比回落556.8万吨、到港量环比回落203.3万吨，供应或阶段性回落，短期铁矿价格仍以区间震荡为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqw8843444.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "兴业期货：铁矿反弹遇阻，谨慎看跌观点延续",
+      "summary": "终端需求同环比双降、采暖季高炉减产方向明确，年底前进口矿发运冲量、西芒杜6000万吨产能投产，四季度供增需减明确；铁矿反弹遇阻，预计再度下探支撑，延续谨慎看跌。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "成本端铁矿承压明显下跌",
+      "summary": "成本端铁矿承压，期货下跌2.62%；钢厂低利润、铁水下降和采购放缓压制原料现货。",
+      "url": "https://www.fxbaogao.com/detail/5883776",
+      "source": "发现报告/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "成本端铁矿承压明显下跌",
+      "summary": "成本端铁矿承压，期货下跌2.62%；钢厂低利润、铁水下降和采购放缓压制原料现货。",
+      "url": "https://www.fxbaogao.com/detail/5883776",
+      "source": "发现报告/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "成本端铁矿承压明显下跌",
+      "summary": "成本端铁矿承压，期货下跌2.62%；钢厂低利润、铁水下降和采购放缓压制原料现货。",
+      "url": "https://www.fxbaogao.com/detail/5883776",
+      "source": "发现报告/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "成本端铁矿承压明显下跌",
+      "summary": "成本端铁矿承压，期货下跌2.62%；钢厂低利润、铁水下降和采购放缓压制原料现货。",
+      "url": "https://www.fxbaogao.com/detail/5883776",
+      "source": "发现报告/南华期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "国都期货日报(黑色系)",
+      "summary": "铁矿自身偏宽松、供增需降、库存累积;成材产量低位回升、表需环比走弱、去库放缓,基本面难支撑趋势上行,以反弹后震荡思路对待。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MjcxNjgzOA==&mid=2656148354&idx=1&sn=27ed89fea8c2dd6e545aeeb079d6d938&chksm=85ea34b5d2c29e13653cfc94623f6871a218b0a6633842272f5c757f93e935ca6fbf519a524c",
+      "source": "国都期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "铁矿供需环比收紧 冬储补库预期支撑反弹",
+      "summary": "铁矿供需结构环比收紧、基本面有所好转，考虑冬储时间线渐近、钢厂进口矿库存低位，补库需求或回暖，铁矿下跌动力不足、盘面或延续反弹走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿底部有支撑 整体震荡运行",
+      "summary": "近期唐山环保限产、海运费有下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿基本面难支撑趋势性上行 反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿供应压力减小 铁水连降 价格震荡",
+      "summary": "供应压力有所减小，钢厂盈利率仍处低位水平，铁水产量连续四期下降，铁矿价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "铁矿供需格局偏弱 价格延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "铁矿中长期供需宽松 震荡偏弱",
+      "summary": "发运维持高位、到港预期回升但节奏有扰动，国产矿山减产应对进口增量压力，但淡季下钢企检修增多，铁矿基本面压力维持，中长期在供需宽松背景下维持震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "铁矿供需环比收紧 冬储补库预期支撑反弹",
+      "summary": "供需结构环比收紧、基本面好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或回暖，下跌动力不足、盘面或延续反弹。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿底部有支撑 整体震荡运行",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "基本面难支撑趋势性上行 反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "供应压力减小 铁水连降 价格震荡",
+      "summary": "发运大幅回落、到港环比下降，供应压力有所减小；钢厂盈利率仍低、铁水连续四期下降，价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "供需格局偏弱 价格延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "中长期供需宽松 震荡偏弱",
+      "summary": "发运高位、到港预期回升，国产矿减产应对进口增量，但淡季钢企检修增多、基本面压力维持；短期易受扰动，中长期供需宽松下震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "铁矿供需环比收紧 冬储补库预期支撑反弹",
+      "summary": "供需结构环比收紧、基本面好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或回暖，下跌动力不足、盘面或延续反弹。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿底部有支撑 整体震荡运行",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "基本面难支撑趋势性上行 反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "供应压力减小 铁水连降 价格震荡",
+      "summary": "发运大幅回落、到港环比下降，供应压力有所减小；钢厂盈利率仍低、铁水连续四期下降，价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "供需格局偏弱 价格延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "中长期供需宽松 震荡偏弱",
+      "summary": "发运高位、到港预期回升，国产矿减产应对进口增量，但淡季钢企检修增多、基本面压力维持；短期易受扰动，中长期供需宽松下震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "铁矿供需环比收紧 冬储补库预期支撑反弹",
+      "summary": "供需结构环比收紧、基本面好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或回暖，下跌动力不足、盘面或延续反弹。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿底部有支撑 整体震荡运行",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "基本面难支撑趋势性上行 反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "供应压力减小 铁水连降 价格震荡",
+      "summary": "发运大幅回落、到港环比下降，供应压力有所减小；钢厂盈利率仍低、铁水连续四期下降，价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "供需格局偏弱 价格延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "中长期供需宽松 震荡偏弱",
+      "summary": "发运高位、到港预期回升，国产矿减产应对进口增量，但淡季钢企检修增多、基本面压力维持；短期易受扰动，中长期供需宽松下震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "铁矿供需环比收紧 冬储补库预期支撑反弹",
+      "summary": "供需结构环比收紧、基本面好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或回暖，下跌动力不足、盘面或延续反弹。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿底部有支撑 整体震荡运行",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "基本面难支撑趋势性上行 反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "供应压力减小 铁水连降 价格震荡",
+      "summary": "发运大幅回落、到港环比下降，供应压力有所减小；钢厂盈利率仍低、铁水连续四期下降，价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "供需格局偏弱 价格延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "中长期供需宽松 震荡偏弱",
+      "summary": "发运高位、到港预期回升，国产矿减产应对进口增量，但淡季钢企检修增多、基本面压力维持；短期易受扰动，中长期供需宽松下震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "铁矿供需环比收紧 冬储补库预期支撑反弹",
+      "summary": "供需结构环比收紧、基本面好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或回暖，下跌动力不足、盘面或延续反弹。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿底部有支撑 整体震荡运行",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "基本面难支撑趋势性上行 反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "供应压力减小 铁水连降 价格震荡",
+      "summary": "发运大幅回落、到港环比下降，供应压力有所减小；钢厂盈利率仍低、铁水连续四期下降，价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "供需格局偏弱 价格延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "中长期供需宽松 震荡偏弱",
+      "summary": "发运高位、到港预期回升，国产矿减产应对进口增量，但淡季钢企检修增多、基本面压力维持；短期易受扰动，中长期供需宽松下震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "铁矿供需环比收紧 冬储补库预期支撑反弹",
+      "summary": "供需结构环比收紧、基本面好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或回暖，下跌动力不足、盘面或延续反弹。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "铁矿底部有支撑 整体震荡运行",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "基本面难支撑趋势性上行 反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "供应压力减小 铁水连降 价格震荡",
+      "summary": "发运大幅回落、到港环比下降，供应压力有所减小；钢厂盈利率仍低、铁水连续四期下降，价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "供需格局偏弱 价格延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "中长期供需宽松 震荡偏弱",
+      "summary": "发运高位、到港预期回升，国产矿减产应对进口增量，但淡季钢企检修增多、基本面压力维持；短期易受扰动，中长期供需宽松下震荡偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "正信期货：铁矿供需结构环比收紧，盘面或延续反弹",
+      "summary": "铁矿供需结构环比收紧、基本面有所好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或有所回暖，下跌动力不足，盘面或延续反弹走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "中辉期货：外矿发到货有减量预期，矿价底部有支撑",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "国都期货：基本面尚难支撑趋势性上行，短期反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "国新国证期货：供应压力减小，铁矿价格处于震荡走势",
+      "summary": "供应压力有所减小，钢厂盈利率仍处于低位水平，铁水产量连续四期下降，铁矿价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "西南期货：铁矿石供需格局偏弱，价格或延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "宁证期货：短期震荡，中长期供需宽松维持震荡偏弱",
+      "summary": "发运维持高位、到港预期回升但节奏仍有扰动，淡季钢企检修趋于增多，铁矿基本面压力维持；短期预计震荡运行，中长期在供需宽松背景下维持震荡偏弱观点。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "正信期货：铁矿供需结构环比收紧，盘面或延续反弹",
+      "summary": "铁矿供需结构环比收紧、基本面有所好转，冬储时间线渐近、钢厂进口矿库存低位，补库需求或有所回暖，下跌动力不足，盘面或延续反弹走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "中辉期货：外矿发到货有减量预期，矿价底部有支撑",
+      "summary": "唐山环保限产、海运费下降预期对矿价形成压力；后期外矿发到货有减量预期，矿价底部有支撑，整体震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "国都期货：基本面尚难支撑趋势性上行，短期反弹空间有限",
+      "summary": "基本面尚难支撑趋势性上行，短期反弹空间有限。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "国新国证期货：供应压力减小，铁矿价格处于震荡走势",
+      "summary": "供应压力有所减小，钢厂盈利率仍处于低位水平，铁水产量连续四期下降，铁矿价格处于震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "西南期货：铁矿石供需格局偏弱，价格或延续弱势",
+      "summary": "铁矿石市场供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "宁证期货：短期震荡，中长期供需宽松维持震荡偏弱",
+      "summary": "发运维持高位、到港预期回升但节奏仍有扰动，淡季钢企检修趋于增多，铁矿基本面压力维持；短期预计震荡运行，中长期在供需宽松背景下维持震荡偏弱观点。",
+      "url": "https://www.quheqihuo.com/news/202611134501762.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "需求已显乏力 预计铁矿石盘面短期走势震荡为主",
+      "summary": "铁水延缓下滑使铁矿相对抗跌,但需求端已显乏力、前期支撑因素弱化,维持650-700区间宽幅震荡思路,方向以逢高做空为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynife8498663.shtml",
+      "source": "一德期货/新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "需求已显乏力 预计铁矿石盘面短期走势震荡为主",
+      "summary": "全球发运高位下滑、非主流在西芒杜支撑下发运偏强,到港相对高位、港口累库;终端淡季钢厂盈利低,短期走势震荡为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynife8498663.shtml",
+      "source": "国投安信期货/新浪财经"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "铁矿需求收缩累库方向明确 反弹高度受限",
+      "summary": "供给端发运、到港双双恢复使短期供给收缩叙事退潮，需求端铁水降至230.69万吨、邯郸秋冬季管控压减铁水；港口库存升至16704万吨、累库方向明确，矿价短期维持670-700区间震荡偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bhmuo.html",
+      "source": "新浪财经/中衍期货"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "需求收缩累库方向明确 反弹高度受限",
+      "summary": "发运到港双恢复使供给收缩叙事退潮，铁水降至230.69万吨、邯郸管控压减铁水，港口库存升至16704万吨、累库明确，维持670-700区间震荡偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bhmuo.html",
+      "source": "新浪财经/中衍期货"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "需求收缩累库方向明确 反弹高度受限",
+      "summary": "发运到港双恢复使供给收缩叙事退潮，铁水降至230.69万吨、邯郸管控压减铁水，港口库存升至16704万吨、累库明确，维持670-700区间震荡偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bhmuo.html",
+      "source": "新浪财经/中衍期货"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "需求收缩累库方向明确 反弹高度受限",
+      "summary": "发运到港双恢复使供给收缩叙事退潮，铁水降至230.69万吨、邯郸管控压减铁水，港口库存升至16704万吨、累库明确，维持670-700区间震荡偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bhmuo.html",
+      "source": "新浪财经/中衍期货"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "需求收缩累库方向明确 反弹高度受限",
+      "summary": "发运到港双恢复使供给收缩叙事退潮，铁水降至230.69万吨、邯郸管控压减铁水，港口库存升至16704万吨、累库明确，维持670-700区间震荡偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bhmuo.html",
+      "source": "新浪财经/中衍期货"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "需求收缩累库方向明确 反弹高度受限",
+      "summary": "发运到港双恢复使供给收缩叙事退潮，铁水降至230.69万吨、邯郸管控压减铁水，港口库存升至16704万吨、累库明确，维持670-700区间震荡偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bhmuo.html",
+      "source": "新浪财经/中衍期货"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "需求收缩累库方向明确 反弹高度受限",
+      "summary": "发运到港双恢复使供给收缩叙事退潮，铁水降至230.69万吨、邯郸管控压减铁水，港口库存升至16704万吨、累库明确，维持670-700区间震荡偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bhmuo.html",
+      "source": "新浪财经/中衍期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供给充足铁水低位 价格震荡走弱",
+      "summary": "铁矿石发运累计同比偏高、供给充足，铁水日均230.69万吨降至低位，叠加北方环保限产，45港库存环比增237.33万吨，供需偏弱，价格震荡走弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/南华期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "矿价底部博弈加大 年底需求乐观",
+      "summary": "矿价底部博弈加大，供应端进口同比回落但港口高库存延续；需求端海外需求后置释放、国内制造业用钢及出口好转，成交环比增加，年底需求乐观。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/银河期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供增需降库存累积 宜反弹后震荡对待",
+      "summary": "铁矿供增需降、库存累积，成材表需环比走弱且淡季显现，基本面难支撑趋势上行，短期反弹空间有限，宜反弹后震荡对待。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "西芒杜投产强化中期宽松 盘面窄幅震荡",
+      "summary": "西芒杜二系列投产强化中期供应宽松预期，但本周发运、到港环比回落，海外七港库存低于三季度均值，短期供应压力缓和，预计盘面窄幅震荡。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/光大期货"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "供需双弱 短期震荡偏弱",
+      "summary": "铁矿供需双弱，全球发运及到货减少、港口库存增势放缓，但铁水降至230.69万吨、钢厂按需采购，叠加北方环保限产致成交不佳，短期震荡偏弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/混沌天成研究"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "补库或回暖 下跌动力不足",
+      "summary": "成材产量、表需下滑，情绪谨慎；发运到港回落、需求偏稳，库存累积且成本支撑松动；但供需收紧、冬储临近、钢厂库存低位，补库或回暖，下跌动力不足，盘面或反弹，关注轻仓做多。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/正信期货研究院"
+    },
+    {
+      "institution": "生意社",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "铁矿石趋势分析：温和回调",
+      "summary": "均差变化符号组合属于温和回调（偏空、回调性质）信号；当前铁矿石价格趋势为震荡，三个均差较前一日变化方向不完全一致。",
+      "url": "https://www.100ppi.com/forecast/detail-20261112-210332.html",
+      "source": "生意社"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供给充足铁水低位 价格震荡走弱",
+      "summary": "铁矿石发运累计同比偏高、供给充足，铁水日均230.69万吨降至低位，叠加北方环保限产，45港库存环比增237.33万吨，供需偏弱，价格震荡走弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/南华期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "矿价底部博弈加大 年底需求乐观",
+      "summary": "矿价底部博弈加大，供应端进口同比回落但港口高库存延续；需求端海外需求后置释放、国内制造业用钢及出口好转，成交环比增加，年底需求乐观。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/银河期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供增需降库存累积 宜反弹后震荡对待",
+      "summary": "铁矿供增需降、库存累积，成材表需环比走弱且淡季显现，基本面难支撑趋势上行，短期反弹空间有限，宜反弹后震荡对待。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "西芒杜投产强化中期宽松 盘面窄幅震荡",
+      "summary": "西芒杜二系列投产强化中期供应宽松预期，但本周发运、到港环比回落，海外七港库存低于三季度均值，短期供应压力缓和，预计盘面窄幅震荡。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/光大期货"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "供需双弱 短期震荡偏弱",
+      "summary": "铁矿供需双弱，全球发运及到货减少、港口库存增势放缓，但铁水降至230.69万吨、钢厂按需采购，叠加北方环保限产致成交不佳，短期震荡偏弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/混沌天成研究"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "补库或回暖 下跌动力不足",
+      "summary": "成材产量、表需下滑，情绪谨慎；发运到港回落、需求偏稳，库存累积且成本支撑松动；但供需收紧、冬储临近、钢厂库存低位，补库或回暖，下跌动力不足，盘面或反弹，关注轻仓做多。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/正信期货研究院"
+    },
+    {
+      "institution": "生意社",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "铁矿石趋势分析：温和回调",
+      "summary": "均差变化符号组合属于温和回调（偏空、回调性质）信号；当前铁矿石价格趋势为震荡，三个均差较前一日变化方向不完全一致。",
+      "url": "https://www.100ppi.com/forecast/detail-20261112-210332.html",
+      "source": "生意社"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "矿价底部博弈加大 年底需求乐观",
+      "summary": "矿价底部博弈加大，供应端进口同比回落但港口高库存延续；需求端海外需求后置释放、国内制造业用钢及出口好转，成交环比增加，年底需求乐观。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/银河期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供增需降库存累积 宜反弹后震荡对待",
+      "summary": "铁矿供增需降、库存累积，成材表需环比走弱且淡季显现，基本面难支撑趋势上行，短期反弹空间有限，宜反弹后震荡对待。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "西芒杜投产强化中期宽松 盘面窄幅震荡",
+      "summary": "西芒杜二系列投产强化中期供应宽松预期，但本周发运、到港环比回落，海外七港库存低于三季度均值，短期供应压力缓和，预计盘面窄幅震荡。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/光大期货"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "供需双弱 短期震荡偏弱",
+      "summary": "铁矿供需双弱，全球发运及到货减少、港口库存增势放缓，但铁水降至230.69万吨、钢厂按需采购，叠加北方环保限产致成交不佳，短期震荡偏弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/混沌天成研究"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "补库或回暖 下跌动力不足",
+      "summary": "成材产量、表需下滑，情绪谨慎；发运到港回落、需求偏稳，库存累积且成本支撑松动；但供需收紧、冬储临近、钢厂库存低位，补库或回暖，下跌动力不足，盘面或反弹，关注轻仓做多。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/正信期货研究院"
+    },
+    {
+      "institution": "生意社",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "铁矿石趋势分析：温和回调",
+      "summary": "均差变化符号组合属于温和回调（偏空、回调性质）信号；当前铁矿石价格趋势为震荡，三个均差较前一日变化方向不完全一致。",
+      "url": "https://www.100ppi.com/forecast/detail-20261112-210332.html",
+      "source": "生意社"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "矿价底部博弈加大 年底需求乐观",
+      "summary": "矿价底部博弈加大，供应端进口同比回落但港口高库存延续；需求端海外需求后置释放、国内制造业用钢及出口好转，成交环比增加，年底需求乐观。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/银河期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供增需降库存累积 宜反弹后震荡对待",
+      "summary": "铁矿供增需降、库存累积，成材表需环比走弱且淡季显现，基本面难支撑趋势上行，短期反弹空间有限，宜反弹后震荡对待。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "西芒杜投产强化中期宽松 盘面窄幅震荡",
+      "summary": "西芒杜二系列投产强化中期供应宽松预期，但本周发运、到港环比回落，海外七港库存低于三季度均值，短期供应压力缓和，预计盘面窄幅震荡。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/光大期货"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "供需双弱 短期震荡偏弱",
+      "summary": "铁矿供需双弱，全球发运及到货减少、港口库存增势放缓，但铁水降至230.69万吨、钢厂按需采购，叠加北方环保限产致成交不佳，短期震荡偏弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/混沌天成研究"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "补库或回暖 下跌动力不足",
+      "summary": "成材产量、表需下滑，情绪谨慎；发运到港回落、需求偏稳，库存累积且成本支撑松动；但供需收紧、冬储临近、钢厂库存低位，补库或回暖，下跌动力不足，盘面或反弹，关注轻仓做多。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/正信期货研究院"
+    },
+    {
+      "institution": "生意社",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "铁矿石趋势分析：温和回调",
+      "summary": "均差变化符号组合属于温和回调（偏空、回调性质）信号；当前铁矿石价格趋势为震荡，三个均差较前一日变化方向不完全一致。",
+      "url": "https://www.100ppi.com/forecast/detail-20261112-210332.html",
+      "source": "生意社"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "矿价底部博弈加大 年底需求乐观",
+      "summary": "矿价底部博弈加大，供应端进口同比回落但港口高库存延续；需求端海外需求后置释放、国内制造业用钢及出口好转，成交环比增加，年底需求乐观。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/银河期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供增需降库存累积 宜反弹后震荡对待",
+      "summary": "铁矿供增需降、库存累积，成材表需环比走弱且淡季显现，基本面难支撑趋势上行，短期反弹空间有限，宜反弹后震荡对待。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "西芒杜投产强化中期宽松 盘面窄幅震荡",
+      "summary": "西芒杜二系列投产强化中期供应宽松预期，但本周发运、到港环比回落，海外七港库存低于三季度均值，短期供应压力缓和，预计盘面窄幅震荡。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/光大期货"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "供需双弱 短期震荡偏弱",
+      "summary": "铁矿供需双弱，全球发运及到货减少、港口库存增势放缓，但铁水降至230.69万吨、钢厂按需采购，叠加北方环保限产致成交不佳，短期震荡偏弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/混沌天成研究"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "补库或回暖 下跌动力不足",
+      "summary": "成材产量、表需下滑，情绪谨慎；发运到港回落、需求偏稳，库存累积且成本支撑松动；但供需收紧、冬储临近、钢厂库存低位，补库或回暖，下跌动力不足，盘面或反弹，关注轻仓做多。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/正信期货研究院"
+    },
+    {
+      "institution": "生意社",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "铁矿石趋势分析：温和回调",
+      "summary": "均差变化符号组合属于温和回调（偏空、回调性质）信号；当前铁矿石价格趋势为震荡，三个均差较前一日变化方向不完全一致。",
+      "url": "https://www.100ppi.com/forecast/detail-20261112-210332.html",
+      "source": "生意社"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "矿价底部博弈加大 年底需求乐观",
+      "summary": "矿价底部博弈加大，供应端进口同比回落但港口高库存延续；需求端海外需求后置释放、国内制造业用钢及出口好转，成交环比增加，年底需求乐观。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/银河期货"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供增需降库存累积 宜反弹后震荡对待",
+      "summary": "铁矿供增需降、库存累积，成材表需环比走弱且淡季显现，基本面难支撑趋势上行，短期反弹空间有限，宜反弹后震荡对待。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/国都期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "西芒杜投产强化中期宽松 盘面窄幅震荡",
+      "summary": "西芒杜二系列投产强化中期供应宽松预期，但本周发运、到港环比回落，海外七港库存低于三季度均值，短期供应压力缓和，预计盘面窄幅震荡。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/光大期货"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "供需双弱 短期震荡偏弱",
+      "summary": "铁矿供需双弱，全球发运及到货减少、港口库存增势放缓，但铁水降至230.69万吨、钢厂按需采购，叠加北方环保限产致成交不佳，短期震荡偏弱。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/混沌天成研究"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "补库或回暖 下跌动力不足",
+      "summary": "成材产量、表需下滑，情绪谨慎；发运到港回落、需求偏稳，库存累积且成本支撑松动；但供需收紧、冬储临近、钢厂库存低位，补库或回暖，下跌动力不足，盘面或反弹，关注轻仓做多。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681736557.shtml",
+      "source": "同花顺/正信期货研究院"
+    },
+    {
+      "institution": "生意社",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "铁矿石趋势分析：温和回调",
+      "summary": "均差变化符号组合属于温和回调（偏空、回调性质）信号；当前铁矿石价格趋势为震荡，三个均差较前一日变化方向不完全一致。",
+      "url": "https://www.100ppi.com/forecast/detail-20261112-210332.html",
+      "source": "生意社"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "一德期货：铁矿维持650-700区间宽幅震荡，方向逢高做空",
+      "summary": "铁水延缓下滑节奏使得铁矿相对抗跌，但需求端已显乏力，加上前期支撑因素有所弱化，铁矿维持650-700区间宽幅震荡思路，方向以逢高做空为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynife8498663.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "国投安信期货：供应高位到港增加，预计铁矿盘面短期震荡为主",
+      "summary": "供应端全球发运量高位下滑、到港相对高位、港口库存高位增加仍有累库空间；需求端终端逐步淡季、钢厂盈利偏低、铁水持续下滑；海运费和油价高位阶段成本支撑仍存，预计铁矿盘面短期走势震荡为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynife8498663.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "一德期货：铁矿维持650-700区间宽幅震荡，方向逢高做空",
+      "summary": "铁水延缓下滑节奏使得铁矿相对抗跌，但需求端已显乏力，加上前期支撑因素有所弱化，铁矿维持650-700区间宽幅震荡思路，方向以逢高做空为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynife8498663.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "国投安信期货：供应高位到港增加，预计铁矿盘面短期震荡为主",
+      "summary": "供应端全球发运量高位下滑、到港相对高位、港口库存高位增加仍有累库空间；需求端终端逐步淡季、钢厂盈利偏低、铁水持续下滑；海运费和油价高位阶段成本支撑仍存，预计铁矿盘面短期走势震荡为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynife8498663.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "铁矿年底需求端乐观迹象有望确定 底部震荡偏强",
+      "summary": "随着时间进入年底，需求端乐观迹象有望进一步确定，矿价有望底部震荡偏强。",
+      "url": "https://www.quheqihuo.com/news/202611114501266.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "铁矿供需双弱 海运费企稳 维持震荡",
+      "summary": "供需双弱局面下铁矿石基本面并未好转，矿价仍易承压，但海运费在企稳，预计矿价维持震荡运行态势，关注供应端变化。",
+      "url": "https://www.quheqihuo.com/news/202611114501266.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "年底需求端乐观迹象有望确定 底部震荡偏强",
+      "summary": "随着时间进入年底，需求端乐观迹象有望进一步确定，矿价有望底部震荡偏强。",
+      "url": "https://www.quheqihuo.com/news/202611114501266.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "供需双弱 海运费企稳 维持震荡",
+      "summary": "供需双弱下基本面并未好转、矿价易承压，但海运费企稳，预计维持震荡运行，关注供应端变化。",
+      "url": "https://www.quheqihuo.com/news/202611114501266.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "年底需求端乐观迹象有望确定 底部震荡偏强",
+      "summary": "随着时间进入年底，需求端乐观迹象有望进一步确定，矿价有望底部震荡偏强。",
+      "url": "https://www.quheqihuo.com/news/202611114501266.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "供需双弱 海运费企稳 维持震荡",
+      "summary": "供需双弱下基本面并未好转、矿价易承压，但海运费企稳，预计维持震荡运行，关注供应端变化。",
+      "url": "https://www.quheqihuo.com/news/202611114501266.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "铁矿供应偏宽松 重回弱势趋势",
+      "summary": "铁矿供应偏宽松、库存高位运行，发运持续高位、到港量增加，随着原油下跌海运费或有拐头预期，铁矿重回弱势趋势。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyipkh8628293.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "铁矿供应偏宽松 重回弱势趋势",
+      "summary": "铁矿供应偏宽松、库存高位运行，发运持续高位、到港量增加，随着原油下跌海运费或有拐头预期，铁矿重回弱势趋势。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyipkh8628293.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "铁矿供应偏宽松 重回弱势趋势",
+      "summary": "铁矿供应偏宽松、库存高位运行，发运持续高位、到港量增加，随着原油下跌海运费或有拐头预期，铁矿重回弱势趋势。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyipkh8628293.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "铁矿供应偏宽松 重回弱势趋势",
+      "summary": "铁矿供应偏宽松、库存高位运行，发运持续高位、到港量增加，随着原油下跌海运费或有拐头预期，铁矿重回弱势趋势。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyipkh8628293.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "永安研究丨周度综述20261111(铁矿石)",
+      "summary": "铁矿石基本面中性,补库结束后港口现货成交清淡、矿价震荡偏弱;全球发运环比企稳后续仍回升,铁水中位震荡走弱,四季度供需格局趋于宽松,矿价仍承压。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzE5MTA0Mjc2OQ==&mid=2247526559&idx=1&sn=4ce6ee962a07189501e08a78120a8e65&chksm=979d74bad26b59146d7425696215c84278b29b5ac3ec8d981ba64c4bef22ea61d00b428bb3c2#rd",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略-20261110",
+      "summary": "铁矿石:铁水下降,港口累库;趋势强度偏弱,震荡偏弱对待。",
+      "url": "https://reportify.cn/reports/1317477098163671040",
+      "source": "Reportify"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略-20261110",
+      "summary": "铁矿石:铁水下降,港口累库;趋势强度偏弱,震荡偏弱对待。",
+      "url": "https://reportify.cn/reports/1317477098163671040",
+      "source": "Reportify"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略-20261110",
+      "summary": "铁矿石:铁水下降,港口累库;趋势强度偏弱,震荡偏弱对待。",
+      "url": "https://reportify.cn/reports/1317477098163671040",
+      "source": "Reportify"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【银河期货期市早餐1109】铁矿石:冬储预期难抵高库存,铁矿反弹空间受限",
+      "summary": "矿山年末冲量供应宽松,钢厂利润微薄压制铁水;冬储预期难成持续多头驱动,反弹更适合逢高布空,整体震荡偏弱。",
+      "url": "https://news.10jqka.com.cn/20261109/c681593542.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【银河期货期市早餐1109】铁矿石:冬储预期难抵高库存,铁矿反弹空间受限",
+      "summary": "矿山年末冲量供应宽松,钢厂利润微薄压制铁水;冬储预期难成持续多头驱动,反弹更适合逢高布空,整体震荡偏弱。",
+      "url": "https://news.10jqka.com.cn/20261109/c681593542.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【银河期货期市早餐1109】铁矿石:冬储预期难抵高库存,铁矿反弹空间受限",
+      "summary": "矿山年末冲量供应宽松,钢厂利润微薄压制铁水;冬储预期难成持续多头驱动,反弹更适合逢高布空,整体震荡偏弱。",
+      "url": "https://news.10jqka.com.cn/20261109/c681593542.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "铁矿石供需宽松逻辑强化,铁水降至230.69万吨、港口库存增至17533万吨,钢材表需下降与钢厂利润偏弱限制铁水恢复,矿价缺乏持续上涨基础。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "中金财富期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "高库存压制、钢厂利润薄弱、铁水增长受限,定性震荡偏弱;不建议追多,反弹到压力区间优先逢高做空,需成材利润修复、铁水回升、港口去化才扭转。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "受焦炭提降影响钢厂利润有所恢复、生产积极性尚可,铁水日产量1-2周见底;供应方面全球发运与到港回升,短期铁矿石价格或仍以区间震荡为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "东海期货/新浪财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "高库存压制 铁矿缺乏持续独立上涨基础",
+      "summary": "铁矿供需宽松逻辑进一步强化，11月6日247家钢厂日均铁水降至230.69万吨，港口库存增至17533万吨，疏港乏力难抵库存压力，矿价缺乏持续独立上涨的基础。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "铁矿短期仍以区间震荡为主",
+      "summary": "受焦炭提降影响钢厂利润有所恢复、生产积极性尚可，铁水日产量1-2周或见底；供应方面全球发运、到港环比回升，短期铁矿石价格或仍以区间震荡为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "高库存压制 缺乏持续独立上涨基础",
+      "summary": "供需宽松逻辑强化，铁水降至230.69万吨、港口库存增至17533万吨，疏港乏力难抵库存压力，矿价缺乏持续独立上涨基础。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "跟随下游需求预期 短期震荡偏强",
+      "summary": "成材出现需求淡季不淡迹象、补库预期发酵，钢材减产节奏及铁水下降放缓、铁水回升支撑原料需求；多空交织，盘面或宽幅震荡、短期偏强。",
+      "url": "https://www.mysteel.com/hot/1151977.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "需求季节性走弱 价格承压运行",
+      "summary": "港库高企、需求端有季节性走弱预期，钢厂进一步复产空间有限、超量补库意愿不强，价格承压运行。",
+      "url": "https://www.mysteel.com/hot/1151977.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "铁矿需求预期减弱 供大于求",
+      "summary": "全球发运继续回升、到港回落至低位，但铁水产量明显下降、需求预期减弱；港口库存高位、供大于求明显，市场悲观情绪蔓延。",
+      "url": "https://www.mysteel.com/hot/1151977.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "高库存压制 缺乏持续独立上涨基础",
+      "summary": "供需宽松逻辑强化，铁水降至230.69万吨、港口库存增至17533万吨，疏港乏力难抵库存压力，矿价缺乏持续独立上涨基础。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "跟随下游需求预期 短期震荡偏强",
+      "summary": "成材出现需求淡季不淡迹象、补库预期发酵，钢材减产节奏及铁水下降放缓、铁水回升支撑原料需求；多空交织，盘面或宽幅震荡、短期偏强。",
+      "url": "https://www.mysteel.com/hot/1151977.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "需求季节性走弱 价格承压运行",
+      "summary": "港库高企、需求端有季节性走弱预期，钢厂进一步复产空间有限、超量补库意愿不强，价格承压运行。",
+      "url": "https://www.mysteel.com/hot/1151977.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "铁矿需求预期减弱 供大于求",
+      "summary": "全球发运继续回升、到港回落至低位，但铁水产量明显下降、需求预期减弱；港口库存高位、供大于求明显，市场悲观情绪蔓延。",
+      "url": "https://www.mysteel.com/hot/1151977.html",
+      "source": "我的钢铁"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "中金财富期货：矿价缺乏持续独立上涨的基础",
+      "summary": "供需宽松逻辑进一步强化，11月6日铁水产量降至230.69万吨、港口库存增244.43万吨至17533.2万吨；钢材表需下降与钢厂利润偏弱限制铁水恢复，全球到港仍处高位，矿价缺乏持续独立上涨基础。",
+      "url": "https://c.m.163.com/news/a/LBA6KA3605568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "银河期货：铁矿石震荡偏弱，反弹逢高做空",
+      "summary": "高库存压制、钢厂利润薄弱、铁水产量增长受限，定性为震荡偏弱；下方支撑来自钢厂低库存刚需补库、海外天气扰动发运下滑，上方压力来自年末矿山冲量、采暖季限产。操作上不建议追多，反弹到压力区间优先逢高做空。",
+      "url": "https://c.m.163.com/news/a/LBA6KA3605568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "东海期货：短期铁矿石价格或仍以区间震荡为主",
+      "summary": "受焦炭提降影响钢厂利润有所恢复、铁水产量仍处高位，结合盈利率铁水日产量1-2周见底；本周全球发运量环比回升180.6万吨、到港量环比回升582.7万吨，非主流矿发运有所回落，短期铁矿石价格或仍以区间震荡为主。",
+      "url": "https://c.m.163.com/news/a/LBA6KA3605568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "中金财富期货：矿价缺乏持续独立上涨的基础",
+      "summary": "供需宽松逻辑进一步强化，11月6日铁水产量降至230.69万吨、港口库存增244.43万吨至17533.2万吨；钢材表需下降与钢厂利润偏弱限制铁水恢复，全球到港仍处高位，矿价缺乏持续独立上涨基础。",
+      "url": "https://c.m.163.com/news/a/LBA6KA3605568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "银河期货：铁矿石震荡偏弱，反弹逢高做空",
+      "summary": "高库存压制、钢厂利润薄弱、铁水产量增长受限，定性为震荡偏弱；下方支撑来自钢厂低库存刚需补库、海外天气扰动发运下滑，上方压力来自年末矿山冲量、采暖季限产。操作上不建议追多，反弹到压力区间优先逢高做空。",
+      "url": "https://c.m.163.com/news/a/LBA6KA3605568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "东海期货：短期铁矿石价格或仍以区间震荡为主",
+      "summary": "受焦炭提降影响钢厂利润有所恢复、铁水产量仍处高位，结合盈利率铁水日产量1-2周见底；本周全球发运量环比回升180.6万吨、到港量环比回升582.7万吨，非主流矿发运有所回落，短期铁矿石价格或仍以区间震荡为主。",
+      "url": "https://c.m.163.com/news/a/LBA6KA3605568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "中金财富期货：矿价缺乏持续独立上涨基础",
+      "summary": "供需宽松逻辑进一步强化，铁水产量降至230.69万吨、港口库存增244.43万吨至17533.2万吨；钢材表需下降与钢厂利润偏弱限制铁水恢复，全球到港仍处高位，矿价缺乏持续独立上涨基础。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "银河期货：高库存压制，铁矿震荡偏弱反弹逢高做空",
+      "summary": "铁矿处高库存压制、钢厂利润薄弱、铁水增长受限格局，定性震荡偏弱；操作上不建议追多，反弹到压力区间优先逢高做空，需成材利润修复、铁水回升、港口去化才扭转。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmtw2940625.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "黑色建材周报:供需矛盾延续,铁矿震荡运行",
+      "summary": "供需矛盾尖锐,全球发运历史同期高位、47港到港增,铁水未拐头向上,高库存压低反弹高度,单边震荡偏弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=97aad87d8473a3ce4c4fe6ad957b6f9d",
+      "source": "华泰期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铁矿石：反弹做空为主",
+      "summary": "钢厂减亏与海运费止跌给予85美金处支撑，但淡季临近铁水季节性下滑，中期供应增量叠加高库存压制仍在，铁矿在650-700区间宽幅震荡、策略以反弹做空为主。",
+      "url": "https://finance.eastmoney.com/a/202611063924315217.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铁矿石：反弹做空为主",
+      "summary": "钢厂减亏与海运费止跌给予85美金处支撑，但淡季临近铁水季节性下滑，中期供应增量叠加高库存压制仍在，铁矿在650-700区间宽幅震荡、策略以反弹做空为主。",
+      "url": "https://finance.eastmoney.com/a/202611063924315217.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铁矿石：反弹做空为主",
+      "summary": "钢厂减亏与海运费止跌给予85美金处支撑，但淡季临近铁水季节性下滑，中期供应增量叠加高库存压制仍在，铁矿在650-700区间宽幅震荡、策略以反弹做空为主。",
+      "url": "https://finance.eastmoney.com/a/202611063924315217.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铁矿石：反弹做空为主",
+      "summary": "钢厂减亏与海运费止跌给予85美金处支撑，但淡季临近铁水季节性下滑，中期供应增量叠加高库存压制仍在，铁矿在650-700区间宽幅震荡、策略以反弹做空为主。",
+      "url": "https://finance.eastmoney.com/a/202611063924315217.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铁矿石：反弹做空为主",
+      "summary": "钢厂减亏与海运费止跌给予85美金处支撑，但淡季临近铁水季节性下滑，中期供应增量叠加高库存压制仍在，铁矿在650-700区间宽幅震荡、策略以反弹做空为主。",
+      "url": "https://finance.eastmoney.com/a/202611063924315217.html",
+      "source": "一德期货/东方财富"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铁矿石:基本面驱动偏弱但下方托底较强",
+      "summary": "四季度进口矿供增需减，港口库存双增，但FMG与中矿谈判僵持及非主流成本线支撑，预计铁矿区间震荡。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-06/detail-inixucsy5093438.d.html",
+      "source": "兴业期货/新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "黑色建材日报:市场情绪回暖,铁矿震荡上行",
+      "summary": "铁矿供需矛盾尖锐、高库存压低反弹高度，短期情绪向好低位反弹，中长期矿价依旧承压，单边震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=4c80c368d2f753c9a52bb24e27b549ce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铁矿石:基本面驱动偏弱但下方托底较强",
+      "summary": "四季度进口矿供增需减，港口库存双增，但FMG与中矿谈判僵持及非主流成本线支撑，预计铁矿区间震荡。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-06/detail-inixucsy5093438.d.html",
+      "source": "兴业期货/新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "黑色建材日报:市场情绪回暖,铁矿震荡上行",
+      "summary": "铁矿供需矛盾尖锐、高库存压低反弹高度，短期情绪向好低位反弹，中长期矿价依旧承压，单边震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=4c80c368d2f753c9a52bb24e27b549ce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铁矿石:基本面驱动偏弱但下方托底较强",
+      "summary": "四季度进口矿供增需减，港口库存双增，但FMG与中矿谈判僵持及非主流成本线支撑，预计铁矿区间震荡。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-06/detail-inixucsy5093438.d.html",
+      "source": "兴业期货/新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "黑色建材日报:市场情绪回暖,铁矿震荡上行",
+      "summary": "铁矿供需矛盾尖锐、高库存压低反弹高度，短期情绪向好低位反弹，中长期矿价依旧承压，单边震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=4c80c368d2f753c9a52bb24e27b549ce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "11月6日247家钢厂日均铁水降至230.69万吨,港口库存增至17533.2万吨,钢材表需下降与钢厂利润偏弱限制铁水恢复,矿价缺乏持续独立上涨基础。",
+      "url": "https://k.sina.cn/article_5953190046_162d6789e06703ws2y.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "受焦炭提降影响钢厂利润恢复、铁水仍处高位,短期矿价或以区间震荡为主。",
+      "url": "https://k.sina.cn/article_5953190046_162d6789e06703ws2y.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "中信期货-黑色建材策略日报:风险偏好切换驱动低位反弹,供需双弱限制上方空间-261106",
+      "summary": "高到港使港口库存压力明显,铁矿中长期在供需宽松背景下维持震荡偏弱观点,继续关注逢高做空机会。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b681297176bd0b6ba8b3b6b93a08423a",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "11月6日247家钢厂日均铁水降至230.69万吨,港口库存增至17533.2万吨,钢材表需下降与钢厂利润偏弱限制铁水恢复,矿价缺乏持续独立上涨基础。",
+      "url": "https://k.sina.cn/article_5953190046_162d6789e06703ws2y.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "受焦炭提降影响钢厂利润恢复、铁水仍处高位,短期矿价或以区间震荡为主。",
+      "url": "https://k.sina.cn/article_5953190046_162d6789e06703ws2y.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "中信期货-黑色建材策略日报:风险偏好切换驱动低位反弹,供需双弱限制上方空间-261106",
+      "summary": "高到港使港口库存压力明显,铁矿中长期在供需宽松背景下维持震荡偏弱观点,继续关注逢高做空机会。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b681297176bd0b6ba8b3b6b93a08423a",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "11月6日247家钢厂日均铁水降至230.69万吨,港口库存增至17533.2万吨,钢材表需下降与钢厂利润偏弱限制铁水恢复,矿价缺乏持续独立上涨基础。",
+      "url": "https://k.sina.cn/article_5953190046_162d6789e06703ws2y.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "高库存压制下 铁矿石期货缺乏持续独立上涨的基础",
+      "summary": "受焦炭提降影响钢厂利润恢复、铁水仍处高位,短期矿价或以区间震荡为主。",
+      "url": "https://k.sina.cn/article_5953190046_162d6789e06703ws2y.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "中信期货-黑色建材策略日报:风险偏好切换驱动低位反弹,供需双弱限制上方空间-261106",
+      "summary": "高到港使港口库存压力明显,铁矿中长期在供需宽松背景下维持震荡偏弱观点,继续关注逢高做空机会。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b681297176bd0b6ba8b3b6b93a08423a",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:风险偏好切换驱动低位反弹,供需双弱限制上方空间",
+      "summary": "高到港使港口库存压力明显,铁矿逢高做空思路延续;中长期在供需宽松背景下维持震荡偏弱,继续关注铁矿逢高做空机会。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b681297176bd0b6ba8b3b6b93a08423a",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石基本面承压 或低位震荡运行",
+      "summary": "海外发运处于近年同期偏高水平、港口库存高位，供应端宽松；铁水持续小幅回落、淡季临近需求改善空间受限，估值偏低且运费支撑，短期低位震荡、不排除阶段反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石基本面承压 或低位震荡运行",
+      "summary": "海外发运处于近年同期偏高水平、港口库存高位，供应端宽松；铁水持续小幅回落、淡季临近需求改善空间受限，估值偏低且运费支撑，短期低位震荡、不排除阶段反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石基本面承压 或低位震荡运行",
+      "summary": "海外发运处于近年同期偏高水平、港口库存高位，供应端宽松；铁水持续小幅回落、淡季临近需求改善空间受限，估值偏低且运费支撑，短期低位震荡、不排除阶段反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石基本面承压 或低位震荡运行",
+      "summary": "海外发运处于近年同期偏高水平、港口库存高位，供应端宽松；铁水持续小幅回落、淡季临近需求改善空间受限，估值偏低且运费支撑，短期低位震荡、不排除阶段反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石基本面承压 或低位震荡运行",
+      "summary": "海外发运处于近年同期偏高水平、港口库存高位，供应端宽松；铁水持续小幅回落、淡季临近需求改善空间受限，估值偏低且运费支撑，短期低位震荡、不排除阶段反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材日报:海运费环比回落,铁矿石震荡上行",
+      "summary": "铁矿供需矛盾尖锐、需求疲软、铁水未拐头向上，短期低位震荡，关注下游刚需。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=7705ff9ceed0cc595d9c71b801308121",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "供应端依然较为宽松 铁矿石期货上行空间或受限",
+      "summary": "海外发运近年同期偏高、港口库存高位，铁水持续小幅回落，基本面承压；估值偏低短期或低位震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml.md",
+      "source": "恒银期货/新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材日报:海运费环比回落,铁矿石震荡上行",
+      "summary": "铁矿供需矛盾尖锐、需求疲软、铁水未拐头向上，短期低位震荡，关注下游刚需。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=7705ff9ceed0cc595d9c71b801308121",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "供应端依然较为宽松 铁矿石期货上行空间或受限",
+      "summary": "海外发运近年同期偏高、港口库存高位，铁水持续小幅回落，基本面承压；估值偏低短期或低位震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml.md",
+      "source": "恒银期货/新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "黑色建材日报:海运费环比回落,铁矿石震荡上行",
+      "summary": "铁矿供需矛盾尖锐、需求疲软、铁水未拐头向上，短期低位震荡，关注下游刚需。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=7705ff9ceed0cc595d9c71b801308121",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "供应端依然较为宽松 铁矿石期货上行空间或受限",
+      "summary": "海外发运近年同期偏高、港口库存高位，铁水持续小幅回落，基本面承压；估值偏低短期或低位震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml.md",
+      "source": "恒银期货/新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "供给充足、发运同比偏高,铁水处近期低位且北方限产令回升空间有限,供需偏弱;但港口累库偏慢,矿价处于估值修复阶段。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "铁矿供需双弱、港口库存继续累积且疏港下滑,基本面偏宽松;短期矿价低位震荡,关注成材去库和铁水产量变化。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "钢厂低库存及高炉生产平稳支撑刚需,但发运量回升、到港连续增加,供应压力较大,预计短期窄幅震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "全球发运及到港增加、铁水产量下滑且成交转弱,供增需弱压制矿价;宏观氛围向好提供支撑,短期走势震荡略偏强。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "发运及到港增加、需求回落,基本面走弱;但铁水韧性较强、钢厂库存偏低,冬储补库预期限制下跌空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "供给充足、发运同比偏高,铁水处近期低位且北方限产令回升空间有限,供需偏弱;但港口累库偏慢,矿价处于估值修复阶段。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "铁矿供需双弱、港口库存继续累积且疏港下滑,基本面偏宽松;短期矿价低位震荡,关注成材去库和铁水产量变化。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "钢厂低库存及高炉生产平稳支撑刚需,但发运量回升、到港连续增加,供应压力较大,预计短期窄幅震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "全球发运及到港增加、铁水产量下滑且成交转弱,供增需弱压制矿价;宏观氛围向好提供支撑,短期走势震荡略偏强。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "发运及到港增加、需求回落,基本面走弱;但铁水韧性较强、钢厂库存偏低,冬储补库预期限制下跌空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "供给充足、发运同比偏高,铁水处近期低位且北方限产令回升空间有限,供需偏弱;但港口累库偏慢,矿价处于估值修复阶段。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国都期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "铁矿供需双弱、港口库存继续累积且疏港下滑,基本面偏宽松;短期矿价低位震荡,关注成材去库和铁水产量变化。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "钢厂低库存及高炉生产平稳支撑刚需,但发运量回升、到港连续增加,供应压力较大,预计短期窄幅震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "全球发运及到港增加、铁水产量下滑且成交转弱,供增需弱压制矿价;宏观氛围向好提供支撑,短期走势震荡略偏强。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石:11月05日多家期货公司晨报观点汇总",
+      "summary": "发运及到港增加、需求回落,基本面走弱;但铁水韧性较强、钢厂库存偏低,冬储补库预期限制下跌空间。",
+      "url": "https://licai.cofool.com/user/guide_view_3524535.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "补库结束后成交清淡 矿价震荡偏弱",
+      "summary": "基本面中性，补库结束后港口现货成交清淡；四季度供需趋于宽松、铁水中位震荡走弱，若海内外需求无实质好转矿价仍承压。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "估值偏低运费支撑 或低位震荡",
+      "summary": "海外发运与港口库存偏高、供应宽松，铁水小幅回落、需求改善受限；但估值偏低、运费成本支撑，短期下行动能减弱，或低位震荡不排除阶段反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "补库结束后成交清淡 矿价震荡偏弱",
+      "summary": "基本面中性，补库结束后港口现货成交清淡；四季度供需趋于宽松、铁水中位震荡走弱，若海内外需求无实质好转矿价仍承压。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "估值偏低运费支撑 或低位震荡",
+      "summary": "海外发运与港口库存偏高、供应宽松，铁水小幅回落、需求改善受限；但估值偏低、运费成本支撑，短期下行动能减弱，或低位震荡不排除阶段反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmis8810023.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铁矿石向上驱动不足 紧盯铁水及邯郸管控政策",
+      "summary": "西芒杜从叙事走向现货、非主流发运高增、到港集中兑现,供应宽松;铁水在利润亏损和秋冬季管控下延续下行;港口累库方向明确,低位震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixrunh9640639.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:弱现实压制反弹高度,玻璃纯碱供给收缩凸显韧性",
+      "summary": "靠近年末铁矿发运保持高位、到港压力稳中有增,内矿减量缓解但铁水季节性走弱累库压力增,中长期维持逢高沽空。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=aeef88916416663173150c3adb0a421e",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铁矿石：基本面中性，四季度供需宽松矿价震荡偏弱",
+      "summary": "补库结束后港口现货成交清淡，矿价震荡偏弱；全球矿山发运环比企稳后续仍存回升空间；四季度铁水预计中位震荡走弱，港口库存波动。中期内需难有明显改善，铁水上行空间受限，矿价跟随黑色产业链弱势波动；四季度供需格局趋于宽松，若海内外需求无实质好转，矿价仍承压。",
+      "url": "https://futures.eastmoney.com/a/202611053922970166.html",
+      "source": "东方财富期货资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：反弹驱动不足 短期震荡偏弱",
+      "summary": "铁矿受海运费扰动盘面短期震荡，但发运到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变，继续关注铁矿逢高做空机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究丨铁矿石：供应宽松 需求掣肘",
+      "summary": "补库窗口已过、四季度铁水上方空间受限，港口库存将逐步累积；矿价方向核心取决于铁水走势，估值偏低、驱动偏空，铁水未见企稳前反转难度较大。",
+      "url": "https://m.10jqka.com.cn/20261104/c681431463.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：铁矿石发运回升 港口累库",
+      "summary": "发运回升、港口累库，铁矿石供需宽松，维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：反弹驱动不足 短期震荡偏弱",
+      "summary": "铁矿受海运费扰动盘面短期震荡，但发运到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变，继续关注铁矿逢高做空机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究丨铁矿石：供应宽松 需求掣肘",
+      "summary": "补库窗口已过、四季度铁水上方空间受限，港口库存将逐步累积；矿价方向核心取决于铁水走势，估值偏低、驱动偏空，铁水未见企稳前反转难度较大。",
+      "url": "https://m.10jqka.com.cn/20261104/c681431463.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：铁矿石发运回升 港口累库",
+      "summary": "发运回升、港口累库，铁矿石供需宽松，维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：反弹驱动不足 短期震荡偏弱",
+      "summary": "铁矿受海运费扰动盘面短期震荡，但发运到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变，继续关注铁矿逢高做空机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究丨铁矿石：供应宽松 需求掣肘",
+      "summary": "补库窗口已过、四季度铁水上方空间受限，港口库存将逐步累积；矿价方向核心取决于铁水走势，估值偏低、驱动偏空，铁水未见企稳前反转难度较大。",
+      "url": "https://m.10jqka.com.cn/20261104/c681431463.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：铁矿石发运回升 港口累库",
+      "summary": "发运回升、港口累库，铁矿石供需宽松，维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：反弹驱动不足 短期震荡偏弱",
+      "summary": "铁矿受海运费扰动盘面短期震荡，但发运到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变，继续关注铁矿逢高做空机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究丨铁矿石：供应宽松 需求掣肘",
+      "summary": "补库窗口已过、四季度铁水上方空间受限，港口库存将逐步累积；矿价方向核心取决于铁水走势，估值偏低、驱动偏空，铁水未见企稳前反转难度较大。",
+      "url": "https://m.10jqka.com.cn/20261104/c681431463.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：铁矿石发运回升 港口累库",
+      "summary": "发运回升、港口累库，铁矿石供需宽松，维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报：反弹驱动不足 短期震荡偏弱",
+      "summary": "铁矿受海运费扰动盘面短期震荡，但发运到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变，继续关注铁矿逢高做空机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究丨铁矿石：供应宽松 需求掣肘",
+      "summary": "补库窗口已过、四季度铁水上方空间受限，港口库存将逐步累积；矿价方向核心取决于铁水走势，估值偏低、驱动偏空，铁水未见企稳前反转难度较大。",
+      "url": "https://m.10jqka.com.cn/20261104/c681431463.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "商品研究晨报：铁矿石发运回升 港口累库",
+      "summary": "发运回升、港口累库，铁矿石供需宽松，维持震荡偏弱判断。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:铁矿逢高做空逻辑未变",
+      "summary": "海运费扰动消退、到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "中辉黑色日度研究报告(铁矿)",
+      "summary": "铁矿供需中性、炉料承压，钢厂有减产预期但短期利润好转、减产意愿不强，缺乏明显驱动，空单止盈。",
+      "url": "https://www.fxbaogao.com/detail/5837261",
+      "source": "中辉期货/发现报告"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "铁矿石中长期空配为主",
+      "summary": "45港库存16467万吨环比增，价格将在640-690低位区间震荡，中长期以空配为主。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "广发期货/我的钢铁网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "商品研究晨报:铁矿石发运回升,港口累库",
+      "summary": "铁矿石发运回升、港口累库，短期偏弱运行。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "11月4日矿钢煤焦日报(铁矿)",
+      "summary": "铁矿发运维持高位、港口库存回升，钢厂利润低位按需采购，需求端支撑有限，短期延续震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-04/doc-inixprpe1716022.shtml",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:铁矿逢高做空逻辑未变",
+      "summary": "海运费扰动消退、到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "中辉黑色日度研究报告(铁矿)",
+      "summary": "铁矿供需中性、炉料承压，钢厂有减产预期但短期利润好转、减产意愿不强，缺乏明显驱动，空单止盈。",
+      "url": "https://www.fxbaogao.com/detail/5837261",
+      "source": "中辉期货/发现报告"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "铁矿石中长期空配为主",
+      "summary": "45港库存16467万吨环比增，价格将在640-690低位区间震荡，中长期以空配为主。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "广发期货/我的钢铁网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "商品研究晨报:铁矿石发运回升,港口累库",
+      "summary": "铁矿石发运回升、港口累库，短期偏弱运行。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "11月4日矿钢煤焦日报(铁矿)",
+      "summary": "铁矿发运维持高位、港口库存回升，钢厂利润低位按需采购，需求端支撑有限，短期延续震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-04/doc-inixprpe1716022.shtml",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "黑色建材策略日报:铁矿逢高做空逻辑未变",
+      "summary": "海运费扰动消退、到港恢复、铁水回落，中期供需偏宽松，逢高做空逻辑未变。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "中辉黑色日度研究报告(铁矿)",
+      "summary": "铁矿供需中性、炉料承压，钢厂有减产预期但短期利润好转、减产意愿不强，缺乏明显驱动，空单止盈。",
+      "url": "https://www.fxbaogao.com/detail/5837261",
+      "source": "中辉期货/发现报告"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "铁矿石中长期空配为主",
+      "summary": "45港库存16467万吨环比增，价格将在640-690低位区间震荡，中长期以空配为主。",
+      "url": "https://news.mysteel.com/article/p-3578,3580,3579,3582,3884-------------1.html",
+      "source": "广发期货/我的钢铁网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "商品研究晨报:铁矿石发运回升,港口累库",
+      "summary": "铁矿石发运回升、港口累库，短期偏弱运行。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "11月4日矿钢煤焦日报(铁矿)",
+      "summary": "铁矿发运维持高位、港口库存回升，钢厂利润低位按需采购，需求端支撑有限，短期延续震荡偏弱。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-04/doc-inixprpe1716022.shtml",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略",
+      "summary": "铁矿石:发运回升,港口累库,预计震荡偏弱。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略",
+      "summary": "铁矿石:发运回升,港口累库,预计震荡偏弱。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国泰君安期货商品研究晨报-黑色成材观点与策略",
+      "summary": "铁矿石:发运回升,港口累库,预计震荡偏弱。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "黑色建材策略日报:反弹驱动不足,短期震荡偏弱",
+      "summary": "铁矿受海运费扰动盘面短期震荡,但发运到港恢复、铁水回落,中期供需偏宽松,逢高做空逻辑未变。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铁矿：供增需减基本面走弱，震荡运行",
+      "summary": "铁矿估值较低，01合约震荡运行；供应全球发运环比回升、到港大增，供应宽松；需求钢厂利润欠佳、铁水小幅回落但韧性较强，按需补库；港口库存略回升。铁水韧性尚可、刚性需求仍在、钢厂原料库存低，关注冬储补库预期，下跌动力不足，本周盘面震荡运行。",
+      "url": "https://futures.eastmoney.com/a/202611043920935487.html",
+      "source": "东方财富期货资讯"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "发运维持季节性高位、到港高位，港口库存止跌回升进入季节性累库通道，下游需求持续偏弱，技术面创新低后企稳但下行趋势未改，空单可轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "发运维持季节性高位、到港高位，港口库存止跌回升进入季节性累库通道，下游需求持续偏弱，技术面创新低后企稳但下行趋势未改，空单可轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "发运维持季节性高位、到港高位，港口库存止跌回升进入季节性累库通道，下游需求持续偏弱，技术面创新低后企稳但下行趋势未改，空单可轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "发运维持季节性高位、到港高位，港口库存止跌回升进入季节性累库通道，下游需求持续偏弱，技术面创新低后企稳但下行趋势未改，空单可轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "发运维持季节性高位、到港高位，港口库存止跌回升进入季节性累库通道，下游需求持续偏弱，技术面创新低后企稳但下行趋势未改，空单可轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "新浪财经/网易"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "四大矿山四季度产量仍增、西芒杜爬坡，港口库存或进入季节性回升，期价创新低后企稳但下行趋势未扭转，空单轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "山金期货/网易财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "兴业期货日度策略(2026.11.3)",
+      "summary": "年末进口矿发运中枢季节性上行、供增需减明确，但海运费回升与非主流成本线构成支撑，铁矿维持震荡。",
+      "url": "https://www.cifutures.com.cn/upload/pdf/1793669019459-xingyeqihuoriducel%C3%BCe-20261103.pdf",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "永安研究晨会纪要:铁矿石震荡偏弱",
+      "summary": "铁矿基本面中性、补库结束后成交清淡，全球发运环比企稳后续仍回升，四季度供需宽松，矿价仍承压。",
+      "url": "https://jinguxun.com/article/news/11022896",
+      "source": "永安期货/金股讯"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "四大矿山四季度产量仍增、西芒杜爬坡，港口库存或进入季节性回升，期价创新低后企稳但下行趋势未扭转，空单轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "山金期货/网易财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "兴业期货日度策略(2026.11.3)",
+      "summary": "年末进口矿发运中枢季节性上行、供增需减明确，但海运费回升与非主流成本线构成支撑，铁矿维持震荡。",
+      "url": "https://www.cifutures.com.cn/upload/pdf/1793669019459-xingyeqihuoriducel%C3%BCe-20261103.pdf",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "永安研究晨会纪要:铁矿石震荡偏弱",
+      "summary": "铁矿基本面中性、补库结束后成交清淡，全球发运环比企稳后续仍回升，四季度供需宽松，矿价仍承压。",
+      "url": "https://jinguxun.com/article/news/11022896",
+      "source": "永安期货/金股讯"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转",
+      "summary": "四大矿山四季度产量仍增、西芒杜爬坡，港口库存或进入季节性回升，期价创新低后企稳但下行趋势未扭转，空单轻仓持有。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "山金期货/网易财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "兴业期货日度策略(2026.11.3)",
+      "summary": "年末进口矿发运中枢季节性上行、供增需减明确，但海运费回升与非主流成本线构成支撑，铁矿维持震荡。",
+      "url": "https://www.cifutures.com.cn/upload/pdf/1793669019459-xingyeqihuoriducel%C3%BCe-20261103.pdf",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "永安研究晨会纪要:铁矿石震荡偏弱",
+      "summary": "铁矿基本面中性、补库结束后成交清淡，全球发运环比企稳后续仍回升，四季度供需宽松，矿价仍承压。",
+      "url": "https://jinguxun.com/article/news/11022896",
+      "source": "永安期货/金股讯"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石下行趋势暂未扭转 焦煤空头情绪逐步消化",
+      "summary": "发运维持季节性高位、到港高位,港口库存止跌回升;下游钢厂普遍亏损、需求偏弱,空单可轻仓持有,但价格处于低位有抄底资金支撑。",
+      "url": "https://www.163.com/dy/article/LAQIIGNQ05568W0A.html",
+      "source": "山金期货/网易"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石行业分析价格走势(机构观点汇总)",
+      "summary": "主力区间640-690元/吨低位震荡、中长期空配为主;供应收缩与成本抬升构成短期支撑,但高库存与需求走弱的中期压制未改。",
+      "url": "https://www.sgpjbg.com/searchtag/27473988.html",
+      "source": "三个皮匠报告/广发期货"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石行业分析价格走势(机构观点汇总)",
+      "summary": "供应收缩与成本抬升构成短期支撑,高库存与需求走弱的中期压制未改,维持逢高偏空思路。",
+      "url": "https://www.sgpjbg.com/searchtag/27473988.html",
+      "source": "三个皮匠报告/中泰期货"
+    },
+    {
+      "institution": "华宝期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铁矿石行业分析价格走势(机构观点汇总)",
+      "summary": "供需双弱格局下矿价偏弱震荡,趋势性行情需等待政策或需求端更明确的信号。",
+      "url": "https://www.sgpjbg.com/searchtag/27473988.html",
+      "source": "三个皮匠报告/华宝期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "铁矿驱动偏弱难深跌",
+      "summary": "进口矿供增需减方向明确，但FMG长协谈判僵持、海运费回升、非主流矿成本线支撑限制下行空间，本周铁矿维持震荡观点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswa2304358.shtml",
+      "source": "新浪财经/兴业期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "铁矿驱动偏弱难深跌",
+      "summary": "进口矿供增需减方向明确，但FMG长协谈判僵持、海运费回升、非主流矿成本线支撑限制下行空间，本周铁矿维持震荡观点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswa2304358.shtml",
+      "source": "新浪财经/兴业期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "铁矿驱动偏弱难深跌",
+      "summary": "进口矿供增需减方向明确，但FMG长协谈判僵持、海运费回升、非主流矿成本线支撑限制下行空间，本周铁矿维持震荡观点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswa2304358.shtml",
+      "source": "新浪财经/兴业期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "铁矿驱动偏弱难深跌",
+      "summary": "进口矿供增需减方向明确，但FMG长协谈判僵持、海运费回升、非主流矿成本线支撑限制下行空间，本周铁矿维持震荡观点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswa2304358.shtml",
+      "source": "新浪财经/兴业期货"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "供应端依然较为宽松 铁矿石期货上行空间或受限",
+      "summary": "海外发运近年同期偏高水平、港口库存高位,供应宽松;铁水持续小幅回落、淡季临近;但估值偏低且油价高企运费成本支撑,短期继续下行动能减弱,或低位震荡、不排除阶段反弹。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d249080670549my.html?loc=15",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "螺纹钢淡季累库压力显现 铁矿石驱动偏弱难深跌",
+      "summary": "进口矿供增需减方向明确,但FMG长协僵持、海运费回升、非主流边际成本支撑限制向下空间,本周铁矿维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswa2304358.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "新世纪期货:11月铁矿月报——宏观真空期,铁矿回归基本面",
+      "summary": "供需过剩格局难扭转,到港维持高位、钢厂盈利率低,港口累库趋势难逆;预计铁矿震荡偏弱,普氏难以长期维持100美金以上,主力难破810前高。",
+      "url": "http://www.zjncf.com.cn/bocupload/at/file/20260106/1767684769302794eXNt.pdf"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铁矿石：低位震荡，反弹驱动较弱",
+      "summary": "铁矿01合约价格低位震荡，低位支撑较强，周线下行趋势放缓，但矿价自身反弹驱动仍较弱；发运自9月以来基本维持偏高水平，11月到港仍有一定压力；铁水继续下行，减产预期进一步兑现；港口库存总体延续回升，四季度累库预期较强，矿价自身反弹驱动仍较弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铁矿石：供需中性，区间震荡运行",
+      "summary": "铁水产量再降，钢厂库存下降、港口库存增加，供需中性；钢厂有减产预期，但短期利润好转，减产意愿不强；缺乏明显驱动，炉料价格震荡运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铁矿石：短期或以区间震荡为主",
+      "summary": "短期铁矿石价格或仍以区间震荡为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：短期偏弱震荡",
+      "summary": "预计短期铁矿石价格偏弱震荡；后续关注钢厂利润以及铁水变化。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：90美金反复后仍有下行风险",
+      "summary": "预计矿价90美金位置反复后，仍有继续下行风险。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "长城期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：空方量能优势，建议空方保值",
+      "summary": "铁矿石期货运行于绿色阶梯空方量能优势阶段，建议适当实施空方保值策略。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：短期震荡偏弱，矿价承压运行",
+      "summary": "铁矿石短期震荡偏弱，矿价承压运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：供需格局宽松，逢反弹做空",
+      "summary": "铁矿供需格局宽松，策略上逢反弹做空为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：四季度过剩概率较大，弱势震荡",
+      "summary": "铁矿四季度过剩概率较大，幅度可能收窄，价格预计弱势震荡为主；若成材需求持续走弱则不排除铁矿价格继续下跌。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石月报：供增需降、库存累积，低位承压",
+      "summary": "11月份铁矿石供应将维持高位水平，到港量仍有增加压力；钢厂盈利不佳，北方秋冬季限产开启，铁水产量仍将下降；市场或将面临供增需降、库存累积的局面，预计铁矿石价格整体或将低位承压运行。当前价格已跌到相对低位，需关注非主流矿减产及地缘局势对海运费影响。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=0c38dcabcea2b3582450d98d02a99461",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "大陆期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：结构性弱势，目标指向去年低点650",
+      "summary": "铁矿结构性弱势格局下反弹压力重重，再度回落后目标指向去年低点650附近，反弹不动仍以高空策略为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铁矿石：低位震荡，反弹驱动较弱",
+      "summary": "铁矿01合约价格低位震荡，低位支撑较强，周线下行趋势放缓，但矿价自身反弹驱动仍较弱；发运自9月以来基本维持偏高水平，11月到港仍有一定压力；铁水继续下行，减产预期进一步兑现；港口库存总体延续回升，四季度累库预期较强，矿价自身反弹驱动仍较弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铁矿石：供需中性，区间震荡运行",
+      "summary": "铁水产量再降，钢厂库存下降、港口库存增加，供需中性；钢厂有减产预期，但短期利润好转，减产意愿不强；缺乏明显驱动，炉料价格震荡运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铁矿石：短期或以区间震荡为主",
+      "summary": "短期铁矿石价格或仍以区间震荡为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：短期偏弱震荡",
+      "summary": "预计短期铁矿石价格偏弱震荡；后续关注钢厂利润以及铁水变化。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：90美金反复后仍有下行风险",
+      "summary": "预计矿价90美金位置反复后，仍有继续下行风险。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "长城期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：空方量能优势，建议空方保值",
+      "summary": "铁矿石期货运行于绿色阶梯空方量能优势阶段，建议适当实施空方保值策略。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：短期震荡偏弱，矿价承压运行",
+      "summary": "铁矿石短期震荡偏弱，矿价承压运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：供需格局宽松，逢反弹做空",
+      "summary": "铁矿供需格局宽松，策略上逢反弹做空为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：四季度过剩概率较大，弱势震荡",
+      "summary": "铁矿四季度过剩概率较大，幅度可能收窄，价格预计弱势震荡为主；若成材需求持续走弱则不排除铁矿价格继续下跌。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石月报：供增需降、库存累积，低位承压",
+      "summary": "11月份铁矿石供应将维持高位水平，到港量仍有增加压力；钢厂盈利不佳，北方秋冬季限产开启，铁水产量仍将下降；市场或将面临供增需降、库存累积的局面，预计铁矿石价格整体或将低位承压运行。当前价格已跌到相对低位，需关注非主流矿减产及地缘局势对海运费影响。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=0c38dcabcea2b3582450d98d02a99461",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "大陆期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：结构性弱势，目标指向去年低点650",
+      "summary": "铁矿结构性弱势格局下反弹压力重重，再度回落后目标指向去年低点650附近，反弹不动仍以高空策略为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3521245.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "期货早间评论：铁矿石仍有继续下行风险",
+      "summary": "考虑终端钢厂利润和订单仍较差，西芒杜等稳定投产释放下总体发货量尚未下滑，预计矿价90美金位置反复后仍有继续下行风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
+      "source": "东证期货"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "期货早间评论：铁矿石仍有继续下行风险",
+      "summary": "考虑终端钢厂利润和订单仍较差，西芒杜等稳定投产释放下总体发货量尚未下滑，预计矿价90美金位置反复后仍有继续下行风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
+      "source": "东证期货"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "期货早间评论：铁矿石仍有继续下行风险",
+      "summary": "考虑终端钢厂利润和订单仍较差，西芒杜等稳定投产释放下总体发货量尚未下滑，预计矿价90美金位置反复后仍有继续下行风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
+      "source": "东证期货"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "期货早间评论：铁矿石仍有继续下行风险",
+      "summary": "考虑终端钢厂利润和订单仍较差，西芒杜等稳定投产释放下总体发货量尚未下滑，预计矿价90美金位置反复后仍有继续下行风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
+      "source": "东证期货"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "期货早间评论：铁矿石仍有继续下行风险",
+      "summary": "考虑终端钢厂利润和订单仍较差，西芒杜等稳定投产释放下总体发货量尚未下滑，预计矿价90美金位置反复后仍有继续下行风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
+      "source": "东证期货"
+    },
+    {
+      "institution": "矿权资源网",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "十一月钢市——铁矿底部震荡",
+      "summary": "铁矿处高供应低需求偏弱格局、钢材步入累库周期，矿价大概率延续下跌寻底，警惕年底政策预期带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhwzk3083312.shtml.md",
+      "source": "矿权资源网/新浪财经"
+    },
+    {
+      "institution": "矿权资源网",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "十一月钢市——铁矿底部震荡",
+      "summary": "铁矿处高供应低需求偏弱格局、钢材步入累库周期，矿价大概率延续下跌寻底，警惕年底政策预期带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhwzk3083312.shtml.md",
+      "source": "矿权资源网/新浪财经"
+    },
+    {
+      "institution": "矿权资源网",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "十一月钢市——铁矿底部震荡",
+      "summary": "铁矿处高供应低需求偏弱格局、钢材步入累库周期，矿价大概率延续下跌寻底，警惕年底政策预期带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhwzk3083312.shtml.md",
+      "source": "矿权资源网/新浪财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿:供需格局宽松,反弹做空为主",
+      "summary": "11月国内矿产量低位、进口到港高位,供应宽松;钢厂盈利率仅11.26%、叠加冬季限产,铁水有望继续走低,策略逢反弹做空为主。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a5218a33735886f2c34d4674be9f2004",
+      "source": "长江期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "光大期货-铁矿石月报-261102",
+      "summary": "11月供增需降、库存累积,价格整体低位承压运行;当前已跌至相对低位,后续关注非主流矿减产及地缘局势对海运费的影响。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=0c38dcabcea2b3582450d98d02a99461",
+      "source": "光大期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石月报",
+      "summary": "1-9月进口增4.1%,11月供应维持高位、到港增加压力;钢厂盈利率仅11.26%,北方秋冬季限产开启,铁水下降;港口库存17289万吨同比增2016万吨;供增需降累库,低位承压。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=0c38dcabcea2b3582450d98d02a99461",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿:供需格局宽松,反弹做空为主",
+      "summary": "11月国内矿产量低位,进口矿发运偏高、到港高位,供应宽松;钢厂盈利率11.26%,限产下铁水走低、累库压力,策略逢反弹做空,关注油价对海运费影响。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=a5218a33735886f2c34d4674be9f2004",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "商品研究晨报-黑色成材观点与策略",
+      "summary": "铁矿石:铁水继续回落,港口库存累积;趋势强度-1,整体判断为最看空区间。",
+      "url": "https://reportify.cn/reports/1314601134903660544",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "铁矿石：偏弱震荡",
+      "summary": "前期盘面流畅下跌释放部分风险，两大矿山贸易谈判消息正反交织，预计短期铁矿石价格偏弱震荡，后续关注钢厂利润及铁水变化。",
+      "url": "https://finance.eastmoney.com/a/202611023917861571.html",
+      "source": "东方财富期货资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：供给压力较大 铁矿震荡偏弱",
+      "summary": "全球发运处于历史同期偏高水平，铁水产量尚未拐头向上、高库存不断压低矿价反弹高度，短期铁矿石价格低位震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c12f9e2c68db5c9418ec3623dbfdebbc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铁矿石月报：供需延续宽松 低位弱势震荡",
+      "summary": "淡水河谷、力拓增产及西芒杜增量释放，铁水受淡季与粗钢管控影响继续回落，供需宽松格局延续，弱势震荡概率更高、反弹空间有限。",
+      "url": "https://notice.10jqka.com.cn/api/original/57fbe1bcdec1468e.pdf",
+      "source": "国信期货/同花顺"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：供给压力较大 铁矿震荡偏弱",
+      "summary": "全球发运处于历史同期偏高水平，铁水产量尚未拐头向上、高库存不断压低矿价反弹高度，短期铁矿石价格低位震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c12f9e2c68db5c9418ec3623dbfdebbc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铁矿石月报：供需延续宽松 低位弱势震荡",
+      "summary": "淡水河谷、力拓增产及西芒杜增量释放，铁水受淡季与粗钢管控影响继续回落，供需宽松格局延续，弱势震荡概率更高、反弹空间有限。",
+      "url": "https://notice.10jqka.com.cn/api/original/57fbe1bcdec1468e.pdf",
+      "source": "国信期货/同花顺"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：供给压力较大 铁矿震荡偏弱",
+      "summary": "全球发运处于历史同期偏高水平，铁水产量尚未拐头向上、高库存不断压低矿价反弹高度，短期铁矿石价格低位震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c12f9e2c68db5c9418ec3623dbfdebbc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铁矿石月报：供需延续宽松 低位弱势震荡",
+      "summary": "淡水河谷、力拓增产及西芒杜增量释放，铁水受淡季与粗钢管控影响继续回落，供需宽松格局延续，弱势震荡概率更高、反弹空间有限。",
+      "url": "https://notice.10jqka.com.cn/api/original/57fbe1bcdec1468e.pdf",
+      "source": "国信期货/同花顺"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：供给压力较大 铁矿震荡偏弱",
+      "summary": "全球发运处于历史同期偏高水平，铁水产量尚未拐头向上、高库存不断压低矿价反弹高度，短期铁矿石价格低位震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c12f9e2c68db5c9418ec3623dbfdebbc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铁矿石月报：供需延续宽松 低位弱势震荡",
+      "summary": "淡水河谷、力拓增产及西芒杜增量释放，铁水受淡季与粗钢管控影响继续回落，供需宽松格局延续，弱势震荡概率更高、反弹空间有限。",
+      "url": "https://notice.10jqka.com.cn/api/original/57fbe1bcdec1468e.pdf",
+      "source": "国信期货/同花顺"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：供给压力较大 铁矿震荡偏弱",
+      "summary": "全球发运处于历史同期偏高水平，铁水产量尚未拐头向上、高库存不断压低矿价反弹高度，短期铁矿石价格低位震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c12f9e2c68db5c9418ec3623dbfdebbc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铁矿石月报：供需延续宽松 低位弱势震荡",
+      "summary": "淡水河谷、力拓增产及西芒杜增量释放，铁水受淡季与粗钢管控影响继续回落，供需宽松格局延续，弱势震荡概率更高、反弹空间有限。",
+      "url": "https://notice.10jqka.com.cn/api/original/57fbe1bcdec1468e.pdf",
+      "source": "国信期货/同花顺"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "铁矿石月报:供给压力较大,铁矿震荡偏弱",
+      "summary": "全球发运环比减少但仍处历史同期高位,45港到港高供应持续施压;需求疲软、铁水环比微降,库存高企压制反弹空间,短期低位震荡。",
+      "url": "https://www.mysteel.com/report/2611/C21B48F2F08F745B.html",
+      "source": "华泰期货/我的钢铁"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铁矿石2026年11月报—供强需弱库存高企,铁矿石震荡偏弱",
+      "summary": "10月铁矿大跌,11月供强需弱延续,海外高发运与高库存压制,铁水偏弱、钢厂低利润及环保限产削弱补库,库存仍有累积压力,预计震荡承压、反弹受限,参考区间600-750元/吨。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4NzM3OTUzNA==&mid=2652677882&idx=5&sn=45a1a7e2352dc920ac193d1c53bfac42&chksm=8ad8862bc1324987155910cb48b097c5d23149e0044c65477278cb5417adde2c368624dd54b1#rd",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报:旺季需求疲软,去库压力仍在",
+      "summary": "铁矿供应高位、铁水回落,基本面驱动偏弱;短期钢材价格取决于原料涨跌,自身缺乏基本面驱动,策略单边震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=95613d3a080dbde19971a53815fd8dc3",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "银河期货-铁矿石11月报:悲观预期见底,矿价震荡偏强",
+      "summary": "悲观预期见底,11-12月份整体有望出现上涨机会;矿价跌至底部后进一步下跌空间不大,海外需求后置释放与国内制造业用钢好转构成支撑,但港口高库存限制上行强度。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=95323e6727051e2fccd7ba57cc288cd2"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "中航期货-钢材铁矿月度报告-261030(铁矿部分)",
+      "summary": "11月铁矿矛盾集中于高位港口库存与偏弱铁水需求,行情承压震荡、上方弹性受限;海运成本抬升形成成本托底但难主导方向。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=272f538d3ba7402e233e0c6d329d57ef"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "铁矿石：价格或延续弱势",
+      "summary": "全国铁水日产量小幅回落，需求端对矿价构成利空；1-9月进口矿同比增长、港口库存处近五年同期最高，供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-30%2Fdoc-iniwysmz4714558.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "铁矿石：价格或延续弱势",
+      "summary": "全国铁水日产量小幅回落，需求端对矿价构成利空；1-9月进口矿同比增长、港口库存处近五年同期最高，供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-30%2Fdoc-iniwysmz4714558.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "铁矿石：价格或延续弱势",
+      "summary": "全国铁水日产量小幅回落，需求端对矿价构成利空；1-9月进口矿同比增长、港口库存处近五年同期最高，供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-30%2Fdoc-iniwysmz4714558.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "铁矿石：价格或延续弱势",
+      "summary": "全国铁水日产量小幅回落，需求端对矿价构成利空；1-9月进口矿同比增长、港口库存处近五年同期最高，供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-30%2Fdoc-iniwysmz4714558.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "铁矿石：价格或延续弱势",
+      "summary": "全国铁水日产量小幅回落，需求端对矿价构成利空；1-9月进口矿同比增长、港口库存处近五年同期最高，供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-30%2Fdoc-iniwysmz4714558.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "铁矿石：价格或延续弱势",
+      "summary": "全国铁水日产量小幅回落，需求端对矿价构成利空；1-9月进口矿同比增长、港口库存处近五年同期最高，供需格局偏弱，铁矿石价格或延续弱势。",
+      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-10-30%2Fdoc-iniwysmz4714558.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "铁矿11月报：悲观预期见底 矿价震荡偏强",
+      "summary": "矿价跌至底部后市场博弈加大，海外需求后置释放与国内制造业用钢好转、出口超预期，11-12月整体有望出现上涨机会，建议1/5跨期正套。",
+      "url": "https://finance.sina.com.cn/wm/2026-10-30/doc-iniwywtv8194865.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "铁矿11月报：悲观预期见底 矿价震荡偏强",
+      "summary": "矿价跌至底部后市场博弈加大，海外需求后置释放与国内制造业用钢好转、出口超预期，11-12月整体有望出现上涨机会，建议1/5跨期正套。",
+      "url": "https://finance.sina.com.cn/wm/2026-10-30/doc-iniwywtv8194865.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "铁矿11月报：悲观预期见底 矿价震荡偏强",
+      "summary": "矿价跌至底部后市场博弈加大，海外需求后置释放与国内制造业用钢好转、出口超预期，11-12月整体有望出现上涨机会，建议1/5跨期正套。",
+      "url": "https://finance.sina.com.cn/wm/2026-10-30/doc-iniwywtv8194865.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "铁矿11月报：悲观预期见底 矿价震荡偏强",
+      "summary": "矿价跌至底部后市场博弈加大，海外需求后置释放与国内制造业用钢好转、出口超预期，11-12月整体有望出现上涨机会，建议1/5跨期正套。",
+      "url": "https://finance.sina.com.cn/wm/2026-10-30/doc-iniwywtv8194865.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "铁矿11月报：悲观预期见底 矿价震荡偏强",
+      "summary": "矿价跌至底部后市场博弈加大，海外需求后置释放与国内制造业用钢好转、出口超预期，11-12月整体有望出现上涨机会，建议1/5跨期正套。",
+      "url": "https://finance.sina.com.cn/wm/2026-10-30/doc-iniwywtv8194865.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "钢材铁矿月度报告(铁矿)",
+      "summary": "铁矿矛盾集中于高位港口库存与偏弱铁水需求，行情承压震荡，关注中矿谈判结果与发运节奏。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=272f538d3ba7402e233e0c6d329d57ef",
+      "source": "中航期货/慧博投研"
+    },
+    {
+      "institution": "中信期货(徐轲)",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "黑色金属市场分析与展望(钢之家会议)",
+      "summary": "年内主流矿山发运高位、累库压力提升，铁水产出受限，矿价预期承压下行，建议关注铁矿卖出套保。",
+      "url": "https://news.steelhome.com/2026/10/30/n4785701.html",
+      "source": "中信期货/钢之家"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "钢材铁矿月度报告(铁矿)",
+      "summary": "铁矿矛盾集中于高位港口库存与偏弱铁水需求，行情承压震荡，关注中矿谈判结果与发运节奏。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=272f538d3ba7402e233e0c6d329d57ef",
+      "source": "中航期货/慧博投研"
+    },
+    {
+      "institution": "中信期货(徐轲)",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "黑色金属市场分析与展望(钢之家会议)",
+      "summary": "年内主流矿山发运高位、累库压力提升，铁水产出受限，矿价预期承压下行，建议关注铁矿卖出套保。",
+      "url": "https://news.steelhome.com/2026/10/30/n4785701.html",
+      "source": "中信期货/钢之家"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "钢材铁矿月度报告(铁矿)",
+      "summary": "铁矿矛盾集中于高位港口库存与偏弱铁水需求，行情承压震荡，关注中矿谈判结果与发运节奏。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=272f538d3ba7402e233e0c6d329d57ef",
+      "source": "中航期货/慧博投研"
+    },
+    {
+      "institution": "中信期货(徐轲)",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "黑色金属市场分析与展望(钢之家会议)",
+      "summary": "年内主流矿山发运高位、累库压力提升，铁水产出受限，矿价预期承压下行，建议关注铁矿卖出套保。",
+      "url": "https://news.steelhome.com/2026/10/30/n4785701.html",
+      "source": "中信期货/钢之家"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "黑色金属市场分析与展望(钢之家会议发言)",
+      "summary": "徐轲指出矿石发运保持正常高位、累库压力提升,预计四季度45港库存增至1.75-1.85亿吨;铁水受限及季节性回落,矿价预期承压下行;策略排序焦炭>铁矿(最弱)。",
+      "url": "https://www.steelhome.cn/2026/10/30/n4785701.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "国泰君安期货:铁矿石短期低位反弹,中期供需宽松格局未改",
+      "summary": "铁矿石短期低位反弹,中期供需宽松格局未改;维持偏空判断,操作上不建议低位追空,以逢高布局空单为主。",
+      "url": "https://news.10jqka.com.cn/20261029/c681218910.shtml"
+    },
+    {
+      "institution": "国金期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "观投研之铁矿石日报20261029",
+      "summary": "短期矿价预计延续低位修复、但反弹高度受限;反弹更可能以区间形式展开,方向性突破需等待钢厂利润实质改善。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3ODY5NTgzNA==&mid=2653990374&idx=1&sn=63eace8bc0c77ae43979e3569c14a965&chksm=85d5a59a1fbba25446107ca16be87bb4ad47bfa47f083ee1d7dfcdb8872c94f67ee1ba439bef#rd"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "先锋早参-2026/10/29(铁矿石技术解盘)",
+      "summary": "铁矿石2701上方重要压力仍在,短期均线关注20日压力,未有效突破前维持偏空思路;太极趋势系统短周期双绿共振,短期反弹短空。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg3Nzc1MjMwNA==&mid=2247493235&idx=1&sn=f311f97f7afa0b6ee46bafa9c22037dc&chksm=ce779e3961b9f7c589c4a33cbd4bf4b6b216ae1b7098c15ac460efc780c85d58e036dac7d0f5#rd"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "铁矿：反弹做空思路",
+      "summary": "铁矿打到85美金附近会被趋稳的铁水撑住，但11月中旬后终端需求脉冲结束，铁水季节性下滑不可避免，矿山后期供给流动性预期增强，仍保持反弹做空思路。",
+      "url": "https://futures.eastmoney.com/a/202610293913574237.html",
+      "source": "东方财富期货资讯"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "铁矿石：供需宽松、矿价承压",
+      "summary": "10月全球发运同比小幅增长、到港同比下降，11月供需边际转松，港口库存高位、钢厂低库存运行；矿价缺乏持续上行动力，预计偏弱震荡，关注钢厂利润、秋冬季限产及西芒杜爬坡节奏。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/28/5247f846-22dd-4e52-849f-92d590dcbd34.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "铁矿石：供需宽松、矿价承压",
+      "summary": "10月全球发运同比小幅增长、到港同比下降，11月供需边际转松，港口库存高位、钢厂低库存运行；矿价缺乏持续上行动力，预计偏弱震荡，关注钢厂利润、秋冬季限产及西芒杜爬坡节奏。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/28/5247f846-22dd-4e52-849f-92d590dcbd34.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "铁矿石：供需宽松、矿价承压",
+      "summary": "10月全球发运同比小幅增长、到港同比下降，11月供需边际转松，港口库存高位、钢厂低库存运行；矿价缺乏持续上行动力，预计偏弱震荡，关注钢厂利润、秋冬季限产及西芒杜爬坡节奏。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/28/5247f846-22dd-4e52-849f-92d590dcbd34.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "铁矿石：供需宽松、矿价承压",
+      "summary": "10月全球发运同比小幅增长、到港同比下降，11月供需边际转松，港口库存高位、钢厂低库存运行；矿价缺乏持续上行动力，预计偏弱震荡，关注钢厂利润、秋冬季限产及西芒杜爬坡节奏。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/28/5247f846-22dd-4e52-849f-92d590dcbd34.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "铁矿石：供需宽松、矿价承压",
+      "summary": "10月全球发运同比小幅增长、到港同比下降，11月供需边际转松，港口库存高位、钢厂低库存运行；矿价缺乏持续上行动力，预计偏弱震荡，关注钢厂利润、秋冬季限产及西芒杜爬坡节奏。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/28/5247f846-22dd-4e52-849f-92d590dcbd34.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "铁矿石：供需宽松、矿价承压",
+      "summary": "10月全球发运同比小幅增长、到港同比下降，11月供需边际转松，港口库存高位、钢厂低库存运行；矿价缺乏持续上行动力，预计偏弱震荡，关注钢厂利润、秋冬季限产及西芒杜爬坡节奏。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/28/5247f846-22dd-4e52-849f-92d590dcbd34.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "铁矿价格震荡，需求预期偏弱",
+      "summary": "本周铁矿石区间震荡。港口去库、海运费回升及废钢替代构成利多;但发运到港回升、铁水回落、成材需求偏弱压制,短期或以区间震荡为主,重心稳中略偏弱。",
+      "url": ""
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-10-24",
+      "stance": "bearish",
+      "title": "中泰期货-铁矿周报:运费反弹,难抵发运回升与高库存-261024",
+      "summary": "高库存与到港压力的利空仍在累积,成本反弹的支撑偏短期,中期维持逢高偏空,重点关注运费反弹持续性与铁水回落幅度。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e0a55ca47140226029be9dfc5d9b0293"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "广发期货:铁矿石01合约逢高布局空单为主",
+      "summary": "铁矿盘面逻辑将在海运费反弹及验证钢厂复产下反复,价格预计震荡偏弱运行为主,区间640-690元/吨,01合约逢高布局空单为主。",
+      "url": "https://news.mysteel.com/a/26102309/9B8090DA3635A8A7.html"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-22",
+      "stance": "bearish",
+      "title": "宝城期货-铁矿石早报-261022",
+      "summary": "铁矿石供需格局偏弱运行,矿石终端消耗维持低位弱稳,钢厂盈利不佳、生产趋弱,需求延续弱势;国内港口到货高位攀升,矿商发运大幅回升,供应压力未解;预计矿价继续承压、低位震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5e21b375fdba43a5b075dad8a3dcdb84"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "基本面尚未现实质性改善 铁矿石期货低位震荡",
+      "summary": "铁矿供增需减,基本面偏空,但成材库存去化明显、铁水韧性较强,短期需求仍有支撑,预计本周盘面窄幅震荡运行;策略:空单止盈,暂观望。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-20/detail-inivwpze0916348.d.html"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "基本面尚未现实质性改善 铁矿石期货低位震荡",
+      "summary": "铁矿石盘面考验90美金非主流矿成本,供强需弱格局难改,矿价低位震荡,不建议过分看空。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-20/detail-inivwpze0916348.d.html"
+    },
+    {
+      "institution": "盛达期货",
+      "date": "2026-10-20",
+      "stance": "bearish",
+      "title": "基本面尚未现实质性改善 铁矿石期货低位震荡",
+      "summary": "中长期供应宽松预期存在,港口高库存及新增产能释放制约上行,整体维持偏空判断;短期海运费回落利空消化、铁水潜在回升,继续下行动力减弱,不排除阶段性修复。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-20/detail-inivwpze0916348.d.html"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-19",
+      "stance": "neutral",
+      "title": "铁水产量承压回落 铁矿石上方弹性不足",
+      "summary": "中长期供需宽松格局不变,矿价上方弹性有限;持续关注海运成本波动,短线主力合约反复测试90美元,谨慎参与;交易策略:震荡。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-19/detail-inivtiqv6251233.d.html"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-10-17",
+      "stance": "bearish",
+      "title": "铁矿价格震荡走低，需求预期偏弱",
+      "summary": "矿价区间震荡重心小幅下移。节后补库利多消退,双焦滞涨减弱跷跷板压制;近端到港回升、港口累库,铁水低位,短期或延续震荡偏弱。",
+      "url": ""
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "成本端支撑弱化 铁矿石短期缺乏有效的向上驱动",
+      "summary": "供应持续宽松与需求深度疲弱错配,港口库存连续累积处历史同期高位,海运费回落削弱成本支撑,矿价短期缺乏向上驱动,延续低位震荡偏弱。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：成本支撑弱化、低位震荡偏弱",
+      "summary": "供应持续宽松与需求深度疲弱错配，发运偏高、西芒杜增量兑现，铁水低位、钢厂盈利率极低；港口库存累积、钢厂低库存策略，海运费回落削弱成本支撑，预计延续低位震荡偏弱。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：供减需弱、空单持有",
+      "summary": "铁矿供减需弱、基本面尚未明显好转，终端需求旺季走弱、需求或持续减量，叠加澳巴海运费率下滑使成本支撑弱化，盘面仍有回落空间，策略上空单继续持有。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：成本支撑弱化、低位震荡偏弱",
+      "summary": "供应持续宽松与需求深度疲弱错配，发运偏高、西芒杜增量兑现，铁水低位、钢厂盈利率极低；港口库存累积、钢厂低库存策略，海运费回落削弱成本支撑，预计延续低位震荡偏弱。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：供减需弱、空单持有",
+      "summary": "铁矿供减需弱、基本面尚未明显好转，终端需求旺季走弱、需求或持续减量，叠加澳巴海运费率下滑使成本支撑弱化，盘面仍有回落空间，策略上空单继续持有。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：成本支撑弱化、低位震荡偏弱",
+      "summary": "供应持续宽松与需求深度疲弱错配，发运偏高、西芒杜增量兑现，铁水低位、钢厂盈利率极低；港口库存累积、钢厂低库存策略，海运费回落削弱成本支撑，预计延续低位震荡偏弱。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：供减需弱、空单持有",
+      "summary": "铁矿供减需弱、基本面尚未明显好转，终端需求旺季走弱、需求或持续减量，叠加澳巴海运费率下滑使成本支撑弱化，盘面仍有回落空间，策略上空单继续持有。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：成本支撑弱化、低位震荡偏弱",
+      "summary": "供应持续宽松与需求深度疲弱错配，发运偏高、西芒杜增量兑现，铁水低位、钢厂盈利率极低；港口库存累积、钢厂低库存策略，海运费回落削弱成本支撑，预计延续低位震荡偏弱。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：供减需弱、空单持有",
+      "summary": "铁矿供减需弱、基本面尚未明显好转，终端需求旺季走弱、需求或持续减量，叠加澳巴海运费率下滑使成本支撑弱化，盘面仍有回落空间，策略上空单继续持有。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：成本支撑弱化、低位震荡偏弱",
+      "summary": "供应持续宽松与需求深度疲弱错配，发运偏高、西芒杜增量兑现，铁水低位、钢厂盈利率极低；港口库存累积、钢厂低库存策略，海运费回落削弱成本支撑，预计延续低位震荡偏弱。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：供减需弱、空单持有",
+      "summary": "铁矿供减需弱、基本面尚未明显好转，终端需求旺季走弱、需求或持续减量，叠加澳巴海运费率下滑使成本支撑弱化，盘面仍有回落空间，策略上空单继续持有。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：成本支撑弱化、低位震荡偏弱",
+      "summary": "供应持续宽松与需求深度疲弱错配，发运偏高、西芒杜增量兑现，铁水低位、钢厂盈利率极低；港口库存累积、钢厂低库存策略，海运费回落削弱成本支撑，预计延续低位震荡偏弱。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铁矿石：供减需弱、空单持有",
+      "summary": "铁矿供减需弱、基本面尚未明显好转，终端需求旺季走弱、需求或持续减量，叠加澳巴海运费率下滑使成本支撑弱化，盘面仍有回落空间，策略上空单继续持有。",
+      "url": "https://www.toutiao.com/article/7697145408217039387/",
+      "source": "今日头条/新浪财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-13",
+      "stance": "bearish",
+      "title": "新湖期货-铁矿石:供应增量中的成本测试-261013",
+      "summary": "四季度铁矿石整体受供应增量持续压制,矿价仍将承压运行,短期沿全球矿山成本曲线向下寻找支撑,极端情形矿价下探86美金附近;策略:单边逢高布局空单为主。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=98dd9707f3aafcaa45abbae07ca016bf"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-10-11",
+      "stance": "bearish",
+      "title": "铁矿市场震荡走低，需求预期偏弱",
+      "summary": "节后矿价偏弱,外盘走弱且补库结束,双焦偏强跷跷板压制。供给宽松、铁水受低盈利约束恢复受限,但海运费高位托底,短期震荡偏弱,关注银十成色。",
+      "url": ""
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-10-08",
+      "stance": "bearish",
+      "title": "永安研究丨铁矿石:运费高企托底估值,供需宽松等待兑现",
+      "summary": "四季度铁矿石供需格局或进一步转向宽松;预计四季度普氏61%铁矿石指数主要运行于85-97美元/吨,价格将由前期高铁水+运费支撑逐步转向供给兑现+需求下行+库存累积定价。",
+      "url": "https://m.10jqka.com.cn/20261008/c680451853.shtml"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-10-07",
+      "stance": "neutral",
+      "title": "节后工业品市场观点：钢厂减产与双焦价格波动",
+      "summary": "钢厂低盈利开启减产周期,施压双焦;铁矿节前补库结束、发运高位、铁水降至233-234万吨承压,基本面支撑不足但海运费高位托底。",
+      "url": ""
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-09-18",
+      "stance": "neutral",
+      "title": "华泰期货黑色专题报告20260918:运价高企下的铁矿石",
+      "summary": "成本上移支撑估值,供给增量压制价格;海运费上涨明显推高到岸成本,支撑矿价估值底部,但供给增量压制价格,运费波动成为矿价波动空间最大变量之一。",
+      "url": "https://www.htfc.com/main/a/20260920/80182107.shtml"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-09",
+      "stance": "bullish",
+      "title": "终端需求有所好转,矿价有望探底回升",
+      "summary": "10月下旬前铁矿价格整体可能仍偏弱走势,但10月下旬开始矿价可能呈现偏强走势;单边:探底回升;套利:1/5跨期低位正套。",
+      "url": "https://www.yhqh.com.cn/upload/cn/file/2026-09/col16/1790240151078.pdf"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-07-30",
+      "stance": "neutral",
+      "title": "铁矿石后市展望:供应过剩与需求疲软并存",
+      "summary": "供应端全球发运环比回落弱于去年同期;需求端淡季钢材表需偏弱,钢厂盈利低位、减产增多,铁水回落;外部地缘冲突反复油价偏高,盘面下方仍有一定成本支撑;预计铁矿盘面震荡。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20260730172115a4961d08"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-07-30",
+      "stance": "neutral",
+      "title": "铁矿石后市展望:供应过剩与需求疲软并存",
+      "summary": "铁水逐步下滑,供应季节性下降不明显,供需边际改善不足,库存压力仍大;730-710虽有一定支撑,但终端需求未脱离淡季,反弹驱动不足。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20260730172115a4961d08"
+    }
+  ]
+}

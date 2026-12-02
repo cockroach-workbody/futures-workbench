@@ -1,0 +1,3780 @@
+{
+  "code": "AL",
+  "as_of": "2026-11-24",
+  "source": "奇货可查(qhkch)每日直抓 + 91金属网 / websearch全网 / 新浪财经 / 曲合网 / 虎嗅网 / 金十期货 + 多源保留",
+  "views": [
+    {
+      "institution": "东海期货",
+      "date": "2026-11-24",
+      "stance": "bullish",
+      "intensity": "弱",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "铝价在有色金属中表现相对坚挺，国内外库存偏低，海外铝升贴水超过300美元/吨且近期大幅上升，海外供需边际收紧；海外隐形库存不低，逼仓概率仍不高；低库存背景下短期铝价有支撑；长周期海外铝产能投放和中东复产确定，但电力等因素仍有扰动；铝价已大幅下跌，若出现不及预期事件存修复可能。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-11-24",
+      "stance": "bullish",
+      "intensity": "弱",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "报告量化指标给出偏多分类，未展开详细逻辑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "氧化铝运行产能和库存增加，电解铝运行产能增速放缓；下游开工率回升但淡季走弱与环保管控共振；铝锭社会库存超季节性去化至低位，铝价大跌后走势坚挺，建议企业维持卖出套保。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "国内铝锭社库持续去化，低库存下近月升水结构较坚挺；淡季需求趋弱，铝材开工偏弱，出口受内外比价影响；隐性库存显性化风险制约反弹高度；短期出现止跌迹象，但预计以脉冲式回落为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "市场情绪阶段回暖但不确定犹存；海外电解铝产量继续抬升，强现实弱预期格局维持；国内下游临近淡季，10月铝材出口回落导致需求预期转弱；库存去化预计放缓；冶炼利润偏高和海外供应恢复背景下，铝价上方仍有压力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "市场对2027年过剩叙事和美联储12月加息等要素充分定价后，电解铝盘面跌破两万二；淡季需求进一步疲弱，铝水比先行回落，铝锭累库拐点继续迫近；低库存支撑逻辑已经松动，短期延续弱势盘整；若社会库存转累确认，则有继续回调空间；大幅反弹相对缺乏驱动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "国内外低库存与高现货升水支撑价格；冶炼端维持高产量，宏观压力制约反弹；近月升水结构有望延续。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "美联储官员密集转鹰，市场对后续加息定价由2次上修至3次，有色板块金融属性承压；铝价中长期下行趋势并未结束，年底仍有再探新低可能，报告建议耐心等待逢高沽空机会；短期价格大幅下跌后下游接货意愿提升，库存去化趋势或延长，现货升水走强，叠加宏观真空期悲观情绪修复，铝价可能迎来下行趋势中的次级反弹；国内年底仍有新增产能预期，海外今年缺口、明年过剩已是市场共识，供需对价格持续上行支撑有限；风险在于宏观超预期回暖，或鹰派信号与累库共振重新强化下跌逻辑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-22",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "宏观和供给预期施压沪铝；内外库存均低，低库存对价格形成支撑；现货偏紧、升水存支撑；国内电解铝运行产能受限，但周产量微增；铝材开工率窄幅波动、环比略升，需求端表现分化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "金属集体大跌,机构却看法不一:金银铜后市分歧在哪?",
+      "summary": "以强现实、弱预期概括铝市，悲观预期主导下铝价下探，中期震荡。",
+      "url": "https://www.huxiu.com/article/4907226.html",
+      "source": "虎嗅网"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-20",
+      "stance": "bullish",
+      "title": "金属集体大跌,机构却看法不一:金银铜后市分歧在哪?",
+      "summary": "内外铝库存均低，下跌难一蹴而就；低库存是谨慎派强调的关键支撑。",
+      "url": "https://www.huxiu.com/article/4907226.html",
+      "source": "虎嗅网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "金属集体大跌,机构却看法不一:金银铜后市分歧在哪?",
+      "summary": "11月20日反弹除02合约小幅增仓上涨外，其余合约基本为空头获利离场带动，反弹力度或不足。",
+      "url": "https://www.huxiu.com/article/4907226.html",
+      "source": "虎嗅网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "供应增量利剑高悬 沪铝期价重心向下偏移",
+      "summary": "碳中和催发铝行业变革，长期利多铝价，高位震荡偏弱运行，关注宏观情绪变化，沪铝2701日内21400-22200区间操作。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcvvf6950786.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "安粮期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "供应增量利剑高悬 沪铝期价重心向下偏移",
+      "summary": "中东地缘反复、油价上涨加剧通胀担忧，美联储加息预期升温压制有色；中长期供应转向宽松施压，但短期内外库存低位仍有支撑，价格重心向下偏移。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcvvf6950786.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "供应增量利剑高悬 沪铝期价重心向下偏移",
+      "summary": "国内运行产能逼近天花板，海外中东复产与印尼新增产能持续推进；下游开工走弱、铝材出口回落、社库去库放缓，外强内弱、近强远弱格局延续，预计铝价短期偏弱震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcvvf6950786.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "有色金属日报：近强远弱格局延续",
+      "summary": "国投期货表示，沪铝延续弱势，国内外库存处低位、年末累库压力有限，近强远弱格局延续，主力合约围绕22000元震荡，月差结构面临剧烈波动风险，聚焦库存拐点。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "大宗商品收盘点评：铝近强远弱格局延续",
+      "summary": "中航期货表示，海外复产新投持续推进但短期仍难填补缺口，LME铝面临逼空风险；冬季环控叠加淡季加工端开工回落，但消费有韧性、下游逢低补库，社库继续去化支撑铝价，明年供应转宽松压制远期，近强远弱延续。",
+      "url": "https://m.10jqka.com.cn/20261118/c681930326.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "有色金属日报：近强远弱格局延续",
+      "summary": "国投期货表示，沪铝延续弱势，国内外库存处低位、年末累库压力有限，近强远弱格局延续，主力合约围绕22000元震荡，月差结构面临剧烈波动风险，聚焦库存拐点。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "大宗商品收盘点评：铝近强远弱格局延续",
+      "summary": "中航期货表示，海外复产新投持续推进但短期仍难填补缺口，LME铝面临逼空风险；冬季环控叠加淡季加工端开工回落，但消费有韧性、下游逢低补库，社库继续去化支撑铝价，明年供应转宽松压制远期，近强远弱延续。",
+      "url": "https://m.10jqka.com.cn/20261118/c681930326.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "近强远弱延续，聚焦库存拐点",
+      "summary": "国投期货认为国内外库存低位、年末累库压力有限，近强远弱格局延续，主力合约围绕22000元震荡，月差结构面临剧烈波动风险，聚焦库存拐点。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "近强远弱延续，聚焦库存拐点",
+      "summary": "国投期货认为国内外库存低位、年末累库压力有限，近强远弱格局延续，主力合约围绕22000元震荡，月差结构面临剧烈波动风险，聚焦库存拐点。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "近强远弱延续，聚焦库存拐点",
+      "summary": "国投期货认为国内外库存低位、年末累库压力有限，近强远弱格局延续，主力合约围绕22000元震荡，月差结构面临剧烈波动风险，聚焦库存拐点。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "近强远弱延续，聚焦库存拐点",
+      "summary": "国投期货认为国内外库存低位、年末累库压力有限，近强远弱格局延续，主力合约围绕22000元震荡，月差结构面临剧烈波动风险，聚焦库存拐点。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "铝价短期或维持区间震荡,低库存与成本端提供支撑",
+      "summary": "废铝税务稽查令合规货源偏紧、精废价差低位，成本端有支撑；但再生厂利润微薄、开工受限，汽车内销平淡、压铸刚需谨慎，淡季累库及海外流入预期压制，反弹驱动不足。",
+      "url": "https://hq.91jinshu.com/lv/202611/60501.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "铝价短期或维持区间震荡,低库存与成本端提供支撑",
+      "summary": "沪铝受海外库存下降、现货升水扩大及国内低库存、加工费回升支撑，但电解铝高产量和宏观波动制约反弹。",
+      "url": "https://hq.91jinshu.com/lv/202611/60501.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铝价短期或维持区间震荡,低库存与成本端提供支撑",
+      "summary": "中东铝供应恢复、印尼新产能投产强化远端宽松预期，国内铝锭去库放缓、铝水比例略降，基本面偏弱趋势未扭转。",
+      "url": "https://hq.91jinshu.com/lv/202611/60501.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "铝价短期或维持区间震荡,低库存与成本端提供支撑",
+      "summary": "美伊谈判进展有限、全球流动性收紧预期，国内铝供应持稳上行至87.4万吨，海外复产及新投加快，需求待回暖、铝材出口走弱，建议逢高做空。",
+      "url": "https://hq.91jinshu.com/lv/202611/60501.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "首创期货研究院（廖容荣）",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "谁在做空铝价：近远期的博弈",
+      "summary": "沪铝大跌交易的是明年供应转松预期，并非现货短缺终结；春节前行情大概率三段式运行，价格中枢下移，12月中下旬至1月累库与产能释放压力最大，警惕近月挤仓。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5ODE2NTY1MQ==&mid=2247551904&idx=3&sn=076d4c097efa48cf520218c79076fe25",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "首创期货研究院（廖容荣）",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "谁在做空铝价：近远期的博弈",
+      "summary": "沪铝大跌交易的是明年供应转松预期，并非现货短缺终结；春节前行情大概率三段式运行，价格中枢下移，12月中下旬至1月累库与产能释放压力最大，警惕近月挤仓。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5ODE2NTY1MQ==&mid=2247551904&idx=3&sn=076d4c097efa48cf520218c79076fe25",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "首创期货研究院（廖容荣）",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "谁在做空铝价：近远期的博弈",
+      "summary": "沪铝大跌交易的是明年供应转松预期，并非现货短缺终结；春节前行情大概率三段式运行，价格中枢下移，12月中下旬至1月累库与产能释放压力最大，警惕近月挤仓。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5ODE2NTY1MQ==&mid=2247551904&idx=3&sn=076d4c097efa48cf520218c79076fe25",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "首创期货研究院（廖容荣）",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "谁在做空铝价：近远期的博弈",
+      "summary": "沪铝大跌交易的是明年供应转松预期，并非现货短缺终结；春节前行情大概率三段式运行，价格中枢下移，12月中下旬至1月累库与产能释放压力最大，警惕近月挤仓。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5ODE2NTY1MQ==&mid=2247551904&idx=3&sn=076d4c097efa48cf520218c79076fe25",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "铝：阶段筑底，警惕挤仓",
+      "summary": "光大期货王珩表示，铝价连日回跌后下游点价接货意愿好转、铝锭去库加速、现货贴水转升水，为近月提供筑底支撑；12-1月差走扩正套逻辑重现，需关注LME挤仓是否升级传导至内盘。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsth5799752.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "沪铝早报：高位震荡偏弱运行",
+      "summary": "大越期货祝森林表示，碳中和控制产能扩张使国内供应接近天花板、长期利多，但需求不强劲、房地产疲软；基差升水偏多、盘面偏空，高位震荡偏弱运行，关注宏观情绪变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848165486476/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "铝：阶段筑底，警惕挤仓",
+      "summary": "光大期货王珩表示，铝价连日回跌后下游点价接货意愿好转、铝锭去库加速、现货贴水转升水，为近月提供筑底支撑；12-1月差走扩正套逻辑重现，需关注LME挤仓是否升级传导至内盘。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywsth5799752.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "沪铝早报：高位震荡偏弱运行",
+      "summary": "大越期货祝森林表示，碳中和控制产能扩张使国内供应接近天花板、长期利多，但需求不强劲、房地产疲软；基差升水偏多、盘面偏空，高位震荡偏弱运行，关注宏观情绪变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848165486476/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "LME铝现货升水创30年新高，托克大举建仓LME铝多头头寸超过全部库存，近端资源紧张支撑铝价。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "下游逢低接货为电解铝近月提供筑底支撑，12-1月差再度走扩；库销比回落至3.8，铝价回跌后下游点价接货意愿好转，国内外库存同步去化。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价重心仍有下移风险，结构预计维持强势。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "恒力期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "沪铝短期仍有下行压力，但低库存限制下方空间。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "电解铝短期区间震荡被破位下行打破，技术已破位转空，价格修复至22800一线受阻，操作上空单可轻仓高位介入。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价短期底部震荡，建议区间交易。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价在多空拉锯中震荡整理，短期关注美联储和地缘形势影响，若底部确立可少量多单入场。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价大幅下跌后反弹，反弹幅度略超预期，但逼仓概率偏低；中东铝厂复产推进，未来数年海外电解铝迎来集中扩张。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "中航期货大宗商品收盘点评20261116",
+      "summary": "铝延续近强远弱格局，短期内外库存持续去化给予支撑，但明年供应转向宽松预期为远期带来压力，沪铝近远月强弱分化延续，关注宏观情绪转变。",
+      "url": "https://m.10jqka.com.cn/20261116/c681883250.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "LME铝现货升水创30年新高，托克大举建仓LME铝多头头寸超过全部库存，近端资源紧张支撑铝价。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "下游逢低接货为电解铝近月提供筑底支撑，12-1月差再度走扩；库销比回落至3.8，铝价回跌后下游点价接货意愿好转，国内外库存同步去化。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价重心仍有下移风险，结构预计维持强势。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "恒力期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "沪铝短期仍有下行压力，但低库存限制下方空间。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "电解铝短期区间震荡被破位下行打破，技术已破位转空，价格修复至22800一线受阻，操作上空单可轻仓高位介入。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价短期底部震荡，建议区间交易。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价在多空拉锯中震荡整理，短期关注美联储和地缘形势影响，若底部确立可少量多单入场。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪铝最新观点汇总",
+      "summary": "铝价大幅下跌后反弹，反弹幅度略超预期，但逼仓概率偏低；中东铝厂复产推进，未来数年海外电解铝迎来集中扩张。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855167.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "中航期货大宗商品收盘点评20261116",
+      "summary": "铝延续近强远弱格局，短期内外库存持续去化给予支撑，但明年供应转向宽松预期为远期带来压力，沪铝近远月强弱分化延续，关注宏观情绪转变。",
+      "url": "https://m.10jqka.com.cn/20261116/c681883250.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华源证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "有色金属周报：库存持续去化，铝价下方或有支撑",
+      "summary": "国内外库存持续去化，国内现货库存环比减少6.14%；中长期供给接近天花板、需求稳定增长，电解铝今年或现短缺，铝价有望迎上行周期。",
+      "url": "https://field.10jqka.com.cn/20261116/c681832786.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "华源证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "有色金属周报：库存持续去化，铝价下方或有支撑",
+      "summary": "国内外库存持续去化，国内现货库存环比减少6.14%；中长期供给接近天花板、需求稳定增长，电解铝今年或现短缺，铝价有望迎上行周期。",
+      "url": "https://field.10jqka.com.cn/20261116/c681832786.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "预期持续转弱，价格继续承压",
+      "summary": "中信建投期货认为12月加息仍是大概率、宏观情绪偏空，海外复产及新投节奏好于预期；远月合约承压下行、盘面走出极致BACK结构，11-12月内需难有亮点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-15/doc-iniyvrfx3010734.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "预期持续转弱，价格继续承压",
+      "summary": "中信建投期货认为12月加息仍是大概率、宏观情绪偏空，海外复产及新投节奏好于预期；远月合约承压下行、盘面走出极致BACK结构，11-12月内需难有亮点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-15/doc-iniyvrfx3010734.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "预期持续转弱，价格继续承压",
+      "summary": "中信建投期货认为12月加息仍是大概率、宏观情绪偏空，海外复产及新投节奏好于预期；远月合约承压下行、盘面走出极致BACK结构，11-12月内需难有亮点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-15/doc-iniyvrfx3010734.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "预期持续转弱，价格继续承压",
+      "summary": "中信建投期货认为12月加息仍是大概率、宏观情绪偏空，海外复产及新投节奏好于预期；远月合约承压下行、盘面走出极致BACK结构，11-12月内需难有亮点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-15/doc-iniyvrfx3010734.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华源证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "券商观点｜有色金属大宗金属周报：美联储加息预期升温，铜价承压",
+      "summary": "电解铝库存持续去化，铝价下方或有支撑；中长期供给端国内运行产能接近天花板、海外在建项目进度缓慢，需求稳定增长甚至超预期，今年或现短缺格局，铝价有望迎来上行周期。",
+      "url": "https://field.10jqka.com.cn/20261116/c681832786.shtml",
+      "source": "同花顺行业频道"
+    },
+    {
+      "institution": "华源证券",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "券商观点｜有色金属大宗金属周报：美联储加息预期升温，铜价承压",
+      "summary": "电解铝库存持续去化，铝价下方或有支撑；中长期供给端国内运行产能接近天花板、海外在建项目进度缓慢，需求稳定增长甚至超预期，今年或现短缺格局，铝价有望迎来上行周期。",
+      "url": "https://field.10jqka.com.cn/20261116/c681832786.shtml",
+      "source": "同花顺行业频道"
+    },
+    {
+      "institution": "高盛",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "金属集体大跌,机构却看法不一:金银铜后市分歧在哪?",
+      "summary": "高盛在11月中旬的2027年展望中预计LME铝价年底可能降至2600美元/吨，较报告发布时约3085美元明显回落，商品配置上偏向铜、回避铝。",
+      "url": "https://www.huxiu.com/article/4907226.html",
+      "source": "虎嗅网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-15",
+      "stance": "bearish",
+      "title": "金属集体大跌,机构却看法不一:金银铜后市分歧在哪?",
+      "summary": "华联期货11月15日周报提出顺势做空为主，对沪铝2701参考压力位从23000元逐日下调至22500元附近，11月20日判断为弱势反弹、总体偏空。",
+      "url": "https://www.huxiu.com/article/4907226.html",
+      "source": "虎嗅网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "宏观整体承压，美通胀数据强化加息预期、美联储官员偏鹰，叠加AI投资担忧带动流动性收紧；明年供应增量将明显带来过剩压力，铝价重心逐步下移、承压运行为主；需求端出口仍是表需重要拉动，但变相出口利润减少，海外刚需仍在；11—12月仍有望持续去库，低库存对基差及月差back形成支撑，但周度库存连续累库前更偏向月差正套而非单边看多。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "沪铝机构观点(奇货可查)",
+      "summary": "伦铝0-3月溢价刷新逾30年记录，多头头寸高度集中，市场流动性收紧使伦铝带动沪铝反弹，但偏情绪性，持续性待观察；国内铝锭社库下降、铝水比例下降，去库持续性待验证；中期需求季节性转换以及铝水比例下降使基差和库存反弹驱动弱化；中东复产和印尼产能加持下，远期海外铝供给缺口往收窄方向走，铝价上行承压，倾向于偏弱震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%93%9D"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "低库存下近强远弱，宽幅震荡重心下移",
+      "summary": "浙商期货认为全球紧平衡与内外低库存托底，但氧化铝亏损高库存与2027年全球供需转松压制远期；预计铝价宽幅震荡、中长期重心下移，主力参考21800—22400元。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=68a39cb273c227f3d00e9dc40c165180",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "低库存下近强远弱，宽幅震荡重心下移",
+      "summary": "浙商期货认为全球紧平衡与内外低库存托底，但氧化铝亏损高库存与2027年全球供需转松压制远期；预计铝价宽幅震荡、中长期重心下移，主力参考21800—22400元。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=68a39cb273c227f3d00e9dc40c165180",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "低库存下近强远弱，宽幅震荡重心下移",
+      "summary": "浙商期货认为全球紧平衡与内外低库存托底，但氧化铝亏损高库存与2027年全球供需转松压制远期；预计铝价宽幅震荡、中长期重心下移，主力参考21800—22400元。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=68a39cb273c227f3d00e9dc40c165180",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "低库存下近强远弱，宽幅震荡重心下移",
+      "summary": "浙商期货认为全球紧平衡与内外低库存托底，但氧化铝亏损高库存与2027年全球供需转松压制远期；预计铝价宽幅震荡、中长期重心下移，主力参考21800—22400元。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=68a39cb273c227f3d00e9dc40c165180",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "商品期货早班车",
+      "summary": "铝交易策略为逢高沽空或买入看跌期权；三地库存重新转为去化、存在短线超跌修复，但美国CPI超预期推升12月加息预期，叠加印尼、中东产能带来供应压力，反弹空间受限。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847881204433/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-13",
+      "stance": "bearish",
+      "title": "商品期货早班车",
+      "summary": "铝交易策略为逢高沽空或买入看跌期权；三地库存重新转为去化、存在短线超跌修复，但美国CPI超预期推升12月加息预期，叠加印尼、中东产能带来供应压力，反弹空间受限。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847881204433/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "LME可交割现货紧缺，低库存托底铝价",
+      "summary": "首创期货认为全球供应状况短缺难改善，同时因LME铝库存集中、可交割现货严重不足，现货呈现强升水状态推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝超跌反弹，底部支撑强劲",
+      "summary": "全球供应短缺难改善，LME铝库存集中、可交割现货严重不足，现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：关注库存和资金持仓变化",
+      "summary": "短期关注库存和资金持仓变化，铝价上方或仍有压制。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "沪铝策略：逢反弹空为主",
+      "summary": "宏观偏空及海外新增产能投放压制铝价，预计四季度至明年一季度铝价整体承压；不过年内全球铝供应缺口仍存、LME库存低位，暂不建议追空，逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝策略：悲观情绪释放后存在反弹机会",
+      "summary": "各地现货对2612合约维持高升水，国内外库存处于低位，强现实拐点仍待观察，预计年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：超跌修复高度有限",
+      "summary": "盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝超跌反弹，底部支撑强劲",
+      "summary": "全球供应短缺难改善，LME铝库存集中、可交割现货严重不足，现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：关注库存和资金持仓变化",
+      "summary": "短期关注库存和资金持仓变化，铝价上方或仍有压制。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "沪铝策略：逢反弹空为主",
+      "summary": "宏观偏空及海外新增产能投放压制铝价，预计四季度至明年一季度铝价整体承压；不过年内全球铝供应缺口仍存、LME库存低位，暂不建议追空，逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝策略：悲观情绪释放后存在反弹机会",
+      "summary": "各地现货对2612合约维持高升水，国内外库存处于低位，强现实拐点仍待观察，预计年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：超跌修复高度有限",
+      "summary": "盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝超跌反弹，底部支撑强劲",
+      "summary": "全球供应短缺难改善，LME铝库存集中、可交割现货严重不足，现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：关注库存和资金持仓变化",
+      "summary": "短期关注库存和资金持仓变化，铝价上方或仍有压制。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "沪铝策略：逢反弹空为主",
+      "summary": "宏观偏空及海外新增产能投放压制铝价，预计四季度至明年一季度铝价整体承压；不过年内全球铝供应缺口仍存、LME库存低位，暂不建议追空，逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝策略：悲观情绪释放后存在反弹机会",
+      "summary": "各地现货对2612合约维持高升水，国内外库存处于低位，强现实拐点仍待观察，预计年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：超跌修复高度有限",
+      "summary": "盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝超跌反弹，底部支撑强劲",
+      "summary": "全球供应短缺难改善，LME铝库存集中、可交割现货严重不足，现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：关注库存和资金持仓变化",
+      "summary": "短期关注库存和资金持仓变化，铝价上方或仍有压制。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "沪铝策略：逢反弹空为主",
+      "summary": "宏观偏空及海外新增产能投放压制铝价，预计四季度至明年一季度铝价整体承压；不过年内全球铝供应缺口仍存、LME库存低位，暂不建议追空，逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝策略：悲观情绪释放后存在反弹机会",
+      "summary": "各地现货对2612合约维持高升水，国内外库存处于低位，强现实拐点仍待观察，预计年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "沪铝策略：超跌修复高度有限",
+      "summary": "盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "全球供应短缺难改善，LME现货紧缺推升铝价强势反弹",
+      "summary": "首创期货表示，全球供应状况短缺难改善，因LME铝库存集中、可交割现货严重不足，现货呈强升水状态，推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "海外现货紧张与低库存支撑，沪铝短期震荡偏强",
+      "summary": "南华期货表示，海外铝库存持续下降、现货升水快速扩大，伦铝反弹带动沪铝修复；国内铝锭与铝棒库存低位、加工费回升提供支撑，考虑到前期跌幅较大，预计短期震荡偏强，参考区间22000-23000元。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681732938.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "短期关注库存和资金持仓变化，铝价上方仍有压制",
+      "summary": "五矿期货表示，短期关注库存和资金持仓变化，铝价上方或仍有压制。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "四季度至明年一季度铝价整体承压，逢反弹空为主",
+      "summary": "东吴期货表示，宏观偏空及海外新增产能投放压制铝价，预计四季度至明年一季度铝价整体承压；不过年内全球铝供应缺口仍存、LME库存低位且升水走强，暂不建议追空，逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "资金驱动超跌修复，但高度有限",
+      "summary": "铜冠金源期货表示，盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "多家期货公司晨报观点汇总：铝震荡",
+      "summary": "广州期货表示，废铝税务稽查令合规货源偏紧、成本端有支撑；但再生厂利润微薄、开工受限、汽车内销平淡，淡季累库及海外流入预期压制，反弹驱动不足，判断震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "多家期货公司晨报观点汇总：氧化铝仓单压力大，反弹空间受限",
+      "summary": "银河期货表示，氧化铝仓单注册量增至206016吨、上方仓单压力明显，海运费下降预期使成本支撑减弱；虽有减产及出口窗口支撑，短期反弹但空间受限。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "中东供应恢复与印尼新产能强化远端宽松，基本面偏空",
+      "summary": "兴业期货表示，中东铝供应恢复、印尼新产能投产强化远端宽松预期，国内铝锭去库放缓、铝水比例略降，基本面偏弱趋势未扭转，判断偏空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "全球流动性收紧预期，逢高做空",
+      "summary": "混沌天成研究表示，美伊谈判进展有限、美国维持封锁，全球流动性收紧预期；国内铝供应持稳上行至87.4万吨，海外复产及新投加快，需求待回暖、铝材出口走弱，建议逢高做空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "低库存与逼仓风险支撑，远期预期压制",
+      "summary": "正信期货研究院表示，国内社库低位去库、伦铝库存历史低位及逼仓风险形成支撑；冶炼高利润、印尼投产和中东复产预期压制，空头资金入场，宏观加息与地缘扰动，判断震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "全球供应短缺难改善，LME现货紧缺推升铝价强势反弹",
+      "summary": "首创期货表示，全球供应状况短缺难改善，因LME铝库存集中、可交割现货严重不足，现货呈强升水状态，推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "海外现货紧张与低库存支撑，沪铝短期震荡偏强",
+      "summary": "南华期货表示，海外铝库存持续下降、现货升水快速扩大，伦铝反弹带动沪铝修复；国内铝锭与铝棒库存低位、加工费回升提供支撑，考虑到前期跌幅较大，预计短期震荡偏强，参考区间22000-23000元。",
+      "url": "https://stock.10jqka.com.cn/20261112/c681732938.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "短期关注库存和资金持仓变化，铝价上方仍有压制",
+      "summary": "五矿期货表示，短期关注库存和资金持仓变化，铝价上方或仍有压制。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "四季度至明年一季度铝价整体承压，逢反弹空为主",
+      "summary": "东吴期货表示，宏观偏空及海外新增产能投放压制铝价，预计四季度至明年一季度铝价整体承压；不过年内全球铝供应缺口仍存、LME库存低位且升水走强，暂不建议追空，逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "资金驱动超跌修复，但高度有限",
+      "summary": "铜冠金源期货表示，盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "多家期货公司晨报观点汇总：铝震荡",
+      "summary": "广州期货表示，废铝税务稽查令合规货源偏紧、成本端有支撑；但再生厂利润微薄、开工受限、汽车内销平淡，淡季累库及海外流入预期压制，反弹驱动不足，判断震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "多家期货公司晨报观点汇总：氧化铝仓单压力大，反弹空间受限",
+      "summary": "银河期货表示，氧化铝仓单注册量增至206016吨、上方仓单压力明显，海运费下降预期使成本支撑减弱；虽有减产及出口窗口支撑，短期反弹但空间受限。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "中东供应恢复与印尼新产能强化远端宽松，基本面偏空",
+      "summary": "兴业期货表示，中东铝供应恢复、印尼新产能投产强化远端宽松预期，国内铝锭去库放缓、铝水比例略降，基本面偏弱趋势未扭转，判断偏空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "全球流动性收紧预期，逢高做空",
+      "summary": "混沌天成研究表示，美伊谈判进展有限、美国维持封锁，全球流动性收紧预期；国内铝供应持稳上行至87.4万吨，海外复产及新投加快，需求待回暖、铝材出口走弱，建议逢高做空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "低库存与逼仓风险支撑，远期预期压制",
+      "summary": "正信期货研究院表示，国内社库低位去库、伦铝库存历史低位及逼仓风险形成支撑；冶炼高利润、印尼投产和中东复产预期压制，空头资金入场，宏观加息与地缘扰动，判断震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "全球供应短缺难改善，底部支撑强劲",
+      "summary": "首创期货认为全球供应短缺难改善，LME铝库存集中、可交割现货严重不足、现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "海外现货紧张与国内低库存支撑，短期震荡偏强",
+      "summary": "南华期货认为海外现货紧张和国内低库存共同支撑价格，夜盘减仓反弹显示情绪修复；考虑前期跌幅较大，预计短期震荡偏强运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "逢反弹空为主",
+      "summary": "东吴期货认为宏观偏空及海外新增产能投放压制铝价，四季度至明年一季度整体承压；但年内供应缺口仍存、LME低库存升水走强，暂不追空、逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "悲观情绪集中释放后存反弹机会",
+      "summary": "国投期货认为各地现货对2612合约维持高升水、国内外库存低位，强现实拐点仍待观察，年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "资金驱动超跌修复，高度有限",
+      "summary": "铜冠金源期货认为盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计反弹高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "全球供应短缺难改善，底部支撑强劲",
+      "summary": "首创期货认为全球供应短缺难改善，LME铝库存集中、可交割现货严重不足、现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "海外现货紧张与国内低库存支撑，短期震荡偏强",
+      "summary": "南华期货认为海外现货紧张和国内低库存共同支撑价格，夜盘减仓反弹显示情绪修复；考虑前期跌幅较大，预计短期震荡偏强运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "逢反弹空为主",
+      "summary": "东吴期货认为宏观偏空及海外新增产能投放压制铝价，四季度至明年一季度整体承压；但年内供应缺口仍存、LME低库存升水走强，暂不追空、逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "悲观情绪集中释放后存反弹机会",
+      "summary": "国投期货认为各地现货对2612合约维持高升水、国内外库存低位，强现实拐点仍待观察，年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "资金驱动超跌修复，高度有限",
+      "summary": "铜冠金源期货认为盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计反弹高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "全球供应短缺难改善，底部支撑强劲",
+      "summary": "首创期货认为全球供应短缺难改善，LME铝库存集中、可交割现货严重不足、现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "海外现货紧张与国内低库存支撑，短期震荡偏强",
+      "summary": "南华期货认为海外现货紧张和国内低库存共同支撑价格，夜盘减仓反弹显示情绪修复；考虑前期跌幅较大，预计短期震荡偏强运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "逢反弹空为主",
+      "summary": "东吴期货认为宏观偏空及海外新增产能投放压制铝价，四季度至明年一季度整体承压；但年内供应缺口仍存、LME低库存升水走强，暂不追空、逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "悲观情绪集中释放后存反弹机会",
+      "summary": "国投期货认为各地现货对2612合约维持高升水、国内外库存低位，强现实拐点仍待观察，年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "资金驱动超跌修复，高度有限",
+      "summary": "铜冠金源期货认为盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计反弹高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "全球供应短缺难改善，底部支撑强劲",
+      "summary": "首创期货认为全球供应短缺难改善，LME铝库存集中、可交割现货严重不足、现货强升水推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "海外现货紧张与国内低库存支撑，短期震荡偏强",
+      "summary": "南华期货认为海外现货紧张和国内低库存共同支撑价格，夜盘减仓反弹显示情绪修复；考虑前期跌幅较大，预计短期震荡偏强运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "逢反弹空为主",
+      "summary": "东吴期货认为宏观偏空及海外新增产能投放压制铝价，四季度至明年一季度整体承压；但年内供应缺口仍存、LME低库存升水走强，暂不追空、逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "悲观情绪集中释放后存反弹机会",
+      "summary": "国投期货认为各地现货对2612合约维持高升水、国内外库存低位，强现实拐点仍待观察，年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "资金驱动超跌修复，高度有限",
+      "summary": "铜冠金源期货认为盘面存在资金驱动的超跌成分，短时进入修复，但受制宏观及远期中东复产制约，预计反弹高度有限。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "废铝税务稽查令合规货源偏紧、精废价差低位，成本端有支撑；但再生厂利润微薄、汽车内销平淡，淡季累库及海外流入预期压制，反弹驱动不足。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "氧化铝仓单注册量增至206016吨，上方仓单压力明显；海运费存下降预期成本支撑减弱，虽有减产及出口窗口支撑，短期反弹但空间受限。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "中东铝供应恢复、印尼新产能投产强化远端宽松预期，国内铝锭去库放缓、铝水比例略降，基本面偏弱趋势未扭转。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "美伊谈判进展有限、全球流动性收紧预期，国内铝供应上行至87.4万吨，海外复产及新投加快，需求待回暖、铝材出口走弱，建议逢高做空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "废铝税务稽查令合规货源偏紧、精废价差低位，成本端有支撑；但再生厂利润微薄、汽车内销平淡，淡季累库及海外流入预期压制，反弹驱动不足。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "氧化铝仓单注册量增至206016吨，上方仓单压力明显；海运费存下降预期成本支撑减弱，虽有减产及出口窗口支撑，短期反弹但空间受限。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "中东铝供应恢复、印尼新产能投产强化远端宽松预期，国内铝锭去库放缓、铝水比例略降，基本面偏弱趋势未扭转。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "【品种策略】铝：11月12日多家期货公司晨报观点汇总",
+      "summary": "美伊谈判进展有限、全球流动性收紧预期，国内铝供应上行至87.4万吨，海外复产及新投加快，需求待回暖、铝材出口走弱，建议逢高做空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736534.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝超跌反弹!LME可交割现货紧缺,低库存托底铝价",
+      "summary": "全球供应状况短缺难改善，因LME铝库存集中、可交割现货严重不足，现货呈现强升水状态，推升铝价强势反弹，底部支撑强劲。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "沪铝超跌反弹!LME可交割现货紧缺,低库存托底铝价",
+      "summary": "宏观偏空及海外新增产能投放压制铝价，预计四季度至明年一季度整体承压；不过年内全球供应缺口仍存、LME库存低位，暂不建议追空，逢反弹空为主。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "沪铝超跌反弹!LME可交割现货紧缺,低库存托底铝价",
+      "summary": "各地现货对2612合约维持高升水，国内外库存处于低位，强现实拐点仍待观察，预计年末累库压力有限，悲观情绪集中释放后沪铝存在反弹机会。",
+      "url": "https://www.quheqihuo.com/news/202611124501512.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "当前铝价已逐步进入趋势性偏空的运行格局",
+      "summary": "国泰君安期货指出铝锭三地库存重新累库、铝材出口边际回落、进口废料供应补充共同削弱支撑，叠加海外新增产能逐步落地强化悲观预期；认为铝价已进入趋势性偏空阶段，后续随库存拐点确认下行压力或进一步释放。",
+      "url": "https://news.10jqka.com.cn/20261111/c681718939.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "悲观预期压制，铝价弱势运行",
+      "summary": "中信期货认为宏观面美伊缓和令油价回落，但远期供给（海外复产、印尼产能）对铝价形成压制；短期低库存和低仓单对近端仍有支撑，整体弱势运行但近月相对抗跌。",
+      "url": "https://m.10jqka.com.cn/20261111/c681683062.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "强Back结构有利于远月买入保值",
+      "summary": "国投期货铝早评认为基本面转弱前现货重心有望在23000元上方震荡，强Back结构有利于远月买入保值和卖现买期博取月差收益；年末累库压力有限，悲观情绪释放后沪铝仍有反弹机会。",
+      "url": "https://big5market.cnal.com/guotouanxin",
+      "source": "世铝网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "有色整体承压 沪铝刷新年内低点（混沌天成期货）",
+      "summary": "美10月CPI高于预期，美联储年内加息预期仍存，宏观偏压制；铝高频库存累库、出口走弱，国内现实趋弱，逢高仍可做空。",
+      "url": "https://futures.eastmoney.com/a/202611113928243698.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "有色整体承压 沪铝刷新年内低点（瑞达期货）",
+      "summary": "基本面延续供需紧平衡格局，冶炼利润较好，旺季转淡但新兴制造与海外复苏令需求保持韧性，社会库存小幅去化。",
+      "url": "https://futures.eastmoney.com/a/202611113928243698.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "有色整体承压 沪铝刷新年内低点（申银万国期货）",
+      "summary": "中期需求季节性转换与铝水比例下降使反弹驱动弱化，中东复产和印尼产能加持下远期海外铝供给缺口收窄，铝价上行承压。",
+      "url": "https://futures.eastmoney.com/a/202611113928243698.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "瑞达期货晨会纪要：电解铝延续供需紧平衡",
+      "summary": "国内运行产能接近天花板、增量有限，旺季转淡季但新兴制造业与海外需求提供韧性，社库小幅去化，基本面延续供需紧平衡。",
+      "url": "https://www.rdqh.com/content/show/61/206496",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "瑞达期货晨会纪要：电解铝延续供需紧平衡",
+      "summary": "国内运行产能接近天花板、增量有限，旺季转淡季但新兴制造业与海外需求提供韧性，社库小幅去化，基本面延续供需紧平衡。",
+      "url": "https://www.rdqh.com/content/show/61/206496",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "强现实转弱，可逢低试多或参与正套",
+      "summary": "一德期货表示供应上国内产量增速放缓但海外减量持续收窄，新投+复产逐步兑现；需求上国内强现实格局松动，高频日度库存有累库迹象；认为价格走低后下游补库或增加，关注前低支撑，可逢低试多或谨慎参与正套。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131271",
+      "source": "金十期货"
+    },
+    {
+      "institution": "同花顺有观点",
+      "date": "2026-11-10",
+      "stance": "bullish",
+      "title": "库存是近期最明确的支撑，11月预计仍有去化",
+      "summary": "沪铝社会库存降至43万吨上下、处历史同期偏低，去库速度环比抬升，仓单减少近月交割保障偏薄，库存对铝价形成明确支撑。",
+      "url": "https://m.10jqka.com.cn/20261110/c681645414.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "同花顺有观点",
+      "date": "2026-11-10",
+      "stance": "bullish",
+      "title": "库存是近期最明确的支撑，11月预计仍有去化",
+      "summary": "沪铝社会库存降至43万吨上下、处历史同期偏低，去库速度环比抬升，仓单减少近月交割保障偏薄，库存对铝价形成明确支撑。",
+      "url": "https://m.10jqka.com.cn/20261110/c681645414.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-11-10",
+      "stance": "bullish",
+      "title": "铝日报：低库存支撑，短期反弹看待",
+      "summary": "建信期货表示，国内社库降至50.7万吨、低库存支撑价格反弹至23400附近，沪铝近月高back反映短期消费韧性；多空拉扯难形成单边驱动，短期反弹看待，上方阻力关注23500-23600元。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=af801142a4682a7ecca75104110f09c8",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-11-10",
+      "stance": "bullish",
+      "title": "铝日报：低库存支撑，短期反弹看待",
+      "summary": "建信期货表示，国内社库降至50.7万吨、低库存支撑价格反弹至23400附近，沪铝近月高back反映短期消费韧性；多空拉扯难形成单边驱动，短期反弹看待，上方阻力关注23500-23600元。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=af801142a4682a7ecca75104110f09c8",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "供应加速恢复，远月集中表达偏弱情绪",
+      "summary": "五矿期货吴坤金认为宏观情绪偏弱叠加供应加速恢复，近端极低库存相对抗跌、远月合约成为集中表达供应恢复的对象；若国内转入累库，近端存在补跌风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578198&idx=1&sn=e84eb7d60b96780f0b731790deca3d90",
+      "source": "五矿期货专题研报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "供应加速恢复，远月集中表达偏弱情绪",
+      "summary": "五矿期货吴坤金认为宏观情绪偏弱叠加供应加速恢复，近端极低库存相对抗跌、远月合约成为集中表达供应恢复的对象；若国内转入累库，近端存在补跌风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578198&idx=1&sn=e84eb7d60b96780f0b731790deca3d90",
+      "source": "五矿期货专题研报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "供应加速恢复，远月集中表达偏弱情绪",
+      "summary": "五矿期货吴坤金认为宏观情绪偏弱叠加供应加速恢复，近端极低库存相对抗跌、远月合约成为集中表达供应恢复的对象；若国内转入累库，近端存在补跌风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578198&idx=1&sn=e84eb7d60b96780f0b731790deca3d90",
+      "source": "五矿期货专题研报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "供应加速恢复，远月集中表达偏弱情绪",
+      "summary": "五矿期货吴坤金认为宏观情绪偏弱叠加供应加速恢复，近端极低库存相对抗跌、远月合约成为集中表达供应恢复的对象；若国内转入累库，近端存在补跌风险。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578198&idx=1&sn=e84eb7d60b96780f0b731790deca3d90",
+      "source": "五矿期货专题研报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "沪铝：库存低位支撑仍存，铝价或进入震荡期",
+      "summary": "地缘冲突反复情绪承压，海外电解铝产量较快恢复但库存低位，国内库存震荡去化下游临近淡季，铝价或进入震荡期，参考23000-23300。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycfmw6368175.shtml",
+      "source": "五矿期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "沪铝：库存低位支撑仍存，铝价或进入震荡期",
+      "summary": "地缘冲突反复情绪承压，海外电解铝产量较快恢复但库存低位，国内库存震荡去化下游临近淡季，铝价或进入震荡期，参考23000-23300。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycfmw6368175.shtml",
+      "source": "五矿期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "沪铝：库存低位支撑仍存，铝价或进入震荡期",
+      "summary": "地缘冲突反复情绪承压，海外电解铝产量较快恢复但库存低位，国内库存震荡去化下游临近淡季，铝价或进入震荡期，参考23000-23300。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycfmw6368175.shtml",
+      "source": "五矿期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "沪铝期货行情分析:强现实弱预期下,低库存还能撑住铝价吗(引用光大期货)",
+      "summary": "海外复产加速推进,巴林铝业恢复至战前80%、阿联酋Al Taweelah 2027年一季度满产,明年海外新投及复产约340万吨同比增量,全球铝供需将转为明显过剩,压制远月价格。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "沪铝期货行情分析:强现实弱预期下,低库存还能撑住铝价吗(引用光大期货)",
+      "summary": "海外复产加速推进,巴林铝业恢复至战前80%、阿联酋Al Taweelah 2027年一季度满产,明年海外新投及复产约340万吨同比增量,全球铝供需将转为明显过剩,压制远月价格。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "沪铝期货行情分析:强现实弱预期下,低库存还能撑住铝价吗(引用光大期货)",
+      "summary": "海外复产加速推进,巴林铝业恢复至战前80%、阿联酋Al Taweelah 2027年一季度满产,明年海外新投及复产约340万吨同比增量,全球铝供需将转为明显过剩,压制远月价格。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "去库放缓、现货转贴水，铝价偏弱震荡",
+      "summary": "兴业期货认为低库存与成本托底、淡季与宏观压制并存，铝价偏弱震荡，关注库存拐点与贴水能否修复。",
+      "url": "https://www.cnal.com/market_369luke/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "利好边际衰减，铝价重心下移压力增强",
+      "summary": "铜冠金源期货铝周报认为宏观美国加息定价仍高，铝价在区间内上方压力较强，预计月内震荡区间有所下移，关注22500-23500元/吨。",
+      "url": "https://www.cnal.com/market_369luke/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "强现实弱预期下 低库存还能撑住铝价吗（光大期货）",
+      "summary": "海外复产加速推进，巴林与阿联酋铝厂逐步复产，明年海外新投及复产预计带来约340万吨增量，全球铝供需将明显过剩，压制远月。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "强现实弱预期下（五矿期货）",
+      "summary": "地缘冲突反复、情绪面承压，海外电解铝产量较快恢复但库存维持低位，强现实弱预期格局维持，国内去库速度放缓。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "曲合网",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "沪铝期货行情分析：强现实弱预期下，低库存还能撑住铝价吗",
+      "summary": "近月受低库存支撑抗跌、远月因过剩预期承压，去库斜率放缓，短期难形成趋势性单边行情，以箱体震荡调整为主。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "铝产业链月报：利好边际衰减，铝价重心下移压力增强",
+      "summary": "社库去化放缓、拐点临近，叠加宏观加息定价仍高，铝价区间上方压力较强，预计月内震荡区间下移至22500-23500元/吨。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=f57910546e99658c649f521fd5b6a907",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "低库存与成本托底、淡季与宏观压制并存",
+      "summary": "低库存与成本托底、淡季与宏观压制并存，铝价偏弱震荡；进入11月强现实边际松动，短期以箱体震荡调整为主。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "沪铝库存低位支撑仍存，强现实弱预期格局维持",
+      "summary": "海外产量较快恢复但库存维持低位，强现实弱预期格局维持；国内库存震荡去化、下游临近淡季，预计铝价进入震荡期。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycfmw6368175.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "海外复产加速，全球供需转过剩压制远月",
+      "summary": "巴林、阿联酋铝厂加速复产，明年海外新投及复产预计带来约340万吨增量，全球供需转为明显过剩，压制远月价格。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "曲合网",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "沪铝期货行情分析：强现实弱预期下，低库存还能撑住铝价吗",
+      "summary": "近月受低库存支撑抗跌、远月因过剩预期承压，去库斜率放缓，短期难形成趋势性单边行情，以箱体震荡调整为主。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "铝产业链月报：利好边际衰减，铝价重心下移压力增强",
+      "summary": "社库去化放缓、拐点临近，叠加宏观加息定价仍高，铝价区间上方压力较强，预计月内震荡区间下移至22500-23500元/吨。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=f57910546e99658c649f521fd5b6a907",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "低库存与成本托底、淡季与宏观压制并存",
+      "summary": "低库存与成本托底、淡季与宏观压制并存，铝价偏弱震荡；进入11月强现实边际松动，短期以箱体震荡调整为主。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "沪铝库存低位支撑仍存，强现实弱预期格局维持",
+      "summary": "海外产量较快恢复但库存维持低位，强现实弱预期格局维持；国内库存震荡去化、下游临近淡季，预计铝价进入震荡期。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycfmw6368175.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "海外复产加速，全球供需转过剩压制远月",
+      "summary": "巴林、阿联酋铝厂加速复产，明年海外新投及复产预计带来约340万吨增量，全球供需转为明显过剩，压制远月价格。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "沪铝:低库存与成本托底,淡季与宏观压制并存",
+      "summary": "低库存与成本托底、淡季与宏观压制并存,铝价偏弱震荡;自进入11月以来强现实出现边际松动,库存去库斜率明显放缓,短期难以形成趋势性单边行情,预计仍以箱体震荡调整为主。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "沪铝:需求进入淡季验证期,现货升水走弱",
+      "summary": "需求进入淡季验证期,铝加工企业龙头开工率微升至62%但分化明显,光伏组件排产继续下修、建筑型材走弱、出口增速预计放缓,供需平衡逐步转向宽松;现货升水收窄,沪铝短时震荡区间内承压。",
+      "url": "https://www.quheqihuo.com/news/202611094500939.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "铝产业链周报:强现实遭遇淡季预期,沪铝重心回落-261108",
+      "summary": "近端沪铝下方仍有低库存支撑,上方受到淡季需求和宏观加息预期压制;铝锭去库加快但出库量下降,预计沪铝维持偏弱震荡;国内铝水比例下降、后续铸锭量增加,远月估值受压。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c4abbd75b0642cdb904b42b14e03ee5c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "铝产业链周报:强现实遭遇淡季预期,沪铝重心回落-261108",
+      "summary": "近端沪铝下方仍有低库存支撑,上方受到淡季需求和宏观加息预期压制;铝锭去库加快但出库量下降,预计沪铝维持偏弱震荡;国内铝水比例下降、后续铸锭量增加,远月估值受压。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c4abbd75b0642cdb904b42b14e03ee5c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "铝产业链周报:强现实遭遇淡季预期,沪铝重心回落-261108",
+      "summary": "近端沪铝下方仍有低库存支撑,上方受到淡季需求和宏观加息预期压制;铝锭去库加快但出库量下降,预计沪铝维持偏弱震荡;国内铝水比例下降、后续铸锭量增加,远月估值受压。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c4abbd75b0642cdb904b42b14e03ee5c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "中期选举后中东压力减弱，库存仍下降",
+      "summary": "银河期货电解铝周报认为中期选举后中东压力减弱、库存仍下降，绝对价近期受宏观压力缓解或存企稳迹象；但远月受海外投产与需求回落预期压制，策略上四季度逢高看空、沪铝月差正套再次入场。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=4e4eb9b8c0574d9a67a4bf079f2f145d",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "强现实遭遇淡季预期，沪铝重心回落",
+      "summary": "南华期货铝产业链周报指出国内铝锭库存继续下降但出库量回落、华东现货由升水转贴水，海外库存维持低位；国内铝价延续强现实、弱预期格局，预计沪铝维持偏弱震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c4abbd75b0642cdb904b42b14e03ee5c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "有色（铝）：AI前景担忧削弱消费乐观预期，铝价短期偏弱震荡",
+      "summary": "民主党胜选引发AI严监管担忧，短期宏观偏空；虽低库存与去库仍有支撑，但宏观压制下价格或低位震荡，关注正套机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=e2df46c5451f6ac78e8f212ac5e3bf44",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "有色（铝）：AI前景担忧削弱消费乐观预期，铝价短期偏弱震荡",
+      "summary": "民主党胜选引发AI严监管担忧，短期宏观偏空；虽低库存与去库仍有支撑，但宏观压制下价格或低位震荡，关注正套机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=e2df46c5451f6ac78e8f212ac5e3bf44",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "有色每日报告:铝去库延续,现货升水收窄",
+      "summary": "供需延续偏紧,基本金属震荡止跌;铝去库延续但现货升水收窄,原料端偏紧、供应端支撑较强,短期实货支撑较强但中期消费走弱风险仍存。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=cec65d4ac7f70e4fd3554e7bce0f8417",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "有色每日报告:铝去库延续,现货升水收窄",
+      "summary": "供需延续偏紧,基本金属震荡止跌;铝去库延续但现货升水收窄,原料端偏紧、供应端支撑较强,短期实货支撑较强但中期消费走弱风险仍存。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=cec65d4ac7f70e4fd3554e7bce0f8417",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "有色每日报告:铝去库延续,现货升水收窄",
+      "summary": "供需延续偏紧,基本金属震荡止跌;铝去库延续但现货升水收窄,原料端偏紧、供应端支撑较强,短期实货支撑较强但中期消费走弱风险仍存。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=cec65d4ac7f70e4fd3554e7bce0f8417",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：低库存难杀跌，反弹可关注沽空",
+      "summary": "低库存支撑下短期铝价难现大幅杀跌，但内外比价收窄、现货升水回落制约反弹高度，反弹至区间上沿可关注沽空。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "广发期货/有色宝"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：现货重心有望在23000上方震荡",
+      "summary": "基本面转弱前现货重心有望在23000元上方震荡，强Back结构有利于远月买入保值和卖现买期博取月差收益。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "国投期货/有色宝"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铝：投机空头关注远月逢高空",
+      "summary": "投资策略：投机空头仍关注远月逢高空机会。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "金瑞期货/有色宝"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铝：明年供应过剩与低库存交织，中期逢高抛空",
+      "summary": "明年供应过剩与当前低库存高升水交织，铝价大跌后下游有韧性但大势逐步回落，中期寻找逢高抛空位置。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "迈科期货/有色宝"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：美伊冲突缓解或带来阶段性反弹",
+      "summary": "美中期选举落幕、美伊冲突有望缓解，一定程度表现为利好，铝价或迎来阶段性反弹，短线关注跨期套利机会为主。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "新湖期货/有色宝"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：低库存难杀跌，反弹可关注沽空",
+      "summary": "低库存支撑下短期铝价难现大幅杀跌，但内外比价收窄、现货升水回落制约反弹高度，反弹至区间上沿可关注沽空。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "广发期货/有色宝"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：现货重心有望在23000上方震荡",
+      "summary": "基本面转弱前现货重心有望在23000元上方震荡，强Back结构有利于远月买入保值和卖现买期博取月差收益。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "国投期货/有色宝"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铝：投机空头关注远月逢高空",
+      "summary": "投资策略：投机空头仍关注远月逢高空机会。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "金瑞期货/有色宝"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铝：明年供应过剩与低库存交织，中期逢高抛空",
+      "summary": "明年供应过剩与当前低库存高升水交织，铝价大跌后下游有韧性但大势逐步回落，中期寻找逢高抛空位置。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "迈科期货/有色宝"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：美伊冲突缓解或带来阶段性反弹",
+      "summary": "美中期选举落幕、美伊冲突有望缓解，一定程度表现为利好，铝价或迎来阶段性反弹，短线关注跨期套利机会为主。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "新湖期货/有色宝"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：低库存难杀跌，反弹可关注沽空",
+      "summary": "低库存支撑下短期铝价难现大幅杀跌，但内外比价收窄、现货升水回落制约反弹高度，反弹至区间上沿可关注沽空。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "广发期货/有色宝"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：现货重心有望在23000上方震荡",
+      "summary": "基本面转弱前现货重心有望在23000元上方震荡，强Back结构有利于远月买入保值和卖现买期博取月差收益。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "国投期货/有色宝"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铝：投机空头关注远月逢高空",
+      "summary": "投资策略：投机空头仍关注远月逢高空机会。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "金瑞期货/有色宝"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "铝：明年供应过剩与低库存交织，中期逢高抛空",
+      "summary": "明年供应过剩与当前低库存高升水交织，铝价大跌后下游有韧性但大势逐步回落，中期寻找逢高抛空位置。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "迈科期货/有色宝"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "铝：美伊冲突缓解或带来阶段性反弹",
+      "summary": "美中期选举落幕、美伊冲突有望缓解，一定程度表现为利好，铝价或迎来阶段性反弹，短线关注跨期套利机会为主。",
+      "url": "https://wap.27al.com/market/analysis.htmls",
+      "source": "新湖期货/有色宝"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "氧化铝低位磨底，电解铝保持震荡运行",
+      "summary": "库存端铝锭社库绝对量仍处近年低位，去化明显放缓，现货升水继续收窄，近月紧平衡与低仓单仍托底；海外方面中东复产、印尼新增产能投放压制远月预期；主力参考22500—24500元/吨。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "广州期货/世铝网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "地缘局势前景不明，铝价预计震荡",
+      "summary": "整体而言，成本给予铸造铝合金价格支撑，但终端消费未有亮点，将限制铝合金上涨空间，以震荡思路对待。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "国信期货/世铝网"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "风险偏好受抑制，沪铝偏弱震荡",
+      "summary": "国内外低库存仍给予铝价强支撑；短期宏观面扰动仍较大，市场风险偏好受抑制，使得短期铝价反复波动。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "中航期货/世铝网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "氧化铝低位磨底，电解铝保持震荡运行",
+      "summary": "库存端铝锭社库绝对量仍处近年低位，去化明显放缓，现货升水继续收窄，近月紧平衡与低仓单仍托底；海外方面中东复产、印尼新增产能投放压制远月预期；主力参考22500—24500元/吨。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "广州期货/世铝网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "地缘局势前景不明，铝价预计震荡",
+      "summary": "整体而言，成本给予铸造铝合金价格支撑，但终端消费未有亮点，将限制铝合金上涨空间，以震荡思路对待。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "国信期货/世铝网"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "风险偏好受抑制，沪铝偏弱震荡",
+      "summary": "国内外低库存仍给予铝价强支撑；短期宏观面扰动仍较大，市场风险偏好受抑制，使得短期铝价反复波动。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "中航期货/世铝网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "有色每日报告：铝弱预期压制",
+      "summary": "弱预期压制，铝现货升水收窄；供需维持偏紧但宏观不确定性较大。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=d99313b566b7a69fde4c526da188a32e",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "有色每日报告：铝弱预期压制",
+      "summary": "弱预期压制，铝现货升水收窄；供需维持偏紧但宏观不确定性较大。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=d99313b566b7a69fde4c526da188a32e",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "有色每日报告：铝弱预期压制",
+      "summary": "弱预期压制，铝现货升水收窄；供需维持偏紧但宏观不确定性较大。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=d99313b566b7a69fde4c526da188a32e",
+      "source": "中信期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：供需拉锯，主力参考22000—23500元/吨",
+      "summary": "废铝偏紧、成本刚性及供应受限形成支撑，但需求转弱、厂库累积和进口改善压制价格，供需拉锯，主力参考区间22000—23500元/吨。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：短期偏弱震荡，近月强于远月",
+      "summary": "国内外低库存及近月升水支撑铝价，但华东现货升水回落、铝锭出库下降显示需求转弱，短期偏弱震荡，近月强于远月。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：减产检修增加支撑增强",
+      "summary": "氧化铝运行产能周降60万吨，减产检修增加、海外价格上涨且出口窗口打开，支撑增强；但仓单注册利润附近存在压力。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：强现实与弱预期并存，铝价区间偏弱",
+      "summary": "LME低库存支撑铝价，但中东复产、印尼新项目带来远期供应宽松预期；国内旺季后需求转弱，社库去化放缓、现货升水收窄，铝价区间偏弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：铝价支撑边际减弱",
+      "summary": "11月下游开工进一步下滑，社库去化显露尾声，现货升水收敛，铝价支撑边际减弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：中期供应持续释放，逢高可试空",
+      "summary": "国内铝产量上升、需求走弱，海外复产及新增产能加快，中期供应持续释放；虽库存去化且有海外挤仓风险，但现实支撑松动，逢高可试空。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-05",
+      "stance": "bullish",
+      "title": "铝晨报观点：回调可关注建多机会",
+      "summary": "国内社库处历史同期低位、伦铝库存降至历史绝对低位，海外供应偏紧且存逼仓风险，回调可关注建多机会。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：供需拉锯，主力参考22000—23500元/吨",
+      "summary": "废铝偏紧、成本刚性及供应受限形成支撑，但需求转弱、厂库累积和进口改善压制价格，供需拉锯，主力参考区间22000—23500元/吨。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：短期偏弱震荡，近月强于远月",
+      "summary": "国内外低库存及近月升水支撑铝价，但华东现货升水回落、铝锭出库下降显示需求转弱，短期偏弱震荡，近月强于远月。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：减产检修增加支撑增强",
+      "summary": "氧化铝运行产能周降60万吨，减产检修增加、海外价格上涨且出口窗口打开，支撑增强；但仓单注册利润附近存在压力。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：强现实与弱预期并存，铝价区间偏弱",
+      "summary": "LME低库存支撑铝价，但中东复产、印尼新项目带来远期供应宽松预期；国内旺季后需求转弱，社库去化放缓、现货升水收窄，铝价区间偏弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：铝价支撑边际减弱",
+      "summary": "11月下游开工进一步下滑，社库去化显露尾声，现货升水收敛，铝价支撑边际减弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：中期供应持续释放，逢高可试空",
+      "summary": "国内铝产量上升、需求走弱，海外复产及新增产能加快，中期供应持续释放；虽库存去化且有海外挤仓风险，但现实支撑松动，逢高可试空。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-05",
+      "stance": "bullish",
+      "title": "铝晨报观点：回调可关注建多机会",
+      "summary": "国内社库处历史同期低位、伦铝库存降至历史绝对低位，海外供应偏紧且存逼仓风险，回调可关注建多机会。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：供需拉锯，主力参考22000—23500元/吨",
+      "summary": "废铝偏紧、成本刚性及供应受限形成支撑，但需求转弱、厂库累积和进口改善压制价格，供需拉锯，主力参考区间22000—23500元/吨。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：短期偏弱震荡，近月强于远月",
+      "summary": "国内外低库存及近月升水支撑铝价，但华东现货升水回落、铝锭出库下降显示需求转弱，短期偏弱震荡，近月强于远月。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：减产检修增加支撑增强",
+      "summary": "氧化铝运行产能周降60万吨，减产检修增加、海外价格上涨且出口窗口打开，支撑增强；但仓单注册利润附近存在压力。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：强现实与弱预期并存，铝价区间偏弱",
+      "summary": "LME低库存支撑铝价，但中东复产、印尼新项目带来远期供应宽松预期；国内旺季后需求转弱，社库去化放缓、现货升水收窄，铝价区间偏弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：铝价支撑边际减弱",
+      "summary": "11月下游开工进一步下滑，社库去化显露尾声，现货升水收敛，铝价支撑边际减弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：中期供应持续释放，逢高可试空",
+      "summary": "国内铝产量上升、需求走弱，海外复产及新增产能加快，中期供应持续释放；虽库存去化且有海外挤仓风险，但现实支撑松动，逢高可试空。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-05",
+      "stance": "bullish",
+      "title": "铝晨报观点：回调可关注建多机会",
+      "summary": "国内社库处历史同期低位、伦铝库存降至历史绝对低位，海外供应偏紧且存逼仓风险，回调可关注建多机会。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：供需拉锯，主力参考22000—23500元/吨",
+      "summary": "废铝偏紧、成本刚性及供应受限形成支撑，但需求转弱、厂库累积和进口改善压制价格，供需拉锯，主力参考区间22000—23500元/吨。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：短期偏弱震荡，近月强于远月",
+      "summary": "国内外低库存及近月升水支撑铝价，但华东现货升水回落、铝锭出库下降显示需求转弱，短期偏弱震荡，近月强于远月。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：减产检修增加支撑增强",
+      "summary": "氧化铝运行产能周降60万吨，减产检修增加、海外价格上涨且出口窗口打开，支撑增强；但仓单注册利润附近存在压力。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "铝晨报观点：强现实与弱预期并存，铝价区间偏弱",
+      "summary": "LME低库存支撑铝价，但中东复产、印尼新项目带来远期供应宽松预期；国内旺季后需求转弱，社库去化放缓、现货升水收窄，铝价区间偏弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：铝价支撑边际减弱",
+      "summary": "11月下游开工进一步下滑，社库去化显露尾声，现货升水收敛，铝价支撑边际减弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "铝晨报观点：中期供应持续释放，逢高可试空",
+      "summary": "国内铝产量上升、需求走弱，海外复产及新增产能加快，中期供应持续释放；虽库存去化且有海外挤仓风险，但现实支撑松动，逢高可试空。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-05",
+      "stance": "bullish",
+      "title": "铝晨报观点：回调可关注建多机会",
+      "summary": "国内社库处历史同期低位、伦铝库存降至历史绝对低位，海外供应偏紧且存逼仓风险，回调可关注建多机会。",
+      "url": "https://licai.cofool.com/user/guide_view_3524561.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "低库存支撑与远期宽松预期拉锯，铝价震荡偏弱",
+      "summary": "整体看，低库存支撑与远期宽松预期拉锯，宏观扰动主导短期节奏，铝价震荡偏弱。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观不确定性强，沪铝震荡区间内承压",
+      "summary": "基本面铝锭低库存与去库放缓现货升水走弱拉锯，支撑韧性下降，沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "铜冠金源期货/世铝网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "基本面转弱前现货重心有望在23000元上方震荡",
+      "summary": "基本面转弱前现货重心有望在23000元上方震荡，Back结构有利于远月买入保值和卖现买期博取月差收益。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "国投期货/世铝网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "全球流动性收紧预期兑现，铝逢高仍可试空",
+      "summary": "铝国内库存去库幅度环比有望趋缓，周度表需环比下行，现货升水高位回落，现实支撑松动；后续全球流动性收紧预期逐步兑现，铝中期供应持续释放，逢高仍可试空。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "混沌天成期货/世铝网"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "市场展望震荡偏弱",
+      "summary": "市场展望：震荡偏弱。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "华安期货/世铝网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "低库存支撑与远期宽松预期拉锯，铝价震荡偏弱",
+      "summary": "整体看，低库存支撑与远期宽松预期拉锯，宏观扰动主导短期节奏，铝价震荡偏弱。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观不确定性强，沪铝震荡区间内承压",
+      "summary": "基本面铝锭低库存与去库放缓现货升水走弱拉锯，支撑韧性下降，沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market-%E9%93%9D%E5%B8%82%E9%9C%87%E8%8D%A1/",
+      "source": "铜冠金源期货/世铝网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "基本面转弱前现货重心有望在23000元上方震荡",
+      "summary": "基本面转弱前现货重心有望在23000元上方震荡，Back结构有利于远月买入保值和卖现买期博取月差收益。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "国投期货/世铝网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "全球流动性收紧预期兑现，铝逢高仍可试空",
+      "summary": "铝国内库存去库幅度环比有望趋缓，周度表需环比下行，现货升水高位回落，现实支撑松动；后续全球流动性收紧预期逐步兑现，铝中期供应持续释放，逢高仍可试空。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "混沌天成期货/世铝网"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "市场展望震荡偏弱",
+      "summary": "市场展望：震荡偏弱。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "华安期货/世铝网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "铝:基本面与宏观双弱",
+      "summary": "晨报观点指出铝基本面与宏观双弱,氧化铝基本面承压,铸造铝合金跟随电解铝,整体承压运行。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "铝:基本面与宏观双弱",
+      "summary": "晨报观点指出铝基本面与宏观双弱,氧化铝基本面承压,铸造铝合金跟随电解铝,整体承压运行。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "铝:基本面与宏观双弱",
+      "summary": "晨报观点指出铝基本面与宏观双弱,氧化铝基本面承压,铸造铝合金跟随电解铝,整体承压运行。",
+      "url": "https://www.fxbaogao.com/detail/5846944",
+      "source": "国泰君安期货/发现报告"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝早评：短期铝价预计震荡偏弱",
+      "summary": "短期铝价预计震荡偏弱运行，沪铝主力参考22800-23100元/吨；伦铝3M参考3000-3080美元/吨。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "五矿期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝：低库存与远期宽松预期拉锯",
+      "summary": "低库存支撑与远期宽松预期拉锯，宏观扰动主导短期节奏，铝价震荡偏弱。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝：低库存与去库放缓拉锯，承压下测",
+      "summary": "铝锭低库存与去库放缓、现货升水走弱拉锯，支撑韧性下降，沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "铜冠金源期货"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-04",
+      "stance": "bullish",
+      "title": "有色日评：铝★★偏强",
+      "summary": "铝★★偏强，海外电解铝供应收缩、国内供应维持高位，主流消费地去库放缓，铝价短期偏强走势。",
+      "url": "https://www.zhqh.com.cn/uploadfiles/file/20251104/20251104084016871687.pdf",
+      "source": "中财期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝早评：短期铝价预计震荡偏弱",
+      "summary": "短期铝价预计震荡偏弱运行，沪铝主力参考22800-23100元/吨；伦铝3M参考3000-3080美元/吨。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "五矿期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝：低库存与远期宽松预期拉锯",
+      "summary": "低库存支撑与远期宽松预期拉锯，宏观扰动主导短期节奏，铝价震荡偏弱。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝：低库存与去库放缓拉锯，承压下测",
+      "summary": "铝锭低库存与去库放缓、现货升水走弱拉锯，支撑韧性下降，沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "铜冠金源期货"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-04",
+      "stance": "bullish",
+      "title": "有色日评：铝★★偏强",
+      "summary": "铝★★偏强，海外电解铝供应收缩、国内供应维持高位，主流消费地去库放缓，铝价短期偏强走势。",
+      "url": "https://www.zhqh.com.cn/uploadfiles/file/20251104/20251104084016871687.pdf",
+      "source": "中财期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝早评：短期铝价预计震荡偏弱",
+      "summary": "短期铝价预计震荡偏弱运行，沪铝主力参考22800-23100元/吨；伦铝3M参考3000-3080美元/吨。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "五矿期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝：低库存与远期宽松预期拉锯",
+      "summary": "低库存支撑与远期宽松预期拉锯，宏观扰动主导短期节奏，铝价震荡偏弱。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝：低库存与去库放缓拉锯，承压下测",
+      "summary": "铝锭低库存与去库放缓、现货升水走弱拉锯，支撑韧性下降，沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market-%E9%93%9C%E6%97%A9%E8%AF%84/",
+      "source": "铜冠金源期货"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-04",
+      "stance": "bullish",
+      "title": "有色日评：铝★★偏强",
+      "summary": "铝★★偏强，海外电解铝供应收缩、国内供应维持高位，主流消费地去库放缓，铝价短期偏强走势。",
+      "url": "https://www.zhqh.com.cn/uploadfiles/file/20251104/20251104084016871687.pdf",
+      "source": "中财期货"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观不确定性强,沪铝震荡区间内承压",
+      "summary": "基本面铝锭低库存与去库放缓、现货升水走弱拉锯,支撑韧性下降,沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观不确定性强,沪铝震荡区间内承压",
+      "summary": "基本面铝锭低库存与去库放缓、现货升水走弱拉锯,支撑韧性下降,沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观不确定性强,沪铝震荡区间内承压",
+      "summary": "基本面铝锭低库存与去库放缓、现货升水走弱拉锯,支撑韧性下降,沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "强现实弱预期（铜冠金源期货）",
+      "summary": "铝锭低库存与去库放缓、现货升水走弱拉锯，支撑韧性下降，沪铝短时震荡区间内承压下测下方支撑。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "氧化铝回落，沪铝震荡偏弱（信达期货）",
+      "summary": "策略建议氧化铝观望、沪铝中长期逢低布局；国内外低库存仍给予铝价强支撑，宏观面改善则仍有反弹机会。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观主导 沪铝震荡走弱（中航期货）",
+      "summary": "国内外低库存仍给予铝价强支撑，短期价格或仍有反复，但宏观面一旦改善，铝价仍有反弹机会。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "沪铝:氧化铝回落,沪铝震荡偏弱",
+      "summary": "氧化铝回落,沪铝震荡偏弱;策略建议:氧化铝观望,沪铝中长期逢低布局;风险提示:国内政策超预期。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "沪铝:宏观主导,沪铝震荡走弱",
+      "summary": "国内外低库存仍给予铝价强支撑;短期价格或仍有反复,但宏观面一旦改善,铝价仍有反弹机会。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "氧化铝低位磨底,电解铝震荡运行",
+      "summary": "整体看,电解铝市场正处于低库存与近月偏紧托底、现货高位承接不足、需求预期边际转弱的组合之中;低库存支撑近月,升水回落及淡季预期制约上方,短期价格保持高位震荡运行,主力合约参考运行区间22500—24500元/吨。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "铝早评:基本面转弱前现货重心有望在23000上方震荡",
+      "summary": "宏观情绪反复,关注贵金属和铜能否企稳;铝市海外低库存以及国内去库延续,基本面转弱前现货重心有望在23000元上方震荡,Back结构有利于远月买入保值和卖现买期博取月差收益。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "混沌天成",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "沪铝:逢高仍可试空",
+      "summary": "铝国内库存去库幅度环比有望趋缓,周度表需环比下行,现货升水高位回落,现实支撑松动;后续来看,全球流动性收紧预期逐步兑现,铝中期供应持续释放,逢高仍可试空。",
+      "url": "https://www.cnal.com/market_56TzCvB/",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观正面叠加基本面稳健,铝价有望呈现震荡偏强,价格区间关注2.08-2.2W;库存去化放缓但在高铝水背景下绝对库存仍处中低位。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货研究"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观正面叠加基本面稳健,铝价有望呈现震荡偏强,价格区间关注2.08-2.2W;库存去化放缓但在高铝水背景下绝对库存仍处中低位。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货研究"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观正面叠加基本面稳健,铝价有望呈现震荡偏强,价格区间关注2.08-2.2W;库存去化放缓但在高铝水背景下绝对库存仍处中低位。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货研究"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观正面叠加基本面稳健,铝价有望呈现震荡偏强,价格区间关注2.08-2.2W;库存去化放缓但在高铝水背景下绝对库存仍处中低位。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货研究"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观正面叠加基本面稳健,铝价有望呈现震荡偏强,价格区间关注2.08-2.2W;库存去化放缓但在高铝水背景下绝对库存仍处中低位。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货研究"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观正面叠加基本面稳健,铝价有望呈现震荡偏强,价格区间关注2.08-2.2W;库存去化放缓但在高铝水背景下绝对库存仍处中低位。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货研究"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铝：中期趋弱 近端犹强 逢高布空",
+      "summary": "海外供给恢复及出口转弱预期推动远月下行，而节后超季节性去库支撑近月、月差升至历史高位；铝中期由紧转松方向渐清晰，策略上单边维持逢高布空思路。",
+      "url": "https://m.10jqka.com.cn/20261103/c681382681.shtml",
+      "source": "永安研究/同花顺"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "铝：中期趋弱 近端犹强 逢高布空",
+      "summary": "海外供给恢复及出口转弱预期推动远月下行，而节后超季节性去库支撑近月、月差升至历史高位；铝中期由紧转松方向渐清晰，策略上单边维持逢高布空思路。",
+      "url": "https://m.10jqka.com.cn/20261103/c681382681.shtml",
+      "source": "永安研究/同花顺"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "海外升水持续走强,去库放缓但仓单下滑",
+      "summary": "油价回落铝价小幅反弹,但宏观压力始终是有色商品上方压力;去库速度放缓但库存绝对值降至近五年最低点,仓单库存持续下滑,挤仓风险未缓解。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=a4338520af13e102c5def38b72f94f2a",
+      "source": "华泰期货/慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "海外升贴水走弱、国内去库放缓,谨慎看弱",
+      "summary": "海外升贴水环比继续走弱,国内近期去库速度放缓、升贴水下行,整体信号偏空;但低仓单问题尚未解决、近端虚实比高企,谨慎看弱,保税区库存与俄铝仓单或流出补充供给。",
+      "url": "https://qihuo.jin10.com/flashDetail.html?id=20261103083801825800",
+      "source": "永安期货/金十期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "海外升水持续走强,去库放缓但仓单下滑",
+      "summary": "油价回落铝价小幅反弹,但宏观压力始终是有色商品上方压力;去库速度放缓但库存绝对值降至近五年最低点,仓单库存持续下滑,挤仓风险未缓解。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=a4338520af13e102c5def38b72f94f2a",
+      "source": "华泰期货/慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "海外升贴水走弱、国内去库放缓,谨慎看弱",
+      "summary": "海外升贴水环比继续走弱,国内近期去库速度放缓、升贴水下行,整体信号偏空;但低仓单问题尚未解决、近端虚实比高企,谨慎看弱,保税区库存与俄铝仓单或流出补充供给。",
+      "url": "https://qihuo.jin10.com/flashDetail.html?id=20261103083801825800",
+      "source": "永安期货/金十期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "海外升水持续走强,去库放缓但仓单下滑",
+      "summary": "油价回落铝价小幅反弹,但宏观压力始终是有色商品上方压力;去库速度放缓但库存绝对值降至近五年最低点,仓单库存持续下滑,挤仓风险未缓解。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=a4338520af13e102c5def38b72f94f2a",
+      "source": "华泰期货/慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "海外升贴水走弱、国内去库放缓,谨慎看弱",
+      "summary": "海外升贴水环比继续走弱,国内近期去库速度放缓、升贴水下行,整体信号偏空;但低仓单问题尚未解决、近端虚实比高企,谨慎看弱,保税区库存与俄铝仓单或流出补充供给。",
+      "url": "https://qihuo.jin10.com/flashDetail.html?id=20261103083801825800",
+      "source": "永安期货/金十期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "反弹至区间上沿可关注沽空机会",
+      "summary": "低库存支撑下短期铝价难大幅杀跌，但内外比价收窄、现货升水回落制约反弹高度，反弹至区间上沿后可关注沽空机会。",
+      "url": "https://www.sgpjbg.com/searchtag/27468351.html",
+      "source": "三个皮匠报告"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "沪铝短期预计维持震荡运行格局",
+      "summary": "沪铝短期维持震荡，进一步向上突破需更多宏观利好或产业超预期信号催化。",
+      "url": "https://www.sgpjbg.com/searchtag/27468351.html",
+      "source": "三个皮匠报告"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "反弹至区间上沿可关注沽空机会",
+      "summary": "低库存支撑下短期铝价难大幅杀跌，但内外比价收窄、现货升水回落制约反弹高度，反弹至区间上沿后可关注沽空机会。",
+      "url": "https://www.sgpjbg.com/searchtag/27468351.html",
+      "source": "三个皮匠报告"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "沪铝短期预计维持震荡运行格局",
+      "summary": "沪铝短期维持震荡，进一步向上突破需更多宏观利好或产业超预期信号催化。",
+      "url": "https://www.sgpjbg.com/searchtag/27468351.html",
+      "source": "三个皮匠报告"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "光大期货铝月报：去库近尾，支撑衰减",
+      "summary": "11月淡季下游开工进一步下滑，去库出现尾声特征，铝价最大支撑力边际衰减；预计11月铝价重心随市场情绪回落，近强远弱格局持续；警惕美元与12月FOMC加息动态反复或去库超预期表现。",
+      "url": "https://market.cnal.com/analysis/2026/11-02/1793582678671614.shtml"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "中邮证券：铝近强远弱格局延续，年内偏紧",
+      "summary": "三地去库局面延续，开工率维持高位验证需求强势，强基本面对冲宏观流动性冲击；市场预期27年中东部分复产、印尼项目通电调试，远期供给松动；年内电解铝供需偏紧，国内铝价有望继续上行，权益建议逢高减仓、商品建议正套。",
+      "url": "https://m.10jqka.com.cn/20261102/c681350661.shtml"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "宏源早评：沪铝暂时观望，关注支撑压力位",
+      "summary": "国内电解铝社会库存量环比连降，或使沪铝价格有所调整；东南亚新建与欧美停产及中东产能存投爬复产预期；交易策略暂时观望，关注21500-22500附近支撑及23900-24500附近压力。",
+      "url": "https://m.10jqka.com.cn/20261102/c681338139.shtml"
+    },
+    {
+      "institution": "上海有色网(SMM)",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "SMM：11月国内铝锭库存延续波动下行，中枢下移至50万吨附近",
+      "summary": "供应端主导去库逻辑，上期所暂停铝期货保税交割削弱进口冲击即时性；SMM预计11月铝锭库存波动下行，低点有望短暂下探50万吨下方，需跟踪出库量、厂库去化及保税流转。",
+      "url": "https://hq.smm.cn/aluminum/content/104189795"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "兴业期货:铝低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://m.cnal.com/news/671613/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "科技板块动荡,黄金遭受流动性冲击(铝:全球低库存支撑铝价抗跌)",
+      "summary": "国内电解铝现货库存降至54.9万吨,沪铝月差扩大至罕见1000元,废铝补充不足,去库或探低至40万吨,铝价23000往上仍有空间。",
+      "url": "https://new.qq.com/rain/a/20261103A02ZBE00",
+      "source": "中信建投证券研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(国泰君安期货)",
+      "summary": "只要节后库存回升幅度有限、旺季消费兑现、华南高升水未明显回落,铝价较难形成流畅下跌趋势;若信号共振才可能打开趋势性下行通道。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "国泰君安期货/云金属"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压(铝:近强远弱格局延续)",
+      "summary": "铝在宏观不利情况下逆势走高,三地去库延续,强基本面对冲短期宏观流动性冲击;电解铝供需在年内依然偏紧,国内铝价有望在年内继续上行。",
+      "url": "https://field.10jqka.com.cn/20261102/c681350661.shtml",
+      "source": "中邮证券/同花顺"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "兴业期货:铝低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://m.cnal.com/news/671613/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "科技板块动荡,黄金遭受流动性冲击(铝:全球低库存支撑铝价抗跌)",
+      "summary": "国内电解铝现货库存降至54.9万吨,沪铝月差扩大至罕见1000元,废铝补充不足,去库或探低至40万吨,铝价23000往上仍有空间。",
+      "url": "https://new.qq.com/rain/a/20261103A02ZBE00",
+      "source": "中信建投证券研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(国泰君安期货)",
+      "summary": "只要节后库存回升幅度有限、旺季消费兑现、华南高升水未明显回落,铝价较难形成流畅下跌趋势;若信号共振才可能打开趋势性下行通道。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "国泰君安期货/云金属"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压(铝:近强远弱格局延续)",
+      "summary": "铝在宏观不利情况下逆势走高,三地去库延续,强基本面对冲短期宏观流动性冲击;电解铝供需在年内依然偏紧,国内铝价有望在年内继续上行。",
+      "url": "https://field.10jqka.com.cn/20261102/c681350661.shtml",
+      "source": "中邮证券/同花顺"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "兴业期货:铝低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://m.cnal.com/news/671613/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "科技板块动荡,黄金遭受流动性冲击(铝:全球低库存支撑铝价抗跌)",
+      "summary": "国内电解铝现货库存降至54.9万吨,沪铝月差扩大至罕见1000元,废铝补充不足,去库或探低至40万吨,铝价23000往上仍有空间。",
+      "url": "https://new.qq.com/rain/a/20261103A02ZBE00",
+      "source": "中信建投证券研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(国泰君安期货)",
+      "summary": "只要节后库存回升幅度有限、旺季消费兑现、华南高升水未明显回落,铝价较难形成流畅下跌趋势;若信号共振才可能打开趋势性下行通道。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "国泰君安期货/云金属"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压(铝:近强远弱格局延续)",
+      "summary": "铝在宏观不利情况下逆势走高,三地去库延续,强基本面对冲短期宏观流动性冲击;电解铝供需在年内依然偏紧,国内铝价有望在年内继续上行。",
+      "url": "https://field.10jqka.com.cn/20261102/c681350661.shtml",
+      "source": "中邮证券/同花顺"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "兴业期货:铝低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://m.cnal.com/news/671613/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "科技板块动荡,黄金遭受流动性冲击(铝:全球低库存支撑铝价抗跌)",
+      "summary": "国内电解铝现货库存降至54.9万吨,沪铝月差扩大至罕见1000元,废铝补充不足,去库或探低至40万吨,铝价23000往上仍有空间。",
+      "url": "https://new.qq.com/rain/a/20261103A02ZBE00",
+      "source": "中信建投证券研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(国泰君安期货)",
+      "summary": "只要节后库存回升幅度有限、旺季消费兑现、华南高升水未明显回落,铝价较难形成流畅下跌趋势;若信号共振才可能打开趋势性下行通道。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "国泰君安期货/云金属"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压(铝:近强远弱格局延续)",
+      "summary": "铝在宏观不利情况下逆势走高,三地去库延续,强基本面对冲短期宏观流动性冲击;电解铝供需在年内依然偏紧,国内铝价有望在年内继续上行。",
+      "url": "https://field.10jqka.com.cn/20261102/c681350661.shtml",
+      "source": "中邮证券/同花顺"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "兴业期货:铝低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://m.cnal.com/news/671613/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "科技板块动荡,黄金遭受流动性冲击(铝:全球低库存支撑铝价抗跌)",
+      "summary": "国内电解铝现货库存降至54.9万吨,沪铝月差扩大至罕见1000元,废铝补充不足,去库或探低至40万吨,铝价23000往上仍有空间。",
+      "url": "https://new.qq.com/rain/a/20261103A02ZBE00",
+      "source": "中信建投证券研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(国泰君安期货)",
+      "summary": "只要节后库存回升幅度有限、旺季消费兑现、华南高升水未明显回落,铝价较难形成流畅下跌趋势;若信号共振才可能打开趋势性下行通道。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "国泰君安期货/云金属"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压(铝:近强远弱格局延续)",
+      "summary": "铝在宏观不利情况下逆势走高,三地去库延续,强基本面对冲短期宏观流动性冲击;电解铝供需在年内依然偏紧,国内铝价有望在年内继续上行。",
+      "url": "https://field.10jqka.com.cn/20261102/c681350661.shtml",
+      "source": "中邮证券/同花顺"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "兴业期货:铝低库存托底、复产压顶,铝价区间震荡",
+      "summary": "低库存托底、弱需求与加息预期压顶,铝价以区间震荡对待;当前铝价运行至区间上沿,风险收益比偏向空头。",
+      "url": "https://m.cnal.com/news/671613/",
+      "source": "兴业期货/世铝网"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "科技板块动荡,黄金遭受流动性冲击(铝:全球低库存支撑铝价抗跌)",
+      "summary": "国内电解铝现货库存降至54.9万吨,沪铝月差扩大至罕见1000元,废铝补充不足,去库或探低至40万吨,铝价23000往上仍有空间。",
+      "url": "https://new.qq.com/rain/a/20261103A02ZBE00",
+      "source": "中信建投证券研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(国泰君安期货)",
+      "summary": "只要节后库存回升幅度有限、旺季消费兑现、华南高升水未明显回落,铝价较难形成流畅下跌趋势;若信号共振才可能打开趋势性下行通道。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "国泰君安期货/云金属"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压(铝:近强远弱格局延续)",
+      "summary": "铝在宏观不利情况下逆势走高,三地去库延续,强基本面对冲短期宏观流动性冲击;电解铝供需在年内依然偏紧,国内铝价有望在年内继续上行。",
+      "url": "https://field.10jqka.com.cn/20261102/c681350661.shtml",
+      "source": "中邮证券/同花顺"
+    },
+    {
+      "institution": "云财富期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "沪铝短期震荡运行 氧化铝成本有支撑",
+      "summary": "氧化铝矿石成本仍有支撑但国内运行产能周度减37万吨、供应过剩难改；电解铝宏观偏压力来自美国通胀顽固支撑加息预期与海外投复产推进，基本面多空互现、社会库存延续去化，预计短期震荡。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/02/4b4ff607-9d914745-01a1-aafe181a-3c3d_2026.html?columnId=4028c7ca-39905444-0139-906724f5-0275&referCode=fnfxqh",
+      "source": "云财富期货/中国经济信息网"
+    },
+    {
+      "institution": "云财富期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "沪铝短期震荡运行 氧化铝成本有支撑",
+      "summary": "氧化铝矿石成本仍有支撑但国内运行产能周度减37万吨、供应过剩难改；电解铝宏观偏压力来自美国通胀顽固支撑加息预期与海外投复产推进，基本面多空互现、社会库存延续去化，预计短期震荡。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/02/4b4ff607-9d914745-01a1-aafe181a-3c3d_2026.html?columnId=4028c7ca-39905444-0139-906724f5-0275&referCode=fnfxqh",
+      "source": "云财富期货/中国经济信息网"
+    },
+    {
+      "institution": "云财富期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "沪铝价格短期震荡运行,氧化铝成本存在支撑",
+      "summary": "国产矿安全检查扰动、几内亚矿石成本坚挺;国内运行产能周度减37万吨,供应过剩难改;社会库存延续去化,预计沪铝短期震荡运行,关注中东复产与宏观情绪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/02/4b4ff607-9d914745-01a1-aafe181a-3c3d_2026.html",
+      "source": "云财富期货/中国经济信息网"
+    },
+    {
+      "institution": "云财富期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "沪铝价格短期震荡运行,氧化铝成本存在支撑",
+      "summary": "国产矿安全检查扰动、几内亚矿石成本坚挺;国内运行产能周度减37万吨,供应过剩难改;社会库存延续去化,预计沪铝短期震荡运行,关注中东复产与宏观情绪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/02/4b4ff607-9d914745-01a1-aafe181a-3c3d_2026.html",
+      "source": "云财富期货/中国经济信息网"
+    },
+    {
+      "institution": "云财富期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "沪铝价格短期震荡运行,氧化铝成本存在支撑",
+      "summary": "国产矿安全检查扰动、几内亚矿石成本坚挺;国内运行产能周度减37万吨,供应过剩难改;社会库存延续去化,预计沪铝短期震荡运行,关注中东复产与宏观情绪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/02/4b4ff607-9d914745-01a1-aafe181a-3c3d_2026.html",
+      "source": "云财富期货/中国经济信息网"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "有色金属铝月度报告:国内旺淡转换,海外产量回升,沪铝承压-261102",
+      "summary": "国内电解铝运行产能受限,海外产量同比减幅收窄、有新投产预期;国内铝材旺季向淡季转换;沪铝盘面上方有限,预计震荡偏弱,单边逢高空。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=a920285c8e3b2750955ec3831d3508dc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "氧化铝低位磨底电解铝震荡运行",
+      "summary": "电解铝处于低库存与近月偏紧托底、现货高位承接不足、需求预期边际转弱的组合;低库存支撑近月,升水回落及淡季预期制约上方,短期高位震荡运行,主力参考22500-24500。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "有色金属铝月度报告:国内旺淡转换,海外产量回升,沪铝承压-261102",
+      "summary": "国内电解铝运行产能受限,海外产量同比减幅收窄、有新投产预期;国内铝材旺季向淡季转换;沪铝盘面上方有限,预计震荡偏弱,单边逢高空。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=a920285c8e3b2750955ec3831d3508dc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "氧化铝低位磨底电解铝震荡运行",
+      "summary": "电解铝处于低库存与近月偏紧托底、现货高位承接不足、需求预期边际转弱的组合;低库存支撑近月,升水回落及淡季预期制约上方,短期高位震荡运行,主力参考22500-24500。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "有色金属铝月度报告:国内旺淡转换,海外产量回升,沪铝承压-261102",
+      "summary": "国内电解铝运行产能受限,海外产量同比减幅收窄、有新投产预期;国内铝材旺季向淡季转换;沪铝盘面上方有限,预计震荡偏弱,单边逢高空。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=a920285c8e3b2750955ec3831d3508dc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "氧化铝低位磨底电解铝震荡运行",
+      "summary": "电解铝处于低库存与近月偏紧托底、现货高位承接不足、需求预期边际转弱的组合;低库存支撑近月,升水回落及淡季预期制约上方,短期高位震荡运行,主力参考22500-24500。",
+      "url": "https://www.cnal.com/market_3baVJKe/",
+      "source": "世铝网"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "沪铝：国内铝材旺季渐向淡季转换，海外电解铝日均产量回升",
+      "summary": "海外电解铝产量同比减幅收窄、日均产量环比回升，明年有新投产预期，基本面支撑转弱，沪铝上方承压，反弹空。",
+      "url": "https://m.hibor.net/wap_detail.aspx?id=a920285c8e3b2750955ec3831d3508dc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "长城期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色铝产业周报：四季度高位宽幅震荡",
+      "summary": "四季度剩余时间维持22500-25000元/吨高位宽幅震荡，11月窄幅波动、12月重心或下移；近期22500-23000区间看多、24500以上看弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=af70c490c5e1281b7a2f940d0f9a4a65",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "长城期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色铝产业周报：四季度高位宽幅震荡",
+      "summary": "四季度剩余时间维持22500-25000元/吨高位宽幅震荡，11月窄幅波动、12月重心或下移；近期22500-23000区间看多、24500以上看弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=af70c490c5e1281b7a2f940d0f9a4a65",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "有色金属铝月度报告:国内旺淡转换,海外产量回升,沪铝承压",
+      "summary": "国内电解铝运行产能仍受限,海外产量同比减幅收窄且有新投产预期,供给端支撑松动;国内铝材旺季渐向淡季转换,需求有转弱预期;沪铝盘面上方有限,预计震荡偏弱,单边逢高空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a920285c8e3b2750955ec3831d3508dc",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "中财网",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铜铝库存双降支撑价格，铝看库存拐点",
+      "summary": "铝端新疆新产能释放节奏温和，成本持稳叠加低库存形成较强价格托底；短期铝非趋势性下跌，而是高位震荡中的结构性机会，铝看库存拐点，受益于显性库存持续去化与淡季前主动补库窗口。",
+      "url": "https://cfi.net.cn/p20261101000296.html"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "国内旺淡转换、海外产量回升，沪铝承压",
+      "summary": "国内铝材旺季逐渐向淡季转换，需求端支撑减弱；下游采购谨慎、现货成交一般，铝现货升水走弱；电解铝运行产能受限、周产量持平，国内现货库存去化，LME铝库存续减且同比低位，对价格形成支撑；预计震荡偏弱，单边逢高空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a920285c8e3b2750955ec3831d3508dc",
+      "source": "国联期货/慧博投研资讯"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "国内旺淡转换、海外产量回升，沪铝承压",
+      "summary": "国内铝材旺季逐渐向淡季转换，需求端支撑减弱；下游采购谨慎、现货成交一般，铝现货升水走弱；电解铝运行产能受限、周产量持平，国内现货库存去化，LME铝库存续减且同比低位，对价格形成支撑；预计震荡偏弱，单边逢高空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a920285c8e3b2750955ec3831d3508dc",
+      "source": "国联期货/慧博投研资讯"
+    },
+    {
+      "institution": "中财网",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铜铝库存双降支撑价格 高位震荡存结构性机会",
+      "summary": "截至10月30日沪铝均价环比上涨，国内铝锭社会库存降至52.77万吨单周减2.39万吨；铝端新疆新产能释放节奏温和、成本持稳叠加低库存形成价格托底，高位震荡中存结构性机会。",
+      "url": "https://cfi.net.cn/p20261101000296.html",
+      "source": "中财网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "11月铝观点：宏观正面叠加基本面稳健 震荡偏强",
+      "summary": "海外降息预期叠加国内积极政策信号共振支撑风险偏好；国内运行产能维持高位但天花板约束逐步体现，库存去化放缓但绝对库存仍处中低位，铝估值中枢相对偏低，预计铝价震荡偏强。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货/同花顺"
+    },
+    {
+      "institution": "中财网",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "铜铝库存双降支撑价格 高位震荡存结构性机会",
+      "summary": "截至10月30日沪铝均价环比上涨，国内铝锭社会库存降至52.77万吨单周减2.39万吨；铝端新疆新产能释放节奏温和、成本持稳叠加低库存形成价格托底，高位震荡中存结构性机会。",
+      "url": "https://cfi.net.cn/p20261101000296.html",
+      "source": "中财网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "11月铝观点：宏观正面叠加基本面稳健 震荡偏强",
+      "summary": "海外降息预期叠加国内积极政策信号共振支撑风险偏好；国内运行产能维持高位但天花板约束逐步体现，库存去化放缓但绝对库存仍处中低位，铝估值中枢相对偏低，预计铝价震荡偏强。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货/同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "11月铝观点:宏观正面叠加基本面稳健,铝价震荡偏强",
+      "summary": "海外降息预期叠加国内积极政策信号共振支撑价格,国内运行产能高位但天花板约束体现,海外供给脆弱;库存去化放缓但绝对库存仍中低位,铝价有望震荡偏强,区间2.08-2.2万。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货/同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "11月铝观点:宏观正面叠加基本面稳健,铝价震荡偏强",
+      "summary": "海外降息预期叠加国内积极政策信号共振支撑价格,国内运行产能高位但天花板约束体现,海外供给脆弱;库存去化放缓但绝对库存仍中低位,铝价有望震荡偏强,区间2.08-2.2万。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货/同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "11月铝观点:宏观正面叠加基本面稳健,铝价震荡偏强",
+      "summary": "海外降息预期叠加国内积极政策信号共振支撑价格,国内运行产能高位但天花板约束体现,海外供给脆弱;库存去化放缓但绝对库存仍中低位,铝价有望震荡偏强,区间2.08-2.2万。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货/同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "中信期货研究有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观上海外降息预期叠加国内积极政策信号共振支撑价格;供应端运行产能维持高位、海外扰动凸显供给脆弱性;库存去化放缓但绝对库存中低位;铝价有望呈现震荡偏强,价格区间关注2.08-2.2W。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "中信期货研究有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观上海外降息预期叠加国内积极政策信号共振支撑价格;供应端运行产能维持高位、海外扰动凸显供给脆弱性;库存去化放缓但绝对库存中低位;铝价有望呈现震荡偏强,价格区间关注2.08-2.2W。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "中信期货研究有色与新材料会议纪要(11月铝观点)",
+      "summary": "宏观上海外降息预期叠加国内积极政策信号共振支撑价格;供应端运行产能维持高位、海外扰动凸显供给脆弱性;库存去化放缓但绝对库存中低位;铝价有望呈现震荡偏强,价格区间关注2.08-2.2W。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "同花顺"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "沪铝：旺季渐向淡季转换，海外日均产量回升",
+      "summary": "海外电解铝产量同比减幅收窄、日均环比回升且明年有新投产预期，基本面支撑转弱、宏观担忧加深，沪铝上方承压，建议反弹空。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=b7d3461afb4950b6bc26bf9367e6fd06",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "沪铝：旺季渐向淡季转换，海外日均产量回升",
+      "summary": "海外电解铝产量同比减幅收窄、日均环比回升且明年有新投产预期，基本面支撑转弱、宏观担忧加深，沪铝上方承压，建议反弹空。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=b7d3461afb4950b6bc26bf9367e6fd06",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "强现实弱预期矛盾扩大，多近空远",
+      "summary": "银河期货认为四季度有望维持去库、月差back滚动操作与内外反套仍有空间支撑近月；远月因季节性累库及明年过剩预期承压，策略上多近空远。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpr2828845.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "强现实弱预期矛盾扩大，多近空远",
+      "summary": "银河期货认为四季度有望维持去库、月差back滚动操作与内外反套仍有空间支撑近月；远月因季节性累库及明年过剩预期承压，策略上多近空远。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpr2828845.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "强现实弱预期矛盾扩大，多近空远",
+      "summary": "银河期货认为四季度有望维持去库、月差back滚动操作与内外反套仍有空间支撑近月；远月因季节性累库及明年过剩预期承压，策略上多近空远。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpr2828845.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "强现实弱预期矛盾扩大，多近空远",
+      "summary": "银河期货认为四季度有望维持去库、月差back滚动操作与内外反套仍有空间支撑近月；远月因季节性累库及明年过剩预期承压，策略上多近空远。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpr2828845.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(申银万国期货)",
+      "summary": "在宏观不至于太过激进前提假设下,10月市场仍有望维持高位震荡,年底或是趋势性转变的重要观察节点。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "申银万国期货/云金属"
+    },
+    {
+      "institution": "期货日报",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(期货日报分析)",
+      "summary": "铝价仍将获得支撑,但上行空间相对受限,强现实与弱预期反复拉锯。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "期货日报/云金属"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(申银万国期货)",
+      "summary": "在宏观不至于太过激进前提假设下,10月市场仍有望维持高位震荡,年底或是趋势性转变的重要观察节点。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "申银万国期货/云金属"
+    },
+    {
+      "institution": "期货日报",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(期货日报分析)",
+      "summary": "铝价仍将获得支撑,但上行空间相对受限,强现实与弱预期反复拉锯。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "期货日报/云金属"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(申银万国期货)",
+      "summary": "在宏观不至于太过激进前提假设下,10月市场仍有望维持高位震荡,年底或是趋势性转变的重要观察节点。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "申银万国期货/云金属"
+    },
+    {
+      "institution": "期货日报",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(期货日报分析)",
+      "summary": "铝价仍将获得支撑,但上行空间相对受限,强现实与弱预期反复拉锯。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "期货日报/云金属"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(申银万国期货)",
+      "summary": "在宏观不至于太过激进前提假设下,10月市场仍有望维持高位震荡,年底或是趋势性转变的重要观察节点。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "申银万国期货/云金属"
+    },
+    {
+      "institution": "期货日报",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(期货日报分析)",
+      "summary": "铝价仍将获得支撑,但上行空间相对受限,强现实与弱预期反复拉锯。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "期货日报/云金属"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(申银万国期货)",
+      "summary": "在宏观不至于太过激进前提假设下,10月市场仍有望维持高位震荡,年底或是趋势性转变的重要观察节点。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "申银万国期货/云金属"
+    },
+    {
+      "institution": "期货日报",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(期货日报分析)",
+      "summary": "铝价仍将获得支撑,但上行空间相对受限,强现实与弱预期反复拉锯。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "期货日报/云金属"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(申银万国期货)",
+      "summary": "在宏观不至于太过激进前提假设下,10月市场仍有望维持高位震荡,年底或是趋势性转变的重要观察节点。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "申银万国期货/云金属"
+    },
+    {
+      "institution": "期货日报",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "铝价四季度:难涨(期货日报分析)",
+      "summary": "铝价仍将获得支撑,但上行空间相对受限,强现实与弱预期反复拉锯。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzIxMDA5MDc1OA==&mid=2653183376&idx=2&sn=814405f0e297399431459b416fa67003&chksm=8db659a7abd32d083f54d7536321e57abdd2c56beb3c48af9c6e78b1b09faee9347fca41f253#rd",
+      "source": "期货日报/云金属"
+    },
+    {
+      "institution": "华西期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "华西期货：沪铝区间震荡，低库存支撑",
+      "summary": "国内电解铝社会库存延续去库至同期低位，LME库存亦处同期低位，为价格提供强劲底部支撑；美联储维持利率不变后远期利率收紧预期压制，短期沪铝区间内震荡运行。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzY4NTMxMDM0MA==&mid=2247486301&idx=1&sn=827a8e131cf7549c101562d97adee3dc&chksm=f2589793eecfadc42f8f8c35ae6623445e4597c6a2eab01c6526e3e16f6e8dc56ce85a8c5e90#rd"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "按终端需求推演11月中旬后国内铝或趋于累库",
+      "summary": "中东铝厂按序复产、印尼新投释放;新能源增速放缓,光伏新增装机同比-53.9%;去库强于预期源于铝材出口走弱慢于预期及废铝短缺下原铝替代,11月中旬后国内铝或趋于累库,远月仍有近3000元下跌空间。",
+      "url": "https://news.zgw.com/newsDetail/2566031",
+      "source": "混沌天成期货/中钢网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "按终端需求推演11月中旬后国内铝或趋于累库",
+      "summary": "中东铝厂按序复产、印尼新投释放;新能源增速放缓,光伏新增装机同比-53.9%;去库强于预期源于铝材出口走弱慢于预期及废铝短缺下原铝替代,11月中旬后国内铝或趋于累库,远月仍有近3000元下跌空间。",
+      "url": "https://news.zgw.com/newsDetail/2566031",
+      "source": "混沌天成期货/中钢网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "按终端需求推演11月中旬后国内铝或趋于累库",
+      "summary": "中东铝厂按序复产、印尼新投释放;新能源增速放缓,光伏新增装机同比-53.9%;去库强于预期源于铝材出口走弱慢于预期及废铝短缺下原铝替代,11月中旬后国内铝或趋于累库,远月仍有近3000元下跌空间。",
+      "url": "https://news.zgw.com/newsDetail/2566031",
+      "source": "混沌天成期货/中钢网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "有色与新材料2026年四季度策略报告(铝)",
+      "summary": "年内中东复产和印尼投产冲击有限,供需延续趋紧,预计电解铝价格有望高位震荡;四季度主力运行区间22500-25500元/吨。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7928212a90a415c03a2a188c5f534341",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "有色与新材料2026年四季度策略报告(铝)",
+      "summary": "年内中东复产和印尼投产冲击有限,供需延续趋紧,预计电解铝价格有望高位震荡;四季度主力运行区间22500-25500元/吨。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7928212a90a415c03a2a188c5f534341",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "有色与新材料2026年四季度策略报告(铝)",
+      "summary": "年内中东复产和印尼投产冲击有限,供需延续趋紧,预计电解铝价格有望高位震荡;四季度主力运行区间22500-25500元/吨。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7928212a90a415c03a2a188c5f534341",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "有色与新材料2026年四季度策略报告(铝)",
+      "summary": "年内中东复产和印尼投产冲击有限,供需延续趋紧,预计电解铝价格有望高位震荡;四季度主力运行区间22500-25500元/吨。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7928212a90a415c03a2a188c5f534341",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "有色与新材料2026年四季度策略报告(铝)",
+      "summary": "年内中东复产和印尼投产冲击有限,供需延续趋紧,预计电解铝价格有望高位震荡;四季度主力运行区间22500-25500元/吨。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7928212a90a415c03a2a188c5f534341",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "有色与新材料2026年四季度策略报告(铝)",
+      "summary": "年内中东复产和印尼投产冲击有限,供需延续趋紧,预计电解铝价格有望高位震荡;四季度主力运行区间22500-25500元/吨。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7928212a90a415c03a2a188c5f534341",
+      "source": "中信期货/慧博投研资讯"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "铝系周报：铝月差扩大 氧化铝整体承压",
+      "summary": "因市场对明年利润收缩的预期远月出现快速下跌，四季度维持逢高看空观点，价格运行重心逐月下移，短期反弹、远月仍承压。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkzNDcyMDA0OQ==&mid=2247520155&idx=3&sn=42d6dd88ab46f0e39d4f9ead70009d2b&chksm=c339958c3a06bd711a7404fa32719d5bbd0609174646dd030c7b6553d62e0cfc3edbc95c182d"
+    },
+    {
+      "institution": "中信证券",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "中信证券：Q4国内铝价22500元/吨，中期供给压力上升",
+      "summary": "印尼扩产及中东复产使中期电解铝供给压力上升，但海外边际产能成本及新增项目回报要求仍为铝价提供支撑，预计26Q4国内铝价22500元/吨。",
+      "url": "https://flash.jin10.com/detail/20261027082551694800"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-27",
+      "stance": "bullish",
+      "title": "超跌反弹,但远期海外供给缺口趋于收窄",
+      "summary": "国内社库和仓单同步去库、现货基差升水扩大,短期超跌反弹驱动压过远期供给过剩预期;但中东复产和印尼产能加持下远期海外铝供给缺口收窄,上行空间不宜高估。",
+      "url": "https://flash.jin10.com/detail/20261027205213668800",
+      "source": "申银万国期货/金十数据"
+    },
+    {
+      "institution": "中信证券",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "Q4大宗商品展望:预计26Q4国内铝价22500元/吨",
+      "summary": "印尼扩产及中东复产使中期电解铝供给压力上升,但海外边际产能成本及新增项目投资回报要求仍为铝价提供支撑,预计26Q4国内铝价为22500元/吨。",
+      "url": "http://jin10.com/?pslz",
+      "source": "中信证券/金十数据"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-27",
+      "stance": "bullish",
+      "title": "超跌反弹,但远期海外供给缺口趋于收窄",
+      "summary": "国内社库和仓单同步去库、现货基差升水扩大,短期超跌反弹驱动压过远期供给过剩预期;但中东复产和印尼产能加持下远期海外铝供给缺口收窄,上行空间不宜高估。",
+      "url": "https://flash.jin10.com/detail/20261027205213668800",
+      "source": "申银万国期货/金十数据"
+    },
+    {
+      "institution": "中信证券",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "Q4大宗商品展望:预计26Q4国内铝价22500元/吨",
+      "summary": "印尼扩产及中东复产使中期电解铝供给压力上升,但海外边际产能成本及新增项目投资回报要求仍为铝价提供支撑,预计26Q4国内铝价为22500元/吨。",
+      "url": "http://jin10.com/?pslz",
+      "source": "中信证券/金十数据"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-10-27",
+      "stance": "bullish",
+      "title": "超跌反弹,但远期海外供给缺口趋于收窄",
+      "summary": "国内社库和仓单同步去库、现货基差升水扩大,短期超跌反弹驱动压过远期供给过剩预期;但中东复产和印尼产能加持下远期海外铝供给缺口收窄,上行空间不宜高估。",
+      "url": "https://flash.jin10.com/detail/20261027205213668800",
+      "source": "申银万国期货/金十数据"
+    },
+    {
+      "institution": "中信证券",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "Q4大宗商品展望:预计26Q4国内铝价22500元/吨",
+      "summary": "印尼扩产及中东复产使中期电解铝供给压力上升,但海外边际产能成本及新增项目投资回报要求仍为铝价提供支撑,预计26Q4国内铝价为22500元/吨。",
+      "url": "http://jin10.com/?pslz",
+      "source": "中信证券/金十数据"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-27",
+      "stance": "neutral",
+      "title": "沪铝旺季尾声刚需托底（兴业期货）",
+      "summary": "低库存与复产预期拉锯，阶段性反弹仍可期，但远端供应压力封住上方高度，追高性价比不高。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-27/doc-iniwrqsv8899449.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "沪铝需求端迎来支撑（华联期货）",
+      "summary": "预计本周有望维持低位震荡反弹，建议中线低位买入，沪铝支撑位22350元/吨；电网投资、储能等新兴领域增长对冲传统下滑。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-26/doc-iniwprzv5527541.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "CFC金属研究",
+      "date": "2026-10-25",
+      "stance": "bullish",
+      "title": "铝产业链周报：市场情绪改善，有色止跌企稳",
+      "summary": "市场情绪改善，有色止跌企稳；沪铝短期仍以反弹看待，中东铝厂复产与检修并存、LME铝库存下滑、国内铝锭及铝棒去库、现货升水走强，基本面支撑尚可。",
+      "url": ""
+    },
+    {
+      "institution": "华宝期货",
+      "date": "2026-10-22",
+      "stance": "neutral",
+      "title": "华宝期货：铝短期区间修复，去库仍有支撑",
+      "summary": "国内铝锭库存去库恢复，但海外复产及新投产仍压制盘面情绪；下游开工率回升、旺季成色不足，铝价预计短期区间修复。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7b084e388575d082065f0714b12cbb01"
+    },
+    {
+      "institution": "CFC金属研究",
+      "date": "2026-10-21",
+      "stance": "neutral",
+      "title": "印尼电解铝投产优势与政策影响分析",
+      "summary": "分析印尼电解铝投产优势（低电价、铝资源储量、税收政策）与政策限制，海外电解铝产能逐步释放，投产利润可持续性随产能释放而减弱，长期或增加供应。",
+      "url": ""
+    },
+    {
+      "institution": "CFC金属研究",
+      "date": "2026-10-21",
+      "stance": "neutral",
+      "title": "印尼氧化铝出口增量与进口放量分析",
+      "summary": "中国氧化铝1-8月出口同比增23.5%、8月净出口主要流向俄罗斯；同时进口放量（印尼占比高）挤压国内高成本产能，后续方向取决于海外电解铝投产进度。",
+      "url": ""
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-21",
+      "stance": "bearish",
+      "title": "国泰君安期货：铝短期小幅反弹，中长期逢高沽空",
+      "summary": "电解铝单边仍维持逢高沽空思路；上周大幅下跌因远期供应过剩预期升温，但库存单周去库6万吨、现货升水走强，短期或小幅反弹，中长期仍偏空。",
+      "url": "https://youse.m.mysteel.com/a/26102109/DC9EB75718F0FDA7_abc.html"
+    },
+    {
+      "institution": "中航期货",
+      "date": "2026-10-21",
+      "stance": "neutral",
+      "title": "中航期货：多空交织，沪铝区域磨底震荡",
+      "summary": "铝基本面存支撑但上方压力未解除，美联储加息预期反复、美元高位，叠加消费淡季临近需求边际走弱；铝价维持区域磨底震荡。",
+      "url": "https://www.cnal.com/market-%E6%B2%AA%E9%93%9D%E5%A4%A7%E6%B6%A8/"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-10-20",
+      "stance": "bearish",
+      "title": "迈科期货：铝中期重心回落，远月看空",
+      "summary": "海外产能持续释放，明年过剩预期带来远月看空预期；中国快速去库、现货高升水短期支撑强，大跌后有所反弹，中期价格重心逐步回落。",
+      "url": "https://m.10jqka.com.cn/20261020/c680861765.shtml"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-20",
+      "stance": "bullish",
+      "title": "国信期货：沪铝延续减仓反弹，关注低多机会",
+      "summary": "中东局势前景不明，沪铝延续减仓反弹；远月合约受宏观偏空与远期供应修复压制相对承压；操作上仍可关注低多机会，轻仓持有为宜。",
+      "url": "https://www.cnal.com/market-%E6%B2%AA%E9%93%9D%E5%A4%A7%E6%B6%A8/"
+    },
+    {
+      "institution": "中衍期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "多空因素相互角力 铝系品种分化震荡运行（中衍期货）",
+      "summary": "沪铝处于极低库存刚性供给的底部支撑与宏观利率压制、旺季成色温和的顶部约束之间，预计23000-23600元/吨区间震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-20/doc-inivvsvq0765299.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-19",
+      "stance": "bearish",
+      "title": "兴期研究：沪铝空头格局，重心承压",
+      "summary": "宏观紧缩预期仍压制反弹空间，铝价重心大概率承压运行；但国内供给刚性、社会库存偏低及LME低库存现实限制下方空间，暂不看深跌。",
+      "url": "https://goodsfu.10jqka.com.cn/20261019/c680841095.shtml"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-10-18",
+      "stance": "bearish",
+      "title": "信达期货：铝价偏弱震荡，区间拉锯",
+      "summary": "宏观偏鹰与内需趋弱压制盘面高度，低库存去库托底现货；短期铝价预计维持偏弱震荡、区间拉锯，缺乏趋势性方向；可支撑位小仓位布局多单。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=715a9b3c105f9501fb8d9aee1febd12d"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-16",
+      "stance": "bullish",
+      "title": "华泰期货：铝去库节奏向好，短期回调给予买入保值",
+      "summary": "美国CPI超预期加重加息预期，但铝近月受仓单下滑和强消费支撑，至少26年4季度将继续保持短缺；宏观压力造成的短期回调将给予买入保值机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ffcc37bf281a366143edaa96bf4fbabe"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-10-16",
+      "stance": "bearish",
+      "title": "铜冠金源期货：宏观压制边际缓和，沪铝偏弱震荡",
+      "summary": "宏观压制边际缓和，沪铝压制有减；但加息预期反复与需求弹性有限制约反弹高度，预计铝价维持偏弱震荡格局。",
+      "url": "https://www.cnal.com/market-%E6%B2%AA%E9%93%9D%E5%A4%A7%E6%B6%A8/"
+    },
+    {
+      "institution": "CFC金属研究",
+      "date": "2026-10-11",
+      "stance": "bearish",
+      "title": "铝产业链周报：宏观情绪偏空，沪铝弱势运行",
+      "summary": "宏观情绪中性偏空，沪铝弱势运行；铝价大幅回调后下游采购积极、现货升水仍有支撑，但整体宏观情绪主导、基本面支撑尚可。",
+      "url": ""
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-09",
+      "stance": "neutral",
+      "title": "南华期货：铝(铸造合金)高位震荡，废铝定成本",
+      "summary": "四季度废铝和利润决定供应，低库存与高废铝成本支撑价格下沿，供应弹性限制上方空间；铸造铝合金(AD)延续高位震荡，主力核心运行区间23000-24500元/吨。",
+      "url": "https://m.10jqka.com.cn/20261009/c680529539.shtml"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10",
+      "stance": "neutral",
+      "title": "国泰君安期货：铝高位震荡，去库与远期复产博弈",
+      "summary": "铝价处于多空博弈下的高位震荡阶段；国内铝锭社会库存去化加快、华南现货升水高位，但中东复产及印尼新增产能释放远期预期仍在，美联储收紧预期仍压制估值。",
+      "url": "http://fxbaogao.com/detail/5726574"
+    },
+    {
+      "institution": "东亚期货",
+      "date": "2026-10",
+      "stance": "bearish",
+      "title": "东亚期货：铝区间震荡重心偏弱，低库存托底",
+      "summary": "国内电解铝供应充裕，海外复产与新投推进令远期缺口趋于收窄；下游需求边际走弱、旺季收尾；社库超季节性去化至偏低、LME历史低位托底；铝价区间震荡、重心偏弱。",
+      "url": "https://www.fxbaogao.com/detail/5795910"
+    },
+    {
+      "institution": "永安研究",
+      "date": "2026-09-24",
+      "stance": "bearish",
+      "title": "永安研究：铝紧缺交易下半场，中期逢高布空",
+      "summary": "经历地缘扰动引发的历史级供给冲击后，铝价或接近由盛转衰拐点；海外供需已率先边际宽松，中东复产提速、印尼新增产能释放；中期仍以逢高布局空头为主。",
+      "url": "https://m.10jqka.com.cn/20260924/c680236616.shtml"
+    },
+    {
+      "institution": "中信证券",
+      "date": "2026-07-06",
+      "stance": "bullish",
+      "title": "铝行业长期供给增量有限 需求仍有增长点（中信证券）",
+      "summary": "对印尼电解铝产能放量担忧或已过度体现，考虑供给扰动与需求改善，2026年及2027年上半年铝价仍然可期。来源为半年报观点，日期为推断。",
+      "url": "https://finance.eastmoney.com/a/202607063794420357.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "中信证券",
+      "date": "2026-06-30",
+      "stance": "bullish",
+      "title": "中信证券：铝价2026及27上半年仍可期",
+      "summary": "考虑供给扰动以及需求改善迹象，2026年和2027年上半年铝价仍然可期，2027年下半年后铝价仍具备3000美元/吨成本曲线和激励价格支撑；中资铝企投资价值值得关注。",
+      "url": "https://www.stcn.com/article/kx-tag-detail.html?tag=lvDZa6IyzX8V"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-06-30",
+      "stance": "neutral",
+      "title": "中金财富期货：铝地缘溢价回吐，低位震荡",
+      "summary": "霍尔木兹海峡通航恢复预期落地，市场不再交易中东铝厂大规模停产、海运受阻的短缺逻辑，前期上涨风险溢价持续回吐；在宏观情绪未明显好转前，铝价预计维持低位震荡。",
+      "url": "https://www.stcn.com/article/kx-tag-detail.html?tag=lvDZa6IyzX8V"
+    },
+    {
+      "institution": "华泰证券",
+      "date": "2026-06-24",
+      "stance": "bullish",
+      "title": "华泰证券：远期铝价不宜悲观，紧平衡支撑",
+      "summary": "海外远期供需仍能维持紧平衡，若全球电力紧张加剧及AI相关新型需求放量，或进一步拉动铝供需走向较大幅度短缺；测算2027-28海外现货铝价底部支撑仍在约3000美元/吨以上。",
+      "url": "https://www.stcn.com/article/kx-tag-detail.html?tag=lvDZa6IyzX8V"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-05",
+      "stance": "bullish",
+      "title": "中信建投证券：铝材出口逻辑验证，铝价有望获上行动能",
+      "summary": "铝材出口填补海外市场电解铝空缺的逻辑得以验证，随着外盘铝价显著高于内盘，国内铝市场将正式进入库存去化阶段，长期压制内盘铝价的库存压力逐步缓解，铝价有望获得上行动能。",
+      "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/d96e84b89622494add9b4129f825b3e0.html"
+    },
+    {
+      "institution": "花旗",
+      "date": "2026-05",
+      "stance": "bullish",
+      "title": "花旗：铝市最看涨布局，2026年约270万吨供应缺口",
+      "summary": "中东冲突引发持续性供给冲击，将推动全球铝库存下探历史低位；本轮行情为五十多年来铝市场最看涨的布局，2026年全球铝市场仍将出现约270万吨供应缺口。",
+      "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/d96e84b89622494add9b4129f825b3e0.html"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-01-01",
+      "stance": "bullish",
+      "title": "2026年度沪铝展望：供应紧平衡局面延续 逢低做多为主",
+      "summary": "2026年铝需求进入结构性拐点之年，全球或短缺约50万吨，基本面健康，整体维持对铝价偏乐观判断，建议逢低做多。",
+      "url": "https://stock.10jqka.com.cn/classic/20251231/c673661922.shtml"
+    },
+    {
+      "institution": "新纪元期货",
+      "date": "2026-01",
+      "stance": "bullish",
+      "title": "新纪元期货：铝震荡上行，建议逢低做多",
+      "summary": "2026年海外鹰派降息+高赤字+差异化关税，国内积极财政+适度宽松货币；供给端国内电解铝逼近产能红线、海外供应弱增长，需求新旧动能切换；电解铝全年震荡偏强，建议逢低做多。",
+      "url": "https://stock.10jqka.com.cn/classic/20251231/c673661922.shtml"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-01",
+      "stance": "bullish",
+      "title": "东证期货：铝市紧平衡延续，维持低多策略",
+      "summary": "国内供给进一步接近天花板、产量增速下降，新电力约束压低海外供给增速；全球铝供需延续紧平衡，铝价大方向以逢低做多为主，国内电解铝价格运行中枢21000-24000元/吨。",
+      "url": "https://stock.10jqka.com.cn/classic/20251231/c673661922.shtml"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-01",
+      "stance": "bullish",
+      "title": "混沌天成期货：铝供需紧平衡，逢低做多为主基调",
+      "summary": "2026年电解铝供需紧平衡，沪铝指数运行区间21000-24000元/吨，逢低做多为全年主基调。",
+      "url": "https://stock.10jqka.com.cn/classic/20251231/c673661922.shtml"
+    }
+  ]
+}

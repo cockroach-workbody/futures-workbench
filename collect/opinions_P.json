@@ -1,0 +1,3784 @@
+{
+  "code": "P",
+  "as_of": "2026-11-24",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 新浪财经 / 曲合网 / 金十期货 + 多源保留",
+  "views": [
+    {
+      "institution": "格林大华",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "马棕减产兑现力度不及市场预期，支撑有限；出口端表现疲软，11月1-20日出口环比降幅扩大；马来西亚10月末库存创历史新高，去库难度偏大；国内气温走低、棕油储存难度上升，下游主动补库意愿偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "短线受宏观偏鹰以及原油价格下跌影响，油脂价格再度转弱；中期全球生物柴油消费量增加；若干旱影响导致明年二季度后棕榈油出现实质性减产，油脂价格仍有上涨可能。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "报告量化指标给出偏空分类，未展开详细逻辑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "马来及国内棕油高位库存去化需要时间；原油偏弱和宏观情绪较弱施压；但产地棕油已进入传统减产季，底部有支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "MPOB 10月供需报告好于市场预期，但原油回落使油脂反弹未能延续；11月马来西亚棕榈油出口可能下降，市场认为11月底库存仍可能处于高位；国内豆棕现货价差缩小，工厂可能放弃调整棕榈油在调和油中的配方比例，棕榈油现货成交不多，去库缓慢；原油暂时偏空，油脂更可能是触底反弹而非趋势上涨；若棕榈油产区库存见顶并有去库预期，价格仍有弹性，但暂时处于二次探底过程。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "美豆油库存高于预期，南美大豆播种顺利、原油溢价回落，资金多头获利平仓，CBOT大豆、豆油偏弱拖累棕榈油；马棕减产季启动，但出口动能转弱，出口并未跟随减产大幅收紧；马来西亚正考虑暂时取消毛棕榈油出口税以消化创纪录库存，影响预期偏空；国内商业库存持续累积、供应偏宽松，高价抑制下游需求，累库叠加外盘弱势使基差偏弱震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "马棕出口降幅扩大、印尼产量超预期、产地库存创历史新高；原油重挫使POGO价差转正，生柴溢价基本出清；国内棕榈油商业库存同比大增，仍处近年同期高位；短期油脂偏弱震荡，棕榈油下方关注8150—8250区间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "题材边际偏空，地缘风险下降，原油、柴油大幅回落，不利于生柴需求；马棕出口环比下滑，印度和欧盟采购环比减少；印尼和马来抢出口，市场对出口预估偏空；11月供需双降但需求下降更快，库存预估面临上调压力；国内棕榈油库存再创新高，期货计价弱需求高库存。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "马棕和国内库存高企，去库压力仍较大，或将压制盘面价格涨幅；马棕11月或呈现供需双弱格局，随着产地逐渐进入传统减产季，或将出现减产、去库，基本面有望边际改善，但高基数下高库存还将持续；国内到港压力仍存，库存持续累库，现货交投清淡，基差偏稳；短期棕榈油低位震荡，涨幅有限，趋势性行情暂无，关注前低位置能否形成有效支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "国内库存处于历史高位 短期棕榈油弱势运行：宁证期货弱势运行",
+      "summary": "近期国内下游采购偏谨慎、成交缩量，全国库存连续回升；供应端到港压力未减，库存累积、到港压力与外盘弱势制约上行空间。短期棕榈油价格弱势运行为主，关注前期低点支撑。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfytz0399239.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "国内库存处于历史高位 短期棕榈油弱势运行：中金财富称供应过剩",
+      "summary": "MPOB月报和季节性减产带来的利多效应弱化，产地棕榈油市场重回高库存叙事；国际能源署表示全球石油市场将在四季度重现供应过剩、生柴题材快速降温。10月中国进口棕榈油40万吨、同比增长83.7%，国内棕榈油库存处于历史高位，供应过剩再度驱动市场向下寻找支撑。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfytz0399239.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "国内库存处于历史高位 短期棕榈油弱势运行：华联期货震荡偏弱",
+      "summary": "原油供应过剩预期升温，生柴需求与经济性支撑同步弱化。预计油脂短期或震荡偏弱为主，棕榈油01合约支撑位参考8400附近。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfytz0399239.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-19",
+      "stance": "neutral",
+      "title": "宏观冲击叠加出口分歧 棕榈油重挫4%：南华期货关注低位配置",
+      "summary": "油脂延续弱势，棕榈油补跌并失守8600关口、创8月中旬以来新低。产地已进入季节性减产周期，回调后仍可关注低位配置机会，中长期减产与生柴政策支撑逻辑未破，短期棕油下方关注8450-8500支撑。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=235513",
+      "source": "金十期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "宏观冲击叠加出口分歧 棕榈油重挫4%：东吴期货称油脂下挫",
+      "summary": "油脂再度下挫、棕榈油领跌，因原油下跌和对高库存的担忧，盘面跌破关键支撑后市场对下方空间关注度上升。SPPOMA显示11月上半月马棕产量下降16.27%，但ITS出口仅小幅下降1%、SGS大幅下降近30%，11月马棕库存能否去库有较大分歧。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=235513",
+      "source": "金十期货"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "宏观冲击叠加出口分歧 棕榈油重挫4%：新湖期货称空头格局延续",
+      "summary": "本周棕榈油基本面、消息面并无新利空，大跌主因宏观系统性因素冲击；中短期国内外供需压力依然很大、去库尚未开始。远期利多仍是7-10月印尼干旱导致的减产兑现叠加B50生柴题材，但近几个月印、马产量高于预期、2026年库存高企料冲击2027年利多，棕榈油空头格局延续。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=235513",
+      "source": "金十期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-19",
+      "stance": "neutral",
+      "title": "宏观冲击叠加出口分歧 棕榈油重挫4%：中信期货建议远月逢低多配",
+      "summary": "宏观受中东石油供应流向恢复迹象影响、原油大幅下滑，美联储12月加息预期概率较高，商品板块承压回调；马来西亚11月上半月出口环比下降、销区印度和中国库存同环比偏高、采购意愿减弱。关注MPOA对11月前20日马来产量评估，产量与库存拐点临近后远月合约逢低多配机会。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=235513",
+      "source": "金十期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "宏观冲击叠加出口分歧 棕榈油重挫4%：光大期货称弱现实主导",
+      "summary": "EIA数据显示美国原油和燃料油库存增幅超过预期、加剧供应过剩预期，加菜籽收低、美豆油收低跟随原油回落；产地高库存、政策缺席与国内港口库存高企形成共振，去库尚未开始，弱现实成为盘面主导。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=235513",
+      "source": "金十期货"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-19",
+      "stance": "neutral",
+      "title": "宏观冲击叠加出口分歧 棕榈油重挫4%：混沌天成存疑虑",
+      "summary": "产量季节性缩减与出口降幅的分歧，使市场对11月马棕库存能否见顶回落产生疑虑。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=235513",
+      "source": "金十期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "宏观冲击叠加出口分歧 棕榈油重挫4%：广发期货称仍有下跌压力",
+      "summary": "SGS最新数据显示马棕11月前半月出口环比下降接近30%、超过同期产量缩减幅度，季节性减产利好被出口端走弱抵消；连棕短线仍有进一步下跌压力，国内港口库存整体偏高、后续还有到港货源补充、供应宽松格局未改。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=235513",
+      "source": "金十期货"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-11-17",
+      "stance": "bullish",
+      "title": "早报：棕榈油探底回升，短期底部企稳回升",
+      "summary": "SPPOMA显示11月1至10日马来产量环比骤降24.52%、减产加快，MPOB库存低于预期提振情绪；但国内库存121.08万吨高位、豆棕深度倒挂。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884516.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-11-17",
+      "stance": "bullish",
+      "title": "早报：棕榈油探底回升，短期底部企稳回升",
+      "summary": "SPPOMA显示11月1至10日马来产量环比骤降24.52%、减产加快，MPOB库存低于预期提振情绪；但国内库存121.08万吨高位、豆棕深度倒挂。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884516.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-11-17",
+      "stance": "bullish",
+      "title": "早报：棕榈油探底回升，短期底部企稳回升",
+      "summary": "SPPOMA显示11月1至10日马来产量环比骤降24.52%、减产加快，MPOB库存低于预期提振情绪；但国内库存121.08万吨高位、豆棕深度倒挂。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884516.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-11-17",
+      "stance": "bullish",
+      "title": "早报：棕榈油探底回升，短期底部企稳回升",
+      "summary": "SPPOMA显示11月1至10日马来产量环比骤降24.52%、减产加快，MPOB库存低于预期提振情绪；但国内库存121.08万吨高位、豆棕深度倒挂。",
+      "url": "https://m.10jqka.com.cn/20261117/c681884516.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-17",
+      "stance": "bullish",
+      "title": "南华期货油脂产业周报：产地减产加速，油脂超跌企稳",
+      "summary": "棕榈油领涨、豆油相对抗跌、菜油高位整理，棕榈油产地减产兑现获得资金回补；维持菜油1-5正套、棕榈油1-5反套观点，风险为马来西亚高库存去化缓慢。",
+      "url": "https://www.fxbaogao.com/detail/5889776",
+      "source": "发现报告"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "修复性反弹？三大油脂各怀心思（张盼盼，新湖期货）",
+      "summary": "棕榈油修复性反弹，但供需格局暂未明显好转，预计盘面低位震荡运行、趋势性行情暂无；减产幅度分歧大，可考虑区间下沿逢低适当做多远月并关注减产兑现。",
+      "url": "https://www.163.com/dy/article/LBUO3J970519BD5M.html",
+      "source": "网易"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-17",
+      "stance": "bullish",
+      "title": "南华期货油脂产业周报：产地减产加速，油脂超跌企稳",
+      "summary": "棕榈油领涨、豆油相对抗跌、菜油高位整理，棕榈油产地减产兑现获得资金回补；维持菜油1-5正套、棕榈油1-5反套观点，风险为马来西亚高库存去化缓慢。",
+      "url": "https://www.fxbaogao.com/detail/5889776",
+      "source": "发现报告"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "修复性反弹？三大油脂各怀心思（张盼盼，新湖期货）",
+      "summary": "棕榈油修复性反弹，但供需格局暂未明显好转，预计盘面低位震荡运行、趋势性行情暂无；减产幅度分歧大，可考虑区间下沿逢低适当做多远月并关注减产兑现。",
+      "url": "https://www.163.com/dy/article/LBUO3J970519BD5M.html",
+      "source": "网易"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "策略会议纪要：棕榈油背靠9200附近试空",
+      "summary": "产地高库存、马来库存同比高56%、处季节性增产尾声；国内库存高位、豆棕价差接近平水需求边际好转，短期或反弹但高度有限，01区间8500至9000。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "策略会议纪要：棕榈油背靠9200附近试空",
+      "summary": "产地高库存、马来库存同比高56%、处季节性增产尾声；国内库存高位、豆棕价差接近平水需求边际好转，短期或反弹但高度有限，01区间8500至9000。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "策略会议纪要：棕榈油背靠9200附近试空",
+      "summary": "产地高库存、马来库存同比高56%、处季节性增产尾声；国内库存高位、豆棕价差接近平水需求边际好转，短期或反弹但高度有限，01区间8500至9000。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "策略会议纪要：棕榈油背靠9200附近试空",
+      "summary": "产地高库存、马来库存同比高56%、处季节性增产尾声；国内库存高位、豆棕价差接近平水需求边际好转，短期或反弹但高度有限，01区间8500至9000。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "先锋期货2026-11-16策略会议纪要：油脂偏弱震荡",
+      "summary": "棕榈油01合约8500-9000区间震荡。产地依旧高库存、马来库存同比偏高56%，处季节性增产尾声；豆棕价差接近平水后需求边际好转，短期或有反弹但受制高库存，建议背靠9200附近试空。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "先锋期货2026-11-16策略会议纪要：油脂偏弱震荡",
+      "summary": "棕榈油01合约8500-9000区间震荡。产地依旧高库存、马来库存同比偏高56%，处季节性增产尾声；豆棕价差接近平水后需求边际好转，短期或有反弹但受制高库存，建议背靠9200附近试空。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "华安期货投研：双报告利多，棕榈油下跌动能不足",
+      "summary": "MPOB月报显示10月底马棕库存362万吨大幅低于预期375万吨，影响偏多；豆棕价差修复利好需求、刚需回暖、原油暂稳，下跌动能不足；但出口转弱、高库存仍在，进一步上行需新题材。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-15/doc-iniyuyiy9688695.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "华安期货投研：双报告利多，棕榈油下跌动能不足",
+      "summary": "MPOB月报显示10月底马棕库存362万吨大幅低于预期375万吨，影响偏多；豆棕价差修复利好需求、刚需回暖、原油暂稳，下跌动能不足；但出口转弱、高库存仍在，进一步上行需新题材。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-15/doc-iniyuyiy9688695.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-15",
+      "stance": "bullish",
+      "title": "油脂油料月报：油脂少量参与棕榈油多单",
+      "summary": "国内三大植物油期货或将摆脱盘局，价格存在上行可能；马棕油进入减产周期、库存压力减轻，印尼棕榈油库存低位，豆棕现货部分地区转正，操作上油脂可以少量参与棕榈油多单。",
+      "url": "https://www.fxbaogao.com/detail/5798163",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "intensity": "中等",
+      "title": "棕榈油机构观点(奇货可查)",
+      "summary": "MPOB报告显示马棕10月期末库存虽连续第七个月累库并创2018年以来同期新高，但低于市场预期；马棕出口大增且高于预期，缓解部分累库压力，近月供应偏宽松格局未改；报告较预期稍偏多，高频数据显示马棕产量环比下滑，供需边际利好出现，近期棕榈油价格受到提振。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%A3%95%E6%A6%88%E6%B2%B9"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油涨势强劲，有望保持偏强",
+      "summary": "产地进入减产周期增强去库前景，外部利多题材相继释放，国内油脂买盘人气回升，有望继续偏强运行。",
+      "url": "https://www.ciccwmf.cn/zpsd/93542.jhtml",
+      "source": "中金财富期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "MPOB利空释放带动低位反弹",
+      "summary": "累库幅度低于预期释放前期利空情绪带动低位反弹，反弹持续性需关注11月马棕产量及出口能否边际好转。",
+      "url": "https://m.10jqka.com.cn/20261113/c681804509.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油涨势强劲，有望保持偏强",
+      "summary": "产地进入减产周期增强去库前景，外部利多题材相继释放，国内油脂买盘人气回升，有望继续偏强运行。",
+      "url": "https://www.ciccwmf.cn/zpsd/93542.jhtml",
+      "source": "中金财富期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "MPOB利空释放带动低位反弹",
+      "summary": "累库幅度低于预期释放前期利空情绪带动低位反弹，反弹持续性需关注11月马棕产量及出口能否边际好转。",
+      "url": "https://m.10jqka.com.cn/20261113/c681804509.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：广州期货区间宽幅震荡",
+      "summary": "印尼1-9月棕榈油出口同比增9.6%，厄尔尼诺及生物柴油掺混提升提供支撑，但宏观、高库存和弱消费利空，预计区间宽幅震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：南华期货震荡",
+      "summary": "马棕11月产量环比降26.05%、出口增8%-12%，产需共振支撑反弹；但产地及国内库存高位，去库拐点未确认，弱现实制约反弹高度。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：兴业期货偏多",
+      "summary": "印尼减产担忧增强，马棕产量下滑但库存仍偏高；原油波动扰动，强预期弱现实，价格下方有支撑，上行待动能强化。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：光大期货偏多",
+      "summary": "BMD棕榈油跟随周边市场走强，进口成本上升及印尼出口同比增加提供支撑，但库存充足、产量增加限制涨幅。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：正信期货研究院偏多",
+      "summary": "马棕库存增幅低于预期、11月产量转降，印尼生柴消费完成全年计划83%，产地月报中性偏多，提振棕油低位反弹；但国内成交清淡、库存121万吨限制涨幅。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "国联期货油脂双周报：双报告出炉，油脂超跌反弹",
+      "summary": "棕榈油探底回升，是油脂中弹性最大品种。MPOB证伪极端累库定价，产地进入季节性减产周期，去库信号已现但强度不足；策略逢低试多棕榈油、豆油远月合约，博弈东南亚减产。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkwMDIwMTI2OQ==&mid=2247648672&idx=2&sn=3c0b3636bfc18e1979030bb967c8eaaa",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：广州期货区间宽幅震荡",
+      "summary": "印尼1-9月棕榈油出口同比增9.6%，厄尔尼诺及生物柴油掺混提升提供支撑，但宏观、高库存和弱消费利空，预计区间宽幅震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：南华期货震荡",
+      "summary": "马棕11月产量环比降26.05%、出口增8%-12%，产需共振支撑反弹；但产地及国内库存高位，去库拐点未确认，弱现实制约反弹高度。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：兴业期货偏多",
+      "summary": "印尼减产担忧增强，马棕产量下滑但库存仍偏高；原油波动扰动，强预期弱现实，价格下方有支撑，上行待动能强化。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：光大期货偏多",
+      "summary": "BMD棕榈油跟随周边市场走强，进口成本上升及印尼出口同比增加提供支撑，但库存充足、产量增加限制涨幅。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "棕榈油11月13日多家期货公司晨报观点汇总：正信期货研究院偏多",
+      "summary": "马棕库存增幅低于预期、11月产量转降，印尼生柴消费完成全年计划83%，产地月报中性偏多，提振棕油低位反弹；但国内成交清淡、库存121万吨限制涨幅。",
+      "url": "https://goodsfu.10jqka.com.cn/20261113/c681784784.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "国联期货油脂双周报：双报告出炉，油脂超跌反弹",
+      "summary": "棕榈油探底回升，是油脂中弹性最大品种。MPOB证伪极端累库定价，产地进入季节性减产周期，去库信号已现但强度不足；策略逢低试多棕榈油、豆油远月合约，博弈东南亚减产。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzkwMDIwMTI2OQ==&mid=2247648672&idx=2&sn=3c0b3636bfc18e1979030bb967c8eaaa",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "三大油脂集体下挫（后续节点）",
+      "summary": "BMD棕榈油上涨、马棕产量环比大降；但高频出口环比下降、国内油脂库存高位，关注季节性需求回暖后库存能否高位回落。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "格林大华期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫（后续节点）",
+      "summary": "马来西亚10月供需库存低于预期、11月前10天产量下降驱动空头离场反弹；但国内港口库存同期高位、供应宽松未实质改变，反弹持续性待验证，中长期偏空。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，11月库存下滑预期增强",
+      "summary": "马棕11月1-10日产量环比降26.05%，MPOB10月累库不及预期，11月库存下滑预期增强；厄尔尼诺中期减产预期延续，叠加前期调整充分，价格下方支撑强化。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "马棕产量降库存低于预期，超跌反弹但涨幅受限",
+      "summary": "马棕11月1-10日产量环比降26.05%、库存低于预期，产需延续将缓解库存压力；BMD及国内油脂跟随外盘上涨、超跌反弹，但现货需求平淡、库存高位限制涨幅。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB库存低于预期，印尼干旱减产及B60需求支撑",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "USDA报告利多，短期棕榈油止跌企稳反弹",
+      "summary": "USDA报告利多，带动油脂反弹。豆棕现货基差修正，下游采购意愿增强，工厂成交情况有所好转，短期棕榈油止跌企稳反弹。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "马棕产量环比降26.05%提供支撑，但高库存弱消费仍利空",
+      "summary": "SPPOMA数据显示11月1-10日马棕产量环比降26.05%，提供支撑；但USDA菜籽菜油库存同比增加，叠加宏观、高库存、弱消费利空，预计宽幅震荡。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "弱现实制约反弹高度，国内库存121万吨同比翻倍",
+      "summary": "USDA报告转多及成本端提振令油脂反弹，但棕榈油国内库存121万吨同比翻倍、11月上旬出口环比降1.9%—2.3%，弱现实制约反弹高度。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "产地月报中性偏多，提振连棕低位反弹",
+      "summary": "美豆供需收紧，MPOB马棕库存增幅低于预期、11月产量转降，产地月报中性偏多，提振连棕低位反弹。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高频数据显示供应压力减弱，期价延续反弹",
+      "summary": "高频数据显示10月上旬马棕油产量环比大幅下滑、出口需求表现较好，有利于高库存去化，供应压力减弱，期价延续反弹，预计短期棕榈油企稳震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，11月库存下滑预期增强",
+      "summary": "马棕11月1-10日产量环比降26.05%，MPOB10月累库不及预期，11月库存下滑预期增强；厄尔尼诺中期减产预期延续，叠加前期调整充分，价格下方支撑强化。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "马棕产量降库存低于预期，超跌反弹但涨幅受限",
+      "summary": "马棕11月1-10日产量环比降26.05%、库存低于预期，产需延续将缓解库存压力；BMD及国内油脂跟随外盘上涨、超跌反弹，但现货需求平淡、库存高位限制涨幅。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB库存低于预期，印尼干旱减产及B60需求支撑",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "USDA报告利多，短期棕榈油止跌企稳反弹",
+      "summary": "USDA报告利多，带动油脂反弹。豆棕现货基差修正，下游采购意愿增强，工厂成交情况有所好转，短期棕榈油止跌企稳反弹。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "马棕产量环比降26.05%提供支撑，但高库存弱消费仍利空",
+      "summary": "SPPOMA数据显示11月1-10日马棕产量环比降26.05%，提供支撑；但USDA菜籽菜油库存同比增加，叠加宏观、高库存、弱消费利空，预计宽幅震荡。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "弱现实制约反弹高度，国内库存121万吨同比翻倍",
+      "summary": "USDA报告转多及成本端提振令油脂反弹，但棕榈油国内库存121万吨同比翻倍、11月上旬出口环比降1.9%—2.3%，弱现实制约反弹高度。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "产地月报中性偏多，提振连棕低位反弹",
+      "summary": "美豆供需收紧，MPOB马棕库存增幅低于预期、11月产量转降，产地月报中性偏多，提振连棕低位反弹。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高频数据显示供应压力减弱，期价延续反弹",
+      "summary": "高频数据显示10月上旬马棕油产量环比大幅下滑、出口需求表现较好，有利于高库存去化，供应压力减弱，期价延续反弹，预计短期棕榈油企稳震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，11月库存下滑预期增强",
+      "summary": "马棕11月1-10日产量环比降26.05%，MPOB10月累库不及预期，11月库存下滑预期增强；厄尔尼诺中期减产预期延续，叠加前期调整充分，价格下方支撑强化。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "马棕产量降库存低于预期，超跌反弹但涨幅受限",
+      "summary": "马棕11月1-10日产量环比降26.05%、库存低于预期，产需延续将缓解库存压力；BMD及国内油脂跟随外盘上涨、超跌反弹，但现货需求平淡、库存高位限制涨幅。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB库存低于预期，印尼干旱减产及B60需求支撑",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "USDA报告利多，短期棕榈油止跌企稳反弹",
+      "summary": "USDA报告利多，带动油脂反弹。豆棕现货基差修正，下游采购意愿增强，工厂成交情况有所好转，短期棕榈油止跌企稳反弹。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "马棕产量环比降26.05%提供支撑，但高库存弱消费仍利空",
+      "summary": "SPPOMA数据显示11月1-10日马棕产量环比降26.05%，提供支撑；但USDA菜籽菜油库存同比增加，叠加宏观、高库存、弱消费利空，预计宽幅震荡。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "弱现实制约反弹高度，国内库存121万吨同比翻倍",
+      "summary": "USDA报告转多及成本端提振令油脂反弹，但棕榈油国内库存121万吨同比翻倍、11月上旬出口环比降1.9%—2.3%，弱现实制约反弹高度。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "产地月报中性偏多，提振连棕低位反弹",
+      "summary": "美豆供需收紧，MPOB马棕库存增幅低于预期、11月产量转降，产地月报中性偏多，提振连棕低位反弹。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高频数据显示供应压力减弱，期价延续反弹",
+      "summary": "高频数据显示10月上旬马棕油产量环比大幅下滑、出口需求表现较好，有利于高库存去化，供应压力减弱，期价延续反弹，预计短期棕榈油企稳震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，11月库存下滑预期增强",
+      "summary": "马棕11月1-10日产量环比降26.05%，MPOB10月累库不及预期，11月库存下滑预期增强；厄尔尼诺中期减产预期延续，叠加前期调整充分，价格下方支撑强化。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "马棕产量降库存低于预期，超跌反弹但涨幅受限",
+      "summary": "马棕11月1-10日产量环比降26.05%、库存低于预期，产需延续将缓解库存压力；BMD及国内油脂跟随外盘上涨、超跌反弹，但现货需求平淡、库存高位限制涨幅。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB库存低于预期，印尼干旱减产及B60需求支撑",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "USDA报告利多，短期棕榈油止跌企稳反弹",
+      "summary": "USDA报告利多，带动油脂反弹。豆棕现货基差修正，下游采购意愿增强，工厂成交情况有所好转，短期棕榈油止跌企稳反弹。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "马棕产量环比降26.05%提供支撑，但高库存弱消费仍利空",
+      "summary": "SPPOMA数据显示11月1-10日马棕产量环比降26.05%，提供支撑；但USDA菜籽菜油库存同比增加，叠加宏观、高库存、弱消费利空，预计宽幅震荡。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "弱现实制约反弹高度，国内库存121万吨同比翻倍",
+      "summary": "USDA报告转多及成本端提振令油脂反弹，但棕榈油国内库存121万吨同比翻倍、11月上旬出口环比降1.9%—2.3%，弱现实制约反弹高度。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "产地月报中性偏多，提振连棕低位反弹",
+      "summary": "美豆供需收紧，MPOB马棕库存增幅低于预期、11月产量转降，产地月报中性偏多，提振连棕低位反弹。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高频数据显示供应压力减弱，期价延续反弹",
+      "summary": "高频数据显示10月上旬马棕油产量环比大幅下滑、出口需求表现较好，有利于高库存去化，供应压力减弱，期价延续反弹，预计短期棕榈油企稳震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，11月库存下滑预期增强",
+      "summary": "马棕11月1-10日产量环比降26.05%，MPOB10月累库不及预期，11月库存下滑预期增强；厄尔尼诺中期减产预期延续，叠加前期调整充分，价格下方支撑强化。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "马棕产量降库存低于预期，超跌反弹但涨幅受限",
+      "summary": "马棕11月1-10日产量环比降26.05%、库存低于预期，产需延续将缓解库存压力；BMD及国内油脂跟随外盘上涨、超跌反弹，但现货需求平淡、库存高位限制涨幅。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB库存低于预期，印尼干旱减产及B60需求支撑",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "USDA报告利多，短期棕榈油止跌企稳反弹",
+      "summary": "USDA报告利多，带动油脂反弹。豆棕现货基差修正，下游采购意愿增强，工厂成交情况有所好转，短期棕榈油止跌企稳反弹。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "马棕产量环比降26.05%提供支撑，但高库存弱消费仍利空",
+      "summary": "SPPOMA数据显示11月1-10日马棕产量环比降26.05%，提供支撑；但USDA菜籽菜油库存同比增加，叠加宏观、高库存、弱消费利空，预计宽幅震荡。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "弱现实制约反弹高度，国内库存121万吨同比翻倍",
+      "summary": "USDA报告转多及成本端提振令油脂反弹，但棕榈油国内库存121万吨同比翻倍、11月上旬出口环比降1.9%—2.3%，弱现实制约反弹高度。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "产地月报中性偏多，提振连棕低位反弹",
+      "summary": "美豆供需收紧，MPOB马棕库存增幅低于预期、11月产量转降，产地月报中性偏多，提振连棕低位反弹。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高频数据显示供应压力减弱，期价延续反弹",
+      "summary": "高频数据显示10月上旬马棕油产量环比大幅下滑、出口需求表现较好，有利于高库存去化，供应压力减弱，期价延续反弹，预计短期棕榈油企稳震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，11月库存下滑预期增强",
+      "summary": "马棕11月1-10日产量环比降26.05%，MPOB10月累库不及预期，11月库存下滑预期增强；厄尔尼诺中期减产预期延续，叠加前期调整充分，价格下方支撑强化。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "马棕产量降库存低于预期，超跌反弹但涨幅受限",
+      "summary": "马棕11月1-10日产量环比降26.05%、库存低于预期，产需延续将缓解库存压力；BMD及国内油脂跟随外盘上涨、超跌反弹，但现货需求平淡、库存高位限制涨幅。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "MPOB库存低于预期，印尼干旱减产及B60需求支撑",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "USDA报告利多，短期棕榈油止跌企稳反弹",
+      "summary": "USDA报告利多，带动油脂反弹。豆棕现货基差修正，下游采购意愿增强，工厂成交情况有所好转，短期棕榈油止跌企稳反弹。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "马棕产量环比降26.05%提供支撑，但高库存弱消费仍利空",
+      "summary": "SPPOMA数据显示11月1-10日马棕产量环比降26.05%，提供支撑；但USDA菜籽菜油库存同比增加，叠加宏观、高库存、弱消费利空，预计宽幅震荡。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "弱现实制约反弹高度，国内库存121万吨同比翻倍",
+      "summary": "USDA报告转多及成本端提振令油脂反弹，但棕榈油国内库存121万吨同比翻倍、11月上旬出口环比降1.9%—2.3%，弱现实制约反弹高度。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "产地月报中性偏多，提振连棕低位反弹",
+      "summary": "美豆供需收紧，MPOB马棕库存增幅低于预期、11月产量转降，产地月报中性偏多，提振连棕低位反弹。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高频数据显示供应压力减弱，期价延续反弹",
+      "summary": "高频数据显示10月上旬马棕油产量环比大幅下滑、出口需求表现较好，有利于高库存去化，供应压力减弱，期价延续反弹，预计短期棕榈油企稳震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202611124501679.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "棕榈油11月12日多家期货公司晨报观点汇总：混沌天成研究偏多",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.cofool.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "棕榈油11月12日多家期货公司晨报观点汇总：混沌天成研究偏多",
+      "summary": "MPOB库存低于预期，马来11月产量环比大降26%，印尼干旱减产及B60需求支撑；但国内库存同比增103%、出口下滑压制。",
+      "url": "https://licai.cofool.com/user/guide_view_3530808.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "期市早餐1111棕榈油:节性减产叠加出口改善,反弹高度待观察",
+      "summary": "MPOB利空出尽、产地季节性减产、出口改善共振，棕榈油进入阶段性反弹窗口；但绝对库存仍在高位，反弹定性为修复而非趋势反转。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681686823.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "短期棕榈油或随油脂板块反弹",
+      "summary": "MPOB报告10月马棕库存362万吨低于预期，报告好于预期，短期或随板块反弹，关注出口持续性。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "棕榈油整体震荡偏强看待",
+      "summary": "MPOB出口超预期叠加产量偏低提振情绪，短线关注8800元附近压力，整体震荡偏强看待。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，P2705轻仓试多",
+      "summary": "马棕库存低于预估、出口创一年高位，豆棕价差修复利好需求，轻仓试多。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油P2701在8500-8900区间震荡",
+      "summary": "产地及国内库存均处高位、需求平淡且原油走弱，多空交织致区间震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "USDA和MPOB报告好于预期，整体震荡",
+      "summary": "报告提振有利于油脂企稳走高，但国内现货需求平淡且库存高位，整体震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油短期震荡，方向性策略无",
+      "summary": "短线油脂价格承压，但中长期生物柴油消费增加、明年二季度后减产，方向性策略无、观望。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixqaaz8073574.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "产地累库与胀库风险压制近月",
+      "summary": "产地累库与胀库风险压制近月，短期震荡偏弱，8400附近寻求支撑。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "短期棕榈油或随油脂板块反弹",
+      "summary": "MPOB报告10月马棕库存362万吨低于预期，报告好于预期，短期或随板块反弹，关注出口持续性。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "棕榈油整体震荡偏强看待",
+      "summary": "MPOB出口超预期叠加产量偏低提振情绪，短线关注8800元附近压力，整体震荡偏强看待。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "MPOB累库不及预期，P2705轻仓试多",
+      "summary": "马棕库存低于预估、出口创一年高位，豆棕价差修复利好需求，轻仓试多。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油P2701在8500-8900区间震荡",
+      "summary": "产地及国内库存均处高位、需求平淡且原油走弱，多空交织致区间震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "USDA和MPOB报告好于预期，整体震荡",
+      "summary": "报告提振有利于油脂企稳走高，但国内现货需求平淡且库存高位，整体震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油短期震荡，方向性策略无",
+      "summary": "短线油脂价格承压，但中长期生物柴油消费增加、明年二季度后减产，方向性策略无、观望。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixqaaz8073574.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "产地累库与胀库风险压制近月",
+      "summary": "产地累库与胀库风险压制近月，短期震荡偏弱，8400附近寻求支撑。",
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701441.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "农产品日报：油脂利空出尽，价格反弹",
+      "summary": "马来西亚棕榈油报告呈大供应大需求高库存格局、比报告前预期偏多，利空出尽价格反弹；但10月期末库存历史最高、累库现实偏空抑制反弹高度。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=9624e673406602318febd8820017052d",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "农产品日报：油脂利空出尽，价格反弹",
+      "summary": "马来西亚棕榈油报告呈大供应大需求高库存格局、比报告前预期偏多，利空出尽价格反弹；但10月期末库存历史最高、累库现实偏空抑制反弹高度。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=9624e673406602318febd8820017052d",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "农产品日报：油脂利空出尽，价格反弹",
+      "summary": "马来西亚棕榈油报告呈大供应大需求高库存格局、比报告前预期偏多，利空出尽价格反弹；但10月期末库存历史最高、累库现实偏空抑制反弹高度。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=9624e673406602318febd8820017052d",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "农产品日报：油脂利空出尽，价格反弹",
+      "summary": "马来西亚棕榈油报告呈大供应大需求高库存格局、比报告前预期偏多，利空出尽价格反弹；但10月期末库存历史最高、累库现实偏空抑制反弹高度。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=9624e673406602318febd8820017052d",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "外盘关键报告落地，国内油脂买盘人气有望回升",
+      "summary": "外盘关键报告相继落地，棕榈油和美豆市场均作出利多反应，国内油脂买盘人气有望回升。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "油脂本轮下跌底部基本已形成，后市以震荡上行为主",
+      "summary": "东吴期货认为油脂本轮下跌底部基本已形成，后市以震荡上行行情为主。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "外盘关键报告落地，国内油脂买盘人气有望回升",
+      "summary": "外盘关键报告相继落地，棕榈油和美豆市场均作出利多反应，国内油脂买盘人气有望回升。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "油脂本轮下跌底部基本已形成，后市以震荡上行为主",
+      "summary": "东吴期货认为油脂本轮下跌底部基本已形成，后市以震荡上行行情为主。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "外盘关键报告落地，国内油脂买盘人气有望回升",
+      "summary": "外盘关键报告相继落地，棕榈油和美豆市场均作出利多反应，国内油脂买盘人气有望回升。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "油脂本轮下跌底部基本已形成，后市以震荡上行为主",
+      "summary": "MPOB与USDA两份报告均利多，油脂本轮下跌的底部基本已经形成，后市将以震荡上行行情为主，棕榈油反弹力度最大。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "MPOB报告落地，棕榈油低位修复",
+      "summary": "10月末马棕库存362.16万吨连续第七个月创新高但低于预估375万吨，出口环比大增55.75%超预期，空头逻辑短线松动；但产地供应压力仍在、国内库存超120万吨同比翻倍，棕榈油低位修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "短期棕榈油或随油脂板块反弹，反弹空间受限",
+      "summary": "MPOB报告10月马棕库存362万吨低于预期，报告整体好于预期；但国内棕榈油商业库存处高位、终端消费平淡，供应压力尚未消退，随板块反弹空间受限，关注出口持续性。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530031.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB利空不及预期、USDA影响利多，东南亚11月进入减产季基本面预期改善；但国内高库存与负基差依旧偏空，棕榈油01/05空单考虑离场观望，01支撑8400-8450、压力8900-8950。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=38a958a6bf0c5706bdac4cc202f15a3e",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "外盘关键报告落地，国内油脂买盘人气有望回升",
+      "summary": "外盘关键报告相继落地，棕榈油和美豆市场均作出利多反应，国内油脂买盘人气有望回升。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "油脂本轮下跌底部基本已形成，后市以震荡上行为主",
+      "summary": "MPOB与USDA两份报告均利多，油脂本轮下跌的底部基本已经形成，后市将以震荡上行行情为主，棕榈油反弹力度最大。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "MPOB报告落地，棕榈油低位修复",
+      "summary": "10月末马棕库存362.16万吨连续第七个月创新高但低于预估375万吨，出口环比大增55.75%超预期，空头逻辑短线松动；但产地供应压力仍在、国内库存超120万吨同比翻倍，棕榈油低位修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "短期棕榈油或随油脂板块反弹，反弹空间受限",
+      "summary": "MPOB报告10月马棕库存362万吨低于预期，报告整体好于预期；但国内棕榈油商业库存处高位、终端消费平淡，供应压力尚未消退，随板块反弹空间受限，关注出口持续性。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530031.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB利空不及预期、USDA影响利多，东南亚11月进入减产季基本面预期改善；但国内高库存与负基差依旧偏空，棕榈油01/05空单考虑离场观望，01支撑8400-8450、压力8900-8950。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=38a958a6bf0c5706bdac4cc202f15a3e",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "外盘关键报告落地，国内油脂买盘人气有望回升",
+      "summary": "外盘关键报告相继落地，棕榈油和美豆市场均作出利多反应，国内油脂买盘人气有望回升。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "油脂本轮下跌底部基本已形成，后市以震荡上行为主",
+      "summary": "MPOB与USDA两份报告均利多，油脂本轮下跌的底部基本已经形成，后市将以震荡上行行情为主，棕榈油反弹力度最大。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "MPOB报告落地，棕榈油低位修复",
+      "summary": "10月末马棕库存362.16万吨连续第七个月创新高但低于预估375万吨，出口环比大增55.75%超预期，空头逻辑短线松动；但产地供应压力仍在、国内库存超120万吨同比翻倍，棕榈油低位修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "短期棕榈油或随油脂板块反弹，反弹空间受限",
+      "summary": "MPOB报告10月马棕库存362万吨低于预期，报告整体好于预期；但国内棕榈油商业库存处高位、终端消费平淡，供应压力尚未消退，随板块反弹空间受限，关注出口持续性。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530031.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB利空不及预期、USDA影响利多，东南亚11月进入减产季基本面预期改善；但国内高库存与负基差依旧偏空，棕榈油01/05空单考虑离场观望，01支撑8400-8450、压力8900-8950。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=38a958a6bf0c5706bdac4cc202f15a3e",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "外盘关键报告落地，国内油脂买盘人气有望回升",
+      "summary": "外盘关键报告相继落地，棕榈油和美豆市场均作出利多反应，国内油脂买盘人气有望回升。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "油脂本轮下跌底部基本已形成，后市以震荡上行为主",
+      "summary": "MPOB与USDA两份报告均利多，油脂本轮下跌的底部基本已经形成，后市将以震荡上行行情为主，棕榈油反弹力度最大。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "MPOB报告落地，棕榈油低位修复",
+      "summary": "10月末马棕库存362.16万吨连续第七个月创新高但低于预估375万吨，出口环比大增55.75%超预期，空头逻辑短线松动；但产地供应压力仍在、国内库存超120万吨同比翻倍，棕榈油低位修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "短期棕榈油或随油脂板块反弹，反弹空间受限",
+      "summary": "MPOB报告10月马棕库存362万吨低于预期，报告整体好于预期；但国内棕榈油商业库存处高位、终端消费平淡，供应压力尚未消退，随板块反弹空间受限，关注出口持续性。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530031.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB利空不及预期、USDA影响利多，东南亚11月进入减产季基本面预期改善；但国内高库存与负基差依旧偏空，棕榈油01/05空单考虑离场观望，01支撑8400-8450、压力8900-8950。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=38a958a6bf0c5706bdac4cc202f15a3e",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油11月11日多家期货公司晨报观点汇总：混沌天成研究震荡",
+      "summary": "MPOB库存低于预期、印尼干旱减产及生物柴油需求支撑，但马来出口环比下降、国内库存同比增103%及巴西农产品抛压限制，多空交织。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529686.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "棕榈油11月11日多家期货公司晨报观点汇总：混沌天成研究震荡",
+      "summary": "MPOB库存低于预期、印尼干旱减产及生物柴油需求支撑，但马来出口环比下降、国内库存同比增103%及巴西农产品抛压限制，多空交织。",
+      "url": "https://m.gdflooring.com/user/guide_view_3529686.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "三大油脂集体反弹：国信期货称市场或进入筑底走势",
+      "summary": "马棕油报告及美国农业部报告落地、利空程度不及预期，尤其美豆期末库存再度下调给油脂带来一定支撑，国内外油脂跌势或暂缓，市场或将进入筑底走势中。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "三大油脂集体反弹：铜冠金源称棕榈油低位收涨",
+      "summary": "10月MPOB报告发布、出口需求较明显改善、期末库存为362万吨、低于市场预期，棕榈油期价低位收涨。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "三大油脂集体反弹：兴业期货称供需边际好转",
+      "summary": "棕榈油供需面出现边际好转，叠加前期连续下跌后下方支撑或得到改善，但仍需警惕原油价格的扰动。",
+      "url": "https://www.quheqihuo.com/news/202611114501295.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "MPOB月报利多 棕榈油期货震荡上行行情为主：迈科期货称低位修复",
+      "summary": "10月末马棕库存增至362.16万吨、连续第七个月创历史新高但低于预估的375万吨；出口环比大增55.75%至170.87万吨、高于预期，空头逻辑短线松动，不过产地供应压力仍在、产量215.37万吨继续创单月新高，国内棕榈油库存超120万吨、同比翻倍。油脂短期仍处高库存弱现实与累库不及预期的博弈中，棕榈油低位修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixya8528817.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "南华期货油脂产业周报：MPOB累库低于预期，油脂承压寻底",
+      "summary": "短线维持震荡偏弱思路，棕榈油产地累库与胀库压制近月，远月受减产预期支撑；MPOB 10月库存362.12万吨（环比增3.15%）低于预期但仍累库，国内棕油库存121.08万吨同比增逾一倍。",
+      "url": "https://www.fxbaogao.com/detail/5868426",
+      "source": "发现报告"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "南华期货油脂产业周报：MPOB累库低于预期，油脂承压寻底",
+      "summary": "短线维持震荡偏弱思路，棕榈油产地累库与胀库压制近月，远月受减产预期支撑；MPOB 10月库存362.12万吨（环比增3.15%）低于预期但仍累库，国内棕油库存121.08万吨同比增逾一倍。",
+      "url": "https://www.fxbaogao.com/detail/5868426",
+      "source": "发现报告"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "南华期货油脂产业周报：MPOB累库低于预期，油脂承压寻底",
+      "summary": "短线维持震荡偏弱思路，棕榈油产地累库与胀库压制近月，远月受减产预期支撑；MPOB 10月库存362.12万吨（环比增3.15%）低于预期但仍累库，国内棕油库存121.08万吨同比增逾一倍。",
+      "url": "https://www.fxbaogao.com/detail/5868426",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "棕榈油:近弱远强,震荡磨底",
+      "summary": "中国植物油行业协会引述中辉期货贾晖观点,棕榈油'近弱远强'格局最为明显,近端'弱现实'来自马棕油和国内棕榈油的高库存压力,远端'强预期'来自2027年减产预期及印尼B50生物柴油政策;价格大概率从单边下跌转入震荡磨底阶段,库存拐点临近、基本面有望边际好转。",
+      "url": "http://m.chinaoil.org.cn/news/14689.html",
+      "source": "中国植物油行业协会/中辉期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB报告利空不及预期，国内外止跌反弹；市场解读为供应最黑暗时期过去，11月减产后基本面预期改善，但弱现实存在，不建议抄底做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8a2be95a552fc2ee7aed7b62a0304599",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB报告利空不及预期，国内外止跌反弹；市场解读为供应最黑暗时期过去，11月减产后基本面预期改善，但弱现实存在，不建议抄底做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8a2be95a552fc2ee7aed7b62a0304599",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB报告利空不及预期，国内外止跌反弹；市场解读为供应最黑暗时期过去，11月减产后基本面预期改善，但弱现实存在，不建议抄底做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8a2be95a552fc2ee7aed7b62a0304599",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "棕榈油日度策略：利空释放，空单离场观望",
+      "summary": "MPOB报告利空不及预期，国内外止跌反弹；市场解读为供应最黑暗时期过去，11月减产后基本面预期改善，但弱现实存在，不建议抄底做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8a2be95a552fc2ee7aed7b62a0304599",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约偏空操作",
+      "summary": "MPOB报告预计马棕累库、美联储加息概率强、利空共振；国内库存高、11至12月持续买船，支撑位关注8400至8450。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=5cb8d45fbe0145227d1e0bcbb5667a6b",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "粕类油脂周报：三大油脂中棕榈油相对最弱",
+      "summary": "豆油棕榈油延续反弹，马棕报告呈大供应大需求高库存、利空出尽价格反弹，但10月期末库存历史最高、环比累库现实偏空抑制反弹高度。",
+      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
+      "source": "长江期货官网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "原油大跌拖累油脂，棕榈油最弱",
+      "summary": "棕榈油受产地累库及国内高库存压制走势偏弱，但马棕进入季节性减产、出口改善限制下行；近月承压、远月具备减产与B50政策支撑。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cdb10ace377a8427204c3a3f2716e36f",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "策略会议纪要：棕榈油01合约8500至8700区间震荡",
+      "summary": "产地高库存、马来库存同比高56%，国内库存高位、豆棕价差接近平水后需求边际好转，短期或有反弹但受制于高库存、高度有限。",
+      "url": "https://www.xfqh.cn/dt/317.59572.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约偏空操作",
+      "summary": "MPOB报告预计马棕累库、美联储加息概率强、利空共振；国内库存高、11至12月持续买船，支撑位关注8400至8450。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=5cb8d45fbe0145227d1e0bcbb5667a6b",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "粕类油脂周报：三大油脂中棕榈油相对最弱",
+      "summary": "豆油棕榈油延续反弹，马棕报告呈大供应大需求高库存、利空出尽价格反弹，但10月期末库存历史最高、环比累库现实偏空抑制反弹高度。",
+      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
+      "source": "长江期货官网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "原油大跌拖累油脂，棕榈油最弱",
+      "summary": "棕榈油受产地累库及国内高库存压制走势偏弱，但马棕进入季节性减产、出口改善限制下行；近月承压、远月具备减产与B50政策支撑。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cdb10ace377a8427204c3a3f2716e36f",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "策略会议纪要：棕榈油01合约8500至8700区间震荡",
+      "summary": "产地高库存、马来库存同比高56%，国内库存高位、豆棕价差接近平水后需求边际好转，短期或有反弹但受制于高库存、高度有限。",
+      "url": "https://www.xfqh.cn/dt/317.59572.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约偏空操作",
+      "summary": "MPOB报告预计马棕累库、美联储加息概率强、利空共振；国内库存高、11至12月持续买船，支撑位关注8400至8450。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=5cb8d45fbe0145227d1e0bcbb5667a6b",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "粕类油脂周报：三大油脂中棕榈油相对最弱",
+      "summary": "豆油棕榈油延续反弹，马棕报告呈大供应大需求高库存、利空出尽价格反弹，但10月期末库存历史最高、环比累库现实偏空抑制反弹高度。",
+      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
+      "source": "长江期货官网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "原油大跌拖累油脂，棕榈油最弱",
+      "summary": "棕榈油受产地累库及国内高库存压制走势偏弱，但马棕进入季节性减产、出口改善限制下行；近月承压、远月具备减产与B50政策支撑。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cdb10ace377a8427204c3a3f2716e36f",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "策略会议纪要：棕榈油01合约8500至8700区间震荡",
+      "summary": "产地高库存、马来库存同比高56%，国内库存高位、豆棕价差接近平水后需求边际好转，短期或有反弹但受制于高库存、高度有限。",
+      "url": "https://www.xfqh.cn/dt/317.59572.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约偏空操作",
+      "summary": "MPOB报告预计马棕累库、美联储加息概率强、利空共振；国内库存高、11至12月持续买船，支撑位关注8400至8450。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=5cb8d45fbe0145227d1e0bcbb5667a6b",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "粕类油脂周报：三大油脂中棕榈油相对最弱",
+      "summary": "豆油棕榈油延续反弹，马棕报告呈大供应大需求高库存、利空出尽价格反弹，但10月期末库存历史最高、环比累库现实偏空抑制反弹高度。",
+      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
+      "source": "长江期货官网"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "原油大跌拖累油脂，棕榈油最弱",
+      "summary": "棕榈油受产地累库及国内高库存压制走势偏弱，但马棕进入季节性减产、出口改善限制下行；近月承压、远月具备减产与B50政策支撑。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cdb10ace377a8427204c3a3f2716e36f",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "策略会议纪要：棕榈油01合约8500至8700区间震荡",
+      "summary": "产地高库存、马来库存同比高56%，国内库存高位、豆棕价差接近平水后需求边际好转，短期或有反弹但受制于高库存、高度有限。",
+      "url": "https://www.xfqh.cn/dt/317.59572.html",
+      "source": "先锋期货官网"
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "油脂周报：原油大跌削弱生柴，棕油领跌，单边震荡偏空",
+      "summary": "投资观点震荡偏空、品种分化：棕油近月受国内高库存与原油大跌双重压制，板块内最弱，但产地减产季与远月天气升水限制深跌空间。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6cffc751192163e72a6a67a8bf61d44c",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "油脂周报：原油大跌削弱生柴，棕油领跌，单边震荡偏空",
+      "summary": "投资观点震荡偏空、品种分化：棕油近月受国内高库存与原油大跌双重压制，板块内最弱，但产地减产季与远月天气升水限制深跌空间。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6cffc751192163e72a6a67a8bf61d44c",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "今日油脂油料要闻（中信期货：棕榈油期现同步重挫）",
+      "summary": "宏观成本退潮与产地宽松共振，棕榈油期现同步走弱；短期预计维持弱势震荡格局，下方受减产预期及买船滞后限制，上方受高库存及宏观成本压制，主力合约8600-9000元/吨区间运行。",
+      "url": "https://www.citicsf.com/e-futures/content/000508/826751",
+      "source": "中信期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "华泰期货-油脂周报：多重利空持续压制，油脂偏弱运行-261108",
+      "summary": "棕榈油短期弱势震荡但下跌空间受限；马来产地延续累库（10月累库至362万吨附近），国内棕油库存同比增逾一倍、绝对量处历史高位；产地减产与出口改善预期对抗高库存现实。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7f30d8220b744ed434ddbb45f14ed607",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "今日油脂油料要闻（中信期货：棕榈油期现同步重挫）",
+      "summary": "宏观成本退潮与产地宽松共振，棕榈油期现同步走弱；短期预计维持弱势震荡格局，下方受减产预期及买船滞后限制，上方受高库存及宏观成本压制，主力合约8600-9000元/吨区间运行。",
+      "url": "https://www.citicsf.com/e-futures/content/000508/826751",
+      "source": "中信期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "华泰期货-油脂周报：多重利空持续压制，油脂偏弱运行-261108",
+      "summary": "棕榈油短期弱势震荡但下跌空间受限；马来产地延续累库（10月累库至362万吨附近），国内棕油库存同比增逾一倍、绝对量处历史高位；产地减产与出口改善预期对抗高库存现实。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7f30d8220b744ed434ddbb45f14ed607",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "今日油脂油料要闻（中信期货：棕榈油期现同步重挫）",
+      "summary": "宏观成本退潮与产地宽松共振，棕榈油期现同步走弱；短期预计维持弱势震荡格局，下方受减产预期及买船滞后限制，上方受高库存及宏观成本压制，主力合约8600-9000元/吨区间运行。",
+      "url": "https://www.citicsf.com/e-futures/content/000508/826751",
+      "source": "中信期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-08",
+      "stance": "bearish",
+      "title": "华泰期货-油脂周报：多重利空持续压制，油脂偏弱运行-261108",
+      "summary": "棕榈油短期弱势震荡但下跌空间受限；马来产地延续累库（10月累库至362万吨附近），国内棕油库存同比增逾一倍、绝对量处历史高位；产地减产与出口改善预期对抗高库存现实。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7f30d8220b744ed434ddbb45f14ed607",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-07",
+      "stance": "bearish",
+      "title": "棕榈油周度策略：01合约延续跌势，偏空操作",
+      "summary": "东南亚处于增产季、10月马棕累库预期强、宏观偏空；国内供应充足叠加01负基差，01合约支撑8500至8550、压力9080至9100。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=d97768b71d0ca647db70452bd7377776",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-07",
+      "stance": "bearish",
+      "title": "棕榈油周度策略：01合约延续跌势，偏空操作",
+      "summary": "东南亚处于增产季、10月马棕累库预期强、宏观偏空；国内供应充足叠加01负基差，01合约支撑8500至8550、压力9080至9100。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=d97768b71d0ca647db70452bd7377776",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-07",
+      "stance": "bearish",
+      "title": "棕榈油周度策略：01合约延续跌势，偏空操作",
+      "summary": "东南亚处于增产季、10月马棕累库预期强、宏观偏空；国内供应充足叠加01负基差，01合约支撑8500至8550、压力9080至9100。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=d97768b71d0ca647db70452bd7377776",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-07",
+      "stance": "bearish",
+      "title": "棕榈油周度策略：01合约延续跌势，偏空操作",
+      "summary": "东南亚处于增产季、10月马棕累库预期强、宏观偏空；国内供应充足叠加01负基差，01合约支撑8500至8550、压力9080至9100。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=d97768b71d0ca647db70452bd7377776",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "棕榈油库存高位 弱现实驱动",
+      "summary": "国内棕榈油库存超过120万吨处于历史最高水平较去年同期高出一倍多；去库缓慢且进口买船陆续到港，弱现实仍在驱动定价区间下移，对油脂板块有较强外溢效应。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "棕榈油反复探底",
+      "summary": "10月马棕产量仍处高位及高库存拖累走势，短期宏观扰动与原油波动加大震荡风险，预计棕榈油仍有反复探底的可能性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "棕榈油库存高位 弱现实驱动",
+      "summary": "国内棕榈油库存超过120万吨处于历史最高水平较去年同期高出一倍多；去库缓慢且进口买船陆续到港，弱现实仍在驱动定价区间下移，对油脂板块有较强外溢效应。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "棕榈油反复探底",
+      "summary": "10月马棕产量仍处高位及高库存拖累走势，短期宏观扰动与原油波动加大震荡风险，预计棕榈油仍有反复探底的可能性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "印度出口好转但库存压力仍大，棕榈油偏弱",
+      "summary": "虽受印度节日提振马来出口有所好转，不过总体库存压力依然较大；进入11月受厄尔尼诺影响降水或偏少，或利好马来产量，导致近期供应偏宽松；印尼出口税下调继续对马棕形成压力；国内棕榈油库存压力依然较大，前期购买的船货还在陆续到港；美中期选举后油价大跌缩窄生柴利润空间，棕榈油走势偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bh3pe.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "库存一致性预期增长，棕榈油震荡偏弱",
+      "summary": "库存一致性预期增长压力不减，继续施压盘面，等待MPOB报告落地，利空因素被充分消化；预计短期棕榈油震荡偏弱运行。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bh3pe.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "国内库存超120万吨历史最高，棕榈油偏空",
+      "summary": "国内棕榈油库存超过120万吨、处于历史最高水平，较去年同期高出一倍多；去库缓慢且进口买船陆续到港，弱现实仍在驱动定价区间下移，棕榈油下行驱动对油脂板块有较强外溢效应。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "马棕高产高库存，棕榈油反复探底",
+      "summary": "10月马棕产量仍处高位及高库存拖累走势，短期宏观扰动与原油波动加大震荡风险，预计棕榈油仍有反复探底的可能性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "印度出口好转但库存压力仍大，棕榈油偏弱",
+      "summary": "虽受印度节日提振马来出口有所好转，不过总体库存压力依然较大；进入11月受厄尔尼诺影响降水或偏少，或利好马来产量，导致近期供应偏宽松；印尼出口税下调继续对马棕形成压力；国内棕榈油库存压力依然较大，前期购买的船货还在陆续到港；美中期选举后油价大跌缩窄生柴利润空间，棕榈油走势偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bh3pe.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "库存一致性预期增长，棕榈油震荡偏弱",
+      "summary": "库存一致性预期增长压力不减，继续施压盘面，等待MPOB报告落地，利空因素被充分消化；预计短期棕榈油震荡偏弱运行。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bh3pe.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "国内库存超120万吨历史最高，棕榈油偏空",
+      "summary": "国内棕榈油库存超过120万吨、处于历史最高水平，较去年同期高出一倍多；去库缓慢且进口买船陆续到港，弱现实仍在驱动定价区间下移，棕榈油下行驱动对油脂板块有较强外溢效应。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "马棕高产高库存，棕榈油反复探底",
+      "summary": "10月马棕产量仍处高位及高库存拖累走势，短期宏观扰动与原油波动加大震荡风险，预计棕榈油仍有反复探底的可能性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "印度出口好转但库存压力仍大，棕榈油偏弱",
+      "summary": "虽受印度节日提振马来出口有所好转，不过总体库存压力依然较大；进入11月受厄尔尼诺影响降水或偏少，或利好马来产量，导致近期供应偏宽松；印尼出口税下调继续对马棕形成压力；国内棕榈油库存压力依然较大，前期购买的船货还在陆续到港；美中期选举后油价大跌缩窄生柴利润空间，棕榈油走势偏弱。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bh3pe.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "库存一致性预期增长，棕榈油震荡偏弱",
+      "summary": "库存一致性预期增长压力不减，继续施压盘面，等待MPOB报告落地，利空因素被充分消化；预计短期棕榈油震荡偏弱运行。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bh3pe.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "国内库存超120万吨历史最高，棕榈油偏空",
+      "summary": "国内棕榈油库存超过120万吨、处于历史最高水平，较去年同期高出一倍多；去库缓慢且进口买船陆续到港，弱现实仍在驱动定价区间下移，棕榈油下行驱动对油脂板块有较强外溢效应。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "马棕高产高库存，棕榈油反复探底",
+      "summary": "10月马棕产量仍处高位及高库存拖累走势，短期宏观扰动与原油波动加大震荡风险，预计棕榈油仍有反复探底的可能性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "棕榈油:库存历史最高,弱现实驱动",
+      "summary": "中金财富期货认为国内棕榈油库存超过120万吨、处于历史最高水平,较去年同期高出一倍多;去库缓慢且进口买船陆续到港,弱现实仍在驱动定价区间下移,棕榈油下行驱动对油脂板块有较强外溢效应。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺/中金财富期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "棕榈油:反复探底可能",
+      "summary": "上海中期期货认为10月马棕产量仍处高位及高库存拖累走势,短期宏观扰动与原油波动加大震荡风险,预计棕榈油仍有反复探底的可能性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺/上海中期期货"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "国内棕榈油库存超过120万吨、处于历史最高水平，较去年同期高出一倍多；去库缓慢、进口买船到港，弱现实驱动定价区间下移。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "10月马棕产量仍处高位及高库存拖累走势，短期宏观扰动与原油波动加大震荡风险，预计棕榈油仍有反复探底可能。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "国内库存超120万吨历史最高，去库缓慢",
+      "summary": "国内棕榈油库存超120万吨、同比高出一倍多，去库缓慢且买船陆续到港，弱现实驱动定价区间下移。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "高库存拖累，仍有反复探底可能",
+      "summary": "10月马棕产量高位、高库存拖累走势，短期宏观扰动与原油波动加大震荡风险。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "国内库存超120万吨历史最高，去库缓慢",
+      "summary": "国内棕榈油库存超120万吨、同比高出一倍多，去库缓慢且买船陆续到港，弱现实驱动定价区间下移。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "高库存拖累，仍有反复探底可能",
+      "summary": "10月马棕产量高位、高库存拖累走势，短期宏观扰动与原油波动加大震荡风险。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "短期缺乏上涨驱动，后续减产去库或边际改善",
+      "summary": "地缘溢价消退、原油回落，叠加马棕高库存及国内到港压力，棕榈油短期缺乏上涨驱动；后续减产去库或令基本面边际改善。",
+      "url": "https://m.gdflooring.com/user/guide_view_3525823.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "产地累库叠加原油塌方，油脂破位下挫，棕榈油领跌",
+      "summary": "本周油脂板块破位大幅下挫、棕榈油领跌并创近10个月新低，核心是产地+国内双高库存共振+原油塌方。油脂短期偏空、近月承压，远月回调逢低布局多单，谨慎追空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d6ca6efc083981e0c179b71cd884e9f1",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "短期缺乏上涨驱动，后续减产去库或边际改善",
+      "summary": "地缘溢价消退、原油回落，叠加马棕高库存及国内到港压力，棕榈油短期缺乏上涨驱动；后续减产去库或令基本面边际改善。",
+      "url": "https://m.gdflooring.com/user/guide_view_3525823.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "产地累库叠加原油塌方，油脂破位下挫，棕榈油领跌",
+      "summary": "本周油脂板块破位大幅下挫、棕榈油领跌并创近10个月新低，核心是产地+国内双高库存共振+原油塌方。油脂短期偏空、近月承压，远月回调逢低布局多单，谨慎追空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d6ca6efc083981e0c179b71cd884e9f1",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "浙商期货油脂：产地累库叠加原油塌方，油脂破位下挫",
+      "summary": "核心为产地+国内双高库存共振与原油塌方的定价重估。油脂短期偏空、近月承压，棕榈油领跌创近10个月新低；若利空兑现且季节性减产开启，远月具备企稳条件，近月偏谨慎、远月逢低布局多单。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d6ca6efc083981e0c179b71cd884e9f1",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "浙商期货油脂：产地累库叠加原油塌方，油脂破位下挫",
+      "summary": "核心为产地+国内双高库存共振与原油塌方的定价重估。油脂短期偏空、近月承压，棕榈油领跌创近10个月新低；若利空兑现且季节性减产开启，远月具备企稳条件，近月偏谨慎、远月逢低布局多单。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d6ca6efc083981e0c179b71cd884e9f1",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "搜狐观投研(游镇齐)",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "棕榈油:失守9000关口",
+      "summary": "主力P2701报8859元/吨跌1.64%;弱势源于原油回吐地缘溢价及马来10月末库存再创新高担忧、国内商业库存同比翻倍;供给压力峰值或已过,11月起季节性减产,11-12月低位宽幅震荡、重心企稳。",
+      "url": "https://www.sohu.com/a/1097622909_556848",
+      "source": "搜狐(观投研)"
+    },
+    {
+      "institution": "搜狐观投研(游镇齐)",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "棕榈油:失守9000关口",
+      "summary": "主力P2701报8859元/吨跌1.64%;弱势源于原油回吐地缘溢价及马来10月末库存再创新高担忧、国内商业库存同比翻倍;供给压力峰值或已过,11月起季节性减产,11-12月低位宽幅震荡、重心企稳。",
+      "url": "https://www.sohu.com/a/1097622909_556848",
+      "source": "搜狐(观投研)"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "农业策略日报：基本面和宏观承压，棕榈油日内深跌",
+      "summary": "油脂市场近端宽松、多空因素交织；中长期角度看厄尔尼诺对油脂油料产量端仍有减产风险，建议关注低吸高抛机会，棕油整体震荡。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=235e4a6d6da3aa7f0306df8aaeee2e8c",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "中信建投期货粮油期货投资早报(棕榈油)",
+      "summary": "产地棕榈油减产得到产量数据验证、后期关注点转向减产幅度；短期获利资金流出、出口转弱形成打压，但施肥不足叠加干旱下后续减产幅度仍有炒作空间，棕榈油以调整对待。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/627388641673/index.phtml",
+      "source": "中信建投期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "农业策略日报：基本面和宏观承压，棕榈油日内深跌",
+      "summary": "油脂市场近端宽松、多空因素交织；中长期角度看厄尔尼诺对油脂油料产量端仍有减产风险，建议关注低吸高抛机会，棕油整体震荡。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=235e4a6d6da3aa7f0306df8aaeee2e8c",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "中信建投期货粮油期货投资早报(棕榈油)",
+      "summary": "产地棕榈油减产得到产量数据验证、后期关注点转向减产幅度；短期获利资金流出、出口转弱形成打压，但施肥不足叠加干旱下后续减产幅度仍有炒作空间，棕榈油以调整对待。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/627388641673/index.phtml",
+      "source": "中信建投期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "农业策略日报：基本面和宏观承压，棕榈油日内深跌",
+      "summary": "油脂市场近端宽松、多空因素交织；中长期角度看厄尔尼诺对油脂油料产量端仍有减产风险，建议关注低吸高抛机会，棕油整体震荡。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=235e4a6d6da3aa7f0306df8aaeee2e8c",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "中信建投期货粮油期货投资早报(棕榈油)",
+      "summary": "产地棕榈油减产得到产量数据验证、后期关注点转向减产幅度；短期获利资金流出、出口转弱形成打压，但施肥不足叠加干旱下后续减产幅度仍有炒作空间，棕榈油以调整对待。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/627388641673/index.phtml",
+      "source": "中信建投期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "中信期货-农业策略日报：基本面和宏观承压，棕榈油日内深跌",
+      "summary": "产地累库预期再起、原油下跌拖累、国内现货宽松，棕榈油近月深跌；展望棕油震荡，基本面和宏观承压但中长期厄尔尼诺与生柴政策支撑逻辑未破，关注低吸高抛机会。",
+      "url": "https://reportify.cn/reports/1315654040507518976",
+      "source": "Reportify"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "中信期货-农业策略日报：基本面和宏观承压，棕榈油日内深跌",
+      "summary": "产地累库预期再起、原油下跌拖累、国内现货宽松，棕榈油近月深跌；展望棕油震荡，基本面和宏观承压但中长期厄尔尼诺与生柴政策支撑逻辑未破，关注低吸高抛机会。",
+      "url": "https://reportify.cn/reports/1315654040507518976",
+      "source": "Reportify"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "中信期货-农业策略日报：基本面和宏观承压，棕榈油日内深跌",
+      "summary": "产地累库预期再起、原油下跌拖累、国内现货宽松，棕榈油近月深跌；展望棕油震荡，基本面和宏观承压但中长期厄尔尼诺与生柴政策支撑逻辑未破，关注低吸高抛机会。",
+      "url": "https://reportify.cn/reports/1315654040507518976",
+      "source": "Reportify"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约预计延续跌势",
+      "summary": "国际原油大幅下挫带动棕榈油下跌，MPOB报告预计马棕累库、加息利空共振；国内库存较高、持续买船，支撑8700至8750。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=87b52ba85147d9d76fd8f742c68001f7",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约预计延续跌势",
+      "summary": "国际原油大幅下挫带动棕榈油下跌，MPOB报告预计马棕累库、加息利空共振；国内库存较高、持续买船，支撑8700至8750。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=87b52ba85147d9d76fd8f742c68001f7",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约预计延续跌势",
+      "summary": "国际原油大幅下挫带动棕榈油下跌，MPOB报告预计马棕累库、加息利空共振；国内库存较高、持续买船，支撑8700至8750。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=87b52ba85147d9d76fd8f742c68001f7",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "棕榈油日度策略：01合约预计延续跌势",
+      "summary": "国际原油大幅下挫带动棕榈油下跌，MPOB报告预计马棕累库、加息利空共振；国内库存较高、持续买船，支撑8700至8750。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=87b52ba85147d9d76fd8f742c68001f7",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "早报:美伊和谈信号,国际油价大幅回调-棕榈油走弱",
+      "summary": "棕榈油走弱(P01收9216、广东现货跌至8970),虽价差转正刺激低位补库但高库存限制基差空间;原油走弱与高库存压制反弹高度,短期全线回调、棕豆盘整菜油相对抗跌。单边多头逢高减仓,套利关注多菜油空棕榈油。",
+      "url": "https://m.10jqka.com.cn/20261104/c681432250.shtml",
+      "source": "同花顺财经/中银期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油为何成为最弱一环?",
+      "summary": "银河期货张盼盼指出棕榈油'近弱远强',近端弱现实来自马棕与国内高库存,远端强预期来自2027减产及印尼B50;贾晖(中辉期货)认为短期供应充足、天气交易降温偏空。棕榈油大概率从单边下跌转入震荡磨底。",
+      "url": "https://futures.jrj.com.cn/2026/11/04074159002375.shtml",
+      "source": "期货日报/银河期货、中辉期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行",
+      "summary": "南华期货认为油脂夜盘加速下探、棕榈油领跌,伊朗批准推进中东谈判、地缘溢价消退叠加原油走弱削弱生柴替代;产地与国内高库存未改,弱现实压制反弹高度,短期维持震荡偏弱、品种分化,中长期厄尔尼诺减产与生柴支撑未破。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/南华期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行(国投观点)",
+      "summary": "国投期货指出国内豆棕油主力再度下跌、原油下跌,雷亚尔继续贬值提升巴西大豆出口竞争力、挤占美豆份额,美豆疲弱、汇率风险未消,短期持续观察。国内大豆盘面压榨毛利润仍较差。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/国投期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油增仓跌破9000关口!马棕库存逼近375万吨创历史新高",
+      "summary": "正信期货指出马棕10月产量与库存料双创历史新高,叠加热钱外溢因中东缓和致原油暴跌、印尼下调关税挤压份额,及国内油脂高库存与全球大豆菜籽丰产多重共振,弱现实主导定价,资金增仓做空促盘面跳水。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131085",
+      "source": "金十期货/正信期货"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "早报:美伊和谈信号,国际油价大幅回调-棕榈油走弱",
+      "summary": "棕榈油走弱(P01收9216、广东现货跌至8970),虽价差转正刺激低位补库但高库存限制基差空间;原油走弱与高库存压制反弹高度,短期全线回调、棕豆盘整菜油相对抗跌。单边多头逢高减仓,套利关注多菜油空棕榈油。",
+      "url": "https://m.10jqka.com.cn/20261104/c681432250.shtml",
+      "source": "同花顺财经/中银期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油为何成为最弱一环?",
+      "summary": "银河期货张盼盼指出棕榈油'近弱远强',近端弱现实来自马棕与国内高库存,远端强预期来自2027减产及印尼B50;贾晖(中辉期货)认为短期供应充足、天气交易降温偏空。棕榈油大概率从单边下跌转入震荡磨底。",
+      "url": "https://futures.jrj.com.cn/2026/11/04074159002375.shtml",
+      "source": "期货日报/银河期货、中辉期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行",
+      "summary": "南华期货认为油脂夜盘加速下探、棕榈油领跌,伊朗批准推进中东谈判、地缘溢价消退叠加原油走弱削弱生柴替代;产地与国内高库存未改,弱现实压制反弹高度,短期维持震荡偏弱、品种分化,中长期厄尔尼诺减产与生柴支撑未破。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/南华期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行(国投观点)",
+      "summary": "国投期货指出国内豆棕油主力再度下跌、原油下跌,雷亚尔继续贬值提升巴西大豆出口竞争力、挤占美豆份额,美豆疲弱、汇率风险未消,短期持续观察。国内大豆盘面压榨毛利润仍较差。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/国投期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油增仓跌破9000关口!马棕库存逼近375万吨创历史新高",
+      "summary": "正信期货指出马棕10月产量与库存料双创历史新高,叠加热钱外溢因中东缓和致原油暴跌、印尼下调关税挤压份额,及国内油脂高库存与全球大豆菜籽丰产多重共振,弱现实主导定价,资金增仓做空促盘面跳水。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131085",
+      "source": "金十期货/正信期货"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "早报:美伊和谈信号,国际油价大幅回调-棕榈油走弱",
+      "summary": "棕榈油走弱(P01收9216、广东现货跌至8970),虽价差转正刺激低位补库但高库存限制基差空间;原油走弱与高库存压制反弹高度,短期全线回调、棕豆盘整菜油相对抗跌。单边多头逢高减仓,套利关注多菜油空棕榈油。",
+      "url": "https://m.10jqka.com.cn/20261104/c681432250.shtml",
+      "source": "同花顺财经/中银期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油为何成为最弱一环?",
+      "summary": "银河期货张盼盼指出棕榈油'近弱远强',近端弱现实来自马棕与国内高库存,远端强预期来自2027减产及印尼B50;贾晖(中辉期货)认为短期供应充足、天气交易降温偏空。棕榈油大概率从单边下跌转入震荡磨底。",
+      "url": "https://futures.jrj.com.cn/2026/11/04074159002375.shtml",
+      "source": "期货日报/银河期货、中辉期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行",
+      "summary": "南华期货认为油脂夜盘加速下探、棕榈油领跌,伊朗批准推进中东谈判、地缘溢价消退叠加原油走弱削弱生柴替代;产地与国内高库存未改,弱现实压制反弹高度,短期维持震荡偏弱、品种分化,中长期厄尔尼诺减产与生柴支撑未破。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/南华期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行(国投观点)",
+      "summary": "国投期货指出国内豆棕油主力再度下跌、原油下跌,雷亚尔继续贬值提升巴西大豆出口竞争力、挤占美豆份额,美豆疲弱、汇率风险未消,短期持续观察。国内大豆盘面压榨毛利润仍较差。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/国投期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油增仓跌破9000关口!马棕库存逼近375万吨创历史新高",
+      "summary": "正信期货指出马棕10月产量与库存料双创历史新高,叠加热钱外溢因中东缓和致原油暴跌、印尼下调关税挤压份额,及国内油脂高库存与全球大豆菜籽丰产多重共振,弱现实主导定价,资金增仓做空促盘面跳水。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131085",
+      "source": "金十期货/正信期货"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "早报:美伊和谈信号,国际油价大幅回调-棕榈油走弱",
+      "summary": "棕榈油走弱(P01收9216、广东现货跌至8970),虽价差转正刺激低位补库但高库存限制基差空间;原油走弱与高库存压制反弹高度,短期全线回调、棕豆盘整菜油相对抗跌。单边多头逢高减仓,套利关注多菜油空棕榈油。",
+      "url": "https://m.10jqka.com.cn/20261104/c681432250.shtml",
+      "source": "同花顺财经/中银期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油为何成为最弱一环?",
+      "summary": "银河期货张盼盼指出棕榈油'近弱远强',近端弱现实来自马棕与国内高库存,远端强预期来自2027减产及印尼B50;贾晖(中辉期货)认为短期供应充足、天气交易降温偏空。棕榈油大概率从单边下跌转入震荡磨底。",
+      "url": "https://futures.jrj.com.cn/2026/11/04074159002375.shtml",
+      "source": "期货日报/银河期货、中辉期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行",
+      "summary": "南华期货认为油脂夜盘加速下探、棕榈油领跌,伊朗批准推进中东谈判、地缘溢价消退叠加原油走弱削弱生柴替代;产地与国内高库存未改,弱现实压制反弹高度,短期维持震荡偏弱、品种分化,中长期厄尔尼诺减产与生柴支撑未破。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/南华期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行(国投观点)",
+      "summary": "国投期货指出国内豆棕油主力再度下跌、原油下跌,雷亚尔继续贬值提升巴西大豆出口竞争力、挤占美豆份额,美豆疲弱、汇率风险未消,短期持续观察。国内大豆盘面压榨毛利润仍较差。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/国投期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油增仓跌破9000关口!马棕库存逼近375万吨创历史新高",
+      "summary": "正信期货指出马棕10月产量与库存料双创历史新高,叠加热钱外溢因中东缓和致原油暴跌、印尼下调关税挤压份额,及国内油脂高库存与全球大豆菜籽丰产多重共振,弱现实主导定价,资金增仓做空促盘面跳水。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131085",
+      "source": "金十期货/正信期货"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "早报:美伊和谈信号,国际油价大幅回调-棕榈油走弱",
+      "summary": "棕榈油走弱(P01收9216、广东现货跌至8970),虽价差转正刺激低位补库但高库存限制基差空间;原油走弱与高库存压制反弹高度,短期全线回调、棕豆盘整菜油相对抗跌。单边多头逢高减仓,套利关注多菜油空棕榈油。",
+      "url": "https://m.10jqka.com.cn/20261104/c681432250.shtml",
+      "source": "同花顺财经/中银期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油为何成为最弱一环?",
+      "summary": "银河期货张盼盼指出棕榈油'近弱远强',近端弱现实来自马棕与国内高库存,远端强预期来自2027减产及印尼B50;贾晖(中辉期货)认为短期供应充足、天气交易降温偏空。棕榈油大概率从单边下跌转入震荡磨底。",
+      "url": "https://futures.jrj.com.cn/2026/11/04074159002375.shtml",
+      "source": "期货日报/银河期货、中辉期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行",
+      "summary": "南华期货认为油脂夜盘加速下探、棕榈油领跌,伊朗批准推进中东谈判、地缘溢价消退叠加原油走弱削弱生柴替代;产地与国内高库存未改,弱现实压制反弹高度,短期维持震荡偏弱、品种分化,中长期厄尔尼诺减产与生柴支撑未破。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/南华期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行(国投观点)",
+      "summary": "国投期货指出国内豆棕油主力再度下跌、原油下跌,雷亚尔继续贬值提升巴西大豆出口竞争力、挤占美豆份额,美豆疲弱、汇率风险未消,短期持续观察。国内大豆盘面压榨毛利润仍较差。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/国投期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油增仓跌破9000关口!马棕库存逼近375万吨创历史新高",
+      "summary": "正信期货指出马棕10月产量与库存料双创历史新高,叠加热钱外溢因中东缓和致原油暴跌、印尼下调关税挤压份额,及国内油脂高库存与全球大豆菜籽丰产多重共振,弱现实主导定价,资金增仓做空促盘面跳水。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131085",
+      "source": "金十期货/正信期货"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "早报:美伊和谈信号,国际油价大幅回调-棕榈油走弱",
+      "summary": "棕榈油走弱(P01收9216、广东现货跌至8970),虽价差转正刺激低位补库但高库存限制基差空间;原油走弱与高库存压制反弹高度,短期全线回调、棕豆盘整菜油相对抗跌。单边多头逢高减仓,套利关注多菜油空棕榈油。",
+      "url": "https://m.10jqka.com.cn/20261104/c681432250.shtml",
+      "source": "同花顺财经/中银期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油为何成为最弱一环?",
+      "summary": "银河期货张盼盼指出棕榈油'近弱远强',近端弱现实来自马棕与国内高库存,远端强预期来自2027减产及印尼B50;贾晖(中辉期货)认为短期供应充足、天气交易降温偏空。棕榈油大概率从单边下跌转入震荡磨底。",
+      "url": "https://futures.jrj.com.cn/2026/11/04074159002375.shtml",
+      "source": "期货日报/银河期货、中辉期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行",
+      "summary": "南华期货认为油脂夜盘加速下探、棕榈油领跌,伊朗批准推进中东谈判、地缘溢价消退叠加原油走弱削弱生柴替代;产地与国内高库存未改,弱现实压制反弹高度,短期维持震荡偏弱、品种分化,中长期厄尔尼诺减产与生柴支撑未破。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/南华期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存压制 棕榈油弱势运行(国投观点)",
+      "summary": "国投期货指出国内豆棕油主力再度下跌、原油下跌,雷亚尔继续贬值提升巴西大豆出口竞争力、挤占美豆份额,美豆疲弱、汇率风险未消,短期持续观察。国内大豆盘面压榨毛利润仍较差。",
+      "url": "https://futures.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富期货/国投期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油增仓跌破9000关口!马棕库存逼近375万吨创历史新高",
+      "summary": "正信期货指出马棕10月产量与库存料双创历史新高,叠加热钱外溢因中东缓和致原油暴跌、印尼下调关税挤压份额,及国内油脂高库存与全球大豆菜籽丰产多重共振,弱现实主导定价,资金增仓做空促盘面跳水。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131085",
+      "source": "金十期货/正信期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油最弱一环",
+      "summary": "棕榈油近弱远强格局明显,高库存压制近月;随着产地进入减产期,产量环比转负、库存拐点临近,基本面边际好转;预计从单边下跌转入震荡磨底阶段,短期还有一定下跌空间。",
+      "url": "https://finance.sina.cn/2026-11-04/detail-inixpmfi8243483.d.html",
+      "source": "新浪财经(银河期货)"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂回调:棕榈油最弱一环",
+      "summary": "短期供应充足、中期利多扰动仍存;美豆及加菜籽丰产上市利空逐步消退,马棕高库存有待消化;天气端厄尔尼诺持续增强,地缘扰动仍存,交易者进一步做空意愿预计下降。",
+      "url": "https://www.cnenergynews.cn/article/4TsxQmNcNOp",
+      "source": "中国能源网(中辉期货)"
+    },
+    {
+      "institution": "搜狐观投研(游镇齐)",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油:全合约收跌",
+      "summary": "P2701收8975元/吨跌2.91%;近端供给宽松(马棕库存历史高位、国内库存同比翻倍)与需求淡季压制近月,短期难现趋势性反转;11-12月低位宽幅震荡、重心逐步企稳。",
+      "url": "https://www.sohu.com/a/1097182014_556848",
+      "source": "搜狐(观投研)"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂板块集体回调,棕榈油最弱一环",
+      "summary": "棕榈油近弱远强格局明显,高库存压制近月;随着产地进入减产期,产量环比转负、库存拐点临近,基本面边际好转;预计从单边下跌转入震荡磨底阶段,短期还有一定下跌空间。",
+      "url": "https://finance.sina.cn/2026-11-04/detail-inixpmfi8243483.d.html",
+      "source": "新浪财经(银河期货)"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂回调:棕榈油最弱一环",
+      "summary": "短期供应充足、中期利多扰动仍存;美豆及加菜籽丰产上市利空逐步消退,马棕高库存有待消化;天气端厄尔尼诺持续增强,地缘扰动仍存,交易者进一步做空意愿预计下降。",
+      "url": "https://www.cnenergynews.cn/article/4TsxQmNcNOp",
+      "source": "中国能源网(中辉期货)"
+    },
+    {
+      "institution": "搜狐观投研(游镇齐)",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油:全合约收跌",
+      "summary": "P2701收8975元/吨跌2.91%;近端供给宽松(马棕库存历史高位、国内库存同比翻倍)与需求淡季压制近月,短期难现趋势性反转;11-12月低位宽幅震荡、重心逐步企稳。",
+      "url": "https://www.sohu.com/a/1097182014_556848",
+      "source": "搜狐(观投研)"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "宏观和基本面承压 棕榈油日内深跌",
+      "summary": "原油大跌与棕榈油供需压力沉重，期货近月增仓下跌短期偏弱震荡；路透预计10月末马棕库存升至375万吨连续第七个月累库创历史新高，国内库存同比增逾一倍；中期受减产季与B50支撑。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ecf9b6d038d42fa3b9176670b827146",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油偏空 产地库存压力大",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库库存压力进一步加大，弱现实仍在驱动定价区间下移。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油中性 等待MPOB确认",
+      "summary": "产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点；策略中性，短期弱势震荡下跌空间受限。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1464fcafbf9010b394b353ffbc60dd11",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "宏观和基本面承压 棕榈油日内深跌",
+      "summary": "原油大跌与棕榈油供需压力沉重，期货近月增仓下跌短期偏弱震荡；路透预计10月末马棕库存升至375万吨连续第七个月累库创历史新高，国内库存同比增逾一倍；中期受减产季与B50支撑。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ecf9b6d038d42fa3b9176670b827146",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油偏空 产地库存压力大",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库库存压力进一步加大，弱现实仍在驱动定价区间下移。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油中性 等待MPOB确认",
+      "summary": "产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点；策略中性，短期弱势震荡下跌空间受限。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1464fcafbf9010b394b353ffbc60dd11",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观和基本面承压，棕榈油日内深跌",
+      "summary": "11月4日棕榈油主力大幅下挫领跌油脂板块，原油大跌和棕榈油供需压力沉重影响下近月增仓下跌，短期预计偏弱震荡。MPOB 9月末库存351万吨、路透预计10月末升至375万吨创历史新高；印尼11月CPO参考价下调、出口税下降增强外销竞争力；国内重点地区商业库存119.74万吨同比增102%。短期近弱远强、震荡磨底，不建议低位追空，关注1-5反套。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=5ecf9b6d038d42fa3b9176670b827146",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂日报：棕榈油仍受高库存拖累",
+      "summary": "棕榈油虽产地季节性减产初显、国内基差小幅修复，仍受高库存拖累领跌板块；产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点；策略中性。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=2c940898b9ca736c73ca86fd447f967f",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存难消，棕榈油近月压力凸显",
+      "summary": "马来西亚9月份库存处于历史高位，而10月份的供需预期压力仍然存在，由于短期国内外高库存压力难以消除，因此棕榈油的近月压力凸显；厄尔尼诺带来的气候风险主要影响明年的预期，现实和预期仍会反复博弈；短期持续关注巴西汇率及供需面指引。",
+      "url": "https://finance.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富研究中心"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观和基本面承压，棕榈油日内深跌",
+      "summary": "11月4日棕榈油主力大幅下挫领跌油脂板块，原油大跌和棕榈油供需压力沉重影响下近月增仓下跌，短期预计偏弱震荡。MPOB 9月末库存351万吨、路透预计10月末升至375万吨创历史新高；印尼11月CPO参考价下调、出口税下降增强外销竞争力；国内重点地区商业库存119.74万吨同比增102%。短期近弱远强、震荡磨底，不建议低位追空，关注1-5反套。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=5ecf9b6d038d42fa3b9176670b827146",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂日报：棕榈油仍受高库存拖累",
+      "summary": "棕榈油虽产地季节性减产初显、国内基差小幅修复，仍受高库存拖累领跌板块；产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点；策略中性。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=2c940898b9ca736c73ca86fd447f967f",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存难消，棕榈油近月压力凸显",
+      "summary": "马来西亚9月份库存处于历史高位，而10月份的供需预期压力仍然存在，由于短期国内外高库存压力难以消除，因此棕榈油的近月压力凸显；厄尔尼诺带来的气候风险主要影响明年的预期，现实和预期仍会反复博弈；短期持续关注巴西汇率及供需面指引。",
+      "url": "https://finance.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富研究中心"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "宏观和基本面承压，棕榈油日内深跌",
+      "summary": "11月4日棕榈油主力大幅下挫领跌油脂板块，原油大跌和棕榈油供需压力沉重影响下近月增仓下跌，短期预计偏弱震荡。MPOB 9月末库存351万吨、路透预计10月末升至375万吨创历史新高；印尼11月CPO参考价下调、出口税下降增强外销竞争力；国内重点地区商业库存119.74万吨同比增102%。短期近弱远强、震荡磨底，不建议低位追空，关注1-5反套。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=5ecf9b6d038d42fa3b9176670b827146",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "油脂日报：棕榈油仍受高库存拖累",
+      "summary": "棕榈油虽产地季节性减产初显、国内基差小幅修复，仍受高库存拖累领跌板块；产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点；策略中性。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=2c940898b9ca736c73ca86fd447f967f",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "国内外高库存难消，棕榈油近月压力凸显",
+      "summary": "马来西亚9月份库存处于历史高位，而10月份的供需预期压力仍然存在，由于短期国内外高库存压力难以消除，因此棕榈油的近月压力凸显；厄尔尼诺带来的气候风险主要影响明年的预期，现实和预期仍会反复博弈；短期持续关注巴西汇率及供需面指引。",
+      "url": "https://finance.eastmoney.com/a/202611043921427684.html",
+      "source": "东方财富研究中心"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "广发期货早评-20261104(棕榈油)",
+      "summary": "马棕10月累库预期、库存预计走高至375万吨连续第七个月抬升；印尼下调出口税费加剧竞争，国内棕榈油绝对库存偏高、下游仅逢低刚需补货，连棕盘面上方承压较重。",
+      "url": "https://reportify.cn/reports/1315308762101321728",
+      "source": "广发期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库、库存压力进一步加大，偏空对待。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "申银万国期货(同花顺)"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "广发期货早评-20261104(棕榈油)",
+      "summary": "马棕10月累库预期、库存预计走高至375万吨连续第七个月抬升；印尼下调出口税费加剧竞争，国内棕榈油绝对库存偏高、下游仅逢低刚需补货，连棕盘面上方承压较重。",
+      "url": "https://reportify.cn/reports/1315308762101321728",
+      "source": "广发期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库、库存压力进一步加大，偏空对待。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "申银万国期货(同花顺)"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "广发期货早评-20261104(棕榈油)",
+      "summary": "马棕10月累库预期、库存预计走高至375万吨连续第七个月抬升；印尼下调出口税费加剧竞争，国内棕榈油绝对库存偏高、下游仅逢低刚需补货，连棕盘面上方承压较重。",
+      "url": "https://reportify.cn/reports/1315308762101321728",
+      "source": "广发期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库、库存压力进一步加大，偏空对待。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "申银万国期货(同花顺)"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油:震荡磨底,中长期有上涨可能",
+      "summary": "五矿期货分析称宏观方面年内加息预期升温、美元偏强进一步压制商品估值,短线油脂价格承压;但从中长期看国际油价高企、全球生物柴油消费量增加,叠加因干旱影响明年二季度后棕榈油产量或出现较大幅度减少,未来油脂价格仍有上涨可能。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixqaaz8073574.shtml",
+      "source": "新浪财经/五矿期货"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油:库存拐点渐近,去化偏慢",
+      "summary": "迈科期货表示油脂短期仍处于震荡磨底阶段,棕榈油库存拐点渐近但去化速度偏慢,高库存对近月的压制短期难以消除。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixqaaz8073574.shtml",
+      "source": "新浪财经/迈科期货"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油:宽幅震荡,01压力9600",
+      "summary": "华联期货指出SPPOMA数据显示马棕10月产量环比减少0.84%、ITS数据显示10月出口量环比增45.4%,但产量增幅仍高、预计10月继续累库;原油大跌及马棕累库预期影响,国内油脂走势偏弱,预计油脂短期或宽幅震荡为主,棕榈油01压力位参考9600左右。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixqaaz8073574.shtml",
+      "source": "新浪财经/华联期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油:产地库存压力仍大",
+      "summary": "同花顺深度专题引述申银万国期货观点:短期产地库存压力仍大,10月预计马棕继续累库,库存压力进一步加大。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺/申银万国期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油:等待MPOB确认库存拐点",
+      "summary": "华泰期货认为产地出口环比改善但内外高库存压力仍大,等待MPOB月报确认库存拐点;策略中性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺/华泰期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库，库存压力进一步加大。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点；策略中性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "宏观和基本面承压,棕榈油日内深跌-261104",
+      "summary": "MPOB累库创历史新高、原油下跌拖累、国内现货宽松；短期维持近弱远强、震荡磨底，11月10日MPOB前累库利空难出尽。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=5ecf9b6d038d42fa3b9176670b827146",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "短期产地库存压力仍大，马棕继续累库",
+      "summary": "10月马棕预计继续累库、库存压力加大，叠加原油走弱拖累油脂板块，短期偏弱。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "产地出口改善但高库存压力仍大",
+      "summary": "产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点，策略中性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "短期产地库存压力仍大，马棕继续累库",
+      "summary": "10月马棕预计继续累库、库存压力加大，叠加原油走弱拖累油脂板块，短期偏弱。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "产地出口改善但高库存压力仍大",
+      "summary": "产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点，策略中性。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "短期产地库存压力仍大，10月预计马棕继续累库",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库，库存压力进一步加大，油脂短期偏弱走势为主。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "短期产地库存压力仍大，10月预计马棕继续累库",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库，库存压力进一步加大，油脂短期偏弱走势为主。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "短期产地库存压力仍大，10月预计马棕继续累库",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库，库存压力进一步加大，油脂短期偏弱走势为主。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "短期产地库存压力仍大，10月预计马棕继续累库",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库，库存压力进一步加大，油脂短期偏弱走势为主。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油：宏观和基本面承压，近弱远强震荡磨底",
+      "summary": "棕榈油主力合约大幅下挫，原油下跌和棕榈油供需压力沉重拖累；MPOB报告显示库存连续第七个月累库并创历史新高，国内现货宽松。短期维持近弱远强、震荡磨底判断，11月起产地进入减产季，中期重心上移逻辑未破，远月逢低布局。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=5ecf9b6d038d42fa3b9176670b827146",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "棕榈油：内外高库存压力仍大，等待MPOB确认拐点",
+      "summary": "产地出口环比改善但内外高库存压力仍大，等待MPOB月报确认库存拐点；策略中性，盘面进口利润倒挂约180元/吨，短期油脂处于震荡筑底阶段、缺乏上涨驱动。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=2c940898b9ca736c73ca86fd447f967f",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "棕榈油：产地库存压力仍大，短期偏弱",
+      "summary": "短期产地库存压力仍大，10月预计马棕继续累库，库存压力进一步加大，叠加原油大幅走弱拖累短期油脂板块走势，预计油脂短期偏弱走势为主。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "马棕高库存压制 震荡筑底",
+      "summary": "马棕和国内库存高企、去库压力较大压制盘面；但盘面进口利润倒挂约180元/吨，短期油脂处于震荡筑底阶段缺乏上涨驱动。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "马棕高库存压制 震荡筑底",
+      "summary": "马棕和国内库存高企、去库压力较大压制盘面；但盘面进口利润倒挂约180元/吨，短期油脂处于震荡筑底阶段缺乏上涨驱动。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "2026.11.3早评精要(油脂)",
+      "summary": "马棕9月末351万吨历史峰值库存压制近月，但10月出口环比大增、下旬产量转负令跌势放缓；国内棕榈油港口库存高达116万吨、去化艰难，短期仍处于震荡磨底阶段。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38412",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "发现报告",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "农产周度行情研讨会议20261103(油脂)",
+      "summary": "棕油基本面仍是空头格局，10月马棕产量及库存预计环比继续增加再创新高；短期可短空持有，关注菜豆油价差。",
+      "url": "https://www.fxbaogao.com/detail/5848568",
+      "source": "发现报告"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "2026.11.3早评精要(油脂)",
+      "summary": "马棕9月末351万吨历史峰值库存压制近月，但10月出口环比大增、下旬产量转负令跌势放缓；国内棕榈油港口库存高达116万吨、去化艰难，短期仍处于震荡磨底阶段。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38412",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "发现报告",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "农产周度行情研讨会议20261103(油脂)",
+      "summary": "棕油基本面仍是空头格局，10月马棕产量及库存预计环比继续增加再创新高；短期可短空持有，关注菜豆油价差。",
+      "url": "https://www.fxbaogao.com/detail/5848568",
+      "source": "发现报告"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "2026.11.3早评精要(油脂)",
+      "summary": "马棕9月末351万吨历史峰值库存压制近月，但10月出口环比大增、下旬产量转负令跌势放缓；国内棕榈油港口库存高达116万吨、去化艰难，短期仍处于震荡磨底阶段。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38412",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "发现报告",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "农产周度行情研讨会议20261103(油脂)",
+      "summary": "棕油基本面仍是空头格局，10月马棕产量及库存预计环比继续增加再创新高；短期可短空持有，关注菜豆油价差。",
+      "url": "https://www.fxbaogao.com/detail/5848568",
+      "source": "发现报告"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "棕榈油:高库存压制,震荡筑底",
+      "summary": "银河期货认为马棕和国内库存高企、去库压力较大,压制盘面;但盘面进口利润倒挂约180元/吨,短期油脂处于震荡筑底阶段、缺乏上涨驱动。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺/银河期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "库存高企压制，油脂震荡筑底",
+      "summary": "马棕和国内库存高企压制盘面，但进口利润倒挂约180元/吨，短期处于震荡筑底阶段、缺乏上涨驱动。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "库存高企压制，油脂震荡筑底",
+      "summary": "马棕和国内库存高企压制盘面，但进口利润倒挂约180元/吨，短期处于震荡筑底阶段、缺乏上涨驱动。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "棕榈油：库存高企去库压力较大，震荡筑底",
+      "summary": "马棕和国内库存高企、去库压力较大，压制盘面；但盘面进口利润倒挂约180元/吨，短期油脂处于震荡筑底阶段，缺乏上涨驱动。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "天富期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "盘前策略:棕榈油2701震荡偏强",
+      "summary": "马棕库存高位但10月出口环比回升、探低回升;国内豆油收储传闻带动棕油期价反弹,连棕2701站上5日均线,技术反弹。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzU3NTQ3MjI2Nw==&mid=2247536652&idx=1&sn=4e183125990d8822ea5510b6437b2d8d&chksm=fc6663466498376f384ec5eec781a2ea4c4b84376a2c072c70b8fdd6ca5ea2b6dddcbfe9df19#rd"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "晨会:棕榈油维持区间偏弱震荡",
+      "summary": "预计11月MPOB马来库存增至370-380万吨未见拐点,印度排灯节后需求高峰已过,国内进口买船活跃、性价比偏低,棕榈油维持区间偏弱震荡。",
+      "url": "https://news.10jqka.com.cn/20261102/c681334024.shtml"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "油脂近弱远强:棕榈油负基差缺乏修复动能",
+      "summary": "棕榈油基差-146元/吨,11月油脂近弱远强,单边缺乏趋势性上涨动能,以区间思路对待。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixipwx0424895.d.html"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油日度策略报告-261102",
+      "summary": "东南亚仍处增产季、10月马棕累库预期强、宏观偏空;但11月后供需改善预期、产地土壤湿度下降有天气升水。国内华南华东现货性价比凸显抑制跌势,中储粮采购20万吨豆油或提振油脂。策略:空单暂离场,01先扬后抑、短线观望,支撑9100-9150、压力9500-9630。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=22e116fdfee6b67930cb64c9f4482d8f",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油日度策略报告-261102",
+      "summary": "东南亚仍处增产季、10月马棕累库预期强、宏观偏空;但11月后供需改善预期、产地土壤湿度下降有天气升水。国内华南华东现货性价比凸显抑制跌势,中储粮采购20万吨豆油或提振油脂。策略:空单暂离场,01先扬后抑、短线观望,支撑9100-9150、压力9500-9630。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=22e116fdfee6b67930cb64c9f4482d8f",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油日度策略报告-261102",
+      "summary": "东南亚仍处增产季、10月马棕累库预期强、宏观偏空;但11月后供需改善预期、产地土壤湿度下降有天气升水。国内华南华东现货性价比凸显抑制跌势,中储粮采购20万吨豆油或提振油脂。策略:空单暂离场,01先扬后抑、短线观望,支撑9100-9150、压力9500-9630。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=22e116fdfee6b67930cb64c9f4482d8f",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油日度策略报告-261102",
+      "summary": "东南亚仍处增产季、10月马棕累库预期强、宏观偏空;但11月后供需改善预期、产地土壤湿度下降有天气升水。国内华南华东现货性价比凸显抑制跌势,中储粮采购20万吨豆油或提振油脂。策略:空单暂离场,01先扬后抑、短线观望,支撑9100-9150、压力9500-9630。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=22e116fdfee6b67930cb64c9f4482d8f",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油日度策略报告-261102",
+      "summary": "东南亚仍处增产季、10月马棕累库预期强、宏观偏空;但11月后供需改善预期、产地土壤湿度下降有天气升水。国内华南华东现货性价比凸显抑制跌势,中储粮采购20万吨豆油或提振油脂。策略:空单暂离场,01先扬后抑、短线观望,支撑9100-9150、压力9500-9630。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=22e116fdfee6b67930cb64c9f4482d8f",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油日度策略报告-261102",
+      "summary": "东南亚仍处增产季、10月马棕累库预期强、宏观偏空;但11月后供需改善预期、产地土壤湿度下降有天气升水。国内华南华东现货性价比凸显抑制跌势,中储粮采购20万吨豆油或提振油脂。策略:空单暂离场,01先扬后抑、短线观望,支撑9100-9150、压力9500-9630。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=22e116fdfee6b67930cb64c9f4482d8f",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油近弱远强",
+      "summary": "马棕库存创历史新高、增产季等待见顶；超强厄尔尼诺气候对棕榈油减产的潜在影响仍在，印尼B50进入实质执行期，11月油脂近弱远强单边缺乏趋势，价格重心或小幅抬升。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixipwx0424895.shtml",
+      "source": "新浪财经(长安期货)"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "棕榈油近弱远强",
+      "summary": "马棕库存创历史新高、增产季等待见顶；超强厄尔尼诺气候对棕榈油减产的潜在影响仍在，印尼B50进入实质执行期，11月油脂近弱远强单边缺乏趋势，价格重心或小幅抬升。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixipwx0424895.shtml",
+      "source": "新浪财经(长安期货)"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "农产品策略周报：警惕美伊局势引发市场情绪反转(油脂)",
+      "summary": "油脂近期聚焦马棕高产量、高库存等供应宽松现实，叠加美豆季节性收获压力、美盘豆类走弱，市场情绪偏弱；但下方仍有厄尔尼诺减产预期与生柴溢价支撑，预计棕榈油震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5fb3e7c23fa0ec9678376f056797e39c",
+      "source": "银河期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "农产品策略周报：警惕美伊局势引发市场情绪反转(油脂)",
+      "summary": "油脂近期聚焦马棕高产量、高库存等供应宽松现实，叠加美豆季节性收获压力、美盘豆类走弱，市场情绪偏弱；但下方仍有厄尔尼诺减产预期与生柴溢价支撑，预计棕榈油震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5fb3e7c23fa0ec9678376f056797e39c",
+      "source": "银河期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "农产品策略周报：警惕美伊局势引发市场情绪反转(油脂)",
+      "summary": "油脂近期聚焦马棕高产量、高库存等供应宽松现实，叠加美豆季节性收获压力、美盘豆类走弱，市场情绪偏弱；但下方仍有厄尔尼诺减产预期与生柴溢价支撑，预计棕榈油震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5fb3e7c23fa0ec9678376f056797e39c",
+      "source": "银河期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "油脂日报",
+      "summary": "棕榈油期价震荡小幅收涨，库存环比减少但仍处历史同期偏高水平；短期油脂震荡筑底，建议暂时观望或高抛低吸。",
+      "url": "https://fxbaogao.com/detail/5842657",
+      "source": "发现报告"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "棕油供需压力大，品种走势继续分化，近弱远强",
+      "summary": "P2701跌破前期震荡区间下沿支撑位，空头形态强化、资金增仓打压；10月马来棕榈油产量及库存预计继续增加再创新高，马来及中国供需压力极大，中短期压力极大、利多仍在远期。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e586ce14da66b0e1e918876a3c43a0d3",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "棕油供需压力大，品种走势继续分化，近弱远强",
+      "summary": "P2701跌破前期震荡区间下沿支撑位，空头形态强化、资金增仓打压；10月马来棕榈油产量及库存预计继续增加再创新高，马来及中国供需压力极大，中短期压力极大、利多仍在远期。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e586ce14da66b0e1e918876a3c43a0d3",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "棕油供需压力大，品种走势继续分化，近弱远强",
+      "summary": "P2701跌破前期震荡区间下沿支撑位，空头形态强化、资金增仓打压；10月马来棕榈油产量及库存预计继续增加再创新高，马来及中国供需压力极大，中短期压力极大、利多仍在远期。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e586ce14da66b0e1e918876a3c43a0d3",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "棕油供需压力大，品种走势继续分化，近弱远强",
+      "summary": "P2701跌破前期震荡区间下沿支撑位，空头形态强化、资金增仓打压；10月马来棕榈油产量及库存预计继续增加再创新高，马来及中国供需压力极大，中短期压力极大、利多仍在远期。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e586ce14da66b0e1e918876a3c43a0d3",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "棕油供需压力大，品种走势继续分化，近弱远强",
+      "summary": "P2701跌破前期震荡区间下沿支撑位，空头形态强化、资金增仓打压；10月马来棕榈油产量及库存预计继续增加再创新高，马来及中国供需压力极大，中短期压力极大、利多仍在远期。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e586ce14da66b0e1e918876a3c43a0d3",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "棕油供需压力大，品种走势继续分化，近弱远强",
+      "summary": "P2701跌破前期震荡区间下沿支撑位，空头形态强化、资金增仓打压；10月马来棕榈油产量及库存预计继续增加再创新高，马来及中国供需压力极大，中短期压力极大、利多仍在远期。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e586ce14da66b0e1e918876a3c43a0d3",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "油脂油料月报:可少量参与棕榈油多单",
+      "summary": "11月东南亚进入减产周期、马棕去库周期开启,印尼产量下降与需求增长,国内油脂或摆脱盘局,建议少量参与棕榈油多单。",
+      "url": "https://www.fxbaogao.com/detail/5798163"
+    },
+    {
+      "institution": "发现报告",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "油脂期货月报:棕榈油11月先抑后扬中期偏多",
+      "summary": "棕榈油11月走势预测先抑后扬、中期偏多;近月高库存压制,远月厄尔尼诺减产与印尼B50生柴支撑。",
+      "url": "https://www.fxbaogao.com/detail/5803912"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农产品合集 R3 周报_20261101(棕榈油)",
+      "summary": "棕榈油受产地增产预期压制、库存拐点延后,短期震荡寻底,关注进口利润缩小后的洗船动作及1-5正套机会。豆油因通关致豆源紧张及收储启动情绪强于棕榈,但远月供应充足。",
+      "url": "https://www.mysteel.com/report/2611/B817E7842A9D0407.html",
+      "source": "Mysteel/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农产品合集 R3 周报_20261101(棕榈油)",
+      "summary": "棕榈油受产地增产预期压制、库存拐点延后,短期震荡寻底,关注进口利润缩小后的洗船动作及1-5正套机会。豆油因通关致豆源紧张及收储启动情绪强于棕榈,但远月供应充足。",
+      "url": "https://www.mysteel.com/report/2611/B817E7842A9D0407.html",
+      "source": "Mysteel/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农产品合集 R3 周报_20261101(棕榈油)",
+      "summary": "棕榈油受产地增产预期压制、库存拐点延后,短期震荡寻底,关注进口利润缩小后的洗船动作及1-5正套机会。豆油因通关致豆源紧张及收储启动情绪强于棕榈,但远月供应充足。",
+      "url": "https://www.mysteel.com/report/2611/B817E7842A9D0407.html",
+      "source": "Mysteel/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农产品合集 R3 周报_20261101(棕榈油)",
+      "summary": "棕榈油受产地增产预期压制、库存拐点延后,短期震荡寻底,关注进口利润缩小后的洗船动作及1-5正套机会。豆油因通关致豆源紧张及收储启动情绪强于棕榈,但远月供应充足。",
+      "url": "https://www.mysteel.com/report/2611/B817E7842A9D0407.html",
+      "source": "Mysteel/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农产品合集 R3 周报_20261101(棕榈油)",
+      "summary": "棕榈油受产地增产预期压制、库存拐点延后,短期震荡寻底,关注进口利润缩小后的洗船动作及1-5正套机会。豆油因通关致豆源紧张及收储启动情绪强于棕榈,但远月供应充足。",
+      "url": "https://www.mysteel.com/report/2611/B817E7842A9D0407.html",
+      "source": "Mysteel/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农产品合集 R3 周报_20261101(棕榈油)",
+      "summary": "棕榈油受产地增产预期压制、库存拐点延后,短期震荡寻底,关注进口利润缩小后的洗船动作及1-5正套机会。豆油因通关致豆源紧张及收储启动情绪强于棕榈,但远月供应充足。",
+      "url": "https://www.mysteel.com/report/2611/B817E7842A9D0407.html",
+      "source": "Mysteel/国泰君安期货"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "棕榈油缺乏上行动力",
+      "summary": "马棕351万吨创纪录高库存打击棕榈油近月价格，且随着印度备货结束主销区暂难重新打开进口需求，印尼低价销售持续挤占马棕油市场份额，近端缺乏实质上行动力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml",
+      "source": "新浪财经(华安期货投研)"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "棕榈油短空持有",
+      "summary": "10月马棕超高库存盘面已消化，但11-12月马棕库存难言会见顶回落，叠加技术走势棕榈油短空持有；中期关注豆棕价差做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b8562043019c00b336994bd585dec955",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "棕榈油缺乏上行动力",
+      "summary": "马棕351万吨创纪录高库存打击棕榈油近月价格，且随着印度备货结束主销区暂难重新打开进口需求，印尼低价销售持续挤占马棕油市场份额，近端缺乏实质上行动力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml",
+      "source": "新浪财经(华安期货投研)"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "棕榈油短空持有",
+      "summary": "10月马棕超高库存盘面已消化，但11-12月马棕库存难言会见顶回落，叠加技术走势棕榈油短空持有；中期关注豆棕价差做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b8562043019c00b336994bd585dec955",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂油料11月报：弱现实压制棕榈油",
+      "summary": "马棕油351万吨创纪录高库存打击棕榈油近月价格，印度备货结束后主销区暂难重新打开进口需求，印尼低价销售持续挤占马棕市场份额；国内棕榈油商业库存121.76万吨仍处同期高位，气温下降后需求进入淡季，近端在国内库存高企压力下棕榈油缺乏实质上行动力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml",
+      "source": "新浪财经/华安期货投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂月报：成本走强与高库存博弈，棕榈油弱势震荡",
+      "summary": "MPOB显示马来9月库存351万吨大幅高于预期，产地宽松格局明确；但10月SPPOMA产量环比下降3.5%减产拐点兑现，印尼干旱、厄尔尼诺影响2027年减产预期升温；国内棕榈油不断累库、基差深度贴水，豆棕价差修复转正替代消费增加；预计棕榈油短期弱势震荡、下跌空间受限。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=1464fcafbf9010b394b353ffbc60dd11",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂油料11月报：弱现实压制棕榈油",
+      "summary": "马棕油351万吨创纪录高库存打击棕榈油近月价格，印度备货结束后主销区暂难重新打开进口需求，印尼低价销售持续挤占马棕市场份额；国内棕榈油商业库存121.76万吨仍处同期高位，气温下降后需求进入淡季，近端在国内库存高企压力下棕榈油缺乏实质上行动力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml",
+      "source": "新浪财经/华安期货投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂月报：成本走强与高库存博弈，棕榈油弱势震荡",
+      "summary": "MPOB显示马来9月库存351万吨大幅高于预期，产地宽松格局明确；但10月SPPOMA产量环比下降3.5%减产拐点兑现，印尼干旱、厄尔尼诺影响2027年减产预期升温；国内棕榈油不断累库、基差深度贴水，豆棕价差修复转正替代消费增加；预计棕榈油短期弱势震荡、下跌空间受限。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=1464fcafbf9010b394b353ffbc60dd11",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂油料11月报：弱现实压制棕榈油",
+      "summary": "马棕油351万吨创纪录高库存打击棕榈油近月价格，印度备货结束后主销区暂难重新打开进口需求，印尼低价销售持续挤占马棕市场份额；国内棕榈油商业库存121.76万吨仍处同期高位，气温下降后需求进入淡季，近端在国内库存高企压力下棕榈油缺乏实质上行动力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml",
+      "source": "新浪财经/华安期货投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂月报：成本走强与高库存博弈，棕榈油弱势震荡",
+      "summary": "MPOB显示马来9月库存351万吨大幅高于预期，产地宽松格局明确；但10月SPPOMA产量环比下降3.5%减产拐点兑现，印尼干旱、厄尔尼诺影响2027年减产预期升温；国内棕榈油不断累库、基差深度贴水，豆棕价差修复转正替代消费增加；预计棕榈油短期弱势震荡、下跌空间受限。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=1464fcafbf9010b394b353ffbc60dd11",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农湖汇：弱势难改(油脂)",
+      "summary": "10月马棕超高库存预期已消化，但11-12月马棕库存难言见顶回落，叠加技术走势，棕榈油短空持有；豆棕价差延续做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b8562043019c00b336994bd585dec955",
+      "source": "新湖期货"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农湖汇：弱势难改(油脂)",
+      "summary": "10月马棕超高库存预期已消化，但11-12月马棕库存难言见顶回落，叠加技术走势，棕榈油短空持有；豆棕价差延续做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b8562043019c00b336994bd585dec955",
+      "source": "新湖期货"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "农湖汇：弱势难改(油脂)",
+      "summary": "10月马棕超高库存预期已消化，但11-12月马棕库存难言见顶回落，叠加技术走势，棕榈油短空持有；豆棕价差延续做多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b8562043019c00b336994bd585dec955",
+      "source": "新湖期货"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂油料11月报：天气因素待发酵，油脂分化（棕榈油部分）",
+      "summary": "马棕9月库存351万吨创纪录高、近端库存偏高难改，价格缺乏实质上行动力；但厄尔尼诺减产潜在影响仍在，远月下方空间有限，整体油脂面临供应多、库存高的局面。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml.md",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂油料11月报：天气因素待发酵，油脂分化（棕榈油部分）",
+      "summary": "马棕9月库存351万吨创纪录高、近端库存偏高难改，价格缺乏实质上行动力；但厄尔尼诺减产潜在影响仍在，远月下方空间有限，整体油脂面临供应多、库存高的局面。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml.md",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "油脂油料11月报：天气因素待发酵，油脂分化（棕榈油部分）",
+      "summary": "马棕9月库存351万吨创纪录高、近端库存偏高难改，价格缺乏实质上行动力；但厄尔尼诺减产潜在影响仍在，远月下方空间有限，整体油脂面临供应多、库存高的局面。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzk3049335.shtml.md",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-01",
+      "stance": "bullish",
+      "title": "油脂油料月报:棕榈油少量多单",
+      "summary": "国信期货月报认为11月东南亚棕榈油进入减产周期,马来西亚棕榈油高企的库存压力或有所减轻、去库存周期开启;印尼库存低位运行延续、产量下降与需求增长趋势持续,减产周期叠加厄尔尼诺天气炒作或加剧、库存下滑预期或对马棕有所提振,市场有望从低位回升;操作建议油脂可少量参与棕榈油多单。",
+      "url": "https://www.fxbaogao.com/detail/5798163",
+      "source": "发现报告/国信期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "油脂11月报:棕榈油短期震荡筑底",
+      "summary": "马棕高库存与国内高库存共振,弱现实压制近月,棕榈油缺乏趋势上涨驱动,短期震荡筑底,01底部预计8900-9000,企稳后可逢低做多远月。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=eb31a4c09834e8cd8ee532049c3e617a"
+    },
+    {
+      "institution": "华泰睿思",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "厄尔尼诺影响下，棕榈油、白糖和天然橡胶的投资策略分析",
+      "summary": "复盘2014与1997两轮厄尔尼诺下棕榈油历史走势，指出棕榈油行情由减产兑现节奏、库存消化进度与需求承接共同决定，单看产量变化易高估行情持续性。",
+      "url": ""
+    },
+    {
+      "institution": "华泰睿思",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "厄尔尼诺对农产品价格的影响及投资指南",
+      "summary": "回顾厄尔尼诺周期中棕榈油（油棕）的滞后性单产损失与价格表现，强调天气减产预期仍需数据验证，林吉特贬值等外部压力共同影响马棕定价。",
+      "url": ""
+    },
+    {
+      "institution": "华泰睿思",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "厄尔尼诺投资指南：风险与机遇并存",
+      "summary": "华泰证券研究所研报指出，替代油脂供应增加与进口国采购减少可能抵消主产区减产，仅依据产量变化判断价格易高估行情持续性，对油脂宜谨慎看待。",
+      "url": ""
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "bullish",
+      "title": "红榜更新:棕榈油转折早有信号(中信期货观点)",
+      "summary": "在10月28日机构偏空占优(51看空/3看多/11震荡)背景下,中信期货认为远月关注产量拐点和库存拐点,进入减产周期后逢低多配,套利关注棕榈油内外套利机会。",
+      "url": "https://comment.10jqka.com.cn/futures/community/detail.html?source=1&pid=714683529",
+      "source": "同花顺/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "bullish",
+      "title": "红榜更新:棕榈油转折早有信号(中信期货观点)",
+      "summary": "在10月28日机构偏空占优(51看空/3看多/11震荡)背景下,中信期货认为远月关注产量拐点和库存拐点,进入减产周期后逢低多配,套利关注棕榈油内外套利机会。",
+      "url": "https://comment.10jqka.com.cn/futures/community/detail.html?source=1&pid=714683529",
+      "source": "同花顺/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "bullish",
+      "title": "红榜更新:棕榈油转折早有信号(中信期货观点)",
+      "summary": "在10月28日机构偏空占优(51看空/3看多/11震荡)背景下,中信期货认为远月关注产量拐点和库存拐点,进入减产周期后逢低多配,套利关注棕榈油内外套利机会。",
+      "url": "https://comment.10jqka.com.cn/futures/community/detail.html?source=1&pid=714683529",
+      "source": "同花顺/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "bullish",
+      "title": "红榜更新:棕榈油转折早有信号(中信期货观点)",
+      "summary": "在10月28日机构偏空占优(51看空/3看多/11震荡)背景下,中信期货认为远月关注产量拐点和库存拐点,进入减产周期后逢低多配,套利关注棕榈油内外套利机会。",
+      "url": "https://comment.10jqka.com.cn/futures/community/detail.html?source=1&pid=714683529",
+      "source": "同花顺/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "bullish",
+      "title": "红榜更新:棕榈油转折早有信号(中信期货观点)",
+      "summary": "在10月28日机构偏空占优(51看空/3看多/11震荡)背景下,中信期货认为远月关注产量拐点和库存拐点,进入减产周期后逢低多配,套利关注棕榈油内外套利机会。",
+      "url": "https://comment.10jqka.com.cn/futures/community/detail.html?source=1&pid=714683529",
+      "source": "同花顺/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-28",
+      "stance": "bullish",
+      "title": "红榜更新:棕榈油转折早有信号(中信期货观点)",
+      "summary": "在10月28日机构偏空占优(51看空/3看多/11震荡)背景下,中信期货认为远月关注产量拐点和库存拐点,进入减产周期后逢低多配,套利关注棕榈油内外套利机会。",
+      "url": "https://comment.10jqka.com.cn/futures/community/detail.html?source=1&pid=714683529",
+      "source": "同花顺/中信期货"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕油领跌 创半年新低",
+      "summary": "棕油领跌油脂板块，主力跌破前期支撑创半年新低、增仓下行显示空头主动性较强；国内库存压力居三大油脂之首，食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经(金十期货引述)"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕油领跌 创半年新低",
+      "summary": "棕油领跌油脂板块，主力跌破前期支撑创半年新低、增仓下行显示空头主动性较强；国内库存压力居三大油脂之首，食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经(金十期货引述)"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕油领跌油脂，创半年新低",
+      "summary": "棕油领跌油脂板块，主力跌破前期支撑、创半年新低，增仓下行显示空头主动性较强；国内库存压力居三大油脂之首，食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕油领跌油脂，创半年新低",
+      "summary": "棕油领跌油脂板块，主力跌破前期支撑、创半年新低，增仓下行显示空头主动性较强；国内库存压力居三大油脂之首，食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕油领跌油脂，创半年新低",
+      "summary": "棕油领跌油脂板块，主力跌破前期支撑、创半年新低，增仓下行显示空头主动性较强；国内库存压力居三大油脂之首，食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "棕油领跌油脂板块、主力跌破前期支撑创半年新低，增仓下行显示空头主动性较强；国内库存压力居三大油脂之首、食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "恒银期货(同花顺)"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "棕油领跌油脂板块、主力跌破前期支撑创半年新低，增仓下行显示空头主动性较强；国内库存压力居三大油脂之首、食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "恒银期货(同花顺)"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "棕油领跌油脂板块、主力跌破前期支撑创半年新低，增仓下行显示空头主动性较强；国内库存压力居三大油脂之首、食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "恒银期货(同花顺)"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕榈油:领跌油脂,创半年新低",
+      "summary": "恒银期货认为棕油领跌油脂板块,主力跌破前期支撑、创半年新低,增仓下行显示空头主动性较强;国内库存压力居三大油脂之首,食用棕油库存同比翻倍有余。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺/恒银期货"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "三大油脂集体下挫 棕榈油创近10个月新低",
+      "summary": "棕油领跌油脂板块，主力跌破前期支撑创半年新低，增仓下行显示空头主动性较强。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕油领跌油脂板块，创半年新低",
+      "summary": "主力跌破前期支撑创半年新低、增仓下行显示空头主动；国内食用棕油库存同比翻倍、压力居三大油脂之首。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "恒银期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "棕油领跌油脂板块，创半年新低",
+      "summary": "主力跌破前期支撑创半年新低、增仓下行显示空头主动；国内食用棕油库存同比翻倍、压力居三大油脂之首。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6Q9FGHXT0SXX7RT7G780D35",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-10-25",
+      "stance": "bullish",
+      "title": "棕榈油：谨慎看涨，等待回调做多",
+      "summary": "弱现实与强预期博弈持续，马棕出口积极但产量环比增、累库担忧仍存；中长期天气减产及生柴需求预期延续，建议等待回调做多或卖出虚值看跌期权。",
+      "url": "https://t.10jqka.com.cn/pid_710977462.shtml"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "棕榈油：反弹驱动不强，震荡为主",
+      "summary": "马来西亚产量环比下降、印尼火灾或干扰供应，但整体供应缩减预期尚未明确；美豆偏弱震荡，棕榈油反弹驱动不强，趋势强度中性，以震荡为主。",
+      "url": "https://www.fxbaogao.com/detail/5790781"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-23",
+      "stance": "bullish",
+      "title": "棕榈油先抑后扬 中期偏多",
+      "summary": "11月预期先抑后扬中期偏多，核心看马来产量拐点与库存变化；东南亚逐步进入季节性减产周期，叠加印尼B50生物柴油政策持续分流出口货源，远月存在供应收缩预期。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/26/641608f7-b8e8-48da-a968-b876fd960782.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-23",
+      "stance": "bullish",
+      "title": "棕榈油先抑后扬 中期偏多",
+      "summary": "11月预期先抑后扬中期偏多，核心看马来产量拐点与库存变化；东南亚逐步进入季节性减产周期，叠加印尼B50生物柴油政策持续分流出口货源，远月存在供应收缩预期。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/26/641608f7-b8e8-48da-a968-b876fd960782.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-23",
+      "stance": "bullish",
+      "title": "地缘与天气共塑格局，关注价差机会（棕榈油部分）",
+      "summary": "棕榈油11月预期先抑后扬、中期偏多，核心看马来产量拐点与库存变化；东南亚进入季节性减产周期，印尼B50生物柴油政策持续分流出口货源，远月存在供应收缩预期。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/26/641608f7-b8e8-48da-a968-b876fd960782.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-23",
+      "stance": "bullish",
+      "title": "地缘与天气共塑格局，关注价差机会（棕榈油部分）",
+      "summary": "棕榈油11月预期先抑后扬、中期偏多，核心看马来产量拐点与库存变化；东南亚进入季节性减产周期，印尼B50生物柴油政策持续分流出口货源，远月存在供应收缩预期。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/26/641608f7-b8e8-48da-a968-b876fd960782.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-23",
+      "stance": "bullish",
+      "title": "地缘与天气共塑格局，关注价差机会（棕榈油部分）",
+      "summary": "棕榈油11月预期先抑后扬、中期偏多，核心看马来产量拐点与库存变化；东南亚进入季节性减产周期，印尼B50生物柴油政策持续分流出口货源，远月存在供应收缩预期。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/26/641608f7-b8e8-48da-a968-b876fd960782.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-23",
+      "stance": "bullish",
+      "title": "油脂月报:棕榈油先抑后扬,中期偏多",
+      "summary": "国元期货油脂月报认为11月棕榈油预期先抑后扬、中期偏多,核心看马来产量拐点与库存变化;东南亚逐步进入季节性减产周期,叠加印尼B50生物柴油政策持续分流出口货源,远月存在供应收缩预期,但11月上旬马来库存仍处于高位;原油价格联动生柴比价是影响B50执行力度和棕榈油能源需求的关键变量。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/26/641608f7-b8e8-48da-a968-b876fd960782.pdf",
+      "source": "国元期货"
+    },
+    {
+      "institution": "国元期货",
+      "date": "2026-10-23",
+      "stance": "bullish",
+      "title": "棕榈油：先抑后扬，中期偏多",
+      "summary": "11月预期先抑后扬，中期偏多，核心看马来产量拐点与库存变化；东南亚逐步进入季节性减产周期，叠加印尼B50生物柴油政策持续分流出口货源，远月存在供应收缩预期，但11月上旬马来库存仍处于高位。",
+      "url": "https://www.guoyuanqh.com/upload/file/2026/10/26/641608f7-b8e8-48da-a968-b876fd960782.pdf",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-10-20",
+      "stance": "bullish",
+      "title": "棕榈油：远月减产预期强，逢低买入",
+      "summary": "地缘冲突持续、原油高位，厄尔尼诺指数环比增加，9月马来累库超预期但10月高频产量降、出口好转，远月减产预期仍强，远月合约逢低买入。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-20/doc-inivwcmm7606393.shtml"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "棕榈油：马棕库存新高，短期宽幅震荡",
+      "summary": "马棕9月库存351万吨创历史新高，10月产量续增、出口大增难改累库；国内库存116万吨同比大增，中长期印尼B50与厄尔尼诺支撑远月，短期宽幅震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-20/doc-inivwcmm7606393.shtml"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "棕榈油：近端高库存远端强预期，单边暂观望",
+      "summary": "近端高库存，远端生柴消费与厄尔尼诺强预期；价格阶段交易弱现实，建议反套离场，单边暂观望，中期等待产量边际拐点的多配击球点。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-20/doc-inivwcmm7606393.shtml"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-10-19",
+      "stance": "bearish",
+      "title": "棕榈油周报：内外盘分化，偏弱震荡",
+      "summary": "MPOB累库超预期，国内棕榈油库存高企、需求疲软；外盘马棕受出口改善及生柴利润支撑走强，内外分化，预计短期棕榈油偏弱震荡。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=89ed6a943f61cfc9b4322d919ecc71dc"
+    },
+    {
+      "institution": "中国植物油行业协会",
+      "date": "2026-10-18",
+      "stance": "neutral",
+      "title": "机构看市:库存主导,油脂弱势分化",
+      "summary": "10月12-18日当周继续消化马棕与国内棕榈油历史高位库存压力,但马棕已现改善迹象(10月上半月出口环比增14.52%、产量降1.79%)。国内棕榈油维持高库存、低性价比削弱需求,油脂买盘动力不强,有望维持震荡分化。",
+      "url": "http://m.chinaoil.org.cn/news/14626.html",
+      "source": "中国植物油行业协会/光大期货"
+    },
+    {
+      "institution": "中国植物油行业协会",
+      "date": "2026-10-18",
+      "stance": "neutral",
+      "title": "机构看市:库存主导,油脂弱势分化",
+      "summary": "10月12-18日当周继续消化马棕与国内棕榈油历史高位库存压力,但马棕已现改善迹象(10月上半月出口环比增14.52%、产量降1.79%)。国内棕榈油维持高库存、低性价比削弱需求,油脂买盘动力不强,有望维持震荡分化。",
+      "url": "http://m.chinaoil.org.cn/news/14626.html",
+      "source": "中国植物油行业协会/光大期货"
+    },
+    {
+      "institution": "中国植物油行业协会",
+      "date": "2026-10-18",
+      "stance": "neutral",
+      "title": "机构看市:库存主导,油脂弱势分化",
+      "summary": "10月12-18日当周继续消化马棕与国内棕榈油历史高位库存压力,但马棕已现改善迹象(10月上半月出口环比增14.52%、产量降1.79%)。国内棕榈油维持高库存、低性价比削弱需求,油脂买盘动力不强,有望维持震荡分化。",
+      "url": "http://m.chinaoil.org.cn/news/14626.html",
+      "source": "中国植物油行业协会/光大期货"
+    },
+    {
+      "institution": "中国植物油行业协会",
+      "date": "2026-10-18",
+      "stance": "neutral",
+      "title": "机构看市:库存主导,油脂弱势分化",
+      "summary": "10月12-18日当周继续消化马棕与国内棕榈油历史高位库存压力,但马棕已现改善迹象(10月上半月出口环比增14.52%、产量降1.79%)。国内棕榈油维持高库存、低性价比削弱需求,油脂买盘动力不强,有望维持震荡分化。",
+      "url": "http://m.chinaoil.org.cn/news/14626.html",
+      "source": "中国植物油行业协会/光大期货"
+    },
+    {
+      "institution": "中国植物油行业协会",
+      "date": "2026-10-18",
+      "stance": "neutral",
+      "title": "机构看市:库存主导,油脂弱势分化",
+      "summary": "10月12-18日当周继续消化马棕与国内棕榈油历史高位库存压力,但马棕已现改善迹象(10月上半月出口环比增14.52%、产量降1.79%)。国内棕榈油维持高库存、低性价比削弱需求,油脂买盘动力不强,有望维持震荡分化。",
+      "url": "http://m.chinaoil.org.cn/news/14626.html",
+      "source": "中国植物油行业协会/光大期货"
+    },
+    {
+      "institution": "中国植物油行业协会",
+      "date": "2026-10-18",
+      "stance": "neutral",
+      "title": "机构看市:库存主导,油脂弱势分化",
+      "summary": "10月12-18日当周继续消化马棕与国内棕榈油历史高位库存压力,但马棕已现改善迹象(10月上半月出口环比增14.52%、产量降1.79%)。国内棕榈油维持高库存、低性价比削弱需求,油脂买盘动力不强,有望维持震荡分化。",
+      "url": "http://m.chinaoil.org.cn/news/14626.html",
+      "source": "中国植物油行业协会/光大期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-17",
+      "stance": "bullish",
+      "title": "棕榈油周度策略：近弱远强，远月暂维持看涨思路",
+      "summary": "本周棕榈油先扬后抑，MPOB库存超预期；超强厄尔尼诺远月仍有天气升水，近月偏弱调整，中长期远月暂维持看涨，短线观望为主。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=0dd6558d8672daa794324a2e4f765cf4"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-16",
+      "stance": "neutral",
+      "title": "油脂周报：棕榈油不看太低，止跌企稳后远月做多",
+      "summary": "棕榈油在弱现实下下跌较多，后期产地进入减产季有望边际改善；中长期看涨下止跌企稳后可少量建仓远月多单，短期近月高抛低吸。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=008a417edb94a0683b7b39e28e4369da"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "豆粕高库存压力仍存 棕榈油维持区间震荡格局",
+      "summary": "MPOB数据显示9月马棕库存351万吨创高位、供强需弱近月承压;国内棕油商业116万吨同比增112%。SPPOMA显示10月初产量环比降、印尼B50及生柴需求令远月强于近月。整体油脂区间震荡,关注马棕产量出口、原油生柴及北美南美天气。",
+      "url": "https://www.cei.cn/defaultsite/s/article/2026/10/15/4b4ff607-9d914745-01a1-44f4614a-1c55_2026.html?referCode=fnfxqh",
+      "source": "中国经济信息网/新世纪期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "豆粕高库存压力仍存 棕榈油维持区间震荡格局",
+      "summary": "MPOB数据显示9月马棕库存351万吨创高位、供强需弱近月承压;国内棕油商业116万吨同比增112%。SPPOMA显示10月初产量环比降、印尼B50及生柴需求令远月强于近月。整体油脂区间震荡,关注马棕产量出口、原油生柴及北美南美天气。",
+      "url": "https://www.cei.cn/defaultsite/s/article/2026/10/15/4b4ff607-9d914745-01a1-44f4614a-1c55_2026.html?referCode=fnfxqh",
+      "source": "中国经济信息网/新世纪期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "豆粕高库存压力仍存 棕榈油维持区间震荡格局",
+      "summary": "MPOB数据显示9月马棕库存351万吨创高位、供强需弱近月承压;国内棕油商业116万吨同比增112%。SPPOMA显示10月初产量环比降、印尼B50及生柴需求令远月强于近月。整体油脂区间震荡,关注马棕产量出口、原油生柴及北美南美天气。",
+      "url": "https://www.cei.cn/defaultsite/s/article/2026/10/15/4b4ff607-9d914745-01a1-44f4614a-1c55_2026.html?referCode=fnfxqh",
+      "source": "中国经济信息网/新世纪期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "豆粕高库存压力仍存 棕榈油维持区间震荡格局",
+      "summary": "MPOB数据显示9月马棕库存351万吨创高位、供强需弱近月承压;国内棕油商业116万吨同比增112%。SPPOMA显示10月初产量环比降、印尼B50及生柴需求令远月强于近月。整体油脂区间震荡,关注马棕产量出口、原油生柴及北美南美天气。",
+      "url": "https://www.cei.cn/defaultsite/s/article/2026/10/15/4b4ff607-9d914745-01a1-44f4614a-1c55_2026.html?referCode=fnfxqh",
+      "source": "中国经济信息网/新世纪期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "豆粕高库存压力仍存 棕榈油维持区间震荡格局",
+      "summary": "MPOB数据显示9月马棕库存351万吨创高位、供强需弱近月承压;国内棕油商业116万吨同比增112%。SPPOMA显示10月初产量环比降、印尼B50及生柴需求令远月强于近月。整体油脂区间震荡,关注马棕产量出口、原油生柴及北美南美天气。",
+      "url": "https://www.cei.cn/defaultsite/s/article/2026/10/15/4b4ff607-9d914745-01a1-44f4614a-1c55_2026.html?referCode=fnfxqh",
+      "source": "中国经济信息网/新世纪期货"
+    },
+    {
+      "institution": "新世纪期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "豆粕高库存压力仍存 棕榈油维持区间震荡格局",
+      "summary": "MPOB数据显示9月马棕库存351万吨创高位、供强需弱近月承压;国内棕油商业116万吨同比增112%。SPPOMA显示10月初产量环比降、印尼B50及生柴需求令远月强于近月。整体油脂区间震荡,关注马棕产量出口、原油生柴及北美南美天气。",
+      "url": "https://www.cei.cn/defaultsite/s/article/2026/10/15/4b4ff607-9d914745-01a1-44f4614a-1c55_2026.html?referCode=fnfxqh",
+      "source": "中国经济信息网/新世纪期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10",
+      "stance": "bearish",
+      "title": "棕榈油：国内油脂下半年供大于求",
+      "summary": "国内油脂下半年整体供大于求，现货基差承压；东南亚增产旺季马棕库存高企、出口疲软，豆油菜油亦不缺货，棕榈油反弹空间受限。",
+      "url": "http://www.chinaoil.org.cn/news/14293.html"
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-09-27",
+      "stance": "bullish",
+      "title": "油脂季度报告：近月寻底远月蓄势，逢低布局远月多单",
+      "summary": "四季度油脂弱现实筑底、强预期蓄势，10月寻底、11-12月重心抬升；棕榈油近月受高库存压制，建议逢低布局远月多单、近月反弹沽空为辅。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c134fab1b5c0f24909c4d0edecfebf65"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-06-27",
+      "stance": "bullish",
+      "title": "棕榈油：天气与生柴共振，逢低布局多单",
+      "summary": "厄尔尼诺天气滞后影响逐步兑现叠加B50政策压缩出口，棕榈油四季度供需格局趋紧，远月升水持续走阔，建议逢低布局多单。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01KWV5HX6C49T4YP9TA8AYKKYN"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-06-26",
+      "stance": "neutral",
+      "title": "油脂半年报：棕榈油供需分化近弱远强",
+      "summary": "厄尔尼诺减产预期发酵，棕榈油远月合约升水扩大，近月受高产季与国内高库存压制，四季度关注天气及政策落地节奏。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01KWV5HX6C49T4YP9TA8AYKKYN"
+    }
+  ]
+}

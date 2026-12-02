@@ -1,0 +1,4192 @@
+{
+  "code": "LC",
+  "as_of": "2026-11-24",
+  "source": "奇货可查(qhkch)每日直抓 + 91金属网 / websearch全网 / 东方财富期货 / 东方财富网 / 同花顺财经 / 慧博投研资讯 / 新浪财经 / 曲合网 / 金十期货 / 长安期货 + 多源保留",
+  "views": [
+    {
+      "institution": "中泰期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "宏微观压力仍存，无更多新增叙事，资金参与意愿下降；需求进入淡季，供给端复产增加，库存去化幅度收窄，基差走弱；整体保持区间内宽幅震荡，关注叙事变化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "社会库存整体维持去化，去库韧性持续；供应端预计小幅环增，大厂复产和盐湖减产并存；旺季下游排产较前期预期下调，需求边际压力仍存；估值下修至8-9万附近后，部分矿山成本线支撑或强化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "锂辉石价格下跌，云母矿复产推进，海外锂矿到港增加；港口库存累积，供给压力持续显现；终端排产下调，库存去化放缓，但空头减仓后底部有望形成。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "碳酸锂期现价格走势分化，期货小幅反弹，现货继续补跌，现货端表现仍然偏弱；供给端产能逐步复产，供应回升压力增加；需求端正极材料排产环比下降，终端采购以刚需为主；库存仍在去化，但去库幅度明显收窄；供应恢复、需求转弱及成本支撑不足将限制反弹空间，碳酸锂维持震荡偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "年末产业链去库与资金回笼压力叠加，下游按需采买；库存去化但价格对利空反应钝化，悲观预期已较充分计价；技术面中期空头未改、短期转入震荡；无超预期新增扰动下预计宽幅震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "周度供给小幅增长，库存延续去化，基本面矛盾不突出；边界完全成本区间溢价空间已大幅收窄，需警惕持仓和宏观扰动；津巴布韦调整锂精矿出口税计征方式，或小幅抬升锂精矿出口成本，但发运政策影响量级仍待观察。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-21",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "盘面底部徘徊震荡、整体偏弱，技术上有反弹需要，但外部环境不佳限制反弹展开；供应端国内周度产量环比增加，锂辉石端、云母端均有增量，外矿复产扩产及恢复发运预期仍在；需求预期总体减弱，11月三元正极排产维持低位且环比微降，12月预计仍环比下降；库存端仓单下降但钢联、SMM库存显示去库放缓，锂矿可售库存周环比持平；价格下跌后电池外购回收端陷入亏损，江西云母外购工艺接近盈亏平衡，反弹存在合理性；盐湖端受钾肥价格下跌和库存暴增影响，后续开工或受扰动；策略上明确推荐观望。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "上海大陆期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "【品种聚焦20261120】碳酸锂：供需宽松格局难改 反弹缺乏明确驱动",
+      "summary": "上海大陆期货投资咨询部认为，需求端旺季不旺、远期供给宽松预期强化、库存去化放缓，偏弱需求预期仍是交易主线；高成本产能亏损压力显现带来减产托底，但近期弱反弹主要由空头集中平仓驱动而非多头主动增仓，高度非常有限。中期供需宽松格局难改，主力01合约上方压力102000附近，反弹无力后仍以高空策略为主。",
+      "url": "https://m.10jqka.com.cn/20261120/c682038243.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "中金财富期货：碳酸锂以盘整态势等待新的驱动",
+      "summary": "当前碳酸锂价格盘整的主要原因是需求端已经过度悲观（当前价格意味着全年下修10%），以及部分矿山成本支撑和减产预期。后市需关注需求端边际改善，12月及明年初或受季节性因素影响难有明显改善；供应端关注12月公布的11月进口数据及非洲地区政策更新，12月初数据是短期走势关键。",
+      "url": "https://news.10jqka.com.cn/20261120/c682028960.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘则研究",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "期现携手助绿向新，共探新能源产业风险管理新路径（《每周说锂》成都站）",
+      "summary": "弘则研究碳酸锂分析师张峻瑞表示，当前锂行业库存分化突出，下游正极、电芯企业持续去库，但上游和贸易环节库存有所堆积，市场实际采购意愿偏弱，短中期锂价或维持底部窄幅震荡，尚不能确认趋势反转信号。对2027年倾向供需再平衡，认为不会出现市场担忧的大幅过剩。",
+      "url": "https://m.10jqka.com.cn/20261120/c682021845.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "当前库存继续去化，但26Q4月度去库量逐步收敛，符合此前市场判断。；后续在江西锂矿复产和27Q1需求季节性走弱的预期下，锂价暂难走出低位区间。；需求端下游正极、电池环节11月排产环比基本持平，需求淡季计价已相对充分，但27Q1淡季尚未被证伪，需求偏弱状态或具备一定持续性。；短期关注仓单集中注销后的再注册量及津巴布韦进口矿动态，两者或能给锂价来自基本面的支撑。；若基本面支撑有限，叠加有色、贵金属等商品整体走弱的情绪影响，锂价下行风险可能加大。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "低库存、低仓单、低价区间并存，价格向上弹性较大；利好传闻引发空头止盈离场，但多头未大规模入场，反弹缺乏空间和动力；年底前产业链仍面临去库压力，需等待更超预期的驱动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "库存去化叠加情绪回暖，碳酸锂期货宽幅震荡",
+      "summary": "供应端周度产量小幅减少但锂资源并不稀缺、产能确定性增长；需求端以刚需采购为主，11-12月正极排产预计环比下降；产业去库放缓、去库集中在贸易商，仓单缩减。短期空头资金获利离场，碳酸锂底部反弹后回归震荡。",
+      "url": "https://finance.eastmoney.com/a/202611183933839360.html",
+      "source": "东方财富网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "库存去化叠加情绪回暖，碳酸锂期货宽幅震荡",
+      "summary": "供应端周度产量小幅减少但锂资源并不稀缺、产能确定性增长；需求端以刚需采购为主，11-12月正极排产预计环比下降；产业去库放缓、去库集中在贸易商，仓单缩减。短期空头资金获利离场，碳酸锂底部反弹后回归震荡。",
+      "url": "https://finance.eastmoney.com/a/202611183933839360.html",
+      "source": "东方财富网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "库存去化叠加情绪回暖，碳酸锂期货宽幅震荡",
+      "summary": "供应端周度产量小幅减少但锂资源并不稀缺、产能确定性增长；需求端以刚需采购为主，11-12月正极排产预计环比下降；产业去库放缓、去库集中在贸易商，仓单缩减。短期空头资金获利离场，碳酸锂底部反弹后回归震荡。",
+      "url": "https://finance.eastmoney.com/a/202611183933839360.html",
+      "source": "东方财富网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "今日反弹更多是利空落地后的超跌修复与空头回补，供应宽松与需求偏弱的中期格局未改，预计短期在9万—10万元/吨区间震荡，追高需谨慎。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "回落到9万以下位置，市场一定程度上定价了2027年过剩预期，但对供应端压力依然敏感；当前位置呈弱平衡格局，暂维持弱势震荡，不排除情绪转弱再度施压价格。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "产业链调研显示普遍认为8万元/吨是心理支撑位，价格运行区间7万—15万元/吨，跌破7万概率较小；对27Q1需求下滑超30%传言认为过度悲观，实际环比降幅10%—15%概率更大。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "今日反弹更多是利空落地后的超跌修复与空头回补，供应宽松与需求偏弱的中期格局未改，预计短期在9万—10万元/吨区间震荡，追高需谨慎。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "回落到9万以下位置，市场一定程度上定价了2027年过剩预期，但对供应端压力依然敏感；当前位置呈弱平衡格局，暂维持弱势震荡，不排除情绪转弱再度施压价格。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "产业链调研显示普遍认为8万元/吨是心理支撑位，价格运行区间7万—15万元/吨，跌破7万概率较小；对27Q1需求下滑超30%传言认为过度悲观，实际环比降幅10%—15%概率更大。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "今日反弹更多是利空落地后的超跌修复与空头回补，供应宽松与需求偏弱的中期格局未改，预计短期在9万—10万元/吨区间震荡，追高需谨慎。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "回落到9万以下位置，市场一定程度上定价了2027年过剩预期，但对供应端压力依然敏感；当前位置呈弱平衡格局，暂维持弱势震荡，不排除情绪转弱再度施压价格。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "产业链调研显示普遍认为8万元/吨是心理支撑位，价格运行区间7万—15万元/吨，跌破7万概率较小；对27Q1需求下滑超30%传言认为过度悲观，实际环比降幅10%—15%概率更大。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "今日反弹更多是利空落地后的超跌修复与空头回补，供应宽松与需求偏弱的中期格局未改，预计短期在9万—10万元/吨区间震荡，追高需谨慎。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "回落到9万以下位置，市场一定程度上定价了2027年过剩预期，但对供应端压力依然敏感；当前位置呈弱平衡格局，暂维持弱势震荡，不排除情绪转弱再度施压价格。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "午后突然拉升5.19% 碳酸锂为何大涨，行情要反转了吗？",
+      "summary": "产业链调研显示普遍认为8万元/吨是心理支撑位，价格运行区间7万—15万元/吨，跌破7万概率较小；对27Q1需求下滑超30%传言认为过度悲观，实际环比降幅10%—15%概率更大。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7P26T48TF88DYNCB00QMS9D",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "中信期货：供应扰动担忧影响，碳酸锂减仓反弹",
+      "summary": "价格低开高走涨超5%，减仓反弹源于快速下跌后技术支撑及供应扰动担忧致空头减仓；基本面旺季末尾供需紧平衡但边际转松，弱需求预期交易仍是主线，多空博弈接近尾声，短期震荡收波、中线承压，关注做空套保机会。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=85dab680114cdecb6254d6c1c6d224cb",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中粮期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "尾盘异动！碳酸锂市场情绪有变？",
+      "summary": "尾盘拉升主要由空头集中平仓离场驱动，而非多头主动增仓，属空头回补主导的修复性反弹；反弹持续性取决于资金承接力度、12月排产指引、矿端复产与去库预期兑现，若持仓回升伴随价格滞涨则动能减弱。",
+      "url": "https://dy.163.com/article/LBVGPF3E05567I2C.html",
+      "source": "期货日报/网易订阅"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "中信期货：供应扰动担忧影响，碳酸锂减仓反弹",
+      "summary": "价格低开高走涨超5%，减仓反弹源于快速下跌后技术支撑及供应扰动担忧致空头减仓；基本面旺季末尾供需紧平衡但边际转松，弱需求预期交易仍是主线，多空博弈接近尾声，短期震荡收波、中线承压，关注做空套保机会。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=85dab680114cdecb6254d6c1c6d224cb",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中粮期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "尾盘异动！碳酸锂市场情绪有变？",
+      "summary": "尾盘拉升主要由空头集中平仓离场驱动，而非多头主动增仓，属空头回补主导的修复性反弹；反弹持续性取决于资金承接力度、12月排产指引、矿端复产与去库预期兑现，若持仓回升伴随价格滞涨则动能减弱。",
+      "url": "https://dy.163.com/article/LBVGPF3E05567I2C.html",
+      "source": "期货日报/网易订阅"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "中信期货：供应扰动担忧影响，碳酸锂减仓反弹",
+      "summary": "价格低开高走涨超5%，减仓反弹源于快速下跌后技术支撑及供应扰动担忧致空头减仓；基本面旺季末尾供需紧平衡但边际转松，弱需求预期交易仍是主线，多空博弈接近尾声，短期震荡收波、中线承压，关注做空套保机会。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=85dab680114cdecb6254d6c1c6d224cb",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "国贸期货：碳酸锂周度数据点评——去库支撑与需求悲观相互制约，震荡为主",
+      "summary": "社会库存4.95万吨环比-855吨、仓单2.03万吨环比-1435吨偏多；外购矿提锂成本下移、利润修复偏空。中期供增需弱限制反弹空间，短期基本面走弱兑现与需求悲观预期验证之间尚有博弈，料由单边下跌转为震荡，单边观望、逢高卖出套保。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=21d7638339620cf772fd8b02aa78b859",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "国贸期货：碳酸锂周度数据点评——去库支撑与需求悲观相互制约，震荡为主",
+      "summary": "社会库存4.95万吨环比-855吨、仓单2.03万吨环比-1435吨偏多；外购矿提锂成本下移、利润修复偏空。中期供增需弱限制反弹空间，短期基本面走弱兑现与需求悲观预期验证之间尚有博弈，料由单边下跌转为震荡，单边观望、逢高卖出套保。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=21d7638339620cf772fd8b02aa78b859",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "国贸期货：碳酸锂周度数据点评——去库支撑与需求悲观相互制约，震荡为主",
+      "summary": "社会库存4.95万吨环比-855吨、仓单2.03万吨环比-1435吨偏多；外购矿提锂成本下移、利润修复偏空。中期供增需弱限制反弹空间，短期基本面走弱兑现与需求悲观预期验证之间尚有博弈，料由单边下跌转为震荡，单边观望、逢高卖出套保。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=21d7638339620cf772fd8b02aa78b859",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑、需求偏弱，库存去库放缓且贸易商累库、仓单回升，锂价延续偏弱。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂周报：低位反复，库存去化支撑短期价格",
+      "summary": "本轮上涨更多由低位空头回补推动，近端去库、远端承压；预计LC2701运行区间8.5—9.5万元/吨，中期价格重心仍偏弱，反弹暂不宜视为趋势性反转。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ecfab1a89ac59c907bf0ee8b545f426c",
+      "source": "慧博投研资讯/五矿期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑、需求偏弱，库存去库放缓且贸易商累库、仓单回升，锂价延续偏弱。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂周报：低位反复，库存去化支撑短期价格",
+      "summary": "本轮上涨更多由低位空头回补推动，近端去库、远端承压；预计LC2701运行区间8.5—9.5万元/吨，中期价格重心仍偏弱，反弹暂不宜视为趋势性反转。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ecfab1a89ac59c907bf0ee8b545f426c",
+      "source": "慧博投研资讯/五矿期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑、需求偏弱，库存去库放缓且贸易商累库、仓单回升，基本面转弱，锂价延续偏弱。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑、需求偏弱，库存去库放缓且贸易商累库、仓单回升，基本面转弱，锂价延续偏弱。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑、需求偏弱，库存去库放缓且贸易商累库、仓单回升，基本面转弱，锂价延续偏弱。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑、需求偏弱，库存去库放缓且贸易商累库、仓单回升，基本面转弱，锂价延续偏弱。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，现货走弱期现分化，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库、流通渐充盈，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑需求偏弱，库存去库放缓且贸易商累库、仓单回升，基本面转弱，锂价延续偏弱运行。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，现货走弱期现分化，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库、流通渐充盈，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑需求偏弱，库存去库放缓且贸易商累库、仓单回升，基本面转弱，锂价延续偏弱运行。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周度库存降至94290吨、环比减1260吨，仓单微降，盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降，下游仅刚需采购，需求未见明显反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "需求偏弱在三元及电池端兑现，储能政策空窗、新能源车内需一般及出口担忧压制远月；江西复产与海外矿石到港增量预期仍存，现货走弱期现分化，预计围绕成本区间震荡。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "基本面暂无强驱动，上周库存去化加速、累库时点后移，现货基差对01约2000；储能政策利好但年末抢装需求走弱，企业主动去库、流通渐充盈，建议1-5反套持有。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "周产量环比增283吨至28552吨，11月排产预增1455吨，需求下调拖累情绪；库存降1894吨但去库支撑有限，成本溢价收窄，需防持仓扰动。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "碳酸锂机构观点汇总：市场情绪有所回暖，库存出现去化，机构观点仍偏谨慎",
+      "summary": "国内锂矿复产及澳矿增产、南美盐湖投产增强供应预期，新能源车零售同比下滑需求偏弱，库存去库放缓且贸易商累库、仓单回升，基本面转弱，锂价延续偏弱运行。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "intensity": "弱",
+      "title": "碳酸锂机构观点(奇货可查)",
+      "summary": "碳酸锂需求增长相对更快，受磷酸铁锂材料和储能电芯产量高增带动；氢氧化锂供应相对宽松，碳酸锂受益于铁锂与储能需求增长，两盐价格表现逐渐分化；9月碳酸锂均价高于氢氧化锂，每实物吨升水0.88万元。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "碳酸锂主力涨3.5%站上9.2万 分歧在边际改善还是走弱",
+      "summary": "短期基本面无新意，碳酸锂回归震荡；分歧集中在基本面边际改善与否，以及盘面驱动来自宏观情绪还是产业自身。",
+      "url": "https://m.quheqihuo.com/news/202611134501759.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "碳酸锂主力涨3.5%站上9.2万 分歧在边际改善还是走弱",
+      "summary": "短期基本面无新意，碳酸锂回归震荡；分歧集中在基本面边际改善与否，以及盘面驱动来自宏观情绪还是产业自身。",
+      "url": "https://m.quheqihuo.com/news/202611134501759.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "锦泰期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "碳酸锂月报：远期过剩定价深化，锂价跌破九万元关口",
+      "summary": "锦泰期货柳翰指出10月碳酸锂加速探底、跌破9万元创2025年11月以来新低，枧下窝环评批复、澳矿与非洲矿到港放量使2027年过剩由预期走向可核查；判断短期以宽幅偏弱震荡为主，主力参考区间8.0-10.0万元/吨。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNDAxMDI1NA==&mid=2247517347&idx=1&sn=72cd6f00e15de8c82d58c6c60ffd5346&chksm=fb3f097c11d8994546f8d8f52ef3027e0b153cb3b95366eeb3f3070066b4eb16ef9a0d68f2b9#rd",
+      "source": "锦泰期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "碳酸锂主力87780元跌破日内均价 机构判断弱势寻底",
+      "summary": "10月产量119350实物吨、预测下月121370实物吨环比增1.69%，进口环比增9.12%；需求端预计下月有所强化、库存或去化，LC2701在86320-91480区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611124501493.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "碳酸锂主力87780元跌破日内均价 机构判断弱势寻底",
+      "summary": "排产减弱、供应充足及枧下窝复产等利空已较充分计价；若需求不出现坍塌，8万元是重要盈亏与心理关口，目前位置追空暂无必要，等待供需新催化。",
+      "url": "https://www.quheqihuo.com/news/202611124501493.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "碳酸锂主力87780元跌破日内均价 机构判断弱势寻底",
+      "summary": "期现共振下行，盘面大概率向前低8.5万附近寻找支撑；若复产顺利且排产持续下修，供给过剩难证伪，反弹缺乏基本面驱动，维持弱势寻底。",
+      "url": "https://www.quheqihuo.com/news/202611124501493.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "碳酸锂主力87780元跌破日内均价 机构判断弱势寻底",
+      "summary": "10月产量119350实物吨、预测下月121370实物吨环比增1.69%，进口环比增9.12%；需求端预计下月有所强化、库存或去化，LC2701在86320-91480区间震荡。",
+      "url": "https://www.quheqihuo.com/news/202611124501493.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "碳酸锂主力87780元跌破日内均价 机构判断弱势寻底",
+      "summary": "排产减弱、供应充足及枧下窝复产等利空已较充分计价；若需求不出现坍塌，8万元是重要盈亏与心理关口，目前位置追空暂无必要，等待供需新催化。",
+      "url": "https://www.quheqihuo.com/news/202611124501493.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "碳酸锂主力87780元跌破日内均价 机构判断弱势寻底",
+      "summary": "期现共振下行，盘面大概率向前低8.5万附近寻找支撑；若复产顺利且排产持续下修，供给过剩难证伪，反弹缺乏基本面驱动，维持弱势寻底。",
+      "url": "https://www.quheqihuo.com/news/202611124501493.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "锦泰期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "2026年11月碳酸锂市场展望——远期过剩定价深化，锂价跌破九万元关口",
+      "summary": "10月主力LC2701全月跌25.27%跌破9万元，现实支撑削弱、远期过剩定价深化。综合判断锂价短期以宽幅偏弱震荡为主，主力参考区间8.0万—10.0万元/吨，趋势反转需等待产能出清或需求超预期验证。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNDAxMDI1NA==&mid=2247517347&idx=1&sn=72cd6f00e15de8c82d58c6c60ffd5346",
+      "source": "锦泰期货研究（微信公众号）"
+    },
+    {
+      "institution": "锦泰期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "2026年11月碳酸锂市场展望——远期过剩定价深化，锂价跌破九万元关口",
+      "summary": "10月主力LC2701全月跌25.27%跌破9万元，现实支撑削弱、远期过剩定价深化。综合判断锂价短期以宽幅偏弱震荡为主，主力参考区间8.0万—10.0万元/吨，趋势反转需等待产能出清或需求超预期验证。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNDAxMDI1NA==&mid=2247517347&idx=1&sn=72cd6f00e15de8c82d58c6c60ffd5346",
+      "source": "锦泰期货研究（微信公众号）"
+    },
+    {
+      "institution": "锦泰期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "2026年11月碳酸锂市场展望——远期过剩定价深化，锂价跌破九万元关口",
+      "summary": "10月主力LC2701全月跌25.27%跌破9万元，现实支撑削弱、远期过剩定价深化。综合判断锂价短期以宽幅偏弱震荡为主，主力参考区间8.0万—10.0万元/吨，趋势反转需等待产能出清或需求超预期验证。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNDAxMDI1NA==&mid=2247517347&idx=1&sn=72cd6f00e15de8c82d58c6c60ffd5346",
+      "source": "锦泰期货研究（微信公众号）"
+    },
+    {
+      "institution": "锦泰期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "2026年11月碳酸锂市场展望——远期过剩定价深化，锂价跌破九万元关口",
+      "summary": "10月主力LC2701全月跌25.27%跌破9万元，现实支撑削弱、远期过剩定价深化。综合判断锂价短期以宽幅偏弱震荡为主，主力参考区间8.0万—10.0万元/吨，趋势反转需等待产能出清或需求超预期验证。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzNDAxMDI1NA==&mid=2247517347&idx=1&sn=72cd6f00e15de8c82d58c6c60ffd5346",
+      "source": "锦泰期货研究（微信公众号）"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂：利空集中交易后震荡筑底，中线承压",
+      "summary": "中信期货认为当前利空因素集中交易，预计价格快速下跌后将迎来震荡筑底阶段，年底前可能仍有需求预期调整扰动，但中线承压逻辑未改。",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-11/doc-iniyhser2372235.shtml",
+      "source": "证券时报"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "中信期货指出11月电池排产降幅超出此前预期，需求转弱信号进一步清晰，成为价格下行的主要推动力量。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "基本面边际走弱，枧下窝矿复产进度快于预期、海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "临近年末抢装对原料需求逐步走弱，上市公司面临年报时点、处于主动去库阶段，流通领域可能逐渐充盈，建议1-5反套继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "周度数据仍持续去库但速度快速放缓，叠加矿山复产和需求淡季；持仓下降、价格下探8.6万元/吨后回升，短期或反弹但上方基本面压力仍大。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "矿价与盐价联动紧密，11月月度供需维持短缺但缺口收窄；库存去化量走扩叠加宏观情绪回暖，盘面超跌反弹，预计短期维持震荡。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "11月下游排产环比转负、新能源车内销与储能装机双双不及预期，枧下窝11月复产预期增强，若兑现则年内可能重归累库，仓单回升交仓压力累积。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "中信期货指出11月电池排产降幅超出此前预期，需求转弱信号进一步清晰，成为价格下行的主要推动力量。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "基本面边际走弱，枧下窝矿复产进度快于预期、海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "临近年末抢装对原料需求逐步走弱，上市公司面临年报时点、处于主动去库阶段，流通领域可能逐渐充盈，建议1-5反套继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "周度数据仍持续去库但速度快速放缓，叠加矿山复产和需求淡季；持仓下降、价格下探8.6万元/吨后回升，短期或反弹但上方基本面压力仍大。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "矿价与盐价联动紧密，11月月度供需维持短缺但缺口收窄；库存去化量走扩叠加宏观情绪回暖，盘面超跌反弹，预计短期维持震荡。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "11月下游排产环比转负、新能源车内销与储能装机双双不及预期，枧下窝11月复产预期增强，若兑现则年内可能重归累库，仓单回升交仓压力累积。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "中信期货指出11月电池排产降幅超出此前预期，需求转弱信号进一步清晰，成为价格下行的主要推动力量。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "基本面边际走弱，枧下窝矿复产进度快于预期、海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "临近年末抢装对原料需求逐步走弱，上市公司面临年报时点、处于主动去库阶段，流通领域可能逐渐充盈，建议1-5反套继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "周度数据仍持续去库但速度快速放缓，叠加矿山复产和需求淡季；持仓下降、价格下探8.6万元/吨后回升，短期或反弹但上方基本面压力仍大。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "矿价与盐价联动紧密，11月月度供需维持短缺但缺口收窄；库存去化量走扩叠加宏观情绪回暖，盘面超跌反弹，预计短期维持震荡。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "11月下游排产环比转负、新能源车内销与储能装机双双不及预期，枧下窝11月复产预期增强，若兑现则年内可能重归累库，仓单回升交仓压力累积。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "中信期货指出11月电池排产降幅超出此前预期，需求转弱信号进一步清晰，成为价格下行的主要推动力量。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "基本面边际走弱，枧下窝矿复产进度快于预期、海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "临近年末抢装对原料需求逐步走弱，上市公司面临年报时点、处于主动去库阶段，流通领域可能逐渐充盈，建议1-5反套继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "周度数据仍持续去库但速度快速放缓，叠加矿山复产和需求淡季；持仓下降、价格下探8.6万元/吨后回升，短期或反弹但上方基本面压力仍大。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "矿价与盐价联动紧密，11月月度供需维持短缺但缺口收窄；库存去化量走扩叠加宏观情绪回暖，盘面超跌反弹，预计短期维持震荡。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "11月下游排产环比转负、新能源车内销与储能装机双双不及预期，枧下窝11月复产预期增强，若兑现则年内可能重归累库，仓单回升交仓压力累积。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "中信期货指出11月电池排产降幅超出此前预期，需求转弱信号进一步清晰，成为价格下行的主要推动力量。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "基本面边际走弱，枧下窝矿复产进度快于预期、海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "临近年末抢装对原料需求逐步走弱，上市公司面临年报时点、处于主动去库阶段，流通领域可能逐渐充盈，建议1-5反套继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "周度数据仍持续去库但速度快速放缓，叠加矿山复产和需求淡季；持仓下降、价格下探8.6万元/吨后回升，短期或反弹但上方基本面压力仍大。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "矿价与盐价联动紧密，11月月度供需维持短缺但缺口收窄；库存去化量走扩叠加宏观情绪回暖，盘面超跌反弹，预计短期维持震荡。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "11月下游排产环比转负、新能源车内销与储能装机双双不及预期，枧下窝11月复产预期增强，若兑现则年内可能重归累库，仓单回升交仓压力累积。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "中信期货指出11月电池排产降幅超出此前预期，需求转弱信号进一步清晰，成为价格下行的主要推动力量。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "基本面边际走弱，枧下窝矿复产进度快于预期、海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号（机构观点）",
+      "summary": "临近年末抢装对原料需求逐步走弱，上市公司面临年报时点、处于主动去库阶段，流通领域可能逐渐充盈，建议1-5反套继续持有。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "周度数据仍持续去库但速度快速放缓，叠加矿山复产和需求淡季；持仓下降、价格下探8.6万元/吨后回升，短期或反弹但上方基本面压力仍大。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "矿价与盐价联动紧密，11月月度供需维持短缺但缺口收窄；库存去化量走扩叠加宏观情绪回暖，盘面超跌反弹，预计短期维持震荡。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底（机构观点）",
+      "summary": "11月下游排产环比转负、新能源车内销与储能装机双双不及预期，枧下窝11月复产预期增强，若兑现则年内可能重归累库，仓单回升交仓压力累积。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "受龙头企业12月及27Q1排产大幅下调影响，股期联动下跌，短期底部震荡，跟随宏观情绪变化。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "基本面边际有所走弱，枧下窝矿复产进度快于预期，海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "弱势震荡反复，缺乏向上驱动。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "碳酸锂基本面或处于供给小增、需求韧性的阶段，产业小幅降库。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "受龙头企业12月及27Q1排产大幅下调影响，股期联动下跌，短期底部震荡，跟随宏观情绪变化。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "基本面边际有所走弱，枧下窝矿复产进度快于预期，海外澳矿爬产正常，下游排产环比下降，预计锂价震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "弱势震荡反复，缺乏向上驱动。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂盘中反抽2000多点 等待宏观与供需信号",
+      "summary": "碳酸锂基本面或处于供给小增、需求韧性的阶段，产业小幅降库。",
+      "url": "https://www.quheqihuo.com/news/202611114501263.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "碳酸锂产业端利空相对充分交易 当前价格需谨慎看待",
+      "summary": "供给端高频数据短期增加，矿不缺；需求端11月排产环降，近端强现实再度走弱；结论：产业端利空相对充分交易，底部反弹主要靠空头止盈，多头相对被动，当前价格需谨慎看待。",
+      "url": "https://finance.eastmoney.com/a/202611113927996636.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂:近期国内锂矿供应预期释放,锂价延续偏弱运行",
+      "summary": "需求端锂电排产预期不断下修，社会库存去库幅度收敛，仓单持续累积，短期基本面转弱信号较强，锂价延续偏弱运行。",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-11/doc-iniyhser2372235.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂:远期宽松预期抢跑与近端强现实退潮共振",
+      "summary": "10月30日枧下窝采矿环评获批、宜春水南拟受理，叠加海外精矿放量，把2027年过剩叙事提前定价；需求端11月锂电排产环比转负，若选矿环评提速且排产续降则继续打开下行空间。",
+      "url": "https://finance.sina.com.cn/jjxw/2026-11-11/doc-iniyhser2372235.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国贸期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "碳酸锂:短期或进入震荡筑底,产业客户逢高卖出套保",
+      "summary": "当前锂价已跌破部分外购锂矿冶炼成本线，供给端减产托底力量显现；后续重点关注枧下窝复产进度与下游排产，产业客户操作上仍以逢高卖出套保为主。",
+      "url": "https://www.cls.cn/detail/2531248",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "本轮下跌是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝采矿环评获批、宜春水南拟受理叠加海外精矿放量，若排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "国内锂矿供应预期逐渐释放，锂电排产预期不断下修，社会库存去库收敛、仓单持续累积，短期基本面转弱信号较强，锂价延续偏弱运行。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪回暖库存去化 机构仍偏谨慎",
+      "summary": "周度库存降至94290吨、仓单微降、盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降、下游仅刚需采购，需求未见反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "本轮下跌是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝采矿环评获批、宜春水南拟受理叠加海外精矿放量，若排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "国内锂矿供应预期逐渐释放，锂电排产预期不断下修，社会库存去库收敛、仓单持续累积，短期基本面转弱信号较强，锂价延续偏弱运行。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪回暖库存去化 机构仍偏谨慎",
+      "summary": "周度库存降至94290吨、仓单微降、盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降、下游仅刚需采购，需求未见反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "本轮下跌是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝采矿环评获批、宜春水南拟受理叠加海外精矿放量，若排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "国内锂矿供应预期逐渐释放，锂电排产预期不断下修，社会库存去库收敛、仓单持续累积，短期基本面转弱信号较强，锂价延续偏弱运行。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪回暖库存去化 机构仍偏谨慎",
+      "summary": "周度库存降至94290吨、仓单微降、盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降、下游仅刚需采购，需求未见反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "本轮下跌是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝采矿环评获批、宜春水南拟受理叠加海外精矿放量，若排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "国内锂矿供应预期逐渐释放，锂电排产预期不断下修，社会库存去库收敛、仓单持续累积，短期基本面转弱信号较强，锂价延续偏弱运行。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪回暖库存去化 机构仍偏谨慎",
+      "summary": "周度库存降至94290吨、仓单微降、盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降、下游仅刚需采购，需求未见反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "本轮下跌是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝采矿环评获批、宜春水南拟受理叠加海外精矿放量，若排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "国内锂矿供应预期逐渐释放，锂电排产预期不断下修，社会库存去库收敛、仓单持续累积，短期基本面转弱信号较强，锂价延续偏弱运行。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪回暖库存去化 机构仍偏谨慎",
+      "summary": "周度库存降至94290吨、仓单微降、盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降、下游仅刚需采购，需求未见反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "本轮下跌是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝采矿环评获批、宜春水南拟受理叠加海外精矿放量，若排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元（机构观点）",
+      "summary": "国内锂矿供应预期逐渐释放，锂电排产预期不断下修，社会库存去库收敛、仓单持续累积，短期基本面转弱信号较强，锂价延续偏弱运行。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点汇总：市场情绪回暖库存去化 机构仍偏谨慎",
+      "summary": "周度库存降至94290吨、仓单微降、盘面情绪回暖；但锂盐厂库存增加、贸易商接货意愿下降、下游仅刚需采购，需求未见反转，暂观望。",
+      "url": "https://hq.91jinshu.com/dianchijitansuanli/202611/60498.html",
+      "source": "91金属网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "锂矿供给宽松预期强化 碳酸锂价格触及年内低点",
+      "summary": "下跌核心是远期宽松预期抢跑与近端强现实退潮共振；关注枧下窝11月出量能否超3000吨及12月排产，若选矿环评提速且排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富期货/证券时报"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "锂矿供给宽松预期强化 碳酸锂价格触及年内低点",
+      "summary": "下跌核心是远期宽松预期抢跑与近端强现实退潮共振；关注枧下窝11月出量能否超3000吨及12月排产，若选矿环评提速且排产续降则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富期货/证券时报"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "矿价与盐价联动紧密，一体化冶炼利润尚可观；月度供需维持短缺但短缺量收窄，本期库存去化走扩叠加宏观情绪回暖盘面超跌反弹，预计短期内市场维持震荡走势，关注智利天气对锂盐生产影响。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "短期现货传导不畅、缺乏新利多，多头追高意愿不足，盘面面临高位震荡消化；中期随着基差修复完成，若去库无法延续仍有重回弱势寻底压力，后市大概率由单边反弹转为宽幅震荡，警惕资金撤离后回落风险。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "矿价与盐价联动紧密，一体化冶炼利润尚可观；月度供需维持短缺但短缺量收窄，本期库存去化走扩叠加宏观情绪回暖盘面超跌反弹，预计短期内市场维持震荡走势，关注智利天气对锂盐生产影响。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "短期现货传导不畅、缺乏新利多，多头追高意愿不足，盘面面临高位震荡消化；中期随着基差修复完成，若去库无法延续仍有重回弱势寻底压力，后市大概率由单边反弹转为宽幅震荡，警惕资金撤离后回落风险。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "矿价与盐价联动紧密，一体化冶炼利润尚可观；月度供需维持短缺但短缺量收窄，本期库存去化走扩叠加宏观情绪回暖盘面超跌反弹，预计短期内市场维持震荡走势，关注智利天气对锂盐生产影响。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "短期现货传导不畅、缺乏新利多，多头追高意愿不足，盘面面临高位震荡消化；中期随着基差修复完成，若去库无法延续仍有重回弱势寻底压力，后市大概率由单边反弹转为宽幅震荡，警惕资金撤离后回落风险。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "矿价与盐价联动紧密，一体化冶炼利润尚可观；月度供需维持短缺但短缺量收窄，本期库存去化走扩叠加宏观情绪回暖盘面超跌反弹，预计短期内市场维持震荡走势，关注智利天气对锂盐生产影响。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "短期现货传导不畅、缺乏新利多，多头追高意愿不足，盘面面临高位震荡消化；中期随着基差修复完成，若去库无法延续仍有重回弱势寻底压力，后市大概率由单边反弹转为宽幅震荡，警惕资金撤离后回落风险。",
+      "url": "https://www.shmet.com/news/newsDetail-2-929714.html",
+      "source": "上海金属网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点，期货吨价跌破9万元关口",
+      "summary": "本轮下跌核心并非供需单边坍塌，而是远期宽松预期抢跑与近端强现实退潮共振；枧下窝采矿环评获批、海外精矿放量将2027年过剩叙事提前定价，11月锂电排产环比转负。若选矿环评提速且排产续降，则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂跌1.76%，资金净流出7991.86万元",
+      "summary": "供给端增量将从预期转为实物，过剩格局难以通过短期去库扭转；建议前期多单坚决离场，新单维持偏空思路，反弹逢高沽空为主。",
+      "url": "https://www.quheqihuo.com/news/202611104501014.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点，期货吨价跌破9万元关口",
+      "summary": "本轮下跌核心并非供需单边坍塌，而是远期宽松预期抢跑与近端强现实退潮共振；枧下窝采矿环评获批、海外精矿放量将2027年过剩叙事提前定价，11月锂电排产环比转负。若选矿环评提速且排产续降，则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂跌1.76%，资金净流出7991.86万元",
+      "summary": "供给端增量将从预期转为实物，过剩格局难以通过短期去库扭转；建议前期多单坚决离场，新单维持偏空思路，反弹逢高沽空为主。",
+      "url": "https://www.quheqihuo.com/news/202611104501014.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华宝期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "碳酸锂:弱预期延续,震荡寻底",
+      "summary": "主力收8.75万元/吨，供给宽松预期持续形成上方压制，库存去化及矿石成本形成的底部支撑走弱，预期锂价震荡寻底；关注仓单注册新标影响及下游排产节奏。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d483c335ee720b711637bcf15d27971b",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "弱预期主导下的反弹乏力，碳酸锂延续探底",
+      "summary": "矿价与盐价联动紧密，一体化冶炼利润尚可观；11月上下游排产数据显示月度供需维持短缺、短缺量收窄，本期库存去化走扩叠加宏观情绪回暖，盘面超跌反弹，预计短期维持震荡走势，后期关注智利天气对锂盐生产影响。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131203",
+      "source": "金十期货"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点，期货吨价跌破9万元关口",
+      "summary": "本轮下跌核心并非供需单边坍塌，而是远期宽松预期抢跑与近端强现实退潮共振；枧下窝采矿环评获批、海外精矿放量将2027年过剩叙事提前定价，11月锂电排产环比转负。若选矿环评提速且排产续降，则继续打开下行空间。",
+      "url": "https://qhweb.eastmoney.com/news/202611103927489876.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "碳酸锂跌1.76%，资金净流出7991.86万元",
+      "summary": "供给端增量将从预期转为实物，过剩格局难以通过短期去库扭转；建议前期多单坚决离场，新单维持偏空思路，反弹逢高沽空为主。",
+      "url": "https://www.quheqihuo.com/news/202611104501014.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "同花顺(市场资讯)",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "商品看点:碳酸锂观点(2026-11-09)",
+      "summary": "弱预期背景下现实端也出现边际走弱,去库幅度下降,对价格支撑不足;需求进入淡季、排产环比小幅下降,供给端复产叠加需求走弱,锂价重心以震荡偏弱运行为主。",
+      "url": "https://m.10jqka.com.cn/20261109/c681588638.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺(市场资讯)",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "商品看点:碳酸锂观点(2026-11-09)",
+      "summary": "弱预期背景下现实端也出现边际走弱,去库幅度下降,对价格支撑不足;需求进入淡季、排产环比小幅下降,供给端复产叠加需求走弱,锂价重心以震荡偏弱运行为主。",
+      "url": "https://m.10jqka.com.cn/20261109/c681588638.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺(市场资讯)",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "商品看点:碳酸锂观点(2026-11-09)",
+      "summary": "弱预期背景下现实端也出现边际走弱,去库幅度下降,对价格支撑不足;需求进入淡季、排产环比小幅下降,供给端复产叠加需求走弱,锂价重心以震荡偏弱运行为主。",
+      "url": "https://m.10jqka.com.cn/20261109/c681588638.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "连续巨量减仓后空头抛压极大释放；现货传导不畅、多头追高意愿不足，盘面面临高位震荡消化，中期若去库无法延续仍有寻底压力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "远期基本面走弱预期暂未被证伪，但维持去库对锂价仍构成支撑；短期反弹驱动不强，重点关注枧下窝复产进度与下游排产，预计价格维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "海外锂矿发运持续兑现，澳洲及非洲资源陆续到港，港口及贸易环节库存累积、矿端供应压力显现，现货情绪低迷；碳酸锂低位震荡等待明朗。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "连续巨量减仓后空头抛压极大释放；现货传导不畅、多头追高意愿不足，盘面面临高位震荡消化，中期若去库无法延续仍有寻底压力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "远期基本面走弱预期暂未被证伪，但维持去库对锂价仍构成支撑；短期反弹驱动不强，重点关注枧下窝复产进度与下游排产，预计价格维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "海外锂矿发运持续兑现，澳洲及非洲资源陆续到港，港口及贸易环节库存累积、矿端供应压力显现，现货情绪低迷；碳酸锂低位震荡等待明朗。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "连续巨量减仓后空头抛压极大释放；现货传导不畅、多头追高意愿不足，盘面面临高位震荡消化，中期若去库无法延续仍有寻底压力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "远期基本面走弱预期暂未被证伪，但维持去库对锂价仍构成支撑；短期反弹驱动不强，重点关注枧下窝复产进度与下游排产，预计价格维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "海外锂矿发运持续兑现，澳洲及非洲资源陆续到港，港口及贸易环节库存累积、矿端供应压力显现，现货情绪低迷；碳酸锂低位震荡等待明朗。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "连续巨量减仓后空头抛压极大释放；现货传导不畅、多头追高意愿不足，盘面面临高位震荡消化，中期若去库无法延续仍有寻底压力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "远期基本面走弱预期暂未被证伪，但维持去库对锂价仍构成支撑；短期反弹驱动不强，重点关注枧下窝复产进度与下游排产，预计价格维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "海外锂矿发运持续兑现，澳洲及非洲资源陆续到港，港口及贸易环节库存累积、矿端供应压力显现，现货情绪低迷；碳酸锂低位震荡等待明朗。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "连续巨量减仓后空头抛压极大释放；现货传导不畅、多头追高意愿不足，盘面面临高位震荡消化，中期若去库无法延续仍有寻底压力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "远期基本面走弱预期暂未被证伪，但维持去库对锂价仍构成支撑；短期反弹驱动不强，重点关注枧下窝复产进度与下游排产，预计价格维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "海外锂矿发运持续兑现，澳洲及非洲资源陆续到港，港口及贸易环节库存累积、矿端供应压力显现，现货情绪低迷；碳酸锂低位震荡等待明朗。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "连续巨量减仓后空头抛压极大释放；现货传导不畅、多头追高意愿不足，盘面面临高位震荡消化，中期若去库无法延续仍有寻底压力。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "远期基本面走弱预期暂未被证伪，但维持去库对锂价仍构成支撑；短期反弹驱动不强，重点关注枧下窝复产进度与下游排产，预计价格维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "市场情绪低迷 碳酸锂盘面仍有重回弱势寻底压力（机构观点汇总）",
+      "summary": "海外锂矿发运持续兑现，澳洲及非洲资源陆续到港，港口及贸易环节库存累积、矿端供应压力显现，现货情绪低迷；碳酸锂低位震荡等待明朗。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycmua3274901.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师余烁表示11月下游排产环比转负、新能源汽车内销与储能新增装机双双不及预期，枧下窝复产预期增强；上周反弹以宏观驱动为主属超跌反弹，不宜过度看空，预计盘面维持宽幅震荡。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师张维鑫认为2027年供需弱于2026年确定性较高，价格高点受限但下方有成本支撑；当前期价有反弹迹象但上方空间有限，预计2027年延续低波震荡，静待需求增长同时抑制供给投放。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师余烁表示11月下游排产环比转负、新能源汽车内销与储能新增装机双双不及预期，枧下窝复产预期增强；上周反弹以宏观驱动为主属超跌反弹，不宜过度看空，预计盘面维持宽幅震荡。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师张维鑫认为2027年供需弱于2026年确定性较高，价格高点受限但下方有成本支撑；当前期价有反弹迹象但上方空间有限，预计2027年延续低波震荡，静待需求增长同时抑制供给投放。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师余烁表示11月下游排产环比转负、新能源汽车内销与储能新增装机双双不及预期，枧下窝复产预期增强；上周反弹以宏观驱动为主属超跌反弹，不宜过度看空，预计盘面维持宽幅震荡。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师张维鑫认为2027年供需弱于2026年确定性较高，价格高点受限但下方有成本支撑；当前期价有反弹迹象但上方空间有限，预计2027年延续低波震荡，静待需求增长同时抑制供给投放。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师余烁表示11月下游排产环比转负、新能源汽车内销与储能新增装机双双不及预期，枧下窝复产预期增强；上周反弹以宏观驱动为主属超跌反弹，不宜过度看空，预计盘面维持宽幅震荡。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号？",
+      "summary": "分析师张维鑫认为2027年供需弱于2026年确定性较高，价格高点受限但下方有成本支撑；当前期价有反弹迹象但上方空间有限，预计2027年延续低波震荡，静待需求增长同时抑制供给投放。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "网易财经（转期货日报）"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂：资金分歧加剧，盘面宽幅区间博弈",
+      "summary": "短期基本面现实变动有限、消息面扰动较多，资金分歧持续博弈；伴随复产和需求淡季预期强化，供需差收窄、基本面边际压力仍存，技术上方压制未有效突破。盘面维持偏弱区间宽幅震荡，主力参考8.5-9.5万元区间，单边仍待新驱动。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycwiu6440121.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复，背后藏着什么信号？",
+      "summary": "2027年供需关系弱于2026年确定性较高，碳酸锂不再短缺、价格高点受限，但下方有成本支撑且价格下行后供给释放或放缓，不至严重恶化；当前反弹迹象上方空间有限，预计2027年延续低波震荡，静待需求增长同时抑制供给投放。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "期货日报/网易"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂：资金分歧加剧，盘面宽幅区间博弈",
+      "summary": "短期基本面现实变动有限、消息面扰动较多，资金分歧持续博弈；伴随复产和需求淡季预期强化，供需差收窄、基本面边际压力仍存，技术上方压制未有效突破。盘面维持偏弱区间宽幅震荡，主力参考8.5-9.5万元区间，单边仍待新驱动。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycwiu6440121.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复，背后藏着什么信号？",
+      "summary": "2027年供需关系弱于2026年确定性较高，碳酸锂不再短缺、价格高点受限，但下方有成本支撑且价格下行后供给释放或放缓，不至严重恶化；当前反弹迹象上方空间有限，预计2027年延续低波震荡，静待需求增长同时抑制供给投放。",
+      "url": "https://www.163.com/dy/article/LBASMJL605567I2C.html",
+      "source": "期货日报/网易"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "碳酸锂:资金分歧加剧,盘面宽幅区间博弈",
+      "summary": "短期基本面现实变动有限，伴随复产和需求淡季预期强化，供需差收窄基本面边际压力仍存，技术上方压制尚未真实有效突破，短期盘面维持偏弱区间宽幅震荡，主力参考8.5-9.5万。",
+      "url": "https://flash.jin10.com/detail/20261109183015368800",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂跌势反复 背后藏着什么信号",
+      "summary": "2027年供需关系弱于2026年确定性较高，碳酸锂不再短缺，价格高点受限，但下方有成本支撑；预计2027年碳酸锂期价或延续低波震荡，静待需求增长。",
+      "url": "https://www.163.com/dy/article/LBAOMKS90519QIKK.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂:反弹以宏观驱动为主、基本面配合为辅",
+      "summary": "本轮反弹以宏观驱动和空头平仓为主、属超跌后估值修复，持续性仍需宏观情绪延续与去库、排产数据验证；当前不宜过度看空，预计盘面维持宽幅震荡。",
+      "url": "https://www.163.com/dy/article/LBAOMKS90519QIKK.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "碳酸锂：资金分歧加剧，盘面宽幅区间博弈",
+      "summary": "短期基本面现实变动有限、消息面扰动较多，资金分歧持续博弈；伴随复产和需求淡季预期强化，供需差收窄、基本面边际压力仍存，技术上方压制未有效突破。盘面维持偏弱区间宽幅震荡，主力参考8.5-9.5万元区间，单边仍待新驱动。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniycwiu6440121.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "空头离场触发锂价超跌反弹",
+      "summary": "11月挤仓风险已然消退，单边仍受制于上方套保盘压力，随着价格接近矿山成本曲线下跌空间收敛，年内震荡寻底；策略上低位震荡、套利观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6520944feefb041040ed75f0275e0cc6",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "安粮期货研究院",
+      "date": "2026-11-07",
+      "stance": "bearish",
+      "title": "碳酸锂期货月报(202611)：弱预期主导，价格重心继续下移",
+      "summary": "10月弱预期主导下加速探底，LC2701月内跌破10万元/吨创年内新低；11月供给端枧下窝锂矿环评获批、江西云母复产构成边际增量，排产上修至12.8万吨，需求端锂电排产环比降约5%，库存去化斜率放缓，维持宽幅震荡偏弱，价格向8.5万—9.0万元/吨成本线靠拢。",
+      "url": "https://resource.alqh.com/2026/11/7c4e3f82-3f9d-4b4c-b4dc-e87d05360fda.pdf",
+      "source": "安粮期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "碳酸锂周报：去库持续收窄，仓单出现回升，现实转弱",
+      "summary": "11月排产环比延续回升、锂盐供应持续回升，新能源汽车国内销量持续偏弱、锂电排产下调；库存去库趋势大幅放缓、仓单自9月以来首次周度回升，强现实转弱信号较强；民主党中期选举后北美需求复苏预期带动反弹但占比有限，预计主力在8—10万元/吨区间震荡。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261108012017a49cc5a8",
+      "source": "腾讯证券"
+    },
+    {
+      "institution": "安粮期货研究院",
+      "date": "2026-11-07",
+      "stance": "bearish",
+      "title": "碳酸锂期货月报(202611)：弱预期主导，价格重心继续下移",
+      "summary": "10月弱预期主导下加速探底，LC2701月内跌破10万元/吨创年内新低；11月供给端枧下窝锂矿环评获批、江西云母复产构成边际增量，排产上修至12.8万吨，需求端锂电排产环比降约5%，库存去化斜率放缓，维持宽幅震荡偏弱，价格向8.5万—9.0万元/吨成本线靠拢。",
+      "url": "https://resource.alqh.com/2026/11/7c4e3f82-3f9d-4b4c-b4dc-e87d05360fda.pdf",
+      "source": "安粮期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "碳酸锂周报：去库持续收窄，仓单出现回升，现实转弱",
+      "summary": "11月排产环比延续回升、锂盐供应持续回升，新能源汽车国内销量持续偏弱、锂电排产下调；库存去库趋势大幅放缓、仓单自9月以来首次周度回升，强现实转弱信号较强；民主党中期选举后北美需求复苏预期带动反弹但占比有限，预计主力在8—10万元/吨区间震荡。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261108012017a49cc5a8",
+      "source": "腾讯证券"
+    },
+    {
+      "institution": "中信期货研究所/大东时代智库",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "股期联动影响:碳酸锂研报摘要",
+      "summary": "当前处于旺季末尾,供需相对紧平衡但有边际转松迹象,弱预期交易主导市场。强需求延续但11月排产预计边际转弱,供应端矿石进口恢复、江西矿山复产存不确定性。预计价格震荡承压为主,关注因供应炒作反弹后的做空套保机会或卖出看涨期权。",
+      "url": "https://ima.qq.com/wiki/?shareId=a0ff49161357bd4541252febac6d07d94b587db20568088ac9f985e4178ed681",
+      "source": "中信期货研究所/大东时代智库"
+    },
+    {
+      "institution": "中信期货研究所/大东时代智库",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "股期联动影响:碳酸锂研报摘要",
+      "summary": "当前处于旺季末尾,供需相对紧平衡但有边际转松迹象,弱预期交易主导市场。强需求延续但11月排产预计边际转弱,供应端矿石进口恢复、江西矿山复产存不确定性。预计价格震荡承压为主,关注因供应炒作反弹后的做空套保机会或卖出看涨期权。",
+      "url": "https://ima.qq.com/wiki/?shareId=a0ff49161357bd4541252febac6d07d94b587db20568088ac9f985e4178ed681",
+      "source": "中信期货研究所/大东时代智库"
+    },
+    {
+      "institution": "中信期货研究所/大东时代智库",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "股期联动影响:碳酸锂研报摘要",
+      "summary": "当前处于旺季末尾,供需相对紧平衡但有边际转松迹象,弱预期交易主导市场。强需求延续但11月排产预计边际转弱,供应端矿石进口恢复、江西矿山复产存不确定性。预计价格震荡承压为主,关注因供应炒作反弹后的做空套保机会或卖出看涨期权。",
+      "url": "https://ima.qq.com/wiki/?shareId=a0ff49161357bd4541252febac6d07d94b587db20568088ac9f985e4178ed681",
+      "source": "中信期货研究所/大东时代智库"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元关口",
+      "summary": "本轮下跌核心并非供需单边坍塌，而是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝环评获批与海外精矿放量提前定价2027过剩，叠加11月锂电排产环比转负，若选矿环评提速且排产续降则继续打开下行空间。",
+      "url": "https://www.cnenergynews.cn/article/4TyOTgzt6N2",
+      "source": "中国能源网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元关口",
+      "summary": "本轮下跌核心并非供需单边坍塌，而是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝环评获批与海外精矿放量提前定价2027过剩，叠加11月锂电排产环比转负，若选矿环评提速且排产续降则继续打开下行空间。",
+      "url": "https://www.cnenergynews.cn/article/4TyOTgzt6N2",
+      "source": "中国能源网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元关口",
+      "summary": "本轮下跌核心并非供需单边坍塌，而是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝环评获批与海外精矿放量提前定价2027过剩，叠加11月锂电排产环比转负，若选矿环评提速且排产续降则继续打开下行空间。",
+      "url": "https://www.cnenergynews.cn/article/4TyOTgzt6N2",
+      "source": "中国能源网"
+    },
+    {
+      "institution": "通惠期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "碳酸锂价格持续走弱触及年内低点 期货吨价跌破9万元关口",
+      "summary": "本轮下跌核心并非供需单边坍塌，而是远期宽松预期抢跑与近端强现实退潮的共振；枧下窝环评获批与海外精矿放量提前定价2027过剩，叠加11月锂电排产环比转负，若选矿环评提速且排产续降则继续打开下行空间。",
+      "url": "https://www.cnenergynews.cn/article/4TyOTgzt6N2",
+      "source": "中国能源网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告：碳酸锂去库放缓，锂价再次承压",
+      "summary": "社会库存去库明显放缓，锂价再次承压；供需预期转向悲观对锂价有压制，但仓单持续收缩凸显实货趋紧，近端支撑变强。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "慧博投研/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告：碳酸锂去库放缓，锂价再次承压",
+      "summary": "社会库存去库明显放缓，锂价再次承压；供需预期转向悲观对锂价有压制，但仓单持续收缩凸显实货趋紧，近端支撑变强。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "慧博投研/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告:供需预期悲观,新能源金属整体偏弱",
+      "summary": "报告要点指出碳酸锂社会库存去库明显放缓,锂价再次承压。中长期来看碳酸锂供需预期转向悲观,这对锂价形成压制;短期仓单持续收缩凸显实货趋紧,关注成本支撑与仓单变化。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告:供需预期悲观,新能源金属整体偏弱",
+      "summary": "报告要点指出碳酸锂社会库存去库明显放缓,锂价再次承压。中长期来看碳酸锂供需预期转向悲观,这对锂价形成压制;短期仓单持续收缩凸显实货趋紧,关注成本支撑与仓单变化。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告:供需预期悲观,新能源金属整体偏弱",
+      "summary": "报告要点指出碳酸锂社会库存去库明显放缓,锂价再次承压。中长期来看碳酸锂供需预期转向悲观,这对锂价形成压制;短期仓单持续收缩凸显实货趋紧,关注成本支撑与仓单变化。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告:供需预期悲观,新能源金属整体偏弱",
+      "summary": "碳酸锂社会库存去库明显放缓,现货紧而不缺,现实边际转弱;锂价再次承压,供需预期转向悲观对锂价有压制。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告:供需预期悲观,新能源金属整体偏弱",
+      "summary": "碳酸锂社会库存去库明显放缓,现货紧而不缺,现实边际转弱;锂价再次承压,供需预期转向悲观对锂价有压制。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告:供需预期悲观,新能源金属整体偏弱",
+      "summary": "碳酸锂社会库存去库明显放缓,现货紧而不缺,现实边际转弱;锂价再次承压,供需预期转向悲观对锂价有压制。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "宏观情绪回暖对碳酸锂拉动有限，行情主线仍是远期供给过剩；枧下窝复产预期发酵、新能源车旺季证伪、正极下调11月排产，仅大厂惜售短暂支撑现货。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "供强需弱的悲观预期主导行情；美国中期选举民主党胜选利好新能源需求预期，但短期难以落地，需关注股期联动等短期变量。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "枧下窝复产环评接近尾声，远期弱预期主导、资金定价供应过剩；锂资源完全成本上沿9-10万元/吨，预计价格延续偏弱，区间85000-90000元/吨。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "宏观情绪回暖对碳酸锂拉动有限，行情主线仍是远期供给过剩；枧下窝复产预期发酵、新能源车旺季证伪、正极下调11月排产，仅大厂惜售短暂支撑现货。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "供强需弱的悲观预期主导行情；美国中期选举民主党胜选利好新能源需求预期，但短期难以落地，需关注股期联动等短期变量。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "枧下窝复产环评接近尾声，远期弱预期主导、资金定价供应过剩；锂资源完全成本上沿9-10万元/吨，预计价格延续偏弱，区间85000-90000元/吨。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "宏观情绪回暖对碳酸锂拉动有限，行情主线仍是远期供给过剩；枧下窝复产预期发酵、新能源车旺季证伪、正极下调11月排产，仅大厂惜售短暂支撑现货。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "供强需弱的悲观预期主导行情；美国中期选举民主党胜选利好新能源需求预期，但短期难以落地，需关注股期联动等短期变量。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "枧下窝复产环评接近尾声，远期弱预期主导、资金定价供应过剩；锂资源完全成本上沿9-10万元/吨，预计价格延续偏弱，区间85000-90000元/吨。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "宏观情绪回暖对碳酸锂拉动有限，行情主线仍是远期供给过剩；枧下窝复产预期发酵、新能源车旺季证伪、正极下调11月排产，仅大厂惜售短暂支撑现货。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "供强需弱的悲观预期主导行情；美国中期选举民主党胜选利好新能源需求预期，但短期难以落地，需关注股期联动等短期变量。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "枧下窝复产环评接近尾声，远期弱预期主导、资金定价供应过剩；锂资源完全成本上沿9-10万元/吨，预计价格延续偏弱，区间85000-90000元/吨。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "宏观情绪回暖对碳酸锂拉动有限，行情主线仍是远期供给过剩；枧下窝复产预期发酵、新能源车旺季证伪、正极下调11月排产，仅大厂惜售短暂支撑现货。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "供强需弱的悲观预期主导行情；美国中期选举民主党胜选利好新能源需求预期，但短期难以落地，需关注股期联动等短期变量。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "枧下窝复产环评接近尾声，远期弱预期主导、资金定价供应过剩；锂资源完全成本上沿9-10万元/吨，预计价格延续偏弱，区间85000-90000元/吨。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "西南期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "宏观情绪回暖对碳酸锂拉动有限，行情主线仍是远期供给过剩；枧下窝复产预期发酵、新能源车旺季证伪、正极下调11月排产，仅大厂惜售短暂支撑现货。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "供强需弱的悲观预期主导行情；美国中期选举民主党胜选利好新能源需求预期，但短期难以落地，需关注股期联动等短期变量。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "碳酸锂期货重回9万上方涨5% 反弹能撑几天（机构观点汇总）",
+      "summary": "枧下窝复产环评接近尾声，远期弱预期主导、资金定价供应过剩；锂资源完全成本上沿9-10万元/吨，预计价格延续偏弱，区间85000-90000元/吨。",
+      "url": "https://www.quheqihuo.com/news/202611054500219.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "新能源金属每日报告:供需预期悲观,新能源金属整体偏弱",
+      "summary": "碳酸锂社会库存去库明显放缓，锂价再次承压；新能源观点指出供需预期转向悲观，对锂价有压制，继续关注碳酸锂期现和跨期正套机会。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂日报：仓单连续回升，成本支撑下区间偏弱震荡",
+      "summary": "华泰期货认为，现阶段库存持续去库、现货供给偏紧，低仓单低库存叠加价格低位共存；随着锂价接近8万元/吨，远月逐步贴近矿山成本，上下空间均收窄，价格预计区间震荡，建议区间操作。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixprpa6245946.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂日报：仓单连续回升，成本支撑下区间偏弱震荡",
+      "summary": "华泰期货认为，现阶段库存持续去库、现货供给偏紧，低仓单低库存叠加价格低位共存；随着锂价接近8万元/吨，远月逐步贴近矿山成本，上下空间均收窄，价格预计区间震荡，建议区间操作。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixprpa6245946.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂日报：仓单连续回升，成本支撑下区间偏弱震荡",
+      "summary": "华泰期货认为，现阶段库存持续去库、现货供给偏紧，低仓单低库存叠加价格低位共存；随着锂价接近8万元/吨，远月逐步贴近矿山成本，上下空间均收窄，价格预计区间震荡，建议区间操作。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixprpa6245946.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂日报：仓单连续回升，成本支撑下区间偏弱震荡",
+      "summary": "华泰期货认为，现阶段库存持续去库、现货供给偏紧，低仓单低库存叠加价格低位共存；随着锂价接近8万元/吨，远月逐步贴近矿山成本，上下空间均收窄，价格预计区间震荡，建议区间操作。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixprpa6245946.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂日报：仓单连续回升，成本支撑下区间偏弱震荡",
+      "summary": "华泰期货认为，现阶段库存持续去库、现货供给偏紧，低仓单低库存叠加价格低位共存；随着锂价接近8万元/吨，远月逐步贴近矿山成本，上下空间均收窄，价格预计区间震荡，建议区间操作。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixprpa6245946.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂日报：仓单连续回升，成本支撑下区间偏弱震荡",
+      "summary": "华泰期货认为，现阶段库存持续去库、现货供给偏紧，低仓单低库存叠加价格低位共存；随着锂价接近8万元/吨，远月逐步贴近矿山成本，上下空间均收窄，价格预计区间震荡，建议区间操作。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixprpa6245946.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "机构观点：短期强现实转弱，年底或累库",
+      "summary": "判断更为偏空，认为短期强现实转弱、年底显性库存或转为累库，预计锂价持续偏弱运行；11月锂电总排产环比减少约5%、矿端持续累库、成本支撑走弱共振压制盘面。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261104144052a496fd97",
+      "source": "腾讯证券（金十期货整理）"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "机构观点：偏弱预期在三元与动力电池端兑现",
+      "summary": "偏弱预期正逐步在三元材料与动力电池端兑现，预计后续围绕边际成本区间震荡运行；现货升水扩大但磷酸铁锂及三元材料周产均回落，需求边际转弱。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261104144052a496fd97",
+      "source": "腾讯证券（金十期货整理）"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "机构观点：现货升水与去库限制下跌速度",
+      "summary": "现货升水与去库状态限制下跌速度，预计主力合约维持震荡偏弱；11月锂电排产环比降5%、矿端持续累库、锂辉石与锂云母精矿现货价环比下跌削弱成本支撑。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261104144052a496fd97",
+      "source": "腾讯证券（金十期货整理）"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "机构观点：短期强现实转弱，年底或累库",
+      "summary": "判断更为偏空，认为短期强现实转弱、年底显性库存或转为累库，预计锂价持续偏弱运行；11月锂电总排产环比减少约5%、矿端持续累库、成本支撑走弱共振压制盘面。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261104144052a496fd97",
+      "source": "腾讯证券（金十期货整理）"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "机构观点：偏弱预期在三元与动力电池端兑现",
+      "summary": "偏弱预期正逐步在三元材料与动力电池端兑现，预计后续围绕边际成本区间震荡运行；现货升水扩大但磷酸铁锂及三元材料周产均回落，需求边际转弱。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261104144052a496fd97",
+      "source": "腾讯证券（金十期货整理）"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "机构观点：现货升水与去库限制下跌速度",
+      "summary": "现货升水与去库状态限制下跌速度，预计主力合约维持震荡偏弱；11月锂电排产环比降5%、矿端持续累库、锂辉石与锂云母精矿现货价环比下跌削弱成本支撑。",
+      "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261104144052a496fd97",
+      "source": "腾讯证券（金十期货整理）"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "新能源金属每日报告(11-04):供需预期悲观,新能源金属整体偏弱",
+      "summary": "碳酸锂观点为市场情绪修复、锂价震荡运行。短期仓单收缩凸显实货趋紧,近端支撑变强,关注成本支撑和仓单进一步变化;中长期供需预期悲观对锂价有压制。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=e60e32a0826ace793cc39a3baa057589",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂市场偏弱预期正逐步在三元材料与动力电池端兑现",
+      "summary": "远月合约抛压显著;仓单回升、月差收窄显示近月压力集中。技术面反弹再度受阻,上方均线压制明显,预计后续价格延续震荡,围绕边际成本区间运行。",
+      "url": "https://news.10jqka.com.cn/20261104/c681435873.shtml",
+      "source": "南华期货/同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "新能源金属每日报告(11-04):供需预期悲观,新能源金属整体偏弱",
+      "summary": "碳酸锂观点为市场情绪修复、锂价震荡运行。短期仓单收缩凸显实货趋紧,近端支撑变强,关注成本支撑和仓单进一步变化;中长期供需预期悲观对锂价有压制。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=e60e32a0826ace793cc39a3baa057589",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂市场偏弱预期正逐步在三元材料与动力电池端兑现",
+      "summary": "远月合约抛压显著;仓单回升、月差收窄显示近月压力集中。技术面反弹再度受阻,上方均线压制明显,预计后续价格延续震荡,围绕边际成本区间运行。",
+      "url": "https://news.10jqka.com.cn/20261104/c681435873.shtml",
+      "source": "南华期货/同花顺"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "新能源金属每日报告(11-04):供需预期悲观,新能源金属整体偏弱",
+      "summary": "碳酸锂观点为市场情绪修复、锂价震荡运行。短期仓单收缩凸显实货趋紧,近端支撑变强,关注成本支撑和仓单进一步变化;中长期供需预期悲观对锂价有压制。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=e60e32a0826ace793cc39a3baa057589",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "碳酸锂市场偏弱预期正逐步在三元材料与动力电池端兑现",
+      "summary": "远月合约抛压显著;仓单回升、月差收窄显示近月压力集中。技术面反弹再度受阻,上方均线压制明显,预计后续价格延续震荡,围绕边际成本区间运行。",
+      "url": "https://news.10jqka.com.cn/20261104/c681435873.shtml",
+      "source": "南华期货/同花顺"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "碳酸锂日度策略报告-261104",
+      "summary": "供应依然充足,现货去库速度显著放缓,港口矿石库存、期货仓单及终端电芯库存攀升对定价构成下行压力;多空深度博弈后选择向下,空头趋势延续,支撑80000-82000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=97a7c961c10ccbbe58f3bb31ce2bd099",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究晨会纪要20261104(碳酸锂)",
+      "summary": "供给持续增加、库存去化幅度放缓,上游库存压力较大,进入淡季后需求预计持续边际走弱;但当前价格已处相对低位,建议观望,中长线右侧低位做多。",
+      "url": "https://jinguxun.com/article/news/11028974",
+      "source": "永安期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "碳酸锂日度策略报告-261104",
+      "summary": "供应依然充足,现货去库速度显著放缓,港口矿石库存、期货仓单及终端电芯库存攀升对定价构成下行压力;多空深度博弈后选择向下,空头趋势延续,支撑80000-82000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=97a7c961c10ccbbe58f3bb31ce2bd099",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究晨会纪要20261104(碳酸锂)",
+      "summary": "供给持续增加、库存去化幅度放缓,上游库存压力较大,进入淡季后需求预计持续边际走弱;但当前价格已处相对低位,建议观望,中长线右侧低位做多。",
+      "url": "https://jinguxun.com/article/news/11028974",
+      "source": "永安期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "碳酸锂日度策略报告-261104",
+      "summary": "供应依然充足,现货去库速度显著放缓,港口矿石库存、期货仓单及终端电芯库存攀升对定价构成下行压力;多空深度博弈后选择向下,空头趋势延续,支撑80000-82000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=97a7c961c10ccbbe58f3bb31ce2bd099",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "永安研究晨会纪要20261104(碳酸锂)",
+      "summary": "供给持续增加、库存去化幅度放缓,上游库存压力较大,进入淡季后需求预计持续边际走弱;但当前价格已处相对低位,建议观望,中长线右侧低位做多。",
+      "url": "https://jinguxun.com/article/news/11028974",
+      "source": "永安期货"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "供给施压转向需求驱动，碳酸锂有望迎新周期",
+      "summary": "中信建投证券指出，储能需求持续走强使碳酸锂月度级别短缺、去库，供需矛盾已从供给施压转向消费驱动；在不考虑补库情形下2026年过剩较2025年收窄，锂价驱动向上。",
+      "url": "https://www.sdyanbao.com/preview/935002",
+      "source": "水滴研报"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "供给施压转向需求驱动，碳酸锂有望迎新周期",
+      "summary": "中信建投证券指出，储能需求持续走强使碳酸锂月度级别短缺、去库，供需矛盾已从供给施压转向消费驱动；在不考虑补库情形下2026年过剩较2025年收窄，锂价驱动向上。",
+      "url": "https://www.sdyanbao.com/preview/935002",
+      "source": "水滴研报"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "供给施压转向需求驱动，碳酸锂有望迎新周期",
+      "summary": "中信建投证券指出，储能需求持续走强使碳酸锂月度级别短缺、去库，供需矛盾已从供给施压转向消费驱动；在不考虑补库情形下2026年过剩较2025年收窄，锂价驱动向上。",
+      "url": "https://www.sdyanbao.com/preview/935002",
+      "source": "水滴研报"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "供给施压转向需求驱动，碳酸锂有望迎新周期",
+      "summary": "中信建投证券指出，储能需求持续走强使碳酸锂月度级别短缺、去库，供需矛盾已从供给施压转向消费驱动；在不考虑补库情形下2026年过剩较2025年收窄，锂价驱动向上。",
+      "url": "https://www.sdyanbao.com/preview/935002",
+      "source": "水滴研报"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "供给施压转向需求驱动，碳酸锂有望迎新周期",
+      "summary": "中信建投证券指出，储能需求持续走强使碳酸锂月度级别短缺、去库，供需矛盾已从供给施压转向消费驱动；在不考虑补库情形下2026年过剩较2025年收窄，锂价驱动向上。",
+      "url": "https://www.sdyanbao.com/preview/935002",
+      "source": "水滴研报"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "供给施压转向需求驱动，碳酸锂有望迎新周期",
+      "summary": "中信建投证券指出，储能需求持续走强使碳酸锂月度级别短缺、去库，供需矛盾已从供给施压转向消费驱动；在不考虑补库情形下2026年过剩较2025年收窄，锂价驱动向上。",
+      "url": "https://www.sdyanbao.com/preview/935002",
+      "source": "水滴研报"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：供给偏宽、需求谨慎",
+      "summary": "碳酸锂基本面或处于供给偏宽、需求谨慎的阶段，价格围绕边际成本区间宽幅震荡，下方空间相对有限但趋势性反弹驱动不足。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/瑞达期货"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "碳酸锂：延续偏弱走势，区间85000-92000",
+      "summary": "碳酸锂价格预计延续偏弱走势，价格区间【85000,92000】元/吨；当前位置下方空间有限，追空需谨慎。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/金瑞期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "碳酸锂：处于跌势，谨慎为宜",
+      "summary": "碳酸锂处于跌势，操作上谨慎为宜，强现实交易逻辑松动，远期供给增加预期增强。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/国投期货"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：超跌修复，宽幅震荡",
+      "summary": "市场下跌后存在超跌修复的可能，碳酸锂宽幅震荡；建议关注下方成本支撑与上方供给压力之间的波动机会。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/铜冠金源期货"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：8.5-11.0万元/吨区间震荡",
+      "summary": "预估短期碳酸锂维持在8.5-11.0万元/吨区间宽幅震荡调整，供给宽松预期较强、需求端谨慎。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/首创期货"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：供给偏宽、需求谨慎",
+      "summary": "碳酸锂基本面或处于供给偏宽、需求谨慎的阶段，价格围绕边际成本区间宽幅震荡，下方空间相对有限但趋势性反弹驱动不足。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/瑞达期货"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "碳酸锂：延续偏弱走势，区间85000-92000",
+      "summary": "碳酸锂价格预计延续偏弱走势，价格区间【85000,92000】元/吨；当前位置下方空间有限，追空需谨慎。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/金瑞期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "碳酸锂：处于跌势，谨慎为宜",
+      "summary": "碳酸锂处于跌势，操作上谨慎为宜，强现实交易逻辑松动，远期供给增加预期增强。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/国投期货"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：超跌修复，宽幅震荡",
+      "summary": "市场下跌后存在超跌修复的可能，碳酸锂宽幅震荡；建议关注下方成本支撑与上方供给压力之间的波动机会。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/铜冠金源期货"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：8.5-11.0万元/吨区间震荡",
+      "summary": "预估短期碳酸锂维持在8.5-11.0万元/吨区间宽幅震荡调整，供给宽松预期较强、需求端谨慎。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网/首创期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "有色与新材料会议纪要(11月碳酸锂观点)",
+      "summary": "11月预计市场供需双强延续,12月需求及仓单变化是焦点。当前储能装机增长强劲带动碳酸锂需求逆季节性走强,11月电池排产预计环比增长,供需偏紧、库存延续偏快去化,预计11月碳酸锂价格延续震荡偏强走势,运行于7.5-9.0万元/吨。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "有色与新材料会议纪要(11月碳酸锂观点)",
+      "summary": "11月预计市场供需双强延续,12月需求及仓单变化是焦点。当前储能装机增长强劲带动碳酸锂需求逆季节性走强,11月电池排产预计环比增长,供需偏紧、库存延续偏快去化,预计11月碳酸锂价格延续震荡偏强走势,运行于7.5-9.0万元/吨。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "有色与新材料会议纪要(11月碳酸锂观点)",
+      "summary": "11月预计市场供需双强延续,12月需求及仓单变化是焦点。当前储能装机增长强劲带动碳酸锂需求逆季节性走强,11月电池排产预计环比增长,供需偏紧、库存延续偏快去化,预计11月碳酸锂价格延续震荡偏强走势,运行于7.5-9.0万元/吨。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "中信期货"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：供给偏宽、需求谨慎，宽幅震荡",
+      "summary": "瑞达期货在曲合网汇总中认为碳酸锂基本面或处于供给偏宽、需求谨慎的阶段，价格围绕边际成本区间宽幅震荡，下方空间相对有限但趋势性反弹驱动不足。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "碳酸锂：延续偏弱走势，区间【85000,92000】",
+      "summary": "金瑞期货预计碳酸锂价格延续偏弱走势，价格区间【85000,92000】元/吨；当前位置下方空间有限，追空需谨慎。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "碳酸锂：处于跌势，谨慎为宜",
+      "summary": "国投期货在曲合网汇总中认为碳酸锂处于跌势，操作上谨慎为宜。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：超跌修复可能，宽幅震荡",
+      "summary": "铜冠金源期货认为市场下跌后存在超跌修复的可能，碳酸锂宽幅震荡。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂：8.5-11.0万元/吨区间宽幅震荡",
+      "summary": "首创期货预估短期碳酸锂维持在8.5-11.0万元/吨区间宽幅震荡调整。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂走出强势多头格局 机构却喊谨慎（机构观点汇总）",
+      "summary": "碳酸锂基本面或处于供给偏宽、需求谨慎的阶段，价格围绕边际成本区间宽幅震荡，下方空间相对有限但趋势性反弹驱动不足。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "碳酸锂走出强势多头格局 机构却喊谨慎（机构观点汇总）",
+      "summary": "碳酸锂价格预计延续偏弱走势，价格区间85000-92000元/吨，当前位置下方空间有限，追空需谨慎。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂走出强势多头格局 机构却喊谨慎（机构观点汇总）",
+      "summary": "碳酸锂处于跌势，谨慎为宜。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "碳酸锂走出强势多头格局 机构却喊谨慎（机构观点汇总）",
+      "summary": "预估短期碳酸锂维持在8.5-11.0万元/吨区间宽幅震荡调整。",
+      "url": "https://www.quheqihuo.com/news/202611034499703.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "格林大华期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：仓单快速下降，9万附近低位宽幅震荡",
+      "summary": "碳酸锂期货仓单快速下降，现实需求仍有承接；但市场传出江西大厂复产消息强化供给增量预期，盘面反弹受抑制，跌破9万后预计近期9万附近低位宽幅震荡，下方8万支撑位。核心观点观望或短线操作。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA3MDQwNjIyMw==&mid=2652159880&idx=3&sn=bc334def54f5cf28ff7fcb5bd366cd5d&chksm=85ee8b02a39a7444d91ec373c61ad54a6015ac0dec27634635f7e77da89e88fd767a911d8a77#rd"
+    },
+    {
+      "institution": "新浪财经",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "碳酸锂：重回跌势，区间偏空交易为主",
+      "summary": "上周五碳酸锂弱势震荡，供给增量预期压制价格；短期动力与储能消费延续景气但税收政策预期压制消费，机构下调明后年消费。显性总库存延续去化托底，但技术上面重回跌势。操作上区间偏空交易为主，压力参考107000-108000，支撑参考82000-83000。",
+      "url": "https://finance.sina.cn/2026-11-02/detail-inixhwzk3083408.d.html"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：强现实支撑下方，宽幅震荡参考8-8.5万",
+      "summary": "盘面震荡整理，主力LC2601小幅下跌至82280；紫金锂元2.5万吨电池级碳酸锂项目11月单机试车。下游需求超预期乐观，铁锂排产再创新高，11月后需求持续性关键；锂矿现货库存去化加快、流通偏紧。11月供需变动预计有限，强需求下下跌空间受限，变数在矿端，价格宽幅震荡，主力参考8-8.5万运行。",
+      "url": "https://www.gfqh.cn/group1/M00/01/07/CibedGkJSqOAUk94AAnbf2RrBkk466.pdf"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "年底碳酸锂库存或将去库放缓直至小幅累库",
+      "summary": "供给端盐湖受天气季节性下滑，但锂辉石及云母提锂产能释放充足、进口矿到港高位，供给收缩有限；需求端年底新能源车冲量仍支撑，但春节临近下游将停工放假、采购放缓，储能监管趋严令远期预期下调。短期内消费具韧性，但远期预期下修或令库存去库放缓进而小幅积累，压力仍需时间消化。",
+      "url": "https://finance.eastmoney.com/a/202611023917875145.html"
+    },
+    {
+      "institution": "花旗银行(Citi)",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "近期锂价仍将承压，大幅下调锂化学品及锂精矿目标",
+      "summary": "现货锂价自9月已跌40%，跌破9万元/吨；花旗预计短期测试1万—1.2万美元/吨，把0-3个月锂化学品目标降至1.2万美元/吨、6%锂精矿降至1200美元/吨。需求担忧来自欧中PHEV出口限制、中国下调电动车出口退税、储能政策有限；消费者推迟采购维持精益库存，短期锂价难翻身。",
+      "url": "https://www.toutiao.com/article/7703369205776794147/"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：进入弱势震荡格局",
+      "summary": "预计短期进入弱势震荡格局，需等待新一轮驱动（如现货是否止跌、需求边际变化）指引；继续大幅下杀动能边际减弱。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网/东吴期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导，震荡偏弱",
+      "summary": "近期消息面整体偏空，弱预期主导定价；锂矿到港量充足、港口库存累积，传闻大矿或复产强化供给宽松预期，叠加需求预期下调，预计锂价延续震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网/正信期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：供给增、需求强化，关注去化",
+      "summary": "9月碳酸锂产量约11.5万吨、进口约2.99万吨，预测下月产量与进口环比小增；预计下月需求有所强化、库存或将有所去化。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网/大越期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：下游排产转弱，弱预期下谨慎抄底",
+      "summary": "对11月维持“底部震荡、重心偏弱”的判断，趋势性做多仍需等待基本面或资金面明确拐点；建议以观望与短线为主，关注技术面止跌信号及资金面空头是否延续减仓。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0427776.shtml",
+      "source": "新浪财经/长安期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：进入弱势震荡格局",
+      "summary": "预计短期进入弱势震荡格局，需等待新一轮驱动（如现货是否止跌、需求边际变化）指引；继续大幅下杀动能边际减弱。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网/东吴期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导，震荡偏弱",
+      "summary": "近期消息面整体偏空，弱预期主导定价；锂矿到港量充足、港口库存累积，传闻大矿或复产强化供给宽松预期，叠加需求预期下调，预计锂价延续震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网/正信期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：供给增、需求强化，关注去化",
+      "summary": "9月碳酸锂产量约11.5万吨、进口约2.99万吨，预测下月产量与进口环比小增；预计下月需求有所强化、库存或将有所去化。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网/大越期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：下游排产转弱，弱预期下谨慎抄底",
+      "summary": "对11月维持“底部震荡、重心偏弱”的判断，趋势性做多仍需等待基本面或资金面明确拐点；建议以观望与短线为主，关注技术面止跌信号及资金面空头是否延续减仓。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0427776.shtml",
+      "source": "新浪财经/长安期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂月报：价格走弱，远期供给与弱需求压制盘面",
+      "summary": "本周LC2701宽幅震荡下行周跌9.03%，跌破9万元/吨；远期供给放量预期叠加Q4旺季排产不及预期利空共振、资金集中卖空，枧下窝锂矿环评公示有望正式落地；短期价格持续下跌或进一步下探成本线，建议区间操作为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixicic0513931.shtml.md",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂月报：价格走弱，远期供给与弱需求压制盘面",
+      "summary": "本周LC2701宽幅震荡下行周跌9.03%，跌破9万元/吨；远期供给放量预期叠加Q4旺季排产不及预期利空共振、资金集中卖空，枧下窝锂矿环评公示有望正式落地；短期价格持续下跌或进一步下探成本线，建议区间操作为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixicic0513931.shtml.md",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂日报(11-02)",
+      "summary": "库存持续去化至不足一个月可用量,现货仍紧张;低仓单低库存下近高远低结构维持至累库,但远月进入低价区间逐渐抗跌。仍受制于上方套保盘压力,继续向下空间有限,不建议追空,单边震荡偏弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=02f41606014978e0214f16ff13fea663",
+      "source": "银河期货/慧博投研"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂日报(11-02)",
+      "summary": "库存持续去化至不足一个月可用量,现货仍紧张;低仓单低库存下近高远低结构维持至累库,但远月进入低价区间逐渐抗跌。仍受制于上方套保盘压力,继续向下空间有限,不建议追空,单边震荡偏弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=02f41606014978e0214f16ff13fea663",
+      "source": "银河期货/慧博投研"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂日报(11-02)",
+      "summary": "库存持续去化至不足一个月可用量,现货仍紧张;低仓单低库存下近高远低结构维持至累库,但远月进入低价区间逐渐抗跌。仍受制于上方套保盘压力,继续向下空间有限,不建议追空,单边震荡偏弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=02f41606014978e0214f16ff13fea663",
+      "source": "银河期货/慧博投研"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "下游排产转弱,弱预期下谨慎抄底-碳酸锂月报",
+      "summary": "10月期现联袂下行,远期宽松预期主导盘面;全环节库存持续去化但弱预期持续压制,预计11月维持底部震荡、重心偏弱,超跌反弹空间受限,建议观望与短线为主。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "下游排产转弱,弱预期下谨慎抄底-碳酸锂月报",
+      "summary": "10月期现联袂下行,远期宽松预期主导盘面;全环节库存持续去化但弱预期持续压制,预计11月维持底部震荡、重心偏弱,超跌反弹空间受限,建议观望与短线为主。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "下游排产转弱,弱预期下谨慎抄底-碳酸锂月报",
+      "summary": "10月期现联袂下行,远期宽松预期主导盘面;全环节库存持续去化但弱预期持续压制,预计11月维持底部震荡、重心偏弱,超跌反弹空间受限,建议观望与短线为主。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：弱势震荡，等待新驱动",
+      "summary": "东吴期货预计短期进入弱势震荡格局，需等待新一轮驱动（如现货是否止跌、需求边际变化）指引。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导，震荡偏弱运行",
+      "summary": "正信期货认为近期消息面整体偏空，弱预期主导定价；锂矿到港量充足、港口库存累积，传闻大矿或复产强化供给宽松预期，叠加需求预期下调，预计锂价延续震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：供给环比增加、进口增长，需求有所强化",
+      "summary": "大越期货数据显示2026年9月碳酸锂产量115440实物吨、预测10月环比增0.5%，进口29850实物吨、预测环比增2.85%；预计下月需求有所强化，库存或将去化。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：下游排产转弱，弱预期下的谨慎抄底",
+      "summary": "长安期货张晨认为碳酸锂由弱预期主导，远期供需由紧转松，但全环节库存持续去化、刚需仍在、高成本产能逼近现金成本线；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待基本面或资金面拐点。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0427776.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂主力涨0.09%报90140元 盘中上下甩超3600点（机构观点汇总）",
+      "summary": "弱预期与终端边际走弱共振定价，碳酸锂预计延续震荡偏弱格局；但利空情绪已较充分定价，继续大幅下杀动能边际减弱，后续核心跟踪仓单变化。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "碳酸锂主力涨0.09%报90140元（机构观点汇总）",
+      "summary": "周度去库速度环比快速放缓，锂矿复产消息削弱强现实，出口退税调整与中欧谈判拖累远期出口消费预期，弱预期再被夯实，基本面依旧偏弱。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂主力涨0.09%报90140元（机构观点汇总）",
+      "summary": "预计短期进入弱势震荡格局，需等待新一轮驱动（如现货是否止跌、需求边际变化）指引。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂主力涨0.09%报90140元（机构观点汇总）",
+      "summary": "操作上以区间思路为主，关注下方成本支撑与上方供给压力之间的波动机会，若现货企稳反弹、库存去化加速可关注超跌反弹。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂主力涨0.09%报90140元（机构观点汇总）",
+      "summary": "近期消息面整体偏空，弱预期主导定价；锂矿到港量充足、港口库存累积，传闻大矿或复产强化供给宽松预期，叠加需求预期下调，预计延续震荡偏弱运行。",
+      "url": "https://www.quheqihuo.com/news/202611024499449.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "碳酸锂：下游排产转弱，弱预期下的谨慎抄底",
+      "summary": "对11月维持底部震荡、重心偏弱判断，弱预期主导（盐湖高产、云母复产预期、进口到港放量），但全环节持续去库与高成本产能逼近现金成本线支撑底部；趋势性做多需等待基本面或资金面拐点。",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0427776.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "下游排产转弱，弱预期下谨慎抄底——碳酸锂月报",
+      "summary": "弱预期主导价格跌破10万元关口，盐湖高产、江西云母复产、进口到港放量使远期平衡表由紧转松；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待明确拐点，谨慎抄底。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "下游排产转弱，弱预期下谨慎抄底——碳酸锂月报",
+      "summary": "弱预期主导价格跌破10万元关口，盐湖高产、江西云母复产、进口到港放量使远期平衡表由紧转松；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待明确拐点，谨慎抄底。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "下游排产转弱，弱预期下谨慎抄底——碳酸锂月报",
+      "summary": "弱预期主导价格跌破10万元关口，盐湖高产、江西云母复产、进口到港放量使远期平衡表由紧转松；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待明确拐点，谨慎抄底。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "下游排产转弱，弱预期下谨慎抄底——碳酸锂月报",
+      "summary": "弱预期主导价格跌破10万元关口，盐湖高产、江西云母复产、进口到港放量使远期平衡表由紧转松；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待明确拐点，谨慎抄底。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "下游排产转弱，弱预期下谨慎抄底——碳酸锂月报",
+      "summary": "远期宽松预期未被证伪、资金面未现拐点前，价格大概率在9万关口附近弱势震荡，超跌后技术性反弹空间受限，不宜视为趋势反转；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待明确拐点，谨慎抄底。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "下游排产转弱，弱预期下谨慎抄底——碳酸锂月报",
+      "summary": "远期宽松预期未被证伪、资金面未现拐点前，价格大概率在9万关口附近弱势震荡，超跌后技术性反弹空间受限，不宜视为趋势反转；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待明确拐点，谨慎抄底。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "下游排产转弱,弱预期下谨慎抄底-碳酸锂月报",
+      "summary": "10月碳酸锂期现联袂下行、加权合约跌破10万元/吨，远期宽松预期主导盘面；全环节库存持续去化但弱预期持续压制。对11月维持“底部震荡、重心偏弱”判断，不宜视为趋势反转，操作上谨慎抄底、关注近强远弱正套机会。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "下游排产转弱，弱预期下谨慎抄底——碳酸锂月报",
+      "summary": "远期宽松预期未被证伪、资金面未现拐点前，价格大概率在9万关口附近弱势震荡，超跌后技术性反弹空间受限，不宜视为趋势反转；对11月维持底部震荡、重心偏弱判断，趋势性做多需等待明确拐点，谨慎抄底。",
+      "url": "https://www.cafut.cn/default/view/2026110217K2WDx.html",
+      "source": "长安期货"
+    },
+    {
+      "institution": "中财网",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "锂钴价格筑底 新能源链库存出清加速",
+      "summary": "电池级碳酸锂均价跌3.36%至9.92万元/吨，周产量增5.48%但库存降1.83%，供需微妙错位。机构研报指锂价短期延续震荡筑底，空头情绪未根本扭转但去库已持续，价格已部分反映淡季与需求疲软预期，进一步大幅下探空间有限。",
+      "url": "https://www.cfi.cn/p20261101000621.html"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "锂月报：旺季需求落空，锂价迎接淡季考验",
+      "summary": "10月碳酸锂延续下行，跌破10万后短暂抵抗，现货最紧张时刻或已过拐点，基差松动。枧下窝环评到期后复产呼声高，若落地12月后每月增供5000-6000吨；大东时代11月排产环比降近5%，明年一季度消费前置令市场担忧。低仓单低库存下近高远低结构维持，远月抗跌；单边震荡下行寻支撑后或迎超跌反弹，追空需谨慎。",
+      "url": "https://www.toutiao.com/article/7703168309344223763/"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "【锂月报】旺季需求落空,锂价迎接淡季考验",
+      "summary": "展望震荡下行寻找支撑后或迎来大幅超跌反弹。需求增速下修、远月预期悲观,大东时代11月排产环比降近5%,明年消费前置令市场担忧,12月-次年2月预计逐月下行,最早12月见到累库,追空需谨慎。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpp6378004.shtml",
+      "source": "银河期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "碳酸锂&氢氧化锂产业周报:关注仓单情况",
+      "summary": "弱预期正逐步在下游正极材料与终端电池端兑现为弱现实,资金定价从预期驱动转向现实验证。在弱预期与终端边际走弱共振下,碳酸锂价格预计延续震荡偏弱格局;利空已较充分定价,追空与抄底性价比均不高,建议跟踪仓单变化。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=f88c25b5b8d9d8da8555bf7bac89a0cc",
+      "source": "南华期货/慧博投研"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "【锂月报】旺季需求落空,锂价迎接淡季考验",
+      "summary": "展望震荡下行寻找支撑后或迎来大幅超跌反弹。需求增速下修、远月预期悲观,大东时代11月排产环比降近5%,明年消费前置令市场担忧,12月-次年2月预计逐月下行,最早12月见到累库,追空需谨慎。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpp6378004.shtml",
+      "source": "银河期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "碳酸锂&氢氧化锂产业周报:关注仓单情况",
+      "summary": "弱预期正逐步在下游正极材料与终端电池端兑现为弱现实,资金定价从预期驱动转向现实验证。在弱预期与终端边际走弱共振下,碳酸锂价格预计延续震荡偏弱格局;利空已较充分定价,追空与抄底性价比均不高,建议跟踪仓单变化。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=f88c25b5b8d9d8da8555bf7bac89a0cc",
+      "source": "南华期货/慧博投研"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "【锂月报】旺季需求落空,锂价迎接淡季考验",
+      "summary": "展望震荡下行寻找支撑后或迎来大幅超跌反弹。需求增速下修、远月预期悲观,大东时代11月排产环比降近5%,明年消费前置令市场担忧,12月-次年2月预计逐月下行,最早12月见到累库,追空需谨慎。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpp6378004.shtml",
+      "source": "银河期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "碳酸锂&氢氧化锂产业周报:关注仓单情况",
+      "summary": "弱预期正逐步在下游正极材料与终端电池端兑现为弱现实,资金定价从预期驱动转向现实验证。在弱预期与终端边际走弱共振下,碳酸锂价格预计延续震荡偏弱格局;利空已较充分定价,追空与抄底性价比均不高,建议跟踪仓单变化。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=f88c25b5b8d9d8da8555bf7bac89a0cc",
+      "source": "南华期货/慧博投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "新能源及有色金属月报:碳酸锂价格走弱,远期供给与弱需求压制盘面",
+      "summary": "枧下窝锂矿复产预期升温,远期供给与弱需求共同压制盘面;短期碳酸锂价格持续下跌,或将进一步下探成本线,建议区间操作为主。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2b082f11c18e04afe103e9045fd84dce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "新能源及有色金属月报:碳酸锂价格走弱,远期供给与弱需求压制盘面",
+      "summary": "枧下窝锂矿复产预期升温,远期供给与弱需求共同压制盘面;短期碳酸锂价格持续下跌,或将进一步下探成本线,建议区间操作为主。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2b082f11c18e04afe103e9045fd84dce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "新能源及有色金属月报:碳酸锂价格走弱,远期供给与弱需求压制盘面",
+      "summary": "枧下窝锂矿复产预期升温,远期供给与弱需求共同压制盘面;短期碳酸锂价格持续下跌,或将进一步下探成本线,建议区间操作为主。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2b082f11c18e04afe103e9045fd84dce",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "【锂月报】旺季需求落空，锂价迎接淡季考验",
+      "summary": "银河期货陈婧认为单边将震荡下行寻找支撑后可能迎来大幅超跌反弹；低仓单、低库存下近高远低价差结构或维持，远月进入低价区间逐渐抗跌，空头止盈离场或带来较大反弹，追空需非常谨慎。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpp6378004.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "大越期货-碳酸锂期货月报：成本托底需求偏弱，供给恢复沽空-261101",
+      "summary": "成本硬支撑对需求收缩与矿端供应恢复，边际偏供给宽松；主方向反弹沽空，9.45万元建仓、8.65减半、7.90清仓，硬止损10.25。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b9459d15704fed4d0442540971c72a20",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-30",
+      "stance": "bullish",
+      "title": "碳酸锂期货早报：库存去化、现货升水，2701区间偏强震荡",
+      "summary": "10月29日电池级现货96100元/吨，01合约基差7740元/吨现货升水；总库存51141吨环比降1.82%且低于历史同期，主力持仓净多多增。预计下月需求有所强化、库存继续去化，2701参考85400-91340。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=3f352eaa27b3bb4da8787e2e51d5e990"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "宏源早评：需求周期拐点显现，预计碳酸锂偏弱运行",
+      "summary": "锂辉石与锂云母价格下跌削弱成本支撑；上周碳酸锂产量上升，注册仓单17031吨。国内外锂供应稳定放量而动力终端疲软、储能增速受限，需求负反馈向上传导，反弹遇阻回落。",
+      "url": "https://m.10jqka.com.cn/20261030/c681278239.shtml"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "晨会纪要：碳酸锂供给小增、需求谨慎，震荡下行",
+      "summary": "主力震荡下行收跌8.4%，持仓量环比增加、现货升水期货。海外矿发运恢复使锂矿成本支撑趋弱，前期检修锂盐厂陆续复产，叠加智利到港充足；上游挺价而下游观望，现货成交清淡。",
+      "url": "https://www.rdqh.com/content/show/61/206465"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "新能源金属每日报告：矿山复产预期发酵，碳酸锂继续下跌",
+      "summary": "新能源汽车销量改善、储能高增长令现实需求偏强，但电池消费税对远期消费不利；矿山复产预期发酵压制价格，供需预期转向悲观，建议关注碳酸锂宽跨式期权及期现、跨期正套机会。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=21ad42ca8e11db87f4f5f35096246eb0"
+    },
+    {
+      "institution": "华联期货研究院",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "碳酸锂月报：悲观预期，价格大幅回落",
+      "summary": "10月碳酸锂震荡回落重心大幅下移，供给增量（云母端产量预期增加）压制价格；需求端铁锂及电芯排产小幅上调但增速放缓，电池消费税及出口退税取消等远期政策压制消费预期，机构下调明后年需求，整体维持区间偏弱运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=73a2e9eb86c4bab82ba1b62a9989f3fe",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "银河期货研究院",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "碳酸锂月报：旺季需求落空，锂价迎接淡季考验",
+      "summary": "10月供需格局延续，旺季需求落空、下游排产环比增速低于预期，现货最紧张时刻或已过拐点；枧下窝复产若落地将带来额外供应，最早12月可能累库，低仓单低库存下近月偏紧，远月接近矿山成本继续下跌空间有限，震荡下行后或迎超跌反弹，追空需谨慎。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=176a3cc6ff36b4f3c3e3bebf143e2bd8",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华联期货研究院",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "碳酸锂月报：悲观预期，价格大幅回落",
+      "summary": "10月碳酸锂震荡回落重心大幅下移，供给增量（云母端产量预期增加）压制价格；需求端铁锂及电芯排产小幅上调但增速放缓，电池消费税及出口退税取消等远期政策压制消费预期，机构下调明后年需求，整体维持区间偏弱运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=73a2e9eb86c4bab82ba1b62a9989f3fe",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "银河期货研究院",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "碳酸锂月报：旺季需求落空，锂价迎接淡季考验",
+      "summary": "10月供需格局延续，旺季需求落空、下游排产环比增速低于预期，现货最紧张时刻或已过拐点；枧下窝复产若落地将带来额外供应，最早12月可能累库，低仓单低库存下近月偏紧，远月接近矿山成本继续下跌空间有限，震荡下行后或迎超跌反弹，追空需谨慎。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=176a3cc6ff36b4f3c3e3bebf143e2bd8",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "碳酸锂:旺季需求落空,锂价迎接淡季考验(2026年11月报)",
+      "summary": "旺季需求落空,下游排产环比增速低于预期;枧下窝锂矿复产若落地将带来额外供应,最早12月可能累库,供需向宽松转化;远月接近矿山成本,追空需谨慎,但整体震荡下行。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpp6378004.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "碳酸锂:旺季需求落空,锂价迎接淡季考验(2026年11月报)",
+      "summary": "旺季需求落空,下游排产环比增速低于预期;枧下窝锂矿复产若落地将带来额外供应,最早12月可能累库,供需向宽松转化;远月接近矿山成本,追空需谨慎,但整体震荡下行。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpp6378004.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "碳酸锂:旺季需求落空,锂价迎接淡季考验(2026年11月报)",
+      "summary": "旺季需求落空,下游排产环比增速低于预期;枧下窝锂矿复产若落地将带来额外供应,最早12月可能累库,供需向宽松转化;远月接近矿山成本,追空需谨慎,但整体震荡下行。",
+      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpp6378004.shtml",
+      "source": "银河期货/新浪财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "银河期货-碳酸锂月报：旺季需求落空，锂价迎接淡季考验-261030",
+      "summary": "10月主力延续下行，现货最紧张时刻或已过拐点；单边震荡下行寻找支撑后或迎来大幅超跌反弹，远月进入低价区间逐渐抗跌，追空需非常谨慎。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=176a3cc6ff36b4f3c3e3bebf143e2bd8",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "碳酸锂价格弱势运行，稳健者谨慎参与——碳酸锂月度行情分析",
+      "summary": "弱需求+强供应下，不排除碳酸锂价格再次锚定成本下跌；但仓单和库存去化仍在进行，短期追空风险增加，稳健者谨慎参与。",
+      "url": "https://www.hicend.com/ftpfile/static/file/upload/file/202610/30/B3CZUPey19N37RUQ.pdf",
+      "source": "海证期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "弱预期与终端需求走弱作用下，碳酸锂偏弱运行",
+      "summary": "宏源期货指出，国内外锂供应稳定放量，而动力终端需求疲软、储能需求增速受限，需求周期拐点显现、负反馈向上传导，若需求预期不恢复盘面向下动能仍在，预计碳酸锂价格偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：大概率维持震荡偏弱",
+      "summary": "南华期货认为，弱预期已在正极材料、终端电池环节兑现，定价逻辑由预期驱动转向现实验证，期货盘面抛压较重；远月合约抛压突出，价格大概率维持震荡偏弱，围绕边际成本区间运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "午后碳酸锂破位大跌：弱预期主导，短期偏弱震荡",
+      "summary": "中信期货王美丹认为，价格下跌主要交易需求边际走弱和远期供需转松，11月电池排产降幅超预期使需求转弱信号清晰；弱预期仍是主线，价格预计偏弱震荡，但库存去化与高基差意味着下跌不顺畅。",
+      "url": "https://guba.eastmoney.com/news,fgfexpt2610,1789275162.html",
+      "source": "东方财富/期货日报"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂期价反弹戛然而止：短期不宜过度悲观",
+      "summary": "建信期货表示，9—10月旺季需求被证伪但并未大幅崩塌，强现实与弱预期并存格局未变；进入11月或有供需错配行情机会，淡季不淡或是主要上涨驱动，短期不宜过度悲观。",
+      "url": "https://www.ccbfutures.com/main/a/20261029/79704.shtml",
+      "source": "建信期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂：大跌为情绪集中释放，不宜盲目追空",
+      "summary": "东吴期货认为，28日大跌是消息面悲观预期集中释放而非产业现实恶化，基差走阔与仓单去化限制下跌空间，不宜盲目追空。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "弱预期与终端需求走弱作用下，碳酸锂偏弱运行",
+      "summary": "宏源期货指出，国内外锂供应稳定放量，而动力终端需求疲软、储能需求增速受限，需求周期拐点显现、负反馈向上传导，若需求预期不恢复盘面向下动能仍在，预计碳酸锂价格偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：大概率维持震荡偏弱",
+      "summary": "南华期货认为，弱预期已在正极材料、终端电池环节兑现，定价逻辑由预期驱动转向现实验证，期货盘面抛压较重；远月合约抛压突出，价格大概率维持震荡偏弱，围绕边际成本区间运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "午后碳酸锂破位大跌：弱预期主导，短期偏弱震荡",
+      "summary": "中信期货王美丹认为，价格下跌主要交易需求边际走弱和远期供需转松，11月电池排产降幅超预期使需求转弱信号清晰；弱预期仍是主线，价格预计偏弱震荡，但库存去化与高基差意味着下跌不顺畅。",
+      "url": "https://guba.eastmoney.com/news,fgfexpt2610,1789275162.html",
+      "source": "东方财富/期货日报"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂期价反弹戛然而止：短期不宜过度悲观",
+      "summary": "建信期货表示，9—10月旺季需求被证伪但并未大幅崩塌，强现实与弱预期并存格局未变；进入11月或有供需错配行情机会，淡季不淡或是主要上涨驱动，短期不宜过度悲观。",
+      "url": "https://www.ccbfutures.com/main/a/20261029/79704.shtml",
+      "source": "建信期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂：大跌为情绪集中释放，不宜盲目追空",
+      "summary": "东吴期货认为，28日大跌是消息面悲观预期集中释放而非产业现实恶化，基差走阔与仓单去化限制下跌空间，不宜盲目追空。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "弱预期与终端需求走弱作用下，碳酸锂偏弱运行",
+      "summary": "宏源期货指出，国内外锂供应稳定放量，而动力终端需求疲软、储能需求增速受限，需求周期拐点显现、负反馈向上传导，若需求预期不恢复盘面向下动能仍在，预计碳酸锂价格偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：大概率维持震荡偏弱",
+      "summary": "南华期货认为，弱预期已在正极材料、终端电池环节兑现，定价逻辑由预期驱动转向现实验证，期货盘面抛压较重；远月合约抛压突出，价格大概率维持震荡偏弱，围绕边际成本区间运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "午后碳酸锂破位大跌：弱预期主导，短期偏弱震荡",
+      "summary": "中信期货王美丹认为，价格下跌主要交易需求边际走弱和远期供需转松，11月电池排产降幅超预期使需求转弱信号清晰；弱预期仍是主线，价格预计偏弱震荡，但库存去化与高基差意味着下跌不顺畅。",
+      "url": "https://guba.eastmoney.com/news,fgfexpt2610,1789275162.html",
+      "source": "东方财富/期货日报"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂期价反弹戛然而止：短期不宜过度悲观",
+      "summary": "建信期货表示，9—10月旺季需求被证伪但并未大幅崩塌，强现实与弱预期并存格局未变；进入11月或有供需错配行情机会，淡季不淡或是主要上涨驱动，短期不宜过度悲观。",
+      "url": "https://www.ccbfutures.com/main/a/20261029/79704.shtml",
+      "source": "建信期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂：大跌为情绪集中释放，不宜盲目追空",
+      "summary": "东吴期货认为，28日大跌是消息面悲观预期集中释放而非产业现实恶化，基差走阔与仓单去化限制下跌空间，不宜盲目追空。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "弱预期与终端需求走弱作用下，碳酸锂偏弱运行",
+      "summary": "宏源期货指出，国内外锂供应稳定放量，而动力终端需求疲软、储能需求增速受限，需求周期拐点显现、负反馈向上传导，若需求预期不恢复盘面向下动能仍在，预计碳酸锂价格偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：大概率维持震荡偏弱",
+      "summary": "南华期货认为，弱预期已在正极材料、终端电池环节兑现，定价逻辑由预期驱动转向现实验证，期货盘面抛压较重；远月合约抛压突出，价格大概率维持震荡偏弱，围绕边际成本区间运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "午后碳酸锂破位大跌：弱预期主导，短期偏弱震荡",
+      "summary": "中信期货王美丹认为，价格下跌主要交易需求边际走弱和远期供需转松，11月电池排产降幅超预期使需求转弱信号清晰；弱预期仍是主线，价格预计偏弱震荡，但库存去化与高基差意味着下跌不顺畅。",
+      "url": "https://guba.eastmoney.com/news,fgfexpt2610,1789275162.html",
+      "source": "东方财富/期货日报"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂期价反弹戛然而止：短期不宜过度悲观",
+      "summary": "建信期货表示，9—10月旺季需求被证伪但并未大幅崩塌，强现实与弱预期并存格局未变；进入11月或有供需错配行情机会，淡季不淡或是主要上涨驱动，短期不宜过度悲观。",
+      "url": "https://www.ccbfutures.com/main/a/20261029/79704.shtml",
+      "source": "建信期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂：大跌为情绪集中释放，不宜盲目追空",
+      "summary": "东吴期货认为，28日大跌是消息面悲观预期集中释放而非产业现实恶化，基差走阔与仓单去化限制下跌空间，不宜盲目追空。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "弱预期与终端需求走弱作用下，碳酸锂偏弱运行",
+      "summary": "宏源期货指出，国内外锂供应稳定放量，而动力终端需求疲软、储能需求增速受限，需求周期拐点显现、负反馈向上传导，若需求预期不恢复盘面向下动能仍在，预计碳酸锂价格偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：大概率维持震荡偏弱",
+      "summary": "南华期货认为，弱预期已在正极材料、终端电池环节兑现，定价逻辑由预期驱动转向现实验证，期货盘面抛压较重；远月合约抛压突出，价格大概率维持震荡偏弱，围绕边际成本区间运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "午后碳酸锂破位大跌：弱预期主导，短期偏弱震荡",
+      "summary": "中信期货王美丹认为，价格下跌主要交易需求边际走弱和远期供需转松，11月电池排产降幅超预期使需求转弱信号清晰；弱预期仍是主线，价格预计偏弱震荡，但库存去化与高基差意味着下跌不顺畅。",
+      "url": "https://guba.eastmoney.com/news,fgfexpt2610,1789275162.html",
+      "source": "东方财富/期货日报"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂期价反弹戛然而止：短期不宜过度悲观",
+      "summary": "建信期货表示，9—10月旺季需求被证伪但并未大幅崩塌，强现实与弱预期并存格局未变；进入11月或有供需错配行情机会，淡季不淡或是主要上涨驱动，短期不宜过度悲观。",
+      "url": "https://www.ccbfutures.com/main/a/20261029/79704.shtml",
+      "source": "建信期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂：大跌为情绪集中释放，不宜盲目追空",
+      "summary": "东吴期货认为，28日大跌是消息面悲观预期集中释放而非产业现实恶化，基差走阔与仓单去化限制下跌空间，不宜盲目追空。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "弱预期与终端需求走弱作用下，碳酸锂偏弱运行",
+      "summary": "宏源期货指出，国内外锂供应稳定放量，而动力终端需求疲软、储能需求增速受限，需求周期拐点显现、负反馈向上传导，若需求预期不恢复盘面向下动能仍在，预计碳酸锂价格偏弱运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：大概率维持震荡偏弱",
+      "summary": "南华期货认为，弱预期已在正极材料、终端电池环节兑现，定价逻辑由预期驱动转向现实验证，期货盘面抛压较重；远月合约抛压突出，价格大概率维持震荡偏弱，围绕边际成本区间运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnz5309440.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "午后碳酸锂破位大跌：弱预期主导，短期偏弱震荡",
+      "summary": "中信期货王美丹认为，价格下跌主要交易需求边际走弱和远期供需转松，11月电池排产降幅超预期使需求转弱信号清晰；弱预期仍是主线，价格预计偏弱震荡，但库存去化与高基差意味着下跌不顺畅。",
+      "url": "https://guba.eastmoney.com/news,fgfexpt2610,1789275162.html",
+      "source": "东方财富/期货日报"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂期价反弹戛然而止：短期不宜过度悲观",
+      "summary": "建信期货表示，9—10月旺季需求被证伪但并未大幅崩塌，强现实与弱预期并存格局未变；进入11月或有供需错配行情机会，淡季不淡或是主要上涨驱动，短期不宜过度悲观。",
+      "url": "https://www.ccbfutures.com/main/a/20261029/79704.shtml",
+      "source": "建信期货"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "碳酸锂：大跌为情绪集中释放，不宜盲目追空",
+      "summary": "东吴期货认为，28日大跌是消息面悲观预期集中释放而非产业现实恶化，基差走阔与仓单去化限制下跌空间，不宜盲目追空。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：交易需求边际走弱与远期供需转松",
+      "summary": "分析师王美丹指出下跌主因是需求边际走弱和远期供需转松；11月电池排产降幅超出预期，弱预期主导市场；短期偏弱震荡，库存去化与高基差意味着下跌不会顺畅，盘面仍可能反复。",
+      "url": "https://qihuo.jin10.com/flashDetail.html?id=20261029153759084800",
+      "source": "金十期货/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-29",
+      "stance": "bearish",
+      "title": "碳酸锂：交易需求边际走弱与远期供需转松",
+      "summary": "分析师王美丹指出下跌主因是需求边际走弱和远期供需转松；11月电池排产降幅超出预期，弱预期主导市场；短期偏弱震荡，库存去化与高基差意味着下跌不会顺畅，盘面仍可能反复。",
+      "url": "https://qihuo.jin10.com/flashDetail.html?id=20261029153759084800",
+      "source": "金十期货/中信期货"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "碳酸锂：偏强现实仍在但向上强驱动有限，短期观望",
+      "summary": "短期基本面仍处于偏强现实之中，仓单与社会库存持续去化、基差维持较高水平，现货呈现“紧而不缺”；但向上缺乏强驱动，建议短期观望。",
+      "url": "https://goodsfu.10jqka.com.cn/20261026/c681080041.shtml"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "碳酸锂：短期或有技术性反弹，长线震荡偏弱",
+      "summary": "锂辉石价格明显回落使成本支撑减弱，供应增量与需求边际放缓限制反弹空间，短期或有技术性修复但上行动能不足，长期走势维持震荡偏弱判断。",
+      "url": "https://goodsfu.10jqka.com.cn/20261026/c681080041.shtml"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "碳酸锂周报:碳酸锂周价格低位震荡 长期走势震荡偏弱",
+      "summary": "远期供给放量、旺季需求不及预期的利空共振叠加资金集中做空，长期走势震荡偏弱；受宏观情绪压制短期或有技术性反弹但上行动能不足，建议区间操作。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-26/doc-iniwpfnc2462037.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-25",
+      "stance": "bearish",
+      "title": "新能源及有色金属周报:碳酸锂周价格低位震荡,长期走势震荡偏弱",
+      "summary": "10月以来碳酸锂期货持续大幅下行,核心逻辑为远期供给放量、旺季需求不及预期利空共振叠加资金集中做空。边际上仓单持续去化处于年内低位,受宏观压制短期或有技术性反弹但上行动能不足,长期走势震荡偏弱。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=6fe8b3f4115095ac7ba9e69bde466a34",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-25",
+      "stance": "bearish",
+      "title": "新能源及有色金属周报:碳酸锂周价格低位震荡,长期走势震荡偏弱",
+      "summary": "10月以来碳酸锂期货持续大幅下行,核心逻辑为远期供给放量、旺季需求不及预期利空共振叠加资金集中做空。边际上仓单持续去化处于年内低位,受宏观压制短期或有技术性反弹但上行动能不足,长期走势震荡偏弱。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=6fe8b3f4115095ac7ba9e69bde466a34",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-25",
+      "stance": "bearish",
+      "title": "新能源及有色金属周报:碳酸锂周价格低位震荡,长期走势震荡偏弱",
+      "summary": "10月以来碳酸锂期货持续大幅下行,核心逻辑为远期供给放量、旺季需求不及预期利空共振叠加资金集中做空。边际上仓单持续去化处于年内低位,受宏观压制短期或有技术性反弹但上行动能不足,长期走势震荡偏弱。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=6fe8b3f4115095ac7ba9e69bde466a34",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-24",
+      "stance": "bearish",
+      "title": "碳酸锂产业周报：需求端季节性走弱，中期下行趋势未改",
+      "summary": "弱预期在正极与终端电池端兑现为弱现实，资金定价转向现实验证。储能受政策空窗制约、新能源车内需一般、中欧出口政策调整升温担忧；技术面均线、MACD与布林带共振指向空头。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=df026b6f18925ed80688e5bacbfb0a06"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂周度策略：十万关口博弈后向下概率增加",
+      "summary": "SMM电池级现货9.7万元/吨周降5200元，锂辉石精矿1485美元/吨周降20美元。去库、仓单流出和现货抗跌构成支撑，但供应恢复与需求下修构成压力，下方支撑80000-82000、上方压力100000-105000。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=22833d52c2df88c33e03a1e51e1b4cad"
+    },
+    {
+      "institution": "广州金控期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：宏观氛围偏空构成期价下跌主因之一",
+      "summary": "美联储进一步加息预期升温、美元指数走强，压制大宗商品整体情绪，锂电板块回调与“股期联动”效应进一步放大碳酸锂期价调整压力。",
+      "url": "https://www.toutiao.com/article/7699656704148980258/"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "又跌了，交易所提示风险！碳酸锂期货后市怎么走？",
+      "summary": "中信期货指出，进口矿供应恢复、碳酸锂产量整体仍在增加，市场对后续供需缺口收窄预期增强；需求担忧与供应增长共振驱动价格下行，中长期价格可能进一步下行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导下的偏弱运行",
+      "summary": "正信期货认为当前出现需求下滑信号，供给逐步趋于宽松且需求预期下调，接下来碳酸锂市场受远期弱预期主导，但价格已跌至较低位置，不宜过度看空，短期偏弱运行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "广州金控期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：宏观氛围偏空拖累期价",
+      "summary": "广州金控期货表示，美联储进一步加息预期升温、美元指数走强，宏观氛围偏空是碳酸锂期价下跌的主要原因之一，影响大宗商品市场情绪。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "又跌了，交易所提示风险！碳酸锂期货后市怎么走？",
+      "summary": "中信期货指出，进口矿供应恢复、碳酸锂产量整体仍在增加，市场对后续供需缺口收窄预期增强；需求担忧与供应增长共振驱动价格下行，中长期价格可能进一步下行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导下的偏弱运行",
+      "summary": "正信期货认为当前出现需求下滑信号，供给逐步趋于宽松且需求预期下调，接下来碳酸锂市场受远期弱预期主导，但价格已跌至较低位置，不宜过度看空，短期偏弱运行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "广州金控期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：宏观氛围偏空拖累期价",
+      "summary": "广州金控期货表示，美联储进一步加息预期升温、美元指数走强，宏观氛围偏空是碳酸锂期价下跌的主要原因之一，影响大宗商品市场情绪。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "又跌了，交易所提示风险！碳酸锂期货后市怎么走？",
+      "summary": "中信期货指出，进口矿供应恢复、碳酸锂产量整体仍在增加，市场对后续供需缺口收窄预期增强；需求担忧与供应增长共振驱动价格下行，中长期价格可能进一步下行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导下的偏弱运行",
+      "summary": "正信期货认为当前出现需求下滑信号，供给逐步趋于宽松且需求预期下调，接下来碳酸锂市场受远期弱预期主导，但价格已跌至较低位置，不宜过度看空，短期偏弱运行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "广州金控期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：宏观氛围偏空拖累期价",
+      "summary": "广州金控期货表示，美联储进一步加息预期升温、美元指数走强，宏观氛围偏空是碳酸锂期价下跌的主要原因之一，影响大宗商品市场情绪。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "又跌了，交易所提示风险！碳酸锂期货后市怎么走？",
+      "summary": "中信期货指出，进口矿供应恢复、碳酸锂产量整体仍在增加，市场对后续供需缺口收窄预期增强；需求担忧与供应增长共振驱动价格下行，中长期价格可能进一步下行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导下的偏弱运行",
+      "summary": "正信期货认为当前出现需求下滑信号，供给逐步趋于宽松且需求预期下调，接下来碳酸锂市场受远期弱预期主导，但价格已跌至较低位置，不宜过度看空，短期偏弱运行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "广州金控期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：宏观氛围偏空拖累期价",
+      "summary": "广州金控期货表示，美联储进一步加息预期升温、美元指数走强，宏观氛围偏空是碳酸锂期价下跌的主要原因之一，影响大宗商品市场情绪。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "又跌了，交易所提示风险！碳酸锂期货后市怎么走？",
+      "summary": "中信期货指出，进口矿供应恢复、碳酸锂产量整体仍在增加，市场对后续供需缺口收窄预期增强；需求担忧与供应增长共振驱动价格下行，中长期价格可能进一步下行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导下的偏弱运行",
+      "summary": "正信期货认为当前出现需求下滑信号，供给逐步趋于宽松且需求预期下调，接下来碳酸锂市场受远期弱预期主导，但价格已跌至较低位置，不宜过度看空，短期偏弱运行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "广州金控期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：宏观氛围偏空拖累期价",
+      "summary": "广州金控期货表示，美联储进一步加息预期升温、美元指数走强，宏观氛围偏空是碳酸锂期价下跌的主要原因之一，影响大宗商品市场情绪。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "又跌了，交易所提示风险！碳酸锂期货后市怎么走？",
+      "summary": "中信期货指出，进口矿供应恢复、碳酸锂产量整体仍在增加，市场对后续供需缺口收窄预期增强；需求担忧与供应增长共振驱动价格下行，中长期价格可能进一步下行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：弱预期主导下的偏弱运行",
+      "summary": "正信期货认为当前出现需求下滑信号，供给逐步趋于宽松且需求预期下调，接下来碳酸锂市场受远期弱预期主导，但价格已跌至较低位置，不宜过度看空，短期偏弱运行。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "广州金控期货",
+      "date": "2026-10-23",
+      "stance": "bearish",
+      "title": "碳酸锂：宏观氛围偏空拖累期价",
+      "summary": "广州金控期货表示，美联储进一步加息预期升温、美元指数走强，宏观氛围偏空是碳酸锂期价下跌的主要原因之一，影响大宗商品市场情绪。",
+      "url": "https://www.toutiao.com/article/7699656704148980258",
+      "source": "金融界/期货日报"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "碳酸锂：四季度或呈宽幅筑底",
+      "summary": "方正中期期货魏朝明认为，四季度或呈宽幅筑底：库存下降、仓单流出、现货抗跌托底，但非洲矿到港与远月过剩预期形成压制，分歧在底在哪。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "碳酸锂：四季度或呈宽幅筑底",
+      "summary": "方正中期期货魏朝明认为，四季度或呈宽幅筑底：库存下降、仓单流出、现货抗跌托底，但非洲矿到港与远月过剩预期形成压制，分歧在底在哪。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "碳酸锂：四季度或呈宽幅筑底",
+      "summary": "方正中期期货魏朝明认为，四季度或呈宽幅筑底：库存下降、仓单流出、现货抗跌托底，但非洲矿到港与远月过剩预期形成压制，分歧在底在哪。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "碳酸锂：四季度或呈宽幅筑底",
+      "summary": "方正中期期货魏朝明认为，四季度或呈宽幅筑底：库存下降、仓单流出、现货抗跌托底，但非洲矿到港与远月过剩预期形成压制，分歧在底在哪。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "碳酸锂：四季度或呈宽幅筑底",
+      "summary": "方正中期期货魏朝明认为，四季度或呈宽幅筑底：库存下降、仓单流出、现货抗跌托底，但非洲矿到港与远月过剩预期形成压制，分歧在底在哪。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-20",
+      "stance": "neutral",
+      "title": "碳酸锂：四季度或呈宽幅筑底",
+      "summary": "方正中期期货魏朝明认为，四季度或呈宽幅筑底：库存下降、仓单流出、现货抗跌托底，但非洲矿到港与远月过剩预期形成压制，分歧在底在哪。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M65KAWAJ86FQ3PV7XE4VD2SR",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-18",
+      "stance": "neutral",
+      "title": "绿色金融与新能源周报：碳酸锂供给宽松需求弱势，低位震荡",
+      "summary": "碳酸锂供给宽松与需求弱势共振，价格维持低位震荡；盘面增仓破位失守10万元关口，关注仓单注销及下游需求变化。工业硅、多晶硅同受弱势基本面与宏观情绪拖累。",
+      "url": "https://www.mysteel.com/report/2610/39E742B6B79B626C.html"
+    },
+    {
+      "institution": "安粮期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "安粮期货商品研究报告 碳酸锂期货月报(202610)",
+      "summary": "10月以强现实、弱预期博弈为主线，旺季刚需与持续去库对下方形成支撑，但海外锂矿增量释放、港口库存累库使矿端逐步宽松，预计价格宽幅震荡偏弱。（来源仅标注月份，按当月15日计）",
+      "url": "https://resource.alqh.com/2026/10/c3f3c95c-c2a0-4e16-89f1-3300b02ea543.pdf",
+      "source": "安粮期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：10万元/吨支撑能力有限",
+      "summary": "国信期货顾冯达指出，本轮暴跌是远期供给宽松、旺季需求证伪、贸易商库存抛售三重因素共振的结果，10万元/吨支撑能力有限。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：反弹卖出虚值看涨期权",
+      "summary": "银河期货认为，海外关税环境及国内乘用车销量走弱、储能招标下滑致需求疲软，明年产量增长、供需趋松，策略上反弹卖出虚值看涨期权。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：外购辉石提锂已现亏损，限制下方空间",
+      "summary": "国泰君安期货表示，下跌源于远期供给宽松与需求增速放缓的弱预期共振，但外购辉石提锂已现亏损，继续下探可能触发减产负反馈，限制下方空间。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：10万元/吨支撑能力有限",
+      "summary": "国信期货顾冯达指出，本轮暴跌是远期供给宽松、旺季需求证伪、贸易商库存抛售三重因素共振的结果，10万元/吨支撑能力有限。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：反弹卖出虚值看涨期权",
+      "summary": "银河期货认为，海外关税环境及国内乘用车销量走弱、储能招标下滑致需求疲软，明年产量增长、供需趋松，策略上反弹卖出虚值看涨期权。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：外购辉石提锂已现亏损，限制下方空间",
+      "summary": "国泰君安期货表示，下跌源于远期供给宽松与需求增速放缓的弱预期共振，但外购辉石提锂已现亏损，继续下探可能触发减产负反馈，限制下方空间。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：10万元/吨支撑能力有限",
+      "summary": "国信期货顾冯达指出，本轮暴跌是远期供给宽松、旺季需求证伪、贸易商库存抛售三重因素共振的结果，10万元/吨支撑能力有限。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：反弹卖出虚值看涨期权",
+      "summary": "银河期货认为，海外关税环境及国内乘用车销量走弱、储能招标下滑致需求疲软，明年产量增长、供需趋松，策略上反弹卖出虚值看涨期权。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：外购辉石提锂已现亏损，限制下方空间",
+      "summary": "国泰君安期货表示，下跌源于远期供给宽松与需求增速放缓的弱预期共振，但外购辉石提锂已现亏损，继续下探可能触发减产负反馈，限制下方空间。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：10万元/吨支撑能力有限",
+      "summary": "国信期货顾冯达指出，本轮暴跌是远期供给宽松、旺季需求证伪、贸易商库存抛售三重因素共振的结果，10万元/吨支撑能力有限。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：反弹卖出虚值看涨期权",
+      "summary": "银河期货认为，海外关税环境及国内乘用车销量走弱、储能招标下滑致需求疲软，明年产量增长、供需趋松，策略上反弹卖出虚值看涨期权。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：外购辉石提锂已现亏损，限制下方空间",
+      "summary": "国泰君安期货表示，下跌源于远期供给宽松与需求增速放缓的弱预期共振，但外购辉石提锂已现亏损，继续下探可能触发减产负反馈，限制下方空间。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：10万元/吨支撑能力有限",
+      "summary": "国信期货顾冯达指出，本轮暴跌是远期供给宽松、旺季需求证伪、贸易商库存抛售三重因素共振的结果，10万元/吨支撑能力有限。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：反弹卖出虚值看涨期权",
+      "summary": "银河期货认为，海外关税环境及国内乘用车销量走弱、储能招标下滑致需求疲软，明年产量增长、供需趋松，策略上反弹卖出虚值看涨期权。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：外购辉石提锂已现亏损，限制下方空间",
+      "summary": "国泰君安期货表示，下跌源于远期供给宽松与需求增速放缓的弱预期共振，但外购辉石提锂已现亏损，继续下探可能触发减产负反馈，限制下方空间。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：10万元/吨支撑能力有限",
+      "summary": "国信期货顾冯达指出，本轮暴跌是远期供给宽松、旺季需求证伪、贸易商库存抛售三重因素共振的结果，10万元/吨支撑能力有限。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：反弹卖出虚值看涨期权",
+      "summary": "银河期货认为，海外关税环境及国内乘用车销量走弱、储能招标下滑致需求疲软，明年产量增长、供需趋松，策略上反弹卖出虚值看涨期权。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂：外购辉石提锂已现亏损，限制下方空间",
+      "summary": "国泰君安期货表示，下跌源于远期供给宽松与需求增速放缓的弱预期共振，但外购辉石提锂已现亏损，继续下探可能触发减产负反馈，限制下方空间。",
+      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4SWAVK2H5NV1XQASN98MSVN",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂今年来首次失守11万关口",
+      "summary": "本轮下跌源于远期供给宽松与需求增速放缓的弱预期共振。10月预计仍将维持去库态势,但去库幅度或收窄;若11月后消费走弱,最早12月发生累库。产业端现实并不弱,但远期宽松预期已提前计入盘面,后市或低位震荡。",
+      "url": "https://www.163.com/dy/article/L91TLKE605568W0A.html",
+      "source": "国泰君安期货/网易"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂今年来首次失守11万关口",
+      "summary": "本轮下跌源于远期供给宽松与需求增速放缓的弱预期共振。10月预计仍将维持去库态势,但去库幅度或收窄;若11月后消费走弱,最早12月发生累库。产业端现实并不弱,但远期宽松预期已提前计入盘面,后市或低位震荡。",
+      "url": "https://www.163.com/dy/article/L91TLKE605568W0A.html",
+      "source": "国泰君安期货/网易"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-12",
+      "stance": "bearish",
+      "title": "碳酸锂今年来首次失守11万关口",
+      "summary": "本轮下跌源于远期供给宽松与需求增速放缓的弱预期共振。10月预计仍将维持去库态势,但去库幅度或收窄;若11月后消费走弱,最早12月发生累库。产业端现实并不弱,但远期宽松预期已提前计入盘面,后市或低位震荡。",
+      "url": "https://www.163.com/dy/article/L91TLKE605568W0A.html",
+      "source": "国泰君安期货/网易"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-07",
+      "stance": "bullish",
+      "title": "新能源及有色月报：强现实托底，碳酸锂急跌后或迎反弹",
+      "summary": "10月延续“强现实、弱预期”博弈：旺季刚性需求、广期所仓单持续去库与基差走强拉动近月，冶炼端边际成本托底，总库存环比减4264吨；碳酸锂急跌后或将迎来反弹，建议区间交易。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=20c8295dafc1c449a986118232408e2f"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-07",
+      "stance": "neutral",
+      "title": "新能源及有色金属月报:价格震荡走弱,10月多空博弈延续",
+      "summary": "后续展望判断盘面维持宽幅波动:旺季刚需、广期所仓单持续去库与基差走强托底近月,但锂矿供应趋于宽松、新增供给放量预期压制上行空间。操作上建议区间交易为主,单边无明确方向。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=20c8295dafc1c449a986118232408e2f",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-07",
+      "stance": "neutral",
+      "title": "新能源及有色金属月报:价格震荡走弱,10月多空博弈延续",
+      "summary": "后续展望判断盘面维持宽幅波动:旺季刚需、广期所仓单持续去库与基差走强托底近月,但锂矿供应趋于宽松、新增供给放量预期压制上行空间。操作上建议区间交易为主,单边无明确方向。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=20c8295dafc1c449a986118232408e2f",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-07",
+      "stance": "neutral",
+      "title": "新能源及有色金属月报:价格震荡走弱,10月多空博弈延续",
+      "summary": "后续展望判断盘面维持宽幅波动:旺季刚需、广期所仓单持续去库与基差走强托底近月,但锂矿供应趋于宽松、新增供给放量预期压制上行空间。操作上建议区间交易为主,单边无明确方向。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=20c8295dafc1c449a986118232408e2f",
+      "source": "华泰期货/慧博投研"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-01",
+      "stance": "neutral",
+      "title": "2026年碳酸锂四季度暨10月策略报告",
+      "summary": "四季度平衡表仍维持供应缺口但各月缺口逐月缩小；基于去库逻辑短期关注正套机会，后期交易2027年一季度缺口缩小预期则需灵活切换到逢高空。",
+      "url": "https://www.glqh.com/u/cms/www/202610/09084827wqs6.pdf",
+      "source": "国联期货"
+    }
+  ]
+}

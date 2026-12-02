@@ -1,0 +1,2934 @@
+{
+  "code": "SI",
+  "as_of": "2026-11-24",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 发现报告 / 同花顺期货通 / 慧博投研资讯 / 新浪财经 / 金股讯 + 多源保留",
+  "views": [
+    {
+      "institution": "中泰期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "大跌后估值偏低，硅煤价格坚挺；大厂复产预期计价较充分但实际未落地，反弹承压于复产预期；枯水期若新疆大厂不复产，供需双减有望去库；若复产或转松平衡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "西南进入枯水期，四川、云南硅企陆续减产，开炉数接近季节性低值，供应季节性收缩；新疆大厂复产消息扰动，若落地可能明显对冲西南减产带来的供应收缩；多晶硅行业减产推进，对工业硅原料需求收缩；有机硅DMC拉动有限，硅铝合金平稳无增量；工业硅总库存继续缓慢去化，但复产预期削弱当前价格支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "供需双弱，需求淡季下游订单没有亮点；西南平枯水期减产，供应边际减量；仓单即将集中注销补充供应，供应依旧充裕；成本端前期能源上涨支撑开始松动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-23",
+      "stance": "bullish",
+      "intensity": "弱",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "周度产量环比小幅增加，厂库下降，港口库存持平，西南在产炉台偏少、新疆检修后复产对冲部分减量；多晶硅产量下降、11月排产进一步降低，行业开工负荷约29%，但反内卷预期有望继续推进；有机硅开工率上升，减排比例加码至50%并延续至2027年一季度，成本端坚挺；弱现实施压，但当前位置可考虑适度布局多单，建议底部区间交易。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "上游厂家低价出货意愿弱、报价坚挺，553#货源较少；高库存与下游需求薄弱博弈；临近交割月限仓节点，盘面波动加剧。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "西南工业硅厂减产进一步扩大且市场再度确认大厂年内不复产，但供给端利多消息已基本被消化；现货未跟随期货涨幅，需求持续疲弱，去库未现；上方见顶、后续跟随成本锚运行逻辑不变，反弹需关注成本是否企稳反弹。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "工业硅：需求淡季，产量下降边际收窄，工业硅价格承压",
+      "summary": "工业硅逐步进入需求淡季，多晶硅和有机硅均处减产周期，供应端产量下降边际收窄、供需缺口有望回补，产业套保意愿增强，期货价格承压。需求下滑背景部分企业套保意愿增强，增仓下跌后或继续承压。综合看供需双弱维持底部震荡预期，7800-8000元/吨附近预计有较强支撑，策略上等待价格下跌后的做多机会，期权可考虑卖出8000附近虚值看跌。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-23/doc-iniztfnh0604945.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-22",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "西南枯水期停炉减产兑现，现货流通结构性偏紧并对价格形成托底；下游多晶硅排产下调、有机硅和铝合金仅按需采买，需求端难形成强利多；库存仍偏高，焦煤价格回落带动成本锚点下移，供给利多消化后运行重心有跟随下移倾向；短期建议维持8400-8800区间震荡框架，策略重心转为多单逢高兑现、新单等待回落。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "上海东亚期货",
+      "date": "2026-11-21",
+      "stance": "neutral",
+      "title": "上海东亚期货：工业硅周报（研究员陈乃轩）",
+      "summary": "本周广期所仓单22745手、较上周减3234手且连续五周回落；产量6.89万吨环比+0.8%、开工率43.97%，西南枯水期减产与新疆复产相互对冲。库存去化全部来自工厂端（28.03万吨、环比-1.07万吨），市场及港口库存持平；成本9264元/吨、平均毛利-11元/吨仍在盈亏线下。短期硅价下方受成本与减产托底、上方受高库存与需求走弱压制。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848587380120/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "中信期货：新能源金属每日报告——供需预期偏弱，新能源金属延续弱势（261120）",
+      "summary": "工业硅观点：枯水期供应收缩，硅价有所支撑。供应阶段性扰动对工业硅价格有推动，但供需过剩预期将限制上方高度；工业硅供需预期偏过剩但成本有支撑，价格预期偏震荡。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=13ea3694d00492db56f179c69110eba0",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "信达期货：工业硅/多晶硅早报——工业硅传大厂减产，多晶硅暂无明显驱动走势偏弱（261120）",
+      "summary": "新疆大厂东部部分产能停产后年内基本不会复产，四川、云南开工季节性向下，工业硅整体产量开始季节性走弱。昨日盘面走势偏弱，市场传新疆大厂东部产区四季度无新的增产计划，供给进入实质性收紧阶段，短期基本面强于多晶硅；操作建议空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=deeca798ab35ccf445d5da1431368968",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "永安期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "永安研究丨晨会纪要20261120",
+      "summary": "工业硅整体基差持稳，新增新疆昌吉吉盛99报01+50、甘肃东金421报01+350等；分地区天津特变9912+400至戈恩斯440212+1200，现货基差持稳、盘面震荡为主。",
+      "url": "https://www.jinguxun.com/article/news/11111979",
+      "source": "金股讯"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "工业硅机构观点(奇货可查)",
+      "summary": "供需均有走弱，但库存边际去化，基本面有所修复；期货绝对价格已位于相对低位，若无新增驱动，硅价或延续低位震荡；供应端西南有季节性缩量、新疆有新增停炉，供应压力进一步下降；需求端多晶硅开工率环比微减，有机硅开工率区间震荡，铝合金开工率小幅下降，对工业硅需求支撑有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "南华期货工业硅&多晶硅热点报告：多晶硅行业减产与去库的时滞",
+      "summary": "当前价格受现金成本托底与库存压制，呈现区间磨底特征；库存拐点确认需观察行业库存连续两个月净减及下游硅片需求持续回暖。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848249091119/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "南华期货工业硅&多晶硅热点报告：多晶硅行业减产与去库的时滞",
+      "summary": "当前价格受现金成本托底与库存压制，呈现区间磨底特征；库存拐点确认需观察行业库存连续两个月净减及下游硅片需求持续回暖。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848249091119/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "需求复苏处于低位 预计工业硅期价宽幅震荡为主",
+      "summary": "西南将进入枯水期，11月工业硅规模化减量约4万吨至30-30.5万吨；有机硅低负荷、铝合金平稳、多晶硅减产，需求偏弱，弱需求和高库存压制，预计总体硅价仍偏震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqy5619382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "需求复苏处于低位 预计工业硅期价宽幅震荡为主",
+      "summary": "供给端排产有所减少、持续处于低位，需求复苏处于低位，成本支撑有所上升；工业硅2612在8560-8690区间震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqy5619382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "需求复苏处于低位 预计工业硅期价宽幅震荡为主",
+      "summary": "供需两端均收缩，西南季节性减产缓解供应压力，但多晶硅减产拖累需求，短期供需矛盾未明显改善，加权合约运行区间参考8300-9100元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqy5619382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "需求复苏处于低位 预计工业硅期价宽幅震荡为主",
+      "summary": "西南将进入枯水期，11月工业硅规模化减量约4万吨至30-30.5万吨；有机硅低负荷、铝合金平稳、多晶硅减产，需求偏弱，弱需求和高库存压制，预计总体硅价仍偏震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqy5619382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "需求复苏处于低位 预计工业硅期价宽幅震荡为主",
+      "summary": "供给端排产有所减少、持续处于低位，需求复苏处于低位，成本支撑有所上升；工业硅2612在8560-8690区间震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqy5619382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "需求复苏处于低位 预计工业硅期价宽幅震荡为主",
+      "summary": "供需两端均收缩，西南季节性减产缓解供应压力，但多晶硅减产拖累需求，短期供需矛盾未明显改善，加权合约运行区间参考8300-9100元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxiqy5619382.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅短期预计震荡偏强，供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱压制上行；全国开炉171台、开炉率22.5%较上周减15台，11月11日交割库12.99万吨较11月6日减11725吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅短期盘面震荡为主，中线逢低做多。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "短期方向性策略无，波动性策略建议维持构建做多波动率的买入宽跨式策略；此前预计价格以宽幅震荡为主，加权合约运行区间参考8300-9250元/吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "预计总体硅价仍偏震荡，短期震荡偏强看待（小仓位多单持有）；西南枯水期11月规模化减量约4万吨，但有机硅低负荷、多晶硅减产、巨量库存施压。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅建议底部区间交易。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅2612在8560-8690区间震荡；供给端排产有所减少、持续低位，需求复苏处于低位，成本支撑有所上升。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "短期工业硅价格预计维持8400-8800元/吨区间震荡，操作上建议以观望为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "供需双弱维持工业硅底部震荡预期，观望关注上下沿做多/做空机会。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅空头信号，建议空单持有；供给进入实质性收紧阶段但需求低迷，整体处于供需两弱格局。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅看跌博弈情绪积累至高位。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅供需驱动偏弱，关注反弹布空机会，短期区间对待（8300-8800），不宜追高，静待逢高空单布局。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅运行重心跟随成本锚点下移逻辑不变，后续能否反弹需关注是否有成本企稳反弹。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅短期预计震荡偏强，供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱压制上行；全国开炉171台、开炉率22.5%较上周减15台，11月11日交割库12.99万吨较11月6日减11725吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅短期盘面震荡为主，中线逢低做多。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "短期方向性策略无，波动性策略建议维持构建做多波动率的买入宽跨式策略；此前预计价格以宽幅震荡为主，加权合约运行区间参考8300-9250元/吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "预计总体硅价仍偏震荡，短期震荡偏强看待（小仓位多单持有）；西南枯水期11月规模化减量约4万吨，但有机硅低负荷、多晶硅减产、巨量库存施压。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅建议底部区间交易。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅2612在8560-8690区间震荡；供给端排产有所减少、持续低位，需求复苏处于低位，成本支撑有所上升。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "短期工业硅价格预计维持8400-8800元/吨区间震荡，操作上建议以观望为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "供需双弱维持工业硅底部震荡预期，观望关注上下沿做多/做空机会。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅空头信号，建议空单持有；供给进入实质性收紧阶段但需求低迷，整体处于供需两弱格局。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅看跌博弈情绪积累至高位。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅供需驱动偏弱，关注反弹布空机会，短期区间对待（8300-8800），不宜追高，静待逢高空单布局。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅运行重心跟随成本锚点下移逻辑不变，后续能否反弹需关注是否有成本企稳反弹。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅短期预计震荡偏强，供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱压制上行；全国开炉171台、开炉率22.5%较上周减15台，11月11日交割库12.99万吨较11月6日减11725吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅短期盘面震荡为主，中线逢低做多。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "短期方向性策略无，波动性策略建议维持构建做多波动率的买入宽跨式策略；此前预计价格以宽幅震荡为主，加权合约运行区间参考8300-9250元/吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "预计总体硅价仍偏震荡，短期震荡偏强看待（小仓位多单持有）；西南枯水期11月规模化减量约4万吨，但有机硅低负荷、多晶硅减产、巨量库存施压。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅建议底部区间交易。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅2612在8560-8690区间震荡；供给端排产有所减少、持续低位，需求复苏处于低位，成本支撑有所上升。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "短期工业硅价格预计维持8400-8800元/吨区间震荡，操作上建议以观望为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅供需驱动偏弱，关注反弹布空机会，短期区间对待（8300-8800），不宜追高，静待逢高空单布局。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日工业硅最新观点汇总",
+      "summary": "工业硅运行重心跟随成本锚点下移逻辑不变，后续能否反弹需关注是否有成本企稳反弹。",
+      "url": "https://goodsfu.10jqka.com.cn/20261116/c681855158.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "南华工业硅&多晶硅产业周报：关注双硅西南停炉与多晶硅排产下调",
+      "summary": "供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱、采购谨慎持续压制上行空间；短期预计震荡偏强，趋势反转需西南减产兑现与需求改善共振。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848005980185/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "南华工业硅&多晶硅产业周报：关注双硅西南停炉与多晶硅排产下调",
+      "summary": "供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱、采购谨慎持续压制上行空间；短期预计震荡偏强，趋势反转需西南减产兑现与需求改善共振。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848005980185/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "南华工业硅&多晶硅产业周报：关注双硅西南停炉与多晶硅排产下调",
+      "summary": "供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱、采购谨慎持续压制上行空间；短期预计震荡偏强，趋势反转需西南减产兑现与需求改善共振。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848005980185/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "南华工业硅&多晶硅产业周报：关注双硅西南停炉与多晶硅排产下调",
+      "summary": "供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱、采购谨慎持续压制上行空间；短期预计震荡偏强，趋势反转需西南减产兑现与需求改善共振。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848005980185/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "南华工业硅&多晶硅产业周报：关注双硅西南停炉与多晶硅排产下调",
+      "summary": "供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱、采购谨慎持续压制上行空间；短期预计震荡偏强，趋势反转需西南减产兑现与需求改善共振。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848005980185/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "南华工业硅&多晶硅产业周报：关注双硅西南停炉与多晶硅排产下调",
+      "summary": "供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱、采购谨慎持续压制上行空间；短期预计震荡偏强，趋势反转需西南减产兑现与需求改善共振。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848005980185/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "南华工业硅&多晶硅产业周报：关注双硅西南停炉与多晶硅排产下调",
+      "summary": "供应收缩、交割库大幅去化与成本高位构成下方支撑，但下游需求疲弱、采购谨慎持续压制上行空间；短期预计震荡偏强，趋势反转需西南减产兑现与需求改善共振。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848005980185/index.phtml",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "新能源ESG工业硅多晶硅周报：工业硅供需双减，多晶硅弱势震荡",
+      "summary": "估值中性，西南枯水期减产已实施，社会库存续降、仓单降至5.19万吨，成本端受电价与硅煤支撑但需求同步收缩；短期价格预计维持8400-8800元/吨区间震荡，建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a8c11334c56c466770fb56953a36a017",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "新能源ESG工业硅多晶硅周报：工业硅供需双减，多晶硅弱势震荡",
+      "summary": "估值中性，西南枯水期减产已实施，社会库存续降、仓单降至5.19万吨，成本端受电价与硅煤支撑但需求同步收缩；短期价格预计维持8400-8800元/吨区间震荡，建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a8c11334c56c466770fb56953a36a017",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "新能源ESG工业硅多晶硅周报：工业硅供需双减，多晶硅弱势震荡",
+      "summary": "估值中性，西南枯水期减产已实施，社会库存续降、仓单降至5.19万吨，成本端受电价与硅煤支撑但需求同步收缩；短期价格预计维持8400-8800元/吨区间震荡，建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a8c11334c56c466770fb56953a36a017",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "新能源ESG工业硅多晶硅周报：工业硅供需双减，多晶硅弱势震荡",
+      "summary": "估值中性，西南枯水期减产已实施，社会库存续降、仓单降至5.19万吨，成本端受电价与硅煤支撑但需求同步收缩；短期价格预计维持8400-8800元/吨区间震荡，建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a8c11334c56c466770fb56953a36a017",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-14",
+      "stance": "bullish",
+      "title": "海证期货研究所晨评：工业硅早评",
+      "summary": "西南枯水期减产、需求偏弱，预计总体硅价仍偏震荡；单边小仓位多单持有并做好止盈，或用轻仓买虚值看涨期权参与。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847977819291/index.phtml",
+      "source": "新浪财经/海证期货"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-14",
+      "stance": "bullish",
+      "title": "海证期货研究所晨评：工业硅早评",
+      "summary": "西南枯水期减产、需求偏弱，预计总体硅价仍偏震荡；单边小仓位多单持有并做好止盈，或用轻仓买虚值看涨期权参与。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847977819291/index.phtml",
+      "source": "新浪财经/海证期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "信达期货-工业硅/多晶硅早报：工业硅传大厂减产，多晶硅暂无明显驱动走势偏弱-261113",
+      "summary": "工业硅走势评级为震荡：新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性下滑，供给进入实质收紧；但多晶硅减产使供需两弱，操作上空单离场。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ef16ed8f7bfb27c36a2e305ed267197",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "信达期货-工业硅/多晶硅早报：工业硅传大厂减产，多晶硅暂无明显驱动走势偏弱-261113",
+      "summary": "工业硅走势评级为震荡：新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性下滑，供给进入实质收紧；但多晶硅减产使供需两弱，操作上空单离场。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ef16ed8f7bfb27c36a2e305ed267197",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "信达期货-工业硅/多晶硅早报：工业硅传大厂减产，多晶硅暂无明显驱动走势偏弱-261113",
+      "summary": "工业硅走势评级为震荡：新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性下滑，供给进入实质收紧；但多晶硅减产使供需两弱，操作上空单离场。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ef16ed8f7bfb27c36a2e305ed267197",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "信达期货-工业硅/多晶硅早报：工业硅传大厂减产，多晶硅暂无明显驱动走势偏弱-261113",
+      "summary": "工业硅走势评级为震荡：新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性下滑，供给进入实质收紧；但多晶硅减产使供需两弱，操作上空单离场。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ef16ed8f7bfb27c36a2e305ed267197",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "信达期货-工业硅/多晶硅早报：工业硅传大厂减产，多晶硅暂无明显驱动走势偏弱-261113",
+      "summary": "工业硅走势评级为震荡：新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性下滑，供给进入实质收紧；但多晶硅减产使供需两弱，操作上空单离场。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ef16ed8f7bfb27c36a2e305ed267197",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "信达期货-工业硅/多晶硅早报：工业硅传大厂减产，多晶硅暂无明显驱动走势偏弱-261113",
+      "summary": "工业硅走势评级为震荡：新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性下滑，供给进入实质收紧；但多晶硅减产使供需两弱，操作上空单离场。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5ef16ed8f7bfb27c36a2e305ed267197",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "工业硅市场表现供需两弱 短期内期货盘面或偏震荡",
+      "summary": "供需两弱，高库存带来压力但当前价格低位，短期或偏震荡；西南枯水期仍有成本抬升与供给缩减预期，中期市场重心或有所抬升、震荡略多。",
+      "url": "https://www.163.com/dy/article/LBIR93N105568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "工业硅市场表现供需两弱 短期内期货盘面或偏震荡",
+      "summary": "上周整体开工率下调至24.2%，主因西南枯水季供应明显收缩，四川、云南分别减少10、16台炉子。",
+      "url": "https://www.163.com/dy/article/LBIR93N105568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "工业硅市场表现供需两弱 短期内期货盘面或偏震荡",
+      "summary": "供需两弱，高库存带来压力但当前价格低位，短期或偏震荡；西南枯水期仍有成本抬升与供给缩减预期，中期市场重心或有所抬升、震荡略多。",
+      "url": "https://www.163.com/dy/article/LBIR93N105568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "工业硅市场表现供需两弱 短期内期货盘面或偏震荡",
+      "summary": "上周整体开工率下调至24.2%，主因西南枯水季供应明显收缩，四川、云南分别减少10、16台炉子。",
+      "url": "https://www.163.com/dy/article/LBIR93N105568W0A.html",
+      "source": "网易/新浪财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "工业硅市场表现供需两弱，短期内期货盘面或偏震荡",
+      "summary": "工业硅表现供需两弱，高库存带来压力但当前价格低位，短期市场或偏震荡；西南枯水期仍有成本继续抬升空间和供给缩减预期，中期市场重心或有所抬升、震荡略多。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniyniff3809391.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "工业硅市场表现供需两弱，短期内期货盘面或偏震荡",
+      "summary": "工业硅表现供需两弱，高库存带来压力但当前价格低位，短期市场或偏震荡；西南枯水期仍有成本继续抬升空间和供给缩减预期，中期市场重心或有所抬升、震荡略多。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniyniff3809391.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "国泰君安期货商品研究晨报观点与策略（2026年11月12日）",
+      "summary": "工业硅：区间震荡，等待下沿买入机会。",
+      "url": "https://www.fxbaogao.com/detail/5874765",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "中信期货新能源金属每日报告：供需预期偏弱，新能源金属延续弱势",
+      "summary": "西南枯水期减产，硅价震荡运行；工业硅维持区间震荡走势，成本有支撑但中期供需过剩预期限制上方高度。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=bdb05687ad9bfe3e5c9f9dcf9e43e2fa",
+      "source": "慧博投研资讯/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "中信期货新能源金属每日报告：供需预期偏弱，新能源金属延续弱势",
+      "summary": "西南枯水期减产，硅价震荡运行；工业硅维持区间震荡走势，成本有支撑但中期供需过剩预期限制上方高度。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=bdb05687ad9bfe3e5c9f9dcf9e43e2fa",
+      "source": "慧博投研资讯/中信期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "电价利好被煤价对冲 工业硅重心下移运行",
+      "summary": "西南停炉超额兑现但电价上调被焦煤回吐对冲，重心随成本锚点下移；反弹需观察焦煤企稳或新疆东部复产证伪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/10/4b4ff607-9d914745-01a1-cf0a5425-7625_2026.html?columnId=4028c7ca-37115425-0137-1156890e-02fe&referCode=fnfxqh",
+      "source": "中国经济信息网/光大期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "电价利好被煤价对冲 工业硅重心下移运行",
+      "summary": "西南停炉超额兑现但电价上调被焦煤回吐对冲，重心随成本锚点下移；反弹需关注焦煤企稳或新疆东部复产证伪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/10/4b4ff607-9d914745-01a1-cf0a5425-7625_2026.html?columnId=4028c7ca-37115425-0137-1156890e-02fe&referCode=fnfxqh",
+      "source": "中国经济信息网/光大期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "电价利好被煤价对冲 工业硅重心下移运行",
+      "summary": "西南停炉超额兑现但电价上调被焦煤回吐对冲，重心随成本锚点下移；反弹需关注焦煤企稳或新疆东部复产证伪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/10/4b4ff607-9d914745-01a1-cf0a5425-7625_2026.html?columnId=4028c7ca-37115425-0137-1156890e-02fe&referCode=fnfxqh",
+      "source": "中国经济信息网/光大期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "电价利好被煤价对冲 工业硅重心下移运行",
+      "summary": "西南停炉超额兑现但电价上调被焦煤回吐对冲，重心随成本锚点下移；反弹需关注焦煤企稳或新疆东部复产证伪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/10/4b4ff607-9d914745-01a1-cf0a5425-7625_2026.html?columnId=4028c7ca-37115425-0137-1156890e-02fe&referCode=fnfxqh",
+      "source": "中国经济信息网/光大期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "电价利好被煤价对冲 工业硅重心下移运行",
+      "summary": "西南停炉超额兑现但电价上调被焦煤回吐对冲，重心随成本锚点下移；反弹需关注焦煤企稳或新疆东部复产证伪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/10/4b4ff607-9d914745-01a1-cf0a5425-7625_2026.html?columnId=4028c7ca-37115425-0137-1156890e-02fe&referCode=fnfxqh",
+      "source": "中国经济信息网/光大期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "电价利好被煤价对冲 工业硅重心下移运行",
+      "summary": "西南停炉超额兑现但电价上调被焦煤回吐对冲，重心随成本锚点下移；反弹需关注焦煤企稳或新疆东部复产证伪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/10/4b4ff607-9d914745-01a1-cf0a5425-7625_2026.html?columnId=4028c7ca-37115425-0137-1156890e-02fe&referCode=fnfxqh",
+      "source": "中国经济信息网/光大期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "电价利好被煤价对冲 工业硅重心下移运行",
+      "summary": "西南停炉超额兑现但电价上调被焦煤回吐对冲，重心随成本锚点下移；反弹需关注焦煤企稳或新疆东部复产证伪。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/10/4b4ff607-9d914745-01a1-cf0a5425-7625_2026.html?columnId=4028c7ca-37115425-0137-1156890e-02fe&referCode=fnfxqh",
+      "source": "中国经济信息网/光大期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-10",
+      "stance": "bullish",
+      "title": "信达期货工业硅/多晶硅早报：工业硅走势较弱需求弱驱动",
+      "summary": "11月进入枯水期，四川、云南开工下滑，新疆大厂东部停产产能四季度无新增计划，供给进入实质性收紧；操作上工业硅空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=3b46c63cd07ec3167916f25dccd65444",
+      "source": "慧博投研资讯/信达期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-10",
+      "stance": "bullish",
+      "title": "信达期货工业硅/多晶硅早报：工业硅走势较弱需求弱驱动",
+      "summary": "11月进入枯水期，四川、云南开工下滑，新疆大厂东部停产产能四季度无新增计划，供给进入实质性收紧；操作上工业硅空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=3b46c63cd07ec3167916f25dccd65444",
+      "source": "慧博投研资讯/信达期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "南华期货：工业硅震荡回落，多晶硅难有趋势性反转",
+      "summary": "上周工业硅加权收于8459元/吨，产量明显降低、枯水期减产集中兑现，但需求分化、库存向下游转移；整体震荡回落，多晶硅难有趋势性反转。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681593578.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "弘业期货-工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力-261109",
+      "summary": "西南枯水期减产逐步落地但西北复产对冲、收缩不及预期，多晶硅减产持续压制需求；成本下方支撑仍存，预计工业硅盘面维持区间震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=db047d40d5ed52b994194400135bba9d",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "弘业期货-工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力-261109",
+      "summary": "西南枯水期减产逐步落地但西北复产对冲、收缩不及预期，多晶硅减产持续压制需求；成本下方支撑仍存，预计工业硅盘面维持区间震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=db047d40d5ed52b994194400135bba9d",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "弘业期货-工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力-261109",
+      "summary": "西南枯水期减产逐步落地但西北复产对冲、收缩不及预期，多晶硅减产持续压制需求；成本下方支撑仍存，预计工业硅盘面维持区间震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=db047d40d5ed52b994194400135bba9d",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "弘业期货-工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力-261109",
+      "summary": "西南枯水期减产逐步落地但西北复产对冲、收缩不及预期，多晶硅减产持续压制需求；成本下方支撑仍存，预计工业硅盘面维持区间震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=db047d40d5ed52b994194400135bba9d",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "弘业期货-工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力-261109",
+      "summary": "西南枯水期减产逐步落地但西北复产对冲、收缩不及预期，多晶硅减产持续压制需求；成本下方支撑仍存，预计工业硅盘面维持区间震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=db047d40d5ed52b994194400135bba9d",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "弘业期货-工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力-261109",
+      "summary": "西南枯水期减产逐步落地但西北复产对冲、收缩不及预期，多晶硅减产持续压制需求；成本下方支撑仍存，预计工业硅盘面维持区间震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=db047d40d5ed52b994194400135bba9d",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "弘业期货工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力",
+      "summary": "有机硅开工低位、新订单不足仅刚需采购，铝合金下游压铸订单平淡，对工业硅需求有限；整体供需仍偏弱。",
+      "url": "http://www.yanbaoke.com/info/QP5b72LP2W7U3nY9TXERE7",
+      "source": "研报客/弘业期货"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "弘业期货工业硅/多晶硅：供需仍偏弱势，多晶硅反弹乏力",
+      "summary": "有机硅开工低位、新订单不足仅刚需采购，铝合金下游压铸订单平淡，对工业硅需求有限；整体供需仍偏弱。",
+      "url": "http://www.yanbaoke.com/info/QP5b72LP2W7U3nY9TXERE7",
+      "source": "研报客/弘业期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期行情将会维持偏强震荡，区间8200-8800元/吨；西南枯水期减产逐步兑现、新疆大厂东部停产产能年内不再复产，供给进入实质性收紧，枯水期电价上移夯实成本支撑。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅预计短期价格以震荡运行为主，加权合约运行区间参考8300-9250元/吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供给进入实质性收紧阶段，但需求低迷，整体处于供需两弱格局，短期走势震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计总体硅价仍偏震荡；西南将进入枯水期11月工业硅规模化减量，但有机硅低负荷、铝合金平稳、多晶硅减产使需求偏弱，高库存对硅价有一定压力。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "库存去化偏慢，供需双弱、宽幅整理，以区间思路对待；跟踪川滇停炉兑现与库存去化，不宜追多，可考虑卖出看涨期权。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计盘面维持区间震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供需持续博弈，价格承压震荡，短期区间操作。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅重心随着成本锚点下移，后续能否反弹需关注是否有焦煤企稳或新疆东部复产证伪出现。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅基本面供需双弱格局未发生变化，短期价格上下空间有限，盘面震荡为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计贵金属整体短期仍延续调整，工业硅建议区间交易、偏空思路对待。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅2612在8425-8565区间震荡，短期偏空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期市场看跌博弈情绪积累至高位。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期行情将会维持偏强震荡，区间8200-8800元/吨；西南枯水期减产逐步兑现、新疆大厂东部停产产能年内不再复产，供给进入实质性收紧，枯水期电价上移夯实成本支撑。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅预计短期价格以震荡运行为主，加权合约运行区间参考8300-9250元/吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供给进入实质性收紧阶段，但需求低迷，整体处于供需两弱格局，短期走势震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计总体硅价仍偏震荡；西南将进入枯水期11月工业硅规模化减量，但有机硅低负荷、铝合金平稳、多晶硅减产使需求偏弱，高库存对硅价有一定压力。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "库存去化偏慢，供需双弱、宽幅整理，以区间思路对待；跟踪川滇停炉兑现与库存去化，不宜追多，可考虑卖出看涨期权。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计盘面维持区间震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供需持续博弈，价格承压震荡，短期区间操作。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅重心随着成本锚点下移，后续能否反弹需关注是否有焦煤企稳或新疆东部复产证伪出现。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅基本面供需双弱格局未发生变化，短期价格上下空间有限，盘面震荡为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计贵金属整体短期仍延续调整，工业硅建议区间交易、偏空思路对待。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅2612在8425-8565区间震荡，短期偏空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期市场看跌博弈情绪积累至高位。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期行情将会维持偏强震荡，区间8200-8800元/吨；西南枯水期减产逐步兑现、新疆大厂东部停产产能年内不再复产，供给进入实质性收紧，枯水期电价上移夯实成本支撑。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅预计短期价格以震荡运行为主，加权合约运行区间参考8300-9250元/吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供给进入实质性收紧阶段，但需求低迷，整体处于供需两弱格局，短期走势震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计总体硅价仍偏震荡；西南将进入枯水期11月工业硅规模化减量，但有机硅低负荷、铝合金平稳、多晶硅减产使需求偏弱，高库存对硅价有一定压力。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "库存去化偏慢，供需双弱、宽幅整理，以区间思路对待；跟踪川滇停炉兑现与库存去化，不宜追多，可考虑卖出看涨期权。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计盘面维持区间震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供需持续博弈，价格承压震荡，短期区间操作。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅重心随着成本锚点下移，后续能否反弹需关注是否有焦煤企稳或新疆东部复产证伪出现。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅基本面供需双弱格局未发生变化，短期价格上下空间有限，盘面震荡为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计贵金属整体短期仍延续调整，工业硅建议区间交易、偏空思路对待。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅2612在8425-8565区间震荡，短期偏空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期市场看跌博弈情绪积累至高位。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期行情将会维持偏强震荡，区间8200-8800元/吨；西南枯水期减产逐步兑现、新疆大厂东部停产产能年内不再复产，供给进入实质性收紧，枯水期电价上移夯实成本支撑。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅预计短期价格以震荡运行为主，加权合约运行区间参考8300-9250元/吨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供给进入实质性收紧阶段，但需求低迷，整体处于供需两弱格局，短期走势震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计总体硅价仍偏震荡；西南将进入枯水期11月工业硅规模化减量，但有机硅低负荷、铝合金平稳、多晶硅减产使需求偏弱，高库存对硅价有一定压力。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "库存去化偏慢，供需双弱、宽幅整理，以区间思路对待；跟踪川滇停炉兑现与库存去化，不宜追多，可考虑卖出看涨期权。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计盘面维持区间震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅供需持续博弈，价格承压震荡，短期区间操作。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅重心随着成本锚点下移，后续能否反弹需关注是否有焦煤企稳或新疆东部复产证伪出现。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅基本面供需双弱格局未发生变化，短期价格上下空间有限，盘面震荡为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "预计贵金属整体短期仍延续调整，工业硅建议区间交易、偏空思路对待。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅2612在8425-8565区间震荡，短期偏空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "【研报观点】11月9日工业硅最新观点汇总",
+      "summary": "工业硅短期市场看跌博弈情绪积累至高位。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606745.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "工业硅&多晶硅周度报告-西南停炉超额兑现,成本锚点下移",
+      "summary": "西南停炉超额兑现，但西南电价上调被焦煤价格回吐对冲，工业硅重心随成本锚点下移；后续反弹需关注焦煤企稳或新疆东部复产证伪，短期震荡调整。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=911171d03931d8a7a9c31829cfad23b1",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "国联期货工业硅多晶硅周报：减产落地，反弹区间震荡为主",
+      "summary": "西南枯水期减产兑现，新疆大厂东部停产年内不复产，供给实质收紧、成本支撑夯实；但需求同步收缩形成供需两弱，区间8200-8800，回踩下沿轻仓试多。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=e0180806cadeb9d20505e4a1fdb4a191",
+      "source": "慧博投研资讯/国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "国联期货工业硅多晶硅周报：减产落地，反弹区间震荡为主",
+      "summary": "西南枯水期减产兑现，新疆大厂东部停产年内不复产，供给实质收紧、成本支撑夯实；但需求同步收缩形成供需两弱，区间8200-8800，回踩下沿轻仓试多。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=e0180806cadeb9d20505e4a1fdb4a191",
+      "source": "慧博投研资讯/国联期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "工业硅&多晶硅产业周报：枯水期减产兑现，关注现货挺价持续性",
+      "summary": "供应减量大于需求减量，行业加速进入去库阶段，但下游刚需采买、追涨谨慎，短期价格预计维持震荡、弹性有限；8400构成下方关键支撑，操作上建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=bd2d1124b45526854950695631446ffc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "工业硅&多晶硅产业周报：枯水期减产兑现，关注现货挺价持续性",
+      "summary": "供应减量大于需求减量，行业加速进入去库阶段，但下游刚需采买、追涨谨慎，短期价格预计维持震荡、弹性有限；8400构成下方关键支撑，操作上建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=bd2d1124b45526854950695631446ffc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "工业硅&多晶硅产业周报：枯水期减产兑现，关注现货挺价持续性",
+      "summary": "供应减量大于需求减量，行业加速进入去库阶段，但下游刚需采买、追涨谨慎，短期价格预计维持震荡、弹性有限；8400构成下方关键支撑，操作上建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=bd2d1124b45526854950695631446ffc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "工业硅&多晶硅产业周报：枯水期减产兑现，关注现货挺价持续性",
+      "summary": "供应减量大于需求减量，行业加速进入去库阶段，但下游刚需采买、追涨谨慎，短期价格预计维持震荡、弹性有限；8400构成下方关键支撑，操作上建议观望。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=bd2d1124b45526854950695631446ffc",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "整体供需双弱，预计工业硅走势将维持震荡",
+      "summary": "11月川滇电价上调兑现季节性停产、西北开工低迷、新疆大厂暂无复产意愿，产量延续收缩；多晶硅预计环比减产2万吨左右持续拖累需求，有机硅及铝合金开工变动不大。整体供需双弱且政策题材有限，预计走势维持震荡。",
+      "url": "https://news.10jqka.com.cn/20261108/c681580696.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "国投安信期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "整体供需双弱，预计工业硅走势将维持震荡",
+      "summary": "11月川滇电价上调兑现季节性停产、西北开工低迷、新疆大厂暂无复产意愿，产量延续收缩；多晶硅预计环比减产2万吨左右持续拖累需求，有机硅及铝合金开工变动不大。整体供需双弱且政策题材有限，预计走势维持震荡。",
+      "url": "https://news.10jqka.com.cn/20261108/c681580696.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-08",
+      "stance": "neutral",
+      "title": "工业硅&多晶硅产业周报:枯水期减产兑现,关注现货挺价持续性",
+      "summary": "供应减量大于需求减量，行业加速进入去库阶段；但下游刚需采买、追涨谨慎，短期价格预计维持震荡、弹性有限；建议观望，等待政策与基本面共振右侧信号。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=bd2d1124b45526854950695631446ffc",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖期货-新湖硅材料周报-261107",
+      "summary": "供给端实质性收缩但节奏偏慢，西南枯水期减产与电价提涨夯实成本底；多晶硅减产负反馈仍在传导、库存去化斜率不足，短期硅价大概率区间震荡，单边空间有限。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖期货-新湖硅材料周报-261107",
+      "summary": "供给端实质性收缩但节奏偏慢，西南枯水期减产与电价提涨夯实成本底；多晶硅减产负反馈仍在传导、库存去化斜率不足，短期硅价大概率区间震荡，单边空间有限。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖期货-新湖硅材料周报-261107",
+      "summary": "供给端实质性收缩但节奏偏慢，西南枯水期减产与电价提涨夯实成本底；多晶硅减产负反馈仍在传导、库存去化斜率不足，短期硅价大概率区间震荡，单边空间有限。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖期货-新湖硅材料周报-261107",
+      "summary": "供给端实质性收缩但节奏偏慢，西南枯水期减产与电价提涨夯实成本底；多晶硅减产负反馈仍在传导、库存去化斜率不足，短期硅价大概率区间震荡，单边空间有限。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖期货-新湖硅材料周报-261107",
+      "summary": "供给端实质性收缩但节奏偏慢，西南枯水期减产与电价提涨夯实成本底；多晶硅减产负反馈仍在传导、库存去化斜率不足，短期硅价大概率区间震荡，单边空间有限。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖期货-新湖硅材料周报-261107",
+      "summary": "供给端实质性收缩但节奏偏慢，西南枯水期减产与电价提涨夯实成本底；多晶硅减产负反馈仍在传导、库存去化斜率不足，短期硅价大概率区间震荡，单边空间有限。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖硅材料周报：工业硅供给收缩开始兑现",
+      "summary": "西南枯水期减产和电价提涨提供明确成本底，北方暂无增量释放，但多晶硅减产负反馈仍在传导，库存去化斜率不足以驱动趋势上行，短期区间震荡、反弹布空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯/新湖期货"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-07",
+      "stance": "neutral",
+      "title": "新湖硅材料周报：工业硅供给收缩开始兑现",
+      "summary": "西南枯水期减产和电价提涨提供明确成本底，北方暂无增量释放，但多晶硅减产负反馈仍在传导，库存去化斜率不足以驱动趋势上行，短期区间震荡、反弹布空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=3e6af02290c6c3f4a772f0d331edd11c",
+      "source": "慧博投研资讯/新湖期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "工业硅/多晶硅早报：工业硅供给实质性收紧",
+      "summary": "新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性向下，工业硅产量开始季节性走弱；但多晶硅11月也受枯水期及反内卷减产影响，工业硅处供需两弱格局；操作上工业硅空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ccd175c38bf6d8540d6b364d2b1e8222",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "工业硅/多晶硅早报：工业硅供给实质性收紧",
+      "summary": "新疆大厂东部部分产能停产后年内基本不复产，川滇开工季节性向下，工业硅产量开始季节性走弱；但多晶硅11月也受枯水期及反内卷减产影响，工业硅处供需两弱格局；操作上工业硅空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=ccd175c38bf6d8540d6b364d2b1e8222",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "工业硅及多晶硅日报(工业硅)",
+      "summary": "行业供给明显收紧,川滇地区检查规模较大,预计11月排产降至31万吨左右;下游消费萎缩、谨慎采购,行业总体库存小幅回落但绝对水位仍高。短期硅价或继续区间震荡,下方有成本与减产预期支撑、上方受弱需求高库存压制。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3ac362c7e9fcafb5310e936756ce74ff",
+      "source": "新湖期货/慧博投研"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "工业硅及多晶硅日报(工业硅)",
+      "summary": "行业供给明显收紧,川滇地区检查规模较大,预计11月排产降至31万吨左右;下游消费萎缩、谨慎采购,行业总体库存小幅回落但绝对水位仍高。短期硅价或继续区间震荡,下方有成本与减产预期支撑、上方受弱需求高库存压制。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3ac362c7e9fcafb5310e936756ce74ff",
+      "source": "新湖期货/慧博投研"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "工业硅及多晶硅日报(工业硅)",
+      "summary": "行业供给明显收紧,川滇地区检查规模较大,预计11月排产降至31万吨左右;下游消费萎缩、谨慎采购,行业总体库存小幅回落但绝对水位仍高。短期硅价或继续区间震荡,下方有成本与减产预期支撑、上方受弱需求高库存压制。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=3ac362c7e9fcafb5310e936756ce74ff",
+      "source": "新湖期货/慧博投研"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期到来川滇用电成本抬升、硅企落实减产，若新疆大厂不复产供给端11月产量或降3万吨；但需求端多晶硅减产、有机硅低开工，整体供需双弱，无法形成单边上行，预计宽幅整理。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "新浪财经/期货日报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "五矿期货-工业硅供需驱动有限_延续震荡；多晶硅减产推进_库存压力仍存",
+      "summary": "工业硅供需矛盾尚未实质改善，西南减产预期与下游需求走弱并存，价格预计延续偏弱震荡，关注西南实际减产幅度及市场情绪演变。",
+      "url": "https://pc.yanbaoke.cn/info/ERsrxjT2T72PCrKotkYTX7",
+      "source": "研报客/五矿期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期川滇用电成本抬升、硅企落实减产，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产、有机硅低开工，供需双弱无法形成单边上行，预计宽幅整理。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "新浪财经/期货日报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "五矿期货-工业硅供需驱动有限_延续震荡；多晶硅减产推进_库存压力仍存",
+      "summary": "工业硅供需矛盾尚未实质改善，西南减产预期与下游需求走弱并存，价格预计延续偏弱震荡，关注西南实际减产幅度及市场情绪演变。",
+      "url": "https://pc.yanbaoke.cn/info/ERsrxjT2T72PCrKotkYTX7",
+      "source": "研报客/五矿期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期川滇用电成本抬升、硅企落实减产，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产、有机硅低开工，供需双弱无法形成单边上行，预计宽幅整理。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "新浪财经/期货日报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "五矿期货-工业硅供需驱动有限_延续震荡；多晶硅减产推进_库存压力仍存",
+      "summary": "工业硅供需矛盾尚未实质改善，西南减产预期与下游需求走弱并存，价格预计延续偏弱震荡，关注西南实际减产幅度及市场情绪演变。",
+      "url": "https://pc.yanbaoke.cn/info/ERsrxjT2T72PCrKotkYTX7",
+      "source": "研报客/五矿期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期川滇用电成本抬升、硅企落实减产，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产、有机硅低开工，供需双弱无法形成单边上行，预计宽幅整理。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "新浪财经/期货日报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "五矿期货-工业硅供需驱动有限_延续震荡；多晶硅减产推进_库存压力仍存",
+      "summary": "工业硅供需矛盾尚未实质改善，西南减产预期与下游需求走弱并存，价格预计延续偏弱震荡，关注西南实际减产幅度及市场情绪演变。",
+      "url": "https://pc.yanbaoke.cn/info/ERsrxjT2T72PCrKotkYTX7",
+      "source": "研报客/五矿期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期川滇用电成本抬升、硅企落实减产，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产、有机硅低开工，供需双弱无法形成单边上行，预计宽幅整理。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "新浪财经/期货日报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "五矿期货-工业硅供需驱动有限_延续震荡；多晶硅减产推进_库存压力仍存",
+      "summary": "工业硅供需矛盾尚未实质改善，西南减产预期与下游需求走弱并存，价格预计延续偏弱震荡，关注西南实际减产幅度及市场情绪演变。",
+      "url": "https://pc.yanbaoke.cn/info/ERsrxjT2T72PCrKotkYTX7",
+      "source": "研报客/五矿期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期川滇用电成本抬升、硅企落实减产，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产、有机硅低开工，供需双弱无法形成单边上行，预计宽幅整理。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "新浪财经/期货日报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "五矿期货-工业硅供需驱动有限_延续震荡；多晶硅减产推进_库存压力仍存",
+      "summary": "工业硅供需矛盾尚未实质改善，西南减产预期与下游需求走弱并存，价格预计延续偏弱震荡，关注西南实际减产幅度及市场情绪演变。",
+      "url": "https://pc.yanbaoke.cn/info/ERsrxjT2T72PCrKotkYTX7",
+      "source": "研报客/五矿期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期川滇用电成本抬升、硅企落实减产，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产、有机硅低开工，供需双弱无法形成单边上行，预计宽幅整理。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "新浪财经/期货日报"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "五矿期货-工业硅供需驱动有限_延续震荡；多晶硅减产推进_库存压力仍存",
+      "summary": "工业硅供需矛盾尚未实质改善，西南减产预期与下游需求走弱并存，价格预计延续偏弱震荡，关注西南实际减产幅度及市场情绪演变。",
+      "url": "https://pc.yanbaoke.cn/info/ERsrxjT2T72PCrKotkYTX7",
+      "source": "研报客/五矿期货"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期电价抬升夯实成本支撑，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产采买减弱，工业硅呈现供需双弱，下方支撑稳固但无法形成单边上行驱动，预计宽幅整理为主。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "期货日报（中国金融信息网）"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期电价抬升夯实成本支撑，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产采买减弱，工业硅呈现供需双弱，下方支撑稳固但无法形成单边上行驱动，预计宽幅整理为主。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "期货日报（中国金融信息网）"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期电价抬升夯实成本支撑，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产采买减弱，工业硅呈现供需双弱，下方支撑稳固但无法形成单边上行驱动，预计宽幅整理为主。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "期货日报（中国金融信息网）"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-06",
+      "stance": "neutral",
+      "title": "面临多重压力 工业硅趋势性行情难现",
+      "summary": "枯水期电价抬升夯实成本支撑，若新疆大厂不复产11月产量或降3万吨；但需求端多晶硅减产采买减弱，工业硅呈现供需双弱，下方支撑稳固但无法形成单边上行驱动，预计宽幅整理为主。",
+      "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixucte8890300.shtml",
+      "source": "期货日报（中国金融信息网）"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡，成本支撑稳固",
+      "summary": "多晶硅控产落地持续弱势，库存边际小幅去库中；进入枯水期电价上调，价格下方成本支撑稳固，上行空间取决于多晶硅减产力度与枯水期供应收缩兑现；短期区间操作。",
+      "url": "https://finance.sina.com.cn/money/future/roll/2026-11-05/doc-inixrytw8849619.shtml",
+      "source": "新浪财经/华泰期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属日报：枯水期来临，硅价震荡运行",
+      "summary": "成本稳定对工业硅有支撑，但中期供需过剩预期限制上方高度，价格预期偏震荡；关注成本支撑和仓单进一步变化。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "慧博投研/中信期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡，成本支撑稳固",
+      "summary": "多晶硅控产落地持续弱势，库存边际小幅去库中；进入枯水期电价上调，价格下方成本支撑稳固，上行空间取决于多晶硅减产力度与枯水期供应收缩兑现；短期区间操作。",
+      "url": "https://finance.sina.com.cn/money/future/roll/2026-11-05/doc-inixrytw8849619.shtml",
+      "source": "新浪财经/华泰期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属日报：枯水期来临，硅价震荡运行",
+      "summary": "成本稳定对工业硅有支撑，但中期供需过剩预期限制上方高度，价格预期偏震荡；关注成本支撑和仓单进一步变化。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "慧博投研/中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属每日报告:工业硅观点",
+      "summary": "工业硅观点:枯水期来临,硅价震荡运行。成本稳定对工业硅有支撑,但中期供需过剩预期限制上方高度;预计工业硅价格预期偏震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "研究所晨评:工业硅早评",
+      "summary": "供应端西南将进入枯水期、11月工业硅将有规模化减量;需求方面有机硅低负荷、多晶硅落实减产致需求下滑。综合看基本面改善需需求足够好或供应减量超预期,巨量库存有压力,预计总体硅价仍偏震荡,新单观望。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847197780207/index.phtml",
+      "source": "海证期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属每日报告:工业硅观点",
+      "summary": "工业硅观点:枯水期来临,硅价震荡运行。成本稳定对工业硅有支撑,但中期供需过剩预期限制上方高度;预计工业硅价格预期偏震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "研究所晨评:工业硅早评",
+      "summary": "供应端西南将进入枯水期、11月工业硅将有规模化减量;需求方面有机硅低负荷、多晶硅落实减产致需求下滑。综合看基本面改善需需求足够好或供应减量超预期,巨量库存有压力,预计总体硅价仍偏震荡,新单观望。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847197780207/index.phtml",
+      "source": "海证期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属每日报告:工业硅观点",
+      "summary": "工业硅观点:枯水期来临,硅价震荡运行。成本稳定对工业硅有支撑,但中期供需过剩预期限制上方高度;预计工业硅价格预期偏震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "研究所晨评:工业硅早评",
+      "summary": "供应端西南将进入枯水期、11月工业硅将有规模化减量;需求方面有机硅低负荷、多晶硅落实减产致需求下滑。综合看基本面改善需需求足够好或供应减量超预期,巨量库存有压力,预计总体硅价仍偏震荡,新单观望。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847197780207/index.phtml",
+      "source": "海证期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属每日报告(工业硅:枯水期来临,硅价震荡运行)",
+      "summary": "成本稳定对工业硅有支撑,但中期供需过剩预期限制上方高度,枯水期来临硅价震荡运行。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属每日报告(工业硅:枯水期来临,硅价震荡运行)",
+      "summary": "成本稳定对工业硅有支撑,但中期供需过剩预期限制上方高度,枯水期来临硅价震荡运行。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属每日报告(工业硅:枯水期来临,硅价震荡运行)",
+      "summary": "成本稳定对工业硅有支撑,但中期供需过剩预期限制上方高度,枯水期来临硅价震荡运行。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货/慧博投研"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "工业硅：枯水期来临，硅价震荡运行",
+      "summary": "中信期货在新能源金属日报中认为成本稳定对工业硅有支撑，但中期供需过剩预期限制上方高度，工业硅供需预期偏过剩但成本有支撑，价格预期偏震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "中信期货研究院"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但有机硅开工低位、多晶硅减产持续压制需求，巨量库存对硅价有压力，预计总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "工业硅核心矛盾为成本托底与需求缩减，西南月底集中减产但西北开工稳定；有机硅减产50%落地、多晶硅联合减产若落地将明显减少对工业硅需求，价格重心或下移至8200一线。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但有机硅开工低位、多晶硅减产持续压制需求，巨量库存对硅价有压力，预计总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "核心矛盾为成本托底与需求缩减，西南月底集中减产但西北开工稳定；有机硅减产50%落地、多晶硅联合减产若落地将明显减少需求，价格重心或下移至8200一线。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但有机硅开工低位、多晶硅减产持续压制需求，巨量库存对硅价有压力，预计总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "核心矛盾为成本托底与需求缩减，西南月底集中减产但西北开工稳定；有机硅减产50%落地、多晶硅联合减产若落地将明显减少需求，价格重心或下移至8200一线。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但有机硅开工低位、多晶硅减产持续压制需求，巨量库存对硅价有压力，预计总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "核心矛盾为成本托底与需求缩减，西南月底集中减产但西北开工稳定；有机硅减产50%落地、多晶硅联合减产若落地将明显减少需求，价格重心或下移至8200一线。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但有机硅开工低位、多晶硅减产持续压制需求，巨量库存对硅价有压力，预计总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "核心矛盾为成本托底与需求缩减，西南月底集中减产但西北开工稳定；有机硅减产50%落地、多晶硅联合减产若落地将明显减少需求，价格重心或下移至8200一线。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但有机硅开工低位、多晶硅减产持续压制需求，巨量库存对硅价有压力，预计总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "核心矛盾为成本托底与需求缩减，西南月底集中减产但西北开工稳定；有机硅减产50%落地、多晶硅联合减产若落地将明显减少需求，价格重心或下移至8200一线。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但有机硅开工低位、多晶硅减产持续压制需求，巨量库存对硅价有压力，预计总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "北方复产未定需求疲软 工业硅期价延续震荡运行（机构观点）",
+      "summary": "核心矛盾为成本托底与需求缩减，西南月底集中减产但西北开工稳定；有机硅减产50%落地、多晶硅联合减产若落地将明显减少需求，价格重心或下移至8200一线。",
+      "url": "https://www.quheqihuo.com/news/202611054500225.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源金属每日报告:工业硅观点-枯水期来临,硅价震荡运行",
+      "summary": "成本稳定对工业硅有支撑，但中期供需过剩预期限制上方高度；工业硅供需预期偏过剩但成本有支撑，价格预期偏震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=8be0aab3182bf910d3945c56001be915",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "浙商中拓",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "新能源产业链月度数据解读(第19期)-工业硅区间震荡格局",
+      "summary": "枯水期行业均衡现金成本约10000元/吨，成本支撑较强；供给端西南季节性减产与新疆大厂复产并存，需求端多晶硅自律减产拖累，库存多集中中游；整体呈区间震荡，多空在“低估值逢低做多”与“累库逢高做空”间博弈。",
+      "url": "https://notice.10jqka.com.cn/api/original/353dd1db6e37a01c.pdf",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "工业硅/多晶硅早报：供给实质性收紧",
+      "summary": "新疆大厂东部产能停产后年内不复产，四川、云南开工季节性向下，工业硅供给进入实质性收紧；但多晶硅枯水期减产使工业硅供需两弱，操作上空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=567bc07b1a93640251b09dc3e1a35469",
+      "source": "慧博投研/信达期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "工业硅/多晶硅早报：供给实质性收紧",
+      "summary": "新疆大厂东部产能停产后年内不复产，四川、云南开工季节性向下，工业硅供给进入实质性收紧；但多晶硅枯水期减产使工业硅供需两弱，操作上空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=567bc07b1a93640251b09dc3e1a35469",
+      "source": "慧博投研/信达期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "工业硅/多晶硅早报:双硅日内双双下跌",
+      "summary": "新疆大厂东部部分产能停产后年内基本不复产,四川、云南开工季节性向下,工业硅整体产量开始季节性走弱;但多晶硅枯水期减产使工业硅供需两弱。操作建议工业硅空单离场,报告判断无上行驱动。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=567bc07b1a93640251b09dc3e1a35469",
+      "source": "信达期货/慧博投研"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "有色金属周报工业硅&多晶硅:需求与库存依旧是拖累项",
+      "summary": "西南产区电价调整带动成本上移,对硅价支撑增强;供给端北稳南减、边际收缩,需求端暂无明显好转,库存有所去化。短期硅价维持宽幅整理,建议区间操作为主。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=afaab53a683a97038e3043c44706c9ce",
+      "source": "宏源期货/慧博投研"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "工业硅/多晶硅早报:双硅日内双双下跌",
+      "summary": "新疆大厂东部部分产能停产后年内基本不复产,四川、云南开工季节性向下,工业硅整体产量开始季节性走弱;但多晶硅枯水期减产使工业硅供需两弱。操作建议工业硅空单离场,报告判断无上行驱动。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=567bc07b1a93640251b09dc3e1a35469",
+      "source": "信达期货/慧博投研"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "有色金属周报工业硅&多晶硅:需求与库存依旧是拖累项",
+      "summary": "西南产区电价调整带动成本上移,对硅价支撑增强;供给端北稳南减、边际收缩,需求端暂无明显好转,库存有所去化。短期硅价维持宽幅整理,建议区间操作为主。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=afaab53a683a97038e3043c44706c9ce",
+      "source": "宏源期货/慧博投研"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "工业硅/多晶硅早报:双硅日内双双下跌",
+      "summary": "新疆大厂东部部分产能停产后年内基本不复产,四川、云南开工季节性向下,工业硅整体产量开始季节性走弱;但多晶硅枯水期减产使工业硅供需两弱。操作建议工业硅空单离场,报告判断无上行驱动。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=567bc07b1a93640251b09dc3e1a35469",
+      "source": "信达期货/慧博投研"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "有色金属周报工业硅&多晶硅:需求与库存依旧是拖累项",
+      "summary": "西南产区电价调整带动成本上移,对硅价支撑增强;供给端北稳南减、边际收缩,需求端暂无明显好转,库存有所去化。短期硅价维持宽幅整理,建议区间操作为主。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=afaab53a683a97038e3043c44706c9ce",
+      "source": "宏源期货/慧博投研"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-04",
+      "stance": "neutral",
+      "title": "工业硅：供给实质性收紧，空单离场",
+      "summary": "信达期货认为新疆大厂东部部分产能停产后年内基本不会复产，四川云南开工季节性向下、工业硅产量季节性走弱，供给进入实质性收紧阶段；但多晶硅枯水期减产使工业硅供需两弱，操作建议空单离场。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=567bc07b1a93640251b09dc3e1a35469",
+      "source": "信达期货/慧博"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "工业硅：逢高布空思路",
+      "summary": "国泰君安期货认为，短期库存去库但成本压力持续，趋势强度中性偏空，建议逢高布空思路，需关注下游需求变化。",
+      "url": "https://www.fxbaogao.com/detail/5050351",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅：短期预计硅价维持震荡走势",
+      "summary": "中财期货指出，11月新疆大厂暂无复产计划、叠加西南硅厂逐步停产，工业硅产量环比或下降，仍处去库格局；但宏观情绪较差带来拖累，短期预计硅价维持震荡，上方关注硅厂套保力度。",
+      "url": "https://finance.eastmoney.com/a/202611033919445360.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "工业硅：逢高布空思路",
+      "summary": "国泰君安期货认为，短期库存去库但成本压力持续，趋势强度中性偏空，建议逢高布空思路，需关注下游需求变化。",
+      "url": "https://www.fxbaogao.com/detail/5050351",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅：短期预计硅价维持震荡走势",
+      "summary": "中财期货指出，11月新疆大厂暂无复产计划、叠加西南硅厂逐步停产，工业硅产量环比或下降，仍处去库格局；但宏观情绪较差带来拖累，短期预计硅价维持震荡，上方关注硅厂套保力度。",
+      "url": "https://finance.eastmoney.com/a/202611033919445360.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "工业硅：逢高布空思路",
+      "summary": "国泰君安期货认为，短期库存去库但成本压力持续，趋势强度中性偏空，建议逢高布空思路，需关注下游需求变化。",
+      "url": "https://www.fxbaogao.com/detail/5050351",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅：短期预计硅价维持震荡走势",
+      "summary": "中财期货指出，11月新疆大厂暂无复产计划、叠加西南硅厂逐步停产，工业硅产量环比或下降，仍处去库格局；但宏观情绪较差带来拖累，短期预计硅价维持震荡，上方关注硅厂套保力度。",
+      "url": "https://finance.eastmoney.com/a/202611033919445360.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "工业硅：逢高布空思路",
+      "summary": "国泰君安期货认为，短期库存去库但成本压力持续，趋势强度中性偏空，建议逢高布空思路，需关注下游需求变化。",
+      "url": "https://www.fxbaogao.com/detail/5050351",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅：短期预计硅价维持震荡走势",
+      "summary": "中财期货指出，11月新疆大厂暂无复产计划、叠加西南硅厂逐步停产，工业硅产量环比或下降，仍处去库格局；但宏观情绪较差带来拖累，短期预计硅价维持震荡，上方关注硅厂套保力度。",
+      "url": "https://finance.eastmoney.com/a/202611033919445360.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "工业硅：逢高布空思路",
+      "summary": "国泰君安期货认为，短期库存去库但成本压力持续，趋势强度中性偏空，建议逢高布空思路，需关注下游需求变化。",
+      "url": "https://www.fxbaogao.com/detail/5050351",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅：短期预计硅价维持震荡走势",
+      "summary": "中财期货指出，11月新疆大厂暂无复产计划、叠加西南硅厂逐步停产，工业硅产量环比或下降，仍处去库格局；但宏观情绪较差带来拖累，短期预计硅价维持震荡，上方关注硅厂套保力度。",
+      "url": "https://finance.eastmoney.com/a/202611033919445360.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "工业硅：逢高布空思路",
+      "summary": "国泰君安期货认为，短期库存去库但成本压力持续，趋势强度中性偏空，建议逢高布空思路，需关注下游需求变化。",
+      "url": "https://www.fxbaogao.com/detail/5050351",
+      "source": "发现报告"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅：短期预计硅价维持震荡走势",
+      "summary": "中财期货指出，11月新疆大厂暂无复产计划、叠加西南硅厂逐步停产，工业硅产量环比或下降，仍处去库格局；但宏观情绪较差带来拖累，短期预计硅价维持震荡，上方关注硅厂套保力度。",
+      "url": "https://finance.eastmoney.com/a/202611033919445360.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "方正中期",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料日度策略：工业硅区间震荡，8100-8200轻仓多",
+      "summary": "工业硅震荡偏弱无明显方向，若回落至8100-8200可考虑轻仓做多，关注成本支撑；主力合约下方支撑8000-8100、上方压力8900-9000，操作上多看少做。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "方正中期",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料日度策略：工业硅区间震荡，8100-8200轻仓多",
+      "summary": "工业硅震荡偏弱无明显方向，若回落至8100-8200可考虑轻仓做多，关注成本支撑；主力合约下方支撑8000-8100、上方压力8900-9000，操作上多看少做。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "慧博投研/方正中期期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "机构观点：缺乏单边驱动，参考区间8300—8900",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300—8900元/吨；盘面表现偏弱但下行受成本与减产预期托底。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "新浪网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "机构观点：周产小幅降低，关注多晶硅减产节奏",
+      "summary": "基本面看工业硅周度产量小幅降低，川滇硅企逐步下调开工率；需求端多晶硅推进减产情况下产量逐步下降，有机硅开工率保持偏低水平，硅铝合金开工率较为稳定；短期缺乏单边驱动，区间震荡运行。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "新浪网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "机构观点：缺乏单边驱动，参考区间8300—8900",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300—8900元/吨；盘面表现偏弱但下行受成本与减产预期托底。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "新浪网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "机构观点：周产小幅降低，关注多晶硅减产节奏",
+      "summary": "基本面看工业硅周度产量小幅降低，川滇硅企逐步下调开工率；需求端多晶硅推进减产情况下产量逐步下降，有机硅开工率保持偏低水平，硅铝合金开工率较为稳定；短期缺乏单边驱动，区间震荡运行。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "新浪网"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料期货日度策略报告(工业硅部分)",
+      "summary": "工业硅震荡偏弱、无明显方向,若价格回落至8100-8200左右可考虑轻仓做多。西南枯水期减产预期、硅厂坚持报价,下游压价谨慎拿货;交易策略多看少做,主力合约下方支撑8000-8100、上方压力8900-9000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料期货日度策略报告(工业硅部分)",
+      "summary": "工业硅震荡偏弱、无明显方向,若价格回落至8100-8200左右可考虑轻仓做多。西南枯水期减产预期、硅厂坚持报价,下游压价谨慎拿货;交易策略多看少做,主力合约下方支撑8000-8100、上方压力8900-9000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料期货日度策略报告(工业硅部分)",
+      "summary": "工业硅震荡偏弱、无明显方向,若价格回落至8100-8200左右可考虑轻仓做多。西南枯水期减产预期、硅厂坚持报价,下游压价谨慎拿货;交易策略多看少做,主力合约下方支撑8000-8100、上方压力8900-9000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织,短期缺乏单边驱动,参考区间8300至8900元/吨。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "广州期货/新浪"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅机构观点汇总(铜冠金源)",
+      "summary": "工业硅周度产量小幅降低,川滇硅企逐步下调开工率,需求端多晶硅推进减产、有机硅维持偏低开工、硅铝合金持稳,基本面无明显单边驱动。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "铜冠金源期货/新浪"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料期货日度策略报告-261103(工业硅)",
+      "summary": "工业硅震荡偏弱、无明显方向,若价格回落至8100-8200左右可考虑轻仓做多;西南减产与成本支撑并存,预计盘面短期维持区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织,短期缺乏单边驱动,参考区间8300至8900元/吨。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "广州期货/新浪"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅机构观点汇总(铜冠金源)",
+      "summary": "工业硅周度产量小幅降低,川滇硅企逐步下调开工率,需求端多晶硅推进减产、有机硅维持偏低开工、硅铝合金持稳,基本面无明显单边驱动。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "铜冠金源期货/新浪"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料期货日度策略报告-261103(工业硅)",
+      "summary": "工业硅震荡偏弱、无明显方向,若价格回落至8100-8200左右可考虑轻仓做多;西南减产与成本支撑并存,预计盘面短期维持区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织,短期缺乏单边驱动,参考区间8300至8900元/吨。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "广州期货/新浪"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅机构观点汇总(铜冠金源)",
+      "summary": "工业硅周度产量小幅降低,川滇硅企逐步下调开工率,需求端多晶硅推进减产、有机硅维持偏低开工、硅铝合金持稳,基本面无明显单边驱动。",
+      "url": "https://k.sina.com.cn/article_5952915720_162d24908067053woi.html",
+      "source": "铜冠金源期货/新浪"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅料期货日度策略报告-261103(工业硅)",
+      "summary": "工业硅震荡偏弱、无明显方向,若价格回落至8100-8200左右可考虑轻仓做多;西南减产与成本支撑并存,预计盘面短期维持区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "方正中期期货/慧博投研"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡，多看少做",
+      "summary": "方正中期期货认为工业硅整体表现仍以区间震荡为主，预计盘面短期维持震荡、操作上多看少做；主力合约下方支撑关注8000-8100、上方压力关注8900-9000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7ce7b303f1e5635fcb0873fc8efa0de4",
+      "source": "方正中期期货/慧博"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "工业硅周度产量小幅降低，四川、云南硅企逐步下调开工率；需求端多晶硅推进减产、有机硅开工偏低、硅铝合金稳定，供需弱平衡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "工业硅周度产量小幅降低，四川、云南硅企逐步下调开工率；需求端多晶硅推进减产、有机硅开工偏低、硅铝合金稳定，供需弱平衡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "工业硅周度产量小幅降低，四川、云南硅企逐步下调开工率；需求端多晶硅推进减产、有机硅开工偏低、硅铝合金稳定，供需弱平衡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "工业硅周度产量小幅降低，四川、云南硅企逐步下调开工率；需求端多晶硅推进减产、有机硅开工偏低、硅铝合金稳定，供需弱平衡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "工业硅周度产量小幅降低，四川、云南硅企逐步下调开工率；需求端多晶硅推进减产、有机硅开工偏低、硅铝合金稳定，供需弱平衡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "工业硅周度产量小幅降低，四川、云南硅企逐步下调开工率；需求端多晶硅推进减产、有机硅开工偏低、硅铝合金稳定，供需弱平衡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动 预计工业硅区间震荡运行为主（机构观点）",
+      "summary": "工业硅周度产量小幅降低，四川、云南硅企逐步下调开工率；需求端多晶硅推进减产、有机硅开工偏低、硅铝合金稳定，供需弱平衡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动，预计工业硅区间震荡运行为主",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "短期缺乏单边驱动，预计工业硅区间震荡运行为主",
+      "summary": "成本支撑及西南减产预期与多晶硅需求走弱、库存增加相互交织，短期缺乏单边驱动，参考区间8300-8900元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅:供给收缩、西南枯水季产出季节性下滑,预计宽幅震荡",
+      "summary": "西南地区随时间推移转向枯水季节，产出季节性下滑但节奏平缓；需求端减量主要在于多晶硅行业减产节奏，供需格局未显著超预期变化，预计价格宽幅震荡，加权区间参考8300-9250元/吨。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅:成本支撑及西南减产预期与多晶硅需求走弱相互交织",
+      "summary": "短期缺乏单边驱动，参考区间8300—8900元/吨，区间运行为主。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "工业硅:周度产量小幅降低,贴近成本定价",
+      "summary": "四川、云南硅企逐步下调开工率，需求端多晶硅推进减产、有机硅低开工、硅铝合金开工平稳，整体供需双弱、贴近成本定价。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcy2302521.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-03",
+      "stance": "neutral",
+      "title": "硅片优先消化自有库存 工业硅暂无明确驱动",
+      "summary": "11月西南全面停炉、电价带领成本重心抬升，新疆东部拟复产悬而未决，工业硅震荡调整，等待新疆复产传闻证实或证伪后明确方向。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswa2304697.shtml",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "11月工业硅观点：仍呈累库格局，震荡运行区间8300-9300",
+      "summary": "供应端西南枯水期来临云南、四川硅厂逐步减产，但西北供应仍增、国内工业硅供应在西北复产带领下仍宽松；需求端11月多晶硅西南枯水期减产令工业硅需求回落，有机硅弱稳、铝合金小幅回升增量有限。预计11月仍呈累库格局，但仓单去化及煤价偏强支撑盘面，震荡运行区间8300-9300元/吨。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "工业硅：枯水期减产，关注川滇集中停炉情况",
+      "summary": "成本端与减产兑现联合支撑盘面，下游减产需求较弱压制上行空间，盘面难现趋势性行情，需等待西南停炉与多晶硅减产实际落地共振。在供给端实质收缩验证、库存转入去化前行情难趋势反转，跟踪减产执行、库存变化与行业自律三方面信号。",
+      "url": "https://goodsfu.10jqka.com.cn/20261102/c681337287.shtml"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "工业硅月报：供需持续博弈 价格窄幅震荡",
+      "summary": "供应端收缩集中于西南，枯水期川滇电价上行排产收缩；消费端持续弱势，多晶硅面临枯水期减产进一步压制需求，有机硅刚需采买、铝合金稳定。库存连续数周边际去库支撑价格，价格基本在成本线下磨底，大部分企业亏损。预计区间震荡，单边区间操作。",
+      "url": "https://dy.163.com/article/LANKLKGQ05568W0A.html"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "工业硅：11月规模化减量，巨量库存压制偏震荡",
+      "summary": "西南进入枯水期，11月工业硅将有规模化减量；有机硅开工小幅回暖但总体低负荷，铝合金平稳，多晶硅落实减产致需求下滑。基本面改善需需求足够好或供应减量超预期，巨量库存对硅价有压力，总体仍偏震荡。",
+      "url": "https://www.quheqihuo.com/news/202611024499456.html"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "工业硅：西南枯水期减量在即，短期延续震荡",
+      "summary": "有机硅、铝合金开工变动有限难拉动消费；供需双弱叠加政策题材驱动有限，短期延续震荡。西南部分企业陆续停产，10月31日西南减产预计明显减量；多晶硅需求走弱，工厂库存微累至30.28万吨；原料成本坚挺、西南电价边际上调，成本与减产交织，缺乏明显单边驱动。",
+      "url": "https://www.quheqihuo.com/news/202611024499456.html"
+    },
+    {
+      "institution": "海证期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "海证期货研究所晨评（工业硅早评）",
+      "summary": "西南将进入枯水期，11月工业硅将有规模化减量；但巨量库存会对硅价有一定压力，预计总体硅价仍偏震荡，单边新单观望。",
+      "url": "https://www.hicend.com.cn/ftpfile/static/file/upload/file/202611/02/kgaRIMHPIDFELuZG.pdf",
+      "source": "海证期货"
+    },
+    {
+      "institution": "浙商中拓",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡格局，低估值逢低做多vs累库逢高做空",
+      "summary": "浙商中拓新能源研究员郑骞妲认为，枯水期电力成本上升与煤价回暖支撑价格下方，但多晶硅自律减产拖累需求、库存集中中游，整体呈区间震荡格局。",
+      "url": "https://notice.10jqka.com.cn/api/original/353dd1db6e37a01c.pdf",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "浙商中拓",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡格局，低估值逢低做多vs累库逢高做空",
+      "summary": "浙商中拓新能源研究员郑骞妲认为，枯水期电力成本上升与煤价回暖支撑价格下方，但多晶硅自律减产拖累需求、库存集中中游，整体呈区间震荡格局。",
+      "url": "https://notice.10jqka.com.cn/api/original/353dd1db6e37a01c.pdf",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "浙商中拓",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡格局，低估值逢低做多vs累库逢高做空",
+      "summary": "浙商中拓新能源研究员郑骞妲认为，枯水期电力成本上升与煤价回暖支撑价格下方，但多晶硅自律减产拖累需求、库存集中中游，整体呈区间震荡格局。",
+      "url": "https://notice.10jqka.com.cn/api/original/353dd1db6e37a01c.pdf",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "浙商中拓",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡格局，低估值逢低做多vs累库逢高做空",
+      "summary": "浙商中拓新能源研究员郑骞妲认为，枯水期电力成本上升与煤价回暖支撑价格下方，但多晶硅自律减产拖累需求、库存集中中游，整体呈区间震荡格局。",
+      "url": "https://notice.10jqka.com.cn/api/original/353dd1db6e37a01c.pdf",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "浙商中拓",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡格局，低估值逢低做多vs累库逢高做空",
+      "summary": "浙商中拓新能源研究员郑骞妲认为，枯水期电力成本上升与煤价回暖支撑价格下方，但多晶硅自律减产拖累需求、库存集中中游，整体呈区间震荡格局。",
+      "url": "https://notice.10jqka.com.cn/api/original/353dd1db6e37a01c.pdf",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "浙商中拓",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "工业硅：区间震荡格局，低估值逢低做多vs累库逢高做空",
+      "summary": "浙商中拓新能源研究员郑骞妲认为，枯水期电力成本上升与煤价回暖支撑价格下方，但多晶硅自律减产拖累需求、库存集中中游，整体呈区间震荡格局。",
+      "url": "https://notice.10jqka.com.cn/api/original/353dd1db6e37a01c.pdf",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "工业硅晨会：供应中枢继续下移，成本抬升托底盘面",
+      "summary": "西北头部大厂复产未落地，川滇月底检修致供应中枢下移；周度供需差1.45万吨仍供大于需。多晶硅减产传导、有机硅降负抑制需求，焦煤石油焦与枯水期电价抬升构成下方支撑。",
+      "url": "https://www.rdqh.com/content/show/61/206465"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "新能源金属每日报告：供需驱动弱，硅价震荡运行",
+      "summary": "光伏装机偏弱且预期悲观压制硅产业链需求；成本稳定对工业硅有支撑，但中期供需过剩预期限制上方高度，仓单持续收缩使近端支撑变强。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=21ad42ca8e11db87f4f5f35096246eb0"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "晨间策略：川滇减产逐步兑现，11月多晶硅排产继续下调",
+      "summary": "10月开工数据显示川滇枯水期减产已逐步兑现，西北复产意愿不足、盘面贴水令套保窗口关闭，供应收缩托底；但11月多晶硅排产预计继续下调压制需求，走势延续震荡。",
+      "url": "https://t.10jqka.com.cn/pid_714963216.shtml"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "工业硅期货早报：2612 在 8675-8805 区间震荡",
+      "summary": "供给低位、需求弱复苏，新疆通氧553成本9001.6元/吨枯水期抬升构成支撑；社会库存41.4万吨环比降1.42%但仍偏高，主力净空增仓，盘面区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=5321b88ae65779364fd41925fd1ea074"
+    },
+    {
+      "institution": "宏源期货",
+      "date": "2026-10-30",
+      "stance": "neutral",
+      "title": "宏源早评：硅市供需双弱高库存，底部抬升但难有大变动",
+      "summary": "西南丰水期转平枯水期抬升电力成本，月底硅企逐步降开工，供给边际收紧但宽松格局不改；多晶硅、有机硅继续减产限产，下游低位囤货意愿有限，建议区间操作。",
+      "url": "https://m.10jqka.com.cn/20261030/c681278239.shtml"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "工业硅：弱势格局延续",
+      "summary": "国泰君安期货指出，整体供增需弱，西北供给进一步增加，下游采购消极以买涨不买跌为主，硅厂后点价模式带来套保抛压；去库幅度未较往年更大，整体维持弱势格局。",
+      "url": "https://file.iyanbao.com/pdf/01752-4755440f-97ac-4c48-889f-44d1626f845f.pdf",
+      "source": "国泰君安期货研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "工业硅：弱势格局延续",
+      "summary": "国泰君安期货指出，整体供增需弱，西北供给进一步增加，下游采购消极以买涨不买跌为主，硅厂后点价模式带来套保抛压；去库幅度未较往年更大，整体维持弱势格局。",
+      "url": "https://file.iyanbao.com/pdf/01752-4755440f-97ac-4c48-889f-44d1626f845f.pdf",
+      "source": "国泰君安期货研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "工业硅：弱势格局延续",
+      "summary": "国泰君安期货指出，整体供增需弱，西北供给进一步增加，下游采购消极以买涨不买跌为主，硅厂后点价模式带来套保抛压；去库幅度未较往年更大，整体维持弱势格局。",
+      "url": "https://file.iyanbao.com/pdf/01752-4755440f-97ac-4c48-889f-44d1626f845f.pdf",
+      "source": "国泰君安期货研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "工业硅：弱势格局延续",
+      "summary": "国泰君安期货指出，整体供增需弱，西北供给进一步增加，下游采购消极以买涨不买跌为主，硅厂后点价模式带来套保抛压；去库幅度未较往年更大，整体维持弱势格局。",
+      "url": "https://file.iyanbao.com/pdf/01752-4755440f-97ac-4c48-889f-44d1626f845f.pdf",
+      "source": "国泰君安期货研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "工业硅：弱势格局延续",
+      "summary": "国泰君安期货指出，整体供增需弱，西北供给进一步增加，下游采购消极以买涨不买跌为主，硅厂后点价模式带来套保抛压；去库幅度未较往年更大，整体维持弱势格局。",
+      "url": "https://file.iyanbao.com/pdf/01752-4755440f-97ac-4c48-889f-44d1626f845f.pdf",
+      "source": "国泰君安期货研究"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-30",
+      "stance": "bearish",
+      "title": "工业硅：弱势格局延续",
+      "summary": "国泰君安期货指出，整体供增需弱，西北供给进一步增加，下游采购消极以买涨不买跌为主，硅厂后点价模式带来套保抛压；去库幅度未较往年更大，整体维持弱势格局。",
+      "url": "https://file.iyanbao.com/pdf/01752-4755440f-97ac-4c48-889f-44d1626f845f.pdf",
+      "source": "国泰君安期货研究"
+    },
+    {
+      "institution": "安泰科",
+      "date": "2026-10-29",
+      "stance": "neutral",
+      "title": "工业硅周评：现货跌后企稳，静待减产落地",
+      "summary": "本周主力2612自低位反弹，收8685元/吨周涨0.5%，全国综合价8865元/吨持平。西南停炉多推迟至10月底至11月初，减产“预期充分、落地未至”，多晶硅采购收缩压制上方，短期低位震荡。",
+      "url": "http://mp.weixin.qq.com/s?__biz=Mzg5Njg1MDk1Mg==&mid=2247512244&idx=1&sn=2e5e829c056aa0381f4ace563b963da3"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-28",
+      "stance": "neutral",
+      "title": "工业硅：盘面低位震荡，现货成交以期现为主",
+      "summary": "现货坚挺，低价货源消化后持货商上调基差，上下游博弈延续。成本与西南减产预期托底、下游减产压制盘面，趋势性行情需等待西南停炉与多晶硅减产实际落地共振。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-28/doc-iniwuefz9580398.shtml"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-10-27",
+      "stance": "bearish",
+      "title": "工业硅&多晶硅日报：复产传闻动摇减产逻辑，工业硅偏弱",
+      "summary": "硅煤止跌但市场传新疆大厂东部产区拟复产10台矿热炉，动摇四季度不复产预期；叠加多晶硅减产落地后需求大幅收缩，工业硅延续偏弱格局，现货升水抑制深跌。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b157a1b3eacf459f9ff1da374d76b117"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "工业硅&多晶硅周报：库存去化困难，双硅偏弱震荡",
+      "summary": "西南枯水期电价季节性上行、新疆某厂减产1台抬升成本，但多晶硅持续减产令原料需求有限，9月金属硅出口环比降16.83%压制需求预期，库存向下游转移偏慢，弱震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=58b3898022a24c546eea7af8248b6698"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "工业硅：下游需求减弱是价格下跌的核心原因",
+      "summary": "多晶硅龙头加速减产、青海装置超预期降负，硅片维持高库存仅刚需采购；有机硅铝合金无新增订单拉动。社会库存虽降1万吨仍高达42.2万吨，反弹空间被持续压缩。",
+      "url": "https://www.ccbfutures.com/main/a/20261026/79644.shtml"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-10-26",
+      "stance": "bearish",
+      "title": "工业硅：供需双弱且需求回落幅度更大，煤价转弱弱化成本支撑",
+      "summary": "工业硅四大主产区周产4.61万吨仅微降，需求端多晶硅降至2.1万吨、DMC降至4.22万吨明显下滑。宁夏硅煤与焦煤回落削弱下方支撑，枯水期电价上调支撑尚未完全显现。",
+      "url": "https://www.ccbfutures.com/main/a/20261026/79644.shtml"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-10-26",
+      "stance": "bullish",
+      "title": "工业硅：价格已运行至低位，成本支撑稳固有望企稳回升",
+      "summary": "当前供需平稳、暂无累库压力，需重点观察多晶硅减产进度与北方硅企复产空间。经历近期下跌后价格已处低位，电价上行背景下成本支撑依然稳固，预计后续有企稳回升空间。",
+      "url": "https://www.ccbfutures.com/main/a/20261026/79644.shtml"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-10-26",
+      "stance": "neutral",
+      "title": "工业硅：低价不售挺价心理明显，供需矛盾不突出",
+      "summary": "价格重心整体处于相对低位，厂家存在“低价不售”挺价心理，价格续跌更易触发减产保价，利润修复则套保意愿增强。供需矛盾暂不突出，预计维持震荡态势。",
+      "url": "https://www.ccbfutures.com/main/a/20261026/79644.shtml"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "工业硅周报：减产与成本支撑，反弹偏强震荡",
+      "summary": "核心矛盾为西南枯水期减产、电价抬升与硅煤石油焦走强的成本底部支撑，对抗下游偏弱与去库偏慢。供给北稳南减但尚未集中落地，社库与仓单小幅去化但绝对水平偏高，区间参考8200-8800元/吨。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b8643e76b5634d29b2c32c65e3c3ce55"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-10-25",
+      "stance": "bearish",
+      "title": "新能源及有色金属周报：基本面持续弱势，硅价承压下跌",
+      "summary": "主力2612周跌3.19%收8640元/吨。川滇减停产集中在月底尚未完全落地，多晶硅枯水期持续减产压制需求，有机硅降负、铝合金缺乏拉动。行业普遍亏损，价格已在成本线下方运行。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=96650318d373abceebe498d6fb15b0af"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "工业硅周报：持续去库与减产托底，但宏观情绪压制盘面",
+      "summary": "工业硅供需持续去库，西南枯水期减产及新疆未复产支撑基本面，但宏观与商品情绪悲观压制盘面，主力运行区间参考8200-8700元/吨，关注仓单注册节奏。",
+      "url": "https://www.mysteel.com/report/2610/7977A6851FE36AA8.html"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "工业硅：库存去化，区间运行8200-8700",
+      "summary": "上游未大量复产，西南枯水期面临减产驱动，月度供需仍处于去库态势；但宏观与商品情绪悲观，盘面偏弱运行为主，考虑煤价后市下跌驱动，预计工业硅运行区间8200-8700元/吨。",
+      "url": "https://www.nxny.com/report/view_6507540.html",
+      "source": "股票报告网/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "工业硅：库存去化，区间运行8200-8700",
+      "summary": "上游未大量复产，西南枯水期面临减产驱动，月度供需仍处于去库态势；但宏观与商品情绪悲观，盘面偏弱运行为主，考虑煤价后市下跌驱动，预计工业硅运行区间8200-8700元/吨。",
+      "url": "https://www.nxny.com/report/view_6507540.html",
+      "source": "股票报告网/国泰君安期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "工业硅&多晶硅产业周报:现货坚挺博弈减产预期",
+      "summary": "成本与西南减产预期托底、下游减产压制盘面，盘面难现趋势性行情，突破需等待西南停炉与多晶硅减产实际落地共振，短期维持紧平衡下震荡整理。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=90cfb2c3f185bcd7c23c7b3e266f5c5c",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-10-25",
+      "stance": "neutral",
+      "title": "[工业硅、多晶硅]_R3_周报_20261025",
+      "summary": "工业硅供需持续去库，西南枯水期减产及新疆未复产支撑基本面，但宏观情绪悲观压制盘面，预计主力合约运行于8200-8700元/吨。",
+      "url": "https://www.mysteel.com/report/2610/7977A6851FE36AA8.html",
+      "source": "websearch全网"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-10-23",
+      "stance": "neutral",
+      "title": "硅料期货周度策略：紧平衡延续，工业硅区间震荡",
+      "summary": "成本端支撑仍强，关注煤炭保供后价格走势；需求弱势但枯水期供应存在下调预期，供需大体紧平衡。开工炉数218台开炉率28.39%，下方支撑8000-8100，上方压力8900-9000。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=aae56bd6aa202cc8a298b0bdef2da4c6"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-10-16",
+      "stance": "bullish",
+      "title": "工业硅：西南枯水季减产在即，成本支撑较强",
+      "summary": "供需双弱，社会库存自高位下滑，工业硅贴近成本定价。西南枯水季即将减产、总体开工率维持低位；煤炭回落短期拖累节奏，但枯水期电价抬升后成本支撑较强。",
+      "url": "https://dy.163.com/article/L9C9JPCS05568W0A.html"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-10-16",
+      "stance": "neutral",
+      "title": "工业硅：供给收缩、需求减量并存，宽幅震荡为主",
+      "summary": "新疆云南减产致周产走低；10月多晶硅进入减产兑现阶段，若按传闻执行月度产量降2-2.5万吨。有机硅DMC与硅铝合金开工持稳。供需格局无超预期变化，加权合约参考8300-9250元/吨。",
+      "url": "https://dy.163.com/article/L9C9JPCS05568W0A.html"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "2026年工业硅-多晶硅季度报告",
+      "summary": "工业硅短期预计维持区间震荡，参考区间8400-9200元/吨；趋势性行情需等待多晶硅减产实质兑现及库存明确去库，远月合约建议逢高空单布局。",
+      "url": "https://www.glqh.com/u/cms/www/202610/150848166mxr.pdf",
+      "source": "国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "2026年工业硅-多晶硅季度报告",
+      "summary": "工业硅短期预计维持区间震荡，参考区间8400-9200元/吨；趋势性行情需等待多晶硅减产实质兑现及库存明确去库，远月合约建议逢高空单布局。",
+      "url": "https://www.glqh.com/u/cms/www/202610/150848166mxr.pdf",
+      "source": "国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "2026年工业硅-多晶硅季度报告",
+      "summary": "工业硅短期预计维持区间震荡，参考区间8400-9200元/吨；趋势性行情需等待多晶硅减产实质兑现及库存明确去库，远月合约建议逢高空单布局。",
+      "url": "https://www.glqh.com/u/cms/www/202610/150848166mxr.pdf",
+      "source": "国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "2026年工业硅-多晶硅季度报告",
+      "summary": "工业硅短期预计维持区间震荡，参考区间8400-9200元/吨；趋势性行情需等待多晶硅减产实质兑现及库存明确去库，远月合约建议逢高空单布局。",
+      "url": "https://www.glqh.com/u/cms/www/202610/150848166mxr.pdf",
+      "source": "国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "2026年工业硅-多晶硅季度报告",
+      "summary": "工业硅短期预计维持区间震荡，参考区间8400-9200元/吨；趋势性行情需等待多晶硅减产实质兑现及库存明确去库，远月合约建议逢高空单布局。",
+      "url": "https://www.glqh.com/u/cms/www/202610/150848166mxr.pdf",
+      "source": "国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "2026年工业硅-多晶硅季度报告",
+      "summary": "工业硅短期预计维持区间震荡，参考区间8400-9200元/吨；趋势性行情需等待多晶硅减产实质兑现及库存明确去库，远月合约建议逢高空单布局。",
+      "url": "https://www.glqh.com/u/cms/www/202610/150848166mxr.pdf",
+      "source": "国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-15",
+      "stance": "neutral",
+      "title": "2026年工业硅-多晶硅季度报告",
+      "summary": "工业硅短期预计维持区间震荡，参考区间8400-9200元/吨；趋势性行情需等待多晶硅减产实质兑现及库存明确去库，远月合约建议逢高空单布局。",
+      "url": "https://www.glqh.com/u/cms/www/202610/150848166mxr.pdf",
+      "source": "国联期货"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-10-14",
+      "stance": "bearish",
+      "title": "2026年四季度报告：供给收缩不确定，多晶硅减产是最大下行风险",
+      "summary": "西南枯水期减产确定性较强但西北复产可能形成对冲；多晶硅10月后产量或降至10万吨以下，需求面临滑坡风险。社库仍处历史高位压制上行，短期区间8400-9200，远月逢高布局空单。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=fcb61d72963bc8972500d0d3afa3dd14"
+    }
+  ]
+}
