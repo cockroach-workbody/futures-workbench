@@ -1,6 +1,6 @@
 {
   "code": "TA",
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-02",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货资讯 + 多源保留",
   "views": [
     {
@@ -52,76 +52,112 @@
       "url": "https://www.fxbaogao.com/detail/5795083"
     },
     {
-      "institution": "东海期货",
-      "date": "2026-11-24",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "PTA机构观点(奇货可查)",
-      "summary": "原料价格下行，PTA期现割裂持续，盘面维持弱势，基差继续维持750，加工费反弹至1000元左右；下游开工小幅反弹至79.7%，但库存仍维持小幅过剩并进一步累积，反弹空间有限；短期维持中位震荡，等待原油方向底部支撑确认，中期宽幅区间格局不改。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=PTA"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-24",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "PTA机构观点(奇货可查)",
-      "summary": "短期加工费震荡偏强，绝对价格主要跟随原油和PX；PTA供给侧检修装置重启，短期处于累库阶段；后续若PX紧缺导致PTA负荷下调，年底有概率转为去库；12月预期跟随PX检修供需格局走强，加工费有较强支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=PTA"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "PTA机构观点(奇货可查)",
-      "summary": "PTA处利润改善、需求端边际回升、供应增量明显释放阶段；上周PTA开工提升6.7个百分点至80.2%，多套装置重启；当前加工费高位，需关注供应端超预期回归；需求端聚酯开工提升但提负及补库空间有限，短纤及瓶片库存累积，长丝库存高位累库，聚酯利润承压，终端纺织弱势；PTA小幅累库延续，社会库存环比累积3.4万吨至147.3万吨，下游聚酯工厂TA库存偏高，补库动能弱；关注逢高做空加工费机会；绝对价格受成本端及地缘扰动，波动较大。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PTA"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "PTA机构观点(奇货可查)",
-      "summary": "原油高位波动但PX对PTA拉动有限，加工费中性，成本支撑不强；前期检修装置复产，行业开工抬升，供给增量释放；下游聚酯处于淡季，织造订单不足，库存累库预期，供需宽松格局未改。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PTA"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "intensity": "弱",
-      "title": "PTA机构观点(奇货可查)",
-      "summary": "供应快速回归，需求端聚酯负荷回升；回升驱动是前期减产装置复产和加工费修复，而非终端订单改善，持续性存疑；整体累库方向未改，但现货基差偏强，近端存在一定支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=PTA"
-    },
-    {
       "institution": "南华期货",
-      "date": "2026-11-23",
+      "date": "2026-12-02",
       "stance": "neutral",
       "intensity": "中等",
       "title": "PTA机构观点(奇货可查)",
-      "summary": "原油成本重心下移，但PTA现货基差及加工费持续走强；大型装置重启使供应增量逐步兑现，聚酯端同步提负；现货可流通货源有限及后期检修预期支撑近端；终端织造及加弹开工偏低，订单改善有限制约上行。",
+      "summary": "12月部分大型装置存在检修预期；当前开工负荷相对稳定，社会库存小幅回升，现货回落，基差及加工费同步收窄；聚酯负荷约80%，但终端织造和加弹走弱，部分长丝、瓶片减产，需求存在下降压力。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PTA"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-11-23",
+      "institution": "五矿期货",
+      "date": "2026-12-02",
       "stance": "neutral",
       "intensity": "中等",
       "title": "PTA机构观点(奇货可查)",
-      "summary": "PTA负荷处于高位，加工费高企，装置检修可能推迟；聚酯负荷短期维持供需偏紧，但缺乏终端订单承接，高负荷随时可能停止；短期PTA绝对价格跟随成本呈底部宽幅震荡。",
+      "summary": "PTA加工费处于历史高位，供应存边际收缩预期，逸盛大连600万吨计划内降负；当前现货加工费刷新历史新高，与供应端收缩矛盾较大，需关注供应超预期回归；聚酯综合利润触及历史极低值但开工持续提升，下游大幅补库概率低；上周PTA小幅累库，供需紧平衡下平库及去库概率较大，短期盘面或震荡偏强，观望为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PTA"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "装置陆续重启，负荷回升，供应震荡回升；下游聚酯开工率继续回升但上方空间预计有限，供需趋于宽松压制价格；低库存现实对价格形成支撑；价格跟随成本震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PTA"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "PTA供需基本面偏弱，淡季累库预期压制价格弹性；短期绝对价格仍主要跟随原油及PX波动；预计维持宽幅震荡、阶段性偏强。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=PTA"
     },
     {
-      "institution": "国联期货",
-      "date": "2026-11-20",
-      "stance": "bullish",
+      "institution": "东海期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "原料价格继续回升，PTA期现割裂持续，盘面向现货靠拢，基差小幅回落；加工费仍保持1400元左右高位，下游开工小幅反弹至80.2%；短期PTA库存仍维持小幅过剩格局，库存进一步累积，反弹空间有限，但后期或维持供需平衡；短期维持中位震荡，等待原油中期方向清晰，宽幅区间格局不改。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=PTA"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "成本端原油高位波动、PX联动，但对PTA拉动有限，加工费中性，成本支撑不强；前期检修装置陆续复产，行业开工抬升，供给增量释放；下游聚酯处传统淡季，织造订单不足、开工低位、产销偏弱；库存存在累库预期，现货基差偏弱，供需宽松格局未改，反弹空间受限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PTA"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
       "intensity": "弱",
       "title": "PTA机构观点(奇货可查)",
-      "summary": "成本端原油拖累将减弱，价格有望企稳回升；PTA后期装置检修预期较强，基差明显走强；但PTA开工率显著上升、累库加快，供需变动偏空，故仅建议轻仓做多。",
+      "summary": "短期现货流动性偏紧，基差较高；PTA开工负荷较高、处于累库阶段，但后续PX紧缺可能带来PTA负荷下调；若检修增加，年底有概率转为去库格局；聚酯端负荷短期见顶，后续淡季叠加加工费承压，预期负荷下滑；加工费震荡偏强，后续供需格局有支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=PTA"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "供应端重启已兑现，12月检修预期偏浓，但加工费高位检修动力或下降；需求端聚酯负荷提升，但终端织造低开工决定聚酯提负或难以持续；单边价格主要受原油地缘波动主导。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=PTA"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-01",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "报告交易策略建议多瓶片空PTA，PTA作为空头配置。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=PTA"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-11-27",
+      "stance": "bullish",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "PTA供需变动偏多，成本端对价格的利空影响明显减弱；PTA基差明显走强，高基差对价格形成支撑；PTA开工率下降，但周均开工率提升、周产量上升，累库速度仍较快；PTA现货加工费显著扩大，预计难长期维持；终端纺织服装原料需求仍偏弱，需警惕冲高回落风险。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=PTA"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-11-27",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "PTA跟随成本原油回落；12月预期检修增加，需求端聚酯提负，供需累库压力不大；低库存下货源偏紧，基差高位；聚酯现金流压缩、终端订单有限，需求偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=PTA"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-20",
+      "stance": "bullish",
+      "intensity": "中等",
+      "title": "PTA机构观点(奇货可查)",
+      "summary": "北方寒潮影响装船，华东短期流通货源偏紧，即期现货稀缺；PX原料偏紧、TA检修重启装置负荷爬坡、TA工厂惜售、聚酯开工提升，加剧近端货源偏紧；10月PTA出口大幅超预期，近端累库时间点后移，基差月差现货加工费走强；12—1月华东部分装置存在检修预期，远期供给恢复兑现可能延后；在油价不大跌情况下PTA2701价格或震荡偏强，盘面加工费有向现货靠拢修复动力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=PTA"
     },
     {
       "institution": "上海东亚期货",
@@ -151,58 +187,67 @@
       "source": "慧博投研资讯/国投期货"
     },
     {
-      "institution": "申银万国",
-      "date": "2026-11-19",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "PTA机构观点(奇货可查)",
-      "summary": "供应端装置重启与检修并存，负荷阶段性回落后再回升，整体供应震荡回升；下游聚酯利润修复、装置重启提负，开工率震荡回升，但供需面趋于宽松对价格形成压制；库存偏低对价格形成支撑；PTA价格主要跟随成本波动，地缘局势仍有不确定性。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PTA"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-19",
-      "stance": "bullish",
-      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
-      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
-      "source": "新浪财经/广发期货"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-19",
-      "stance": "bullish",
-      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
-      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
-      "source": "新浪财经/广发期货"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-19",
-      "stance": "bullish",
-      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
-      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
-      "source": "新浪财经/广发期货"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-19",
-      "stance": "bullish",
-      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
-      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
-      "source": "新浪财经/广发期货"
-    },
-    {
-      "institution": "紫金天风",
-      "date": "2026-11-18",
+      "institution": "上海东亚期货",
+      "date": "2026-11-20",
       "stance": "bearish",
-      "intensity": "中等",
-      "title": "PTA机构观点(奇货可查)",
-      "summary": "地缘反复，成本波动大，短期受成本影响偏大；PTA供需变化不大，周内供应检修略增，但预期后续检修下降、平衡转松；下游需求偏弱，聚酯负荷偏低，织造负荷低位，产业链主动去库存预期高；PTA低库存但预期小幅累库，供需边际小幅走弱。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=PTA"
+      "title": "上海东亚期货-能源化工周报—PX､PTA､乙二醇､短纤-261120",
+      "summary": "PTA周度供增需增且供给增速偏快，环比小幅累库；加工费急剧上升至绝对高位、估值偏高，聚酯端库存压力回升、利润下降，需求整体偏弱，产业链利润集中在PTA，远月压力相对较大。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=4806fab8c22379fa392aba34f5b1164e",
+      "source": "慧博投研资讯/上海东亚期货"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "招商期货-商品期货早班车-261120:PTA逢高沽空加工费为主",
+      "summary": "PX国产供应缓慢提升、进口维持低位，调油需求走弱；PTA国产供应受制于原料维持偏低但多套装置计划重启，供应增加。聚酯开工边际提升但下游走弱、淡季负反馈或加剧。PX紧平衡、PTA累库，逢高沽空加工费，单边谨慎参与。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=48909ab7d0462f7af52128371c21776b",
+      "source": "慧博投研资讯/招商期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "国投期货-化工日报-261120:PX和PTA供需预期趋弱,逢高偏空对待",
+      "summary": "油价企稳，PX和PTA价格反弹；PX周内停车检修和重启并存、产能利用率小幅下滑，PTA装置重启、周度负荷提升，短期原料下跌及聚酯提负使加工差修复明显。中期需求转弱预期下PX和PTA供需趋弱，逢高偏空对待。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=33a623234576b8e19390a14f0b0c2789",
+      "source": "慧博投研资讯/国投期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-19",
+      "stance": "bullish",
+      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
+      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-19",
+      "stance": "bullish",
+      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
+      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-19",
+      "stance": "bullish",
+      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
+      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-19",
+      "stance": "bullish",
+      "title": "PTA:短期加工费震荡偏强,价格跟随原油震荡,后续格局有望转强",
+      "summary": "PTA开工降至68.4%处五年同期低位，短期处于累库阶段，但后续因PX紧缺有较大负荷下调可能、年底有概率转去库；加工费震荡偏强，绝对价格跟随原油与PX，12月预期跟随PX检修供需走强，关注TA-EG逢低做扩与1-5正套。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqei4357201.shtml",
+      "source": "新浪财经/广发期货"
     },
     {
       "institution": "长江期货",
@@ -624,6 +669,15 @@
       "stance": "neutral",
       "title": "PTA:地缘存不确定性,累库压制反弹——TA701高位震荡运行为主",
       "summary": "美国淡化对伊打击预期、供应风险溢价回吐,但霍尔木兹通航不稳、地缘扰动仍存；PTA开工72.25%,江浙织造综合开工降至48%同比-27%。累库预期压制,TA701高位震荡运行为主。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-15/doc-iniyuyiy9689158.shtml",
+      "source": "新浪财经/华安期货"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "PTA:地缘存不确定性,累库压制反弹——TA701高位震荡运行为主",
+      "summary": "美国淡化对伊打击预期、供应风险溢价回吐，但霍尔木兹通航不稳、地缘扰动仍存；PTA开工72.25%，江浙织造综合开工降至48%同比-27%。累库预期压制，TA701高位震荡运行为主。",
       "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-15/doc-iniyuyiy9689158.shtml",
       "source": "新浪财经/华安期货"
     },
@@ -1501,6 +1555,33 @@
       "source": "新浪财经/市场资讯"
     },
     {
+      "institution": "东海期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "PTA短期维持中位震荡",
+      "summary": "油价大幅下行带动化工共振回落，基差跌至430、加工费450元左右、下游开工反弹至76.2%，库存维持小幅过剩并进一步累积。短期维持中位震荡，等待原油支撑显现。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmka6109432.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-05",
+      "stance": "bearish",
+      "title": "预计短期PTA偏弱震荡为主",
+      "summary": "终端偏弱，PTA供需维持累库，地缘因素对原料扰动较大，预计短期PTA偏弱震荡为主，关注地缘动态及装置动态。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmka6109432.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "PTA短期观望为主",
+      "summary": "供应短期回升但需求弹性不足，供需差或逐步扩大，加工费回落压制提负意愿；PX较PTA偏紧但调油逻辑走弱，短期观望为主，后续跟踪装置提负节奏。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmka6109432.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
       "institution": "银河期货",
       "date": "2026-11-04",
       "stance": "neutral",
@@ -1965,6 +2046,24 @@
       "stance": "neutral",
       "title": "低加工费与成本托底限制深跌,短期价格高位宽幅震荡",
       "summary": "百宏停车检修确认但供应净回归方向未改,检修仅阶段性放缓累库；终端订单走弱、补库刚需为主,原油地缘支撑仍在。低加工费与成本托底限制深跌,TA2701短期关注6537阻力位。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bgrds.html",
+      "source": "新浪网/市场资讯"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "库存端压力显著 PTA期货下行空间可能进一步打开——需求仍是主要拖累",
+      "summary": "PX供应宽松、加工费修复后装置存复产可能，供给收缩未必快于需求回落；11月纺织淡季、长丝成品高库存、聚酯开工低位，脉冲反弹缺乏持续性，建议谨慎对待。",
+      "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bgrds.html",
+      "source": "新浪网/市场资讯"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "PTA供需双增但供大于需格局未改,若累库延续下行空间或进一步打开",
+      "summary": "上周PTA供需双增但供大于需，行业库存与厂内库存持续累积、仓单上升、基差下降，加工利润承压；当前库存绝对值仍处季节性低位，短期加工利润不过分压缩，但累库延续则下行空间打开。",
       "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bgrds.html",
       "source": "新浪网/市场资讯"
     },
@@ -2809,6 +2908,51 @@
       "stance": "bearish",
       "title": "PTA预期供需双增,但聚酯端负荷低位,平衡表累库",
       "summary": "PTA预期供需双增,但聚酯端负荷依旧处于低区间运行,现货依旧相对宽松,平衡表累库,偏空看待。",
+      "url": "https://m.10jqka.com.cn/20261102/c681352470.shtml",
+      "source": "同花顺/创元期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "预计PTA价格跟随成本偏强运行",
+      "summary": "供需趋于宽松压制价格，但库存偏低和成本偏强形成支撑；装置重启、负荷回升至72.2%，聚酯利润修复、开工有回升预期，预计价格跟随成本偏强运行。",
+      "url": "https://m.10jqka.com.cn/20261102/c681352470.shtml",
+      "source": "同花顺/申银万国期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-02",
+      "stance": "bullish",
+      "title": "PTA市场高位偏强震荡,建议震荡偏多思路",
+      "summary": "PTA市场高位偏强震荡，建议以震荡偏多思路对待。",
+      "url": "https://m.10jqka.com.cn/20261102/c681352470.shtml",
+      "source": "同花顺/国信期货"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "供应回升而需求走弱,基本面边际转弱,进入累库格局",
+      "summary": "PTA当前供应回升而需求走弱，基本面边际转弱，进入累库格局，预计高位宽幅震荡。",
+      "url": "https://m.10jqka.com.cn/20261102/c681352470.shtml",
+      "source": "同花顺/新湖期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "PTA累库趋势明确,限制PTA价格向上弹性",
+      "summary": "PTA累库趋势明确，限制价格向上弹性，偏空看待。",
+      "url": "https://m.10jqka.com.cn/20261102/c681352470.shtml",
+      "source": "同花顺/光大期货"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "PTA预期供需双增,但聚酯端负荷低位,平衡表累库",
+      "summary": "PTA预期供需双增，但聚酯端负荷依旧处于低区间运行，现货依旧相对宽松，平衡表累库，偏空看待。",
       "url": "https://m.10jqka.com.cn/20261102/c681352470.shtml",
       "source": "同花顺/创元期货"
     },

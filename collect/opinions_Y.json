@@ -1,8 +1,89 @@
 {
   "code": "Y",
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-02",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 叩富问财 / 慧博投研资讯 / 新浪财经 / 曲合网 + 多源保留",
   "views": [
+    {
+      "institution": "格林大华",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "intensity": "中等",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "中国采购美豆提振美豆出口需求，美豆期价大幅上涨并关注1280美分突破；国际油价隔夜大涨，与美豆上涨共同提振美豆油走强；国内大豆供应不均，进口巴西大豆通关时间延长，部分油厂缺豆停机，豆油产量减少；美国大豆进口关税高，油厂压榨成本偏高，对基差报价有支撑；植物油板块分化，豆油和菜籽油偏强，偏多对待。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "油厂开机抬升、商业库存转为累积，粕强油弱格局对豆油形成额外压制；原油大涨带动油脂止跌反弹，但反弹与国内基本面背离；支撑主要来自美豆成本端，短期相对偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "国内油脂震荡运行，豆油跟随油脂板块区间震荡；三大油脂库存同比增加，豆油库存增加，库存压力对价格形成压制；油脂多空交织，后市继续关注地缘冲突、进口成本变化以及终端消费情况；菜籽油涨幅超过豆油和棕榈油，豆油相对表现偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "产地棕油进入减产季、印尼DSI加征棕油出口手续费、美豆出口压榨需求强劲、国内豆棕油库存拐点即将出现等利多刺激短期反弹；马来棕油及国内豆棕油库存仍高、去化需时间，南美新作播种偏快、丰产预期限制上方空间；豆油处中间位置，跟随油脂整体运行；原油溢价、厄尔尼诺滞后减产和生柴利多中长期支撑，等待库存去化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "豆油市场供应仍较宽松，豆棕现货价差已修复，性价比优势降低，下游需求表现较平淡，工厂继续执行合同为主，催提现象仍较多；豆油收储落地后逐步缓解高库存的悲观情绪，并为豆油现货与近月合约提供底部支撑；豆油高库存压力与现货抗跌情绪继续拉锯。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "中国买家继续采购美国大豆，CBOT大豆与豆油上涨，对国内油脂有支撑；美国豆油库存预估上升，自身基本面存在利空；国内工厂豆油库存变动不大，市场供需格局变动不大；主力1月合约在8600元附近窄幅震荡调整。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "短线受宏观偏鹰以及原油价格下跌影响，油脂价格再度转弱；中期全球生物柴油消费量增加，若干旱导致明年二季度后棕榈油出现实质性减产，油脂价格仍有上涨可能。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "夜盘豆菜油偏强震荡；马棕产量环比下滑但出口放缓，产地高库存压力缓解仍需时间；预计短期近月油脂价格仍面临压力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E8%B1%86%E6%B2%B9"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-27",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "豆油机构观点(奇货可查)",
+      "summary": "目前大豆供应较为充足，油厂压榨量预计维持偏高水平，豆油库存处于同期高位；国内弱的基本面短期难以改变，豆油缺乏明显上行驱动；市场预期大豆通关有所延迟，未来几个月大豆到港逐渐下降，豆油或逐渐小幅去库；短期震荡区间或在8300-8600。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
+    },
     {
       "institution": "中泰期货",
       "date": "2026-11-24",
@@ -13,78 +94,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
     },
     {
-      "institution": "格林大华",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "油脂供应过剩预期加强，国际油价承压、美元走强，外盘豆油跌破60美分后有进一步下跌空间；国内豆油供应充足、市场销货困难，基差报价未全面上涨；油厂理论榨利亏损对基差形成一定支撑，豆油相对棕榈油抗跌。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "短线受宏观偏鹰以及原油价格下跌影响，油脂价格再度转弱；中期全球生物柴油消费量增加；若明年二季度后棕榈油出现实质性减产，油脂价格仍有上涨可能。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "intensity": "弱",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "美国10月生物柴油掺混积分生成数量下降，豆油工业用量减少；国内工厂开机率下降但提货量有限，豆油库存增加；现货基差报价承压，基本面再度转空；美元走软提振CBOT大豆和豆油，限制下跌空间。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "intensity": "弱",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "原油偏弱、宏观情绪较弱，马来及国内棕油高位库存去化需要时间；南美豆播种顺利，国内远月菜油供应压力增大；但产地棕油进入减产季、美豆出口好转、国内豆棕油供应压力边际好转，支撑底部。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-23",
-      "stance": "bullish",
-      "intensity": "弱",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "豆油市场供应仍较宽松，豆棕现货价差修复后性价比优势降低，下游需求平淡；中储粮油脂公司多次竞价采购进口大豆原油，收储落地逐步缓解高库存悲观情绪，为现货与近月合约提供底部支撑；豆油库存去化与现货抗跌支撑下，基差预计窄幅震荡，下行空间受限且逐步企稳。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "豆油在收储与去库预期下相对抗跌；国内豆油商业库存供应充裕，但部分大豆开机推迟叠加收储，10月供应过剩压力缓解；美豆报告利多出尽后成本端托底弱化；豆棕价差转正，豆油已稳定站上棕榈油上方。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-23",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "宏观利空施压，美元走高引发大宗商品普跌，油脂油料再次下挫；豆油创新低，终端观望为主、谨慎采购；油粕去库不理想，需求低迷；豆类市场或维持偏弱震荡走势。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "市场预期大豆通关有所延迟，未来几个月大豆到港将逐渐下降，豆油逐渐小幅去库；目前大豆供应较为充足，油厂压榨量预计维持偏高水平，豆油库存处于同期高位，国内弱的基本面短期难以改变；豆油基差稳中有增，但市场成交清淡，预计短期基差上行空间有限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9"
-    },
-    {
       "institution": "长安期货",
       "date": "2026-11-20",
       "stance": "bearish",
@@ -155,6 +164,15 @@
       "summary": "目前豆油市场供应仍较宽松，豆棕现货价差已修复、性价比优势降低，下游需求较平淡，但豆油收储机制启动，预计下方价格仍有支撑、下行空间受限。",
       "url": "https://m.10jqka.com.cn/20261118/c681931354.shtml",
       "source": "同花顺财经"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "豆油基本面宽松震荡：大越期货称Y2701在8500-8900区间震荡",
+      "summary": "MPOA月报显示马棕10月产量环比增5.53%至201万吨、出口增73.5%至165万吨、月末库存增3.14%至362.1万吨，报告稍偏多、库存数据低于预期；豆油现货8700、基差110升水期货，豆油商业库存148.73万吨偏空，期价运行在20日均线下；油脂价格震荡整理、国内基本面宽松，豆油Y2701在8500-8900附近区间震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcvuz1040866.shtml",
+      "source": "新浪财经"
     },
     {
       "institution": "大越期货",
@@ -445,6 +463,105 @@
       "source": "叩富问财"
     },
     {
+      "institution": "银河期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "豆油增仓下行2.29%、跌破8600元：银河期货称震荡运行",
+      "summary": "目前大豆供应较为充足、油厂压榨量预计维持偏高水平、豆油库存处于同期高位，国内弱的基本面短期难以改变，豆油维持震荡运行。截至11月13日全国豆油商业库存146.79万吨、处历史同期显著偏高水平。",
+      "url": "https://www.quheqihuo.com/news/202611174502469.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "豆油增仓下行2.29%、跌破8600元：南华期货关注去库与收储托底",
+      "summary": "强调去库预期和收储的托底作用，倾向于将当前价位视为区间运行的下沿区域。机构共识为短期震荡偏弱，分歧在于节奏与底部。",
+      "url": "https://www.quheqihuo.com/news/202611174502469.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "豆油增仓下行2.29%、跌破8600元：中金财富侧重外盘驱动",
+      "summary": "更侧重外盘驱动和原油拖累的持续性，对反弹空间的评估更为谨慎。机构共识短期震荡偏弱，中期关注远月合约去库预期兑现中的估值修复窗口及豆棕、豆菜价差结构性机会。",
+      "url": "https://www.quheqihuo.com/news/202611174502469.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "安粮期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "豆油增仓下行2.29%、跌破8600元：安粮期货谨慎看待反弹",
+      "summary": "更侧重外盘驱动和原油拖累的持续性，对反弹空间评估较为谨慎，短期以观望或区间思路对待，不宜在急跌后追空，也不宜在缺乏原油企稳信号的情况下抄底。",
+      "url": "https://www.quheqihuo.com/news/202611174502469.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "首创期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "豆油增仓下行2.29%、跌破8600元：首创期货不建议单边追涨杀跌",
+      "summary": "明确提示不建议单边追涨杀跌，本质上是在承认方向偏弱的同时，否定流畅单边行情的可能性。",
+      "url": "https://www.quheqihuo.com/news/202611174502469.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "三立期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "豆油增仓下行2.29%、跌破8600元：三立期货区间思路",
+      "summary": "机构共识短期震荡偏弱，以区间思路对待；中期关注远月合约在去库预期逐步兑现过程中的估值修复窗口，以及豆棕价差、豆菜价差的结构性机会。",
+      "url": "https://www.quheqihuo.com/news/202611174502469.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "豆油增仓下行2.29%、跌破8600元：兴业期货区间对待",
+      "summary": "库存维度截至11月13日全国豆油商业库存146.79万吨、处历史同期显著偏高；需求维度下游餐饮需求疲软、现货成交以刚需为主，对盘面反弹认可度有限；短期以观望或区间思路对待为宜。",
+      "url": "https://www.quheqihuo.com/news/202611174502469.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "豆油：11月17日多家期货公司晨报观点汇总：广州期货宽幅震荡",
+      "summary": "油脂库存同比增20.25%、高库存弱消费利空，但厄尔尼诺、生物柴油政策及印度进口环比增7%提供支撑，预计豆油宽幅震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3535256.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "豆油：11月17日多家期货公司晨报观点汇总：光大期货跟随外盘回落",
+      "summary": "马来西亚棕榈油库存高企且减产幅度收窄、出口环比下滑，国内油脂总库存高位，豆油跟随外盘回落，终端消费谨慎、价格承压。",
+      "url": "https://licai.cofool.com/user/guide_view_3535256.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-17",
+      "stance": "bullish",
+      "title": "豆油：11月17日多家期货公司晨报观点汇总：混沌天成偏多",
+      "summary": "美豆产量及期末库存预期下调，印度豆油进口环比增7%，中储粮收储及EPA生物燃料掺混提议利多，国内豆油库存环比降2.6%。",
+      "url": "https://licai.cofool.com/user/guide_view_3535256.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "豆油：11月17日多家期货公司晨报观点汇总：正信期货中性",
+      "summary": "豆棕价差倒挂、棕榈油成交清淡、豆油库存126万吨；美豆压榨旺盛但南美缺乏天气题材、原油回落限制反弹，连豆油止涨回落。",
+      "url": "https://licai.cofool.com/user/guide_view_3535256.html",
+      "source": "叩富问财"
+    },
+    {
       "institution": "先锋期货",
       "date": "2026-11-16",
       "stance": "neutral",
@@ -569,6 +686,15 @@
       "summary": "USDA报告给予豆油成本端支撑，但11月进口大豆到港950万吨、12月960万吨均处高位，高开机率持续、豆油库存压力持续；豆棕价差修复刺激棕榈油替代，现货缺乏驱动，上方空间有限。",
       "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-15/doc-iniyuyiy9688695.shtml",
       "source": "新浪财经"
+    },
+    {
+      "institution": "宝城期货",
+      "date": "2026-11-15",
+      "stance": "neutral",
+      "title": "宝城期货油脂周报：美农和马棕双报告落地，油脂修复性反弹",
+      "summary": "USDA与MPOB关键报告落地后，市场对前期过度悲观情绪修正、马棕库存低于预期带来成本端修复；但国内弱现实仍未扭转，豆油库存升至150万吨以上高位、大豆到港充裕、油厂开机率维持高位，高压榨与储备成交偏弱共同制约反弹空间。豆油反弹更多为超跌修复与成本驱动，高库存与供应宽松格局难改，短期以震荡为主、反弹高度受限。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=f02b68f1c4e96df8b69644b7573c3a4a",
+      "source": "慧博投研资讯"
     },
     {
       "institution": "国信期货",
@@ -587,15 +713,6 @@
       "summary": "USDA与MPOB关键报告落地后，市场对前期过度悲观情绪修正、马棕库存低于预期带来成本端修复；但国内弱现实仍未扭转，豆油库存升至150万吨以上高位、大豆到港充裕、油厂开机率维持高位，高压榨与储备成交偏弱共同制约反弹空间。豆油反弹更多为超跌修复与成本驱动，高库存与供应宽松格局难改，短期以震荡为主、反弹高度受限。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=f02b68f1c4e96df8b69644b7573c3a4a",
       "source": "慧博投研资讯"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "豆油机构观点(奇货可查)",
-      "summary": "夜盘豆油震荡收跌，油脂板块内部走势分化；菜棕油偏强震荡，豆油未获得明确方向驱动。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E8%B1%86%E6%B2%B9"
     },
     {
       "institution": "银河期货",

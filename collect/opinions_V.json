@@ -1,6 +1,6 @@
 {
   "code": "V",
-  "as_of": "2026-11-24",
+  "as_of": "2026-12-02",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 同花顺期货通/光大期货 / 同花顺期货通/兴业期货 / 同花顺期货通/广州期货 / 同花顺期货通/正信期货 / 同花顺期货通/银河期货 / 同花顺财经/广州期货 / 慧博投研资讯/中辉期货 / 慧博投研资讯/冠通期货 / 慧博投研资讯/大越期货 / 新浪财经/市场资讯 / 生意社 + 多源保留",
   "views": [
     {
@@ -13,57 +13,102 @@
     },
     {
       "institution": "中泰期货",
-      "date": "2026-11-24",
-      "stance": "neutral",
-      "intensity": "中等",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "intensity": "弱",
       "title": "PVC机构观点(奇货可查)",
-      "summary": "近期回调受乙烯-原油产业链带动，核心是中东战争预期转变；电石法增产不及预期，综合利润偏差，限制下跌幅度；供需矛盾未改，短期转入震荡思路，不宜过分看空。",
+      "summary": "焦煤等煤炭系列品种价格反弹，带动市场情绪转好，PVC价格跟随反弹；电石法增产不及预期，PVC去库顺畅，自身存在反弹条件；综合利润偏差对价格有支撑，但国内需求仍不好，不宜过分看涨，反弹空间受限。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=PVC"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-11-24",
+      "institution": "南华期货",
+      "date": "2026-12-02",
       "stance": "neutral",
       "intensity": "中等",
       "title": "PVC机构观点(奇货可查)",
-      "summary": "电石法开工率降低，供应小幅收缩；两种工艺深度亏损形成成本支撑，但氯碱一体化仍有盈利；终端需求缺乏实质改善，社会库存窄幅去库但提振偏弱。",
+      "summary": "低供应和去库态势对价格仍有支撑，震荡区间较前期上移；内需持续疲弱，上方压力逐步增加，市场对去库本质和需求恢复存疑；中期核心矛盾仍是内需偏弱，供需双弱格局未改，尚不能定性为趋势反转。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PVC"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PVC机构观点(奇货可查)",
+      "summary": "基本面边际改善，供应端开工小幅调降且12月仍有新增检修，近端供应边际收紧；按检修计划推算去库或持续至1月初，仓单持续去化、成本支撑偏强；内需受地产拖累难有实质改善，出口仍偏低且印度反补贴初裁带来关税风险；当前行情演化仍缺乏驱动，短期观望为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PVC"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PVC机构观点(奇货可查)",
+      "summary": "PVC上游依旧处于亏损状态，检修结束重启后装置开工负荷提升预计有限，低供应格局仍将延续；需求端延续季节性走弱，12月国内北方施工基本停滞，管型材需求进一步回落；出口受印度限制低价PVC进口，同比无亮眼表现，总需求较11月走弱；12月供应预期趋稳，国内需求走弱，预计PVC价格维持震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=PVC"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "PVC机构观点(奇货可查)",
+      "summary": "电石法开工率降低、乙烯法持平，供应小幅收缩；两种工艺深度亏损形成成本支撑；山东综合氯碱利润为正，一体化装置仍有盈利，削弱单一PVC亏损对供应的挤出效应；房地产新开工有限，终端软硬制品开工边际恢复但力度偏弱，社会库存窄幅去库提振有限，预计主力4600-5300区间运行。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PVC"
     },
     {
       "institution": "广发期货",
-      "date": "2026-11-24",
+      "date": "2026-12-02",
       "stance": "neutral",
       "intensity": "弱",
       "title": "PVC机构观点(奇货可查)",
-      "summary": "国内PVC供应预期增加，但需求仍无好转迹象；内需低迷，外需竞争压力增加；成本端仍有支撑，需关注能源端波动；短期预计PVC现货市场维持区间震荡整理。",
+      "summary": "国内PVC市场受上游能源成本波动引导，成本性推动价格走高；供需维持双弱格局，供应修复短期内较弱；需求亮点依然集中在外贸，但对市场价格影响偏弱；社会库存环比减少，对价格形成一定支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=PVC"
     },
     {
-      "institution": "五矿期货",
-      "date": "2026-11-24",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "PVC机构观点(奇货可查)",
-      "summary": "基本面边际改善态势延续，供应端开工持稳且12月仍有新增检修计划，近端供应边际收紧；按检修计划推算后续仍存去库预期，仓单持续去化；内需受地产拖累难有实质性改善，出口支撑有限且关税风险抬升；电石价格提涨强化成本支撑，氯碱一体化利润接近历史低值，预计当前下跌空间有限，短期观望为主。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PVC"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
+      "institution": "紫金天风",
+      "date": "2026-11-27",
+      "stance": "bullish",
       "intensity": "中等",
       "title": "PVC机构观点(奇货可查)",
-      "summary": "低供应及去库态势对价格仍有支撑，震荡区间较前期上移；内需持续疲弱，上方压力逐步增加；去库本质及需求恢复仍存疑，供应恢复与库存路径是后续风险；纯靠减产检修无法形成趋势性驱动，供需双弱格局仍在。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PVC"
+      "summary": "原油下跌叠加宏观较弱，盘面大幅回调，但报告对PVC不悲观；电石法可复产装置推迟复产，乙烯法开工率很低，供给端压力有限；下游管材、型材开工下滑，出口报价走弱、成交一般，需求端偏空；价格下跌后成交环比好转，产业链库存降低，低利润和亏损对估值有支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=PVC"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-11-23",
+      "institution": "大越期货",
+      "date": "2026-11-20",
       "stance": "neutral",
-      "intensity": "中等",
-      "title": "PVC机构观点(奇货可查)",
-      "summary": "PVC供应维持低位，电石法开工提升、乙烯法开工下降，预计产量变动不大；内需逐步放缓，出口增量不多；库存同比降幅较多，基差和月差结构在国内供应收缩背景下逐步恢复，估值有所修复；预计PVC价格维持震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=PVC"
+      "title": "大越期货-PVC期货早报-261120:供需双弱下区间震荡",
+      "summary": "样本企业产能利用率59.86%环比微降，下游整体开工40.18%环比-0.41pct、低于历史平均；电石法利润-298元/吨、乙烯法-914元/吨亏损扩大。厂内库存19.54万吨环比+2.29%、社会库存33.64万吨环比-3.35%。PVC2701参考4727-4843区间震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=bec151b1cc1ac66475f46b24e1707eec",
+      "source": "慧博投研资讯/大越期货"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "冠通期货-PVC日报:震荡运行-261120",
+      "summary": "德州实华、山西榆社、山东鲁泰等检修或降负，PVC开工率环比-0.27pct至59.59%处近年最低；下游开工环比-0.64pct至39.54%，同比低9.65pct。出口签单仍在2万吨以下，房地产数据走弱。估值偏低、供需双弱，预计震荡运行。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=2e627d30320cf9aaf4ea27882f415b58",
+      "source": "慧博投研资讯/冠通期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "广州期货11月20日早间期货品种策略:PVC短期低位区间震荡",
+      "summary": "截至11月19日华东华南扩容口径总库存74.52万吨环比-3.56%、同比-20.36%，但去库更多来自价格让利的阶段性刚需补货，非终端实质回暖。地产修复预期证伪、出口支撑减弱，下方受检修减产与行业亏损托底，V2701核心区间4700-5250元/吨。",
+      "url": "https://m.10jqka.com.cn/20261120/c682027886.shtml",
+      "source": "同花顺财经/广州期货"
+    },
+    {
+      "institution": "生意社",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "生意社:需求持续偏弱压制行情 PVC现货震荡下行",
+      "summary": "本周华东电石法SG-5由5000-5050元/吨回落至4840-4900元/吨，周跌幅3.67%。行业开工接近60%低位、乙烯法继续降负形成底部支撑，但管材型材开工低位、地产链订单不足，追跌补库意愿不强，需求疲弱成为主导。",
+      "url": "https://www.100ppi.com/forecast/detail-20261120-210794.html",
+      "source": "生意社"
     },
     {
       "institution": "大越期货",
@@ -145,15 +190,6 @@
       "summary": "PVC盘面震荡走弱，处宏观、能源成本与产业基本面三重拉扯。美联储偏鹰加息预期收紧美元流动性压制大宗估值，原油地缘溢价消化、乙烯成本支撑松动；产业供应收缩但内需淡季弱需求，去库放缓。利空因素占主导，但低开工限制下跌空间，跟随震荡。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfyuh7805058.shtml",
       "source": "新浪财经/中粮期货研究院"
-    },
-    {
-      "institution": "紫金天风",
-      "date": "2026-11-18",
-      "stance": "bullish",
-      "intensity": "中等",
-      "title": "PVC机构观点(奇货可查)",
-      "summary": "原油下跌导致盘面回调，但继续去库则下跌空间有限，V不悲观；前期电石法可能复产的装置或重新考虑复产计划，供给端存扰动；产业链库存去库，社会库存和上游厂库均下降；单PVC利润亏损、综合利润下滑，成本与利润端形成一定支撑；需求端管材、型材开工偏弱，出口成交一般，压制上方空间。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=PVC"
     },
     {
       "institution": "新湖期货",
@@ -415,6 +451,42 @@
       "summary": "PVC开工低位、库存延续去化,基本面边际改善,且电石及乙烯法成本存支撑；但下游订单欠佳、刚需采购,出口中性,原油反复,短期区间波动。",
       "url": "https://goodsfu.10jqka.com.cn/20261112/c681736543.shtml",
       "source": "同花顺期货通/正信期货"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "开工低位、库存延续去化,基本面边际改善,短期区间波动",
+      "summary": "PVC开工低位、库存延续去化，基本面边际改善，且电石及乙烯法成本存支撑；但下游订单欠佳、刚需采购，出口中性，原油反复，短期区间波动。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736543.shtml",
+      "source": "同花顺期货通/正信期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "估值偏低、开工低位、库存去化,短期观望或轻仓试多、中长期逢低做多",
+      "summary": "PVC估值偏低、开工低位、库存去库且同比明显下降，供应减量；地缘缓和预期致价格下跌但现实未走差，亏损扩大限制开工回升，短期观望或轻仓试多、中长期逢低做多。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736543.shtml",
+      "source": "同花顺期货通/银河期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供需双弱,供给压力有限但需求难改善,价格偏弱震荡",
+      "summary": "PVC供需双弱，供给压力有限但需求难改善，地产数据及预期不佳、消费疲软；库存持续去化提供支撑，短期方向性驱动有限，价格偏弱震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736543.shtml",
+      "source": "同花顺期货通/兴业期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "供应低位、库存持续下降、基差月差修复,预计维持震荡",
+      "summary": "PVC供应低位，内需先强后弱且同比增幅有限，出口受价差收窄和政策退出压制增量不多；库存持续下降、基差月差修复，价格围绕需求季节性交易，预计维持震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736543.shtml",
+      "source": "同花顺期货通/光大期货"
     },
     {
       "institution": "正信期货",
@@ -1435,6 +1507,33 @@
     },
     {
       "institution": "广州期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "开工处历史低位、库存去化但多为跌价被动补库,V2701核心区间4750-5450",
+      "summary": "PVC开工处历史低位、库存去化但多为跌价被动补库，下游开工及地产需求偏弱，成本亏损形成支撑，盘面区间博弈。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681594798.shtml",
+      "source": "同花顺期货通/广州期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "PVC供需双弱但库存延续去化,中短期逢低做多",
+      "summary": "PVC供需双弱但库存延续去化，开工低位、亏损扩大，乙烯法开工降至44%供应减量，出口偏弱；中短期逢低做多。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681594798.shtml",
+      "source": "同花顺期货通/银河期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "开工率环比回升、11月检修减少,供给边际转松,价格承压",
+      "summary": "PVC开工率59.97%环比回升，11月检修减少，供给边际转松；需求仅刚需、无明显改善，库存结构分化，基本面边际转弱叠加板块偏弱，价格承压。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681594798.shtml",
+      "source": "同花顺期货通/兴业期货"
+    },
+    {
+      "institution": "广州期货",
       "date": "2026-11-07",
       "stance": "neutral",
       "title": "PVC区间震荡 受能化板块情绪传导",
@@ -1594,6 +1693,15 @@
       "summary": "供给偏紧、库存去化提供支撑，但地产需求偏弱、补库持续性存疑，反弹空间受限，预计低位震荡。",
       "url": "https://licai.cofool.com/user/guide_view_3525822.html",
       "source": "叩富问财（广州期货）"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "中辉期货-氯碱周度跟踪-261106:反弹空配,PVC回吐地缘溢价",
+      "summary": "国内开工再创年内新低61%，但电石法开工连续两周回升至68%，冬季氯碱企业通常维持高开工，供给利多支撑弱化；出口签订量降至1.6万吨同期低位。去库主要由供给收缩而非需求扩张带动，策略反弹空配、月间反套。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7a8230a5eae94e887ef60b5d205b8c67",
+      "source": "慧博投研资讯/中辉期货"
     },
     {
       "institution": "中信期货",
@@ -2339,6 +2447,33 @@
       "stance": "neutral",
       "title": "利润欠佳下供应收缩,PVC估值偏低,预计震荡运行",
       "summary": "利润欠佳下供应收缩较大,部分装置计划恢复、开工率小幅增加但仍处低位；房地产数据走弱、下游开工偏低,电石价格企稳、化工板块情绪转弱,PVC估值偏低,预计震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsfae6204834.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "供需双弱格局仍存在 预计PVC期货价格维持震荡",
+      "summary": "11月电石法开工小幅回升、乙烯法维持低位，综合负荷约65%、产量150万吨；下游由旺季转弱、内需缓慢下降、出口无亮眼表现，供应趋稳而需求走弱，预计PVC价格维持震荡。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsfae6204834.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "供应收缩叠加去库驱动价格重心上移,但需求未实质恢复、中期非趋势反转",
+      "summary": "供应收缩叠加去库驱动价格重心上移，支撑逻辑较强，但去库本质受质疑、需求未实质恢复。核心矛盾是内需偏弱，纯靠减产检修无法形成趋势性驱动，震荡区间上移但向上弹性存疑。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsfae6204834.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "冠通期货",
+      "date": "2026-11-05",
+      "stance": "neutral",
+      "title": "利润欠佳下供应收缩,PVC估值偏低,预计震荡运行",
+      "summary": "利润欠佳下供应收缩较大，部分装置计划恢复、开工率小幅增加但仍处低位；房地产数据走弱、下游开工偏低，电石价格企稳、化工板块情绪转弱，PVC估值偏低，预计震荡运行。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsfae6204834.shtml",
       "source": "新浪财经/市场资讯"
     },
