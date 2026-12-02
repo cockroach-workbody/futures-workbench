@@ -8,7 +8,8 @@ WorkBuddy SessionStart 钩子：开机上线后自动抓取机构观点（全网
 - 今天已抓：静默输出 continue=true，不打扰会话。
 - 今天未抓：向会话注入一条完整指令，由当前代理执行与旧 08:30 定时任务等价的全流程：
   WebSearch 按 6 板块分批检索 41 品种观点 -> _merge_websearch.py 合并 ->
-  cloud_cron.py opinion（qhkch 直抓 + 安全合并各来源补丁 + build_all + build_web）-> 发布到 WorkBuddy 链接。
+  cloud_cron.py opinion（qhkch 直抓 + 安全合并各来源补丁 + build_all + build_web）-> 发布到 WorkBuddy 链接
+  -> 同步 websearch 观点到 GitHub（保持 Pages 离线版与在线版数量一致）-> IMA 归档。
   代理执行成功后 opinions_RB.json 的 mtime 会更新为今天，下次会话即自动跳过。
 
 防重复触发：WebSearch 全流程耗时较长（约 10-20 分钟），期间若用户新开会话，
@@ -66,12 +67,18 @@ INSTRUCTION = (
     "（appId wbapp_45EKXpSZ4nC4gVsPZbfE2U，domainPrefix futures-workbench，"
     "startCmd 'python app/main.py'，port 8011，action deploy，userAskedToPublish true），"
     "复用同一应用、分享链接不变，切勿新建应用。\n"
-    "5) 将本次运行结果写入 IMA 个人知识库「微信用户的知识库」"
+    "5) 【关键·保持两个通道观点数量一致】运行 python collect/sync_websearch_to_github.py，"
+    "把本次 WebSearch 检索的 collect/_websearch_opinions.json 安全同步推送到 GitHub "
+    "（脚本自动 stash 本地数据改动、rebase、只提交这一个文件、推送后恢复工作区；"
+    "内容无变化时自动跳过）。这样 GitHub Pages 离线版下次构建会用同一份观点数据，"
+    "数量与 WorkBuddy 在线版一致。此步失败不影响观点发布，但会导致两边数量暂时不一致，需汇报。\n"
+    "6) 将本次运行结果写入 IMA 个人知识库「微信用户的知识库」"
     "(knowledge_base_id=ima_kb_b8Cbi5UB)：标题「期货工作台云端运行报告-机构观点-YYYY-MM-DD」，"
     "正文含执行日期、WebSearch 覆盖品种数（读 collect/_websearch_opinions.json 顶层 key 数）、"
-    "cloud_cron 返回码、合并是否成功、部署是否成功、线上 7 日净情绪最新观点日期与结论。"
+    "cloud_cron 返回码、合并是否成功、部署是否成功、GitHub 同步是否成功、"
+    "线上 7 日净情绪最新观点日期与结论。"
     "（若 IMA 知识库当前不可用，跳过此步，不影响抓取与发布。）\n"
-    "6) 若 WebSearch、抓取或部署失败，保留上一次好数据，不要清空；简要说明失败原因即可。"
+    "7) 若 WebSearch、抓取或部署失败，保留上一次好数据，不要清空；简要说明失败原因即可。"
 )
 
 
