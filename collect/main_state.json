@@ -1363,7 +1363,7 @@
    },
    "contract": "AU2702",
    "oi_leader": "AU2702",
-   "price_owner": null
+   "price_owner": "AU2702"
   }
  },
  "BU": {
@@ -2140,7 +2140,7 @@
    },
    "contract": "CF701",
    "oi_leader": "CF701",
-   "price_owner": null
+   "price_owner": "CF701"
   }
  },
  "CJ": {
@@ -2685,7 +2685,7 @@
    },
    "contract": "CU2701",
    "oi_leader": "CU2701",
-   "price_owner": null
+   "price_owner": "CU2701"
   }
  },
  "FG": {
@@ -3294,9 +3294,9 @@
     "HC2710": 3200.0,
     "HC2711": 3210.0
    },
-   "contract": "HC2703",
+   "contract": "HC2707",
    "oi_leader": "HC2703",
-   "price_owner": "HC2703"
+   "price_owner": "HC2707"
   }
  },
  "I": {
@@ -3889,7 +3889,7 @@
    },
    "contract": "J2701",
    "oi_leader": "J2701",
-   "price_owner": null
+   "price_owner": "J2701"
   }
  },
  "JD": {
@@ -4522,7 +4522,7 @@
    },
    "contract": "JM2701",
    "oi_leader": "JM2701",
-   "price_owner": null
+   "price_owner": "JM2701"
   }
  },
  "L": {
@@ -6472,7 +6472,7 @@
    },
    "contract": "OI701",
    "oi_leader": "OI701",
-   "price_owner": null
+   "price_owner": "OI701"
   }
  },
  "P": {
@@ -8953,7 +8953,7 @@
    },
    "contract": "RU2705",
    "oi_leader": "RU2705",
-   "price_owner": null
+   "price_owner": "RU2705"
   }
  },
  "SA": {
@@ -9257,9 +9257,9 @@
     "SA708": 1065.0,
     "SA711": 1068.0
    },
-   "contract": "SA703",
+   "contract": "SA612",
    "oi_leader": "SA703",
-   "price_owner": null
+   "price_owner": "SA612"
   }
  },
  "SI": {
@@ -9878,7 +9878,7 @@
    },
    "contract": "SN2701",
    "oi_leader": "SN2701",
-   "price_owner": null
+   "price_owner": "SN2701"
   }
  },
  "SR": {
@@ -10419,7 +10419,7 @@
    },
    "contract": "TA701",
    "oi_leader": "TA701",
-   "price_owner": null
+   "price_owner": "TA701"
   }
  },
  "UR": {
@@ -10735,7 +10735,7 @@
    },
    "contract": "UR701",
    "oi_leader": "UR701",
-   "price_owner": null
+   "price_owner": "UR701"
   }
  },
  "V": {
