@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-WorkBuddy SessionStart 钩子：开机上线后自动抓取机构观点（全网 WebSearch + qhkch 直抓，来源不缩水）。
+WorkBuddy SessionStart 钩子：运行 WorkBuddy 后自动抓取机构观点（全网 WebSearch + qhkch 直抓，来源不缩水）。
 
-机制：每次打开本项目的新会话时触发一次。脚本从 stdin 读取钩子 JSON，
-检查"今天是否已抓过观点"（以 collect/opinions_RB.json / opinions_CU.json 的 mtime 日期为准）。
+机制：只要运行 WorkBuddy、打开任意会话（不限项目、不限工作目录、含 resume/clear/compact）
+即触发一次。脚本检查"今天是否已抓过观点"（以 collect/opinions_RB.json / opinions_CU.json 的 mtime 日期为准）。
 - 今天已抓：静默输出 continue=true，不打扰会话。
 - 今天未抓：向会话注入一条完整指令，由当前代理执行与旧 08:30 定时任务等价的全流程：
   WebSearch 按 6 板块分批检索 41 品种观点 -> _merge_websearch.py 合并 ->
   cloud_cron.py opinion（qhkch 直抓 + 安全合并各来源补丁 + build_all + build_web）-> 发布到 WorkBuddy 链接
-  -> 同步 websearch 观点到 GitHub（保持 Pages 离线版与在线版数量一致）-> IMA 归档。
+  -> 同步完整观点库（websearch + 41 个 opinions_*.json）到 GitHub（保持 Pages 离线版与在线版数量一致）
+  -> IMA 归档。
   代理执行成功后 opinions_RB.json 的 mtime 会更新为今天，下次会话即自动跳过。
+
+触发条件的变更（2026-12-02，用户要求）：
+- 旧：settings.json matcher="startup" 且脚本强制 cwd 必须是本项目目录——必须"进入设计界面
+  本项目的对话"才会触发，导致 11-25 之后 8 天未抓、在线版快照停在 11-19。
+- 新：matcher="*"（覆盖 startup/resume/clear/compact）+ 脚本不再校验 cwd，
+  只要运行 WorkBuddy、打开任意会话即判断；指令内写死工作区绝对路径，代理会自动切到本项目执行。
 
 防重复触发：WebSearch 全流程耗时较长（约 10-20 分钟），期间若用户新开会话，
 opinions mtime 尚未更新，会重复注入。故额外用系统临时目录里的 stamp 记录"今天已注入"，
 90 分钟内不重复注入；超过 90 分钟视为上次失败/中断，允许重新注入补跑。
 
 注意：
-- 只在本项目目录（E:/workbuddy/2026-10-28-11-22-26）下生效，其它项目会话不复现。
 - 发布必须由代理调用发布工具完成，脚本本身不发布（无 CLI 发布通道）。
 """
 import hashlib
@@ -67,11 +73,12 @@ INSTRUCTION = (
     "（appId wbapp_45EKXpSZ4nC4gVsPZbfE2U，domainPrefix futures-workbench，"
     "startCmd 'python app/main.py'，port 8011，action deploy，userAskedToPublish true），"
     "复用同一应用、分享链接不变，切勿新建应用。\n"
-    "5) 【关键·保持两个通道观点数量一致】运行 python collect/sync_websearch_to_github.py，"
-    "把本次 WebSearch 检索的 collect/_websearch_opinions.json 安全同步推送到 GitHub "
-    "（脚本自动 stash 本地数据改动、rebase、只提交这一个文件、推送后恢复工作区；"
-    "内容无变化时自动跳过）。这样 GitHub Pages 离线版下次构建会用同一份观点数据，"
-    "数量与 WorkBuddy 在线版一致。此步失败不影响观点发布，但会导致两边数量暂时不一致，需汇报。\n"
+    "5) 【关键·保持两个通道观点完全一致】运行 python collect/sync_websearch_to_github.py，"
+    "把本次抓取后的完整观点库安全同步推送到 GitHub——含 collect/_websearch_opinions.json "
+    "和全部 41 个 collect/opinions_*.json（观点库已解禁入库，共约 1.6 万条观点）。"
+    "脚本自动逐个比对内容、stash 本地数据改动、rebase、只提交变化文件、推送后恢复工作区；"
+    "内容无变化时自动跳过。这样 GitHub Pages 离线版下次构建会用同一份观点库，"
+    "抓取口径、来源、条数与 WorkBuddy 在线版一致。此步失败会导致两边数量不一致，必须汇报。\n"
     "6) 将本次运行结果写入 IMA 个人知识库「微信用户的知识库」"
     "(knowledge_base_id=ima_kb_b8Cbi5UB)：标题「期货工作台云端运行报告-机构观点-YYYY-MM-DD」，"
     "正文含执行日期、WebSearch 覆盖品种数（读 collect/_websearch_opinions.json 顶层 key 数）、"
@@ -114,21 +121,16 @@ def mark_injected(today):
 
 
 def main():
-    # 读取钩子 stdin（拿 cwd 判断项目），读不到也容错继续
-    cwd = ""
+    # 读取钩子 stdin（仅用于识别来源，读不到也容错继续）。
+    # 2026-12-02：不再按 cwd 过滤——用户要求「运行 WorkBuddy 即触发」，
+    # 任意项目/任意工作目录打开的会话都要判断今天是否已抓观点。
+    # 注入的指令内写死工作区绝对路径，代理会自动切到本项目执行，故与会话 cwd 无关。
     try:
         raw = sys.stdin.read()
         if raw.strip():
-            data = json.loads(raw)
-            cwd = data.get("cwd", "") or ""
+            json.loads(raw)
     except Exception:
         pass
-
-    # 必须是本项目会话才处理；其它项目静默放行
-    norm = lambda p: os.path.normcase(os.path.abspath(p or ""))
-    if cwd and norm(cwd) != norm(PROJECT_DIR):
-        print(json.dumps({"continue": True}, ensure_ascii=False))
-        return 0
 
     today = today_str()
     # 观点 mtime 已是今天 -> 抓完了，静默
