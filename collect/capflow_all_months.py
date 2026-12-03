@@ -56,6 +56,7 @@ import akshare as ak
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(BASE, "collect"))
 import akshare_capital_flow as acf  # noqa: E402  复用分层 / 大单统计，避免口径漂移
+import exchange_rank as er           # noqa: E402  交易所官方三榜（SHFE/CZCE/GFEX），DCE 仍走新浪
 from build_all import PRODUCTS, SNAP_DATE  # noqa: E402
 
 CF_DIR = os.path.join(BASE, "collect", "raw_capflow")
@@ -236,18 +237,59 @@ def fetch_rank_one(sym, date):
 
 
 def fetch_rank_day(code, date, syms, force=False, delay=0.02):
-    """某品种某交易日：按候选月份逐个抓三榜，结果按日缓存、可断点续传。"""
+    """某品种某交易日三榜 → 按日缓存、可断点续传。
+
+    数据源优先级（2026-12-02 改造）：
+      1) SHFE / CZCE / GFEX：交易所官方接口，一次请求返回全部合约三榜，
+         数据一手且覆盖广期所（新浪镜像从不公布广期所会员排名）。
+      2) DCE：新浪镜像（官方下载口 412 反爬 + 备用口超时，暂无替代）。
+      3) 官方某合约缺失时回退新浪，仍取不到则保留旧缓存（不写空值覆盖好数据）。
+    """
     p = rank_path(code, date)
     cache = load_json(p, {}) or {}
-    need = [s for s in syms if force or s not in cache]
-    for s in need:
-        rec = fetch_rank_one(s, date)
-        if rec is not None:
-            cache[s] = rec
-            if delay:
-                time.sleep(delay)
-    if need:
-        dump_json(p, cache)
+    # 改造前新浪抓的空榜（{"empty":true} 或三榜全空的 rec）对广期所/部分月份是误判
+    # （新浪根本不覆盖），官方源上线后必须重取；有真实数据的合约仍复用缓存，不重复抓。
+    # _official_tried 标记：官方源已尝试过（含确认无数据），避免每次运行都重抓空榜。
+    def _is_empty_rec(rec):
+        if not isinstance(rec, dict) or rec.get("empty"):
+            return True
+        if rec.get("_official_tried"):
+            return False  # 已确认过，不再当作待重抓
+        return not any(rec.get(k) for k in ("long", "short", "vol"))
+
+    _stale = lambda s: (not cache.get(s)) or _is_empty_rec(cache[s])
+    need = sorted({str(s).upper() for s in syms if force or _stale(s)})
+    if not need:
+        return cache
+
+    # 1) 官方接口（非 DCE）：按品种批量取，写入需要的合约
+    is_dce = er.exchange_of(code) == "DCE"
+    official = {} if is_dce else er.fetch_exchange_day(code, date)
+    # official 非空说明官方接口本次确实取到了数据；此时未命中的合约可判定为
+    # "官方确认无榜"，打标记避免下次无限重抓。为空则可能是接口失败，不标记。
+    official_ok = bool(official)
+    for sym in need:
+        rec = official.get(sym)
+        if rec and (rec.get("long") or rec.get("short") or rec.get("vol")):
+            cache[sym] = dict(rec, _official_tried=True)
+        elif official_ok:
+            old = cache.get(sym)
+            if isinstance(old, dict) and not old.get("_official_tried"):
+                cache[sym] = dict(old, _official_tried=True)
+
+    # 2) 仍未覆盖的合约走新浪（DCE 全部 + 官方缺档的月份）
+    for sym in need:
+        if cache.get(sym) and not cache[sym].get("empty"):
+            continue
+        rec = fetch_rank_one(sym, date)
+        if rec is not None and not rec.get("empty"):
+            cache[sym] = rec
+        elif rec is not None and sym not in cache:
+            cache[sym] = rec          # 空榜也缓存，避免反复请求
+        if delay:
+            time.sleep(delay)
+
+    dump_json(p, cache)
     return cache
 
 
@@ -404,8 +446,12 @@ def assemble(code, as_of, days, months_daily, rank_by_date, main_contract):
         })
     months_view.sort(key=lambda x: x["hold"], reverse=True)
 
+    _exch = er.exchange_of(code)
+    _src = ("新浪财经（逐月合约日线 + 三榜会员排名）" if _exch == "DCE" else
+            "%s交易所官方会员持仓排名（逐月合约日线仍用新浪主连）" %
+            {"SHFE": "上海期货", "CZCE": "郑州商品", "GFEX": "广州期货"}.get(_exch, "交易所"))
     obj = {
-        "code": code, "as_of": as_of, "source": "新浪财经（逐月合约日线 + 三榜会员排名）",
+        "code": code, "as_of": as_of, "source": _src,
         "scope": "all_months", "main_contract": main_contract,
         "note": NOTE,
         "months": months_view,
@@ -472,6 +518,14 @@ def main():
             if syms:
                 tasks.append((c, d, syms))
     print(f"[2/3] 逐日三榜任务 {len(tasks)} 个（品种×交易日）...", flush=True)
+    # 官方接口按「品种+交易日」返回全部合约，预热后同品种多合约共用一次请求；
+    # DCE 品种自动跳过（仍走新浪）。缓存未命中不影响正确性，仅多一次请求。
+    _need_prefetch = sorted({c for c, _, _ in tasks if er.exchange_of(c) != "DCE"})
+    _all_dates = sorted({d for _, d, _ in tasks})
+    _pw = 0
+    for _d in _all_dates:
+        _pw += er.prefetch(_need_prefetch, _d, workers=args.workers)
+    print(f"  官方接口预热完成：{_pw} 品种×交易日（缓存保留供并发阶段复用）", flush=True)
     done = 0
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
         futs = {ex.submit(fetch_rank_day, c, d, syms, args.force_rank, args.delay): (c, d)

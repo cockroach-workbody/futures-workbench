@@ -41,6 +41,7 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # 复用 build_all 的品种注册表与快照日期，避免重复维护
 from build_all import PRODUCTS, SNAP_DATE, OUT_ROOT  # noqa
+import exchange_rank as er  # noqa: E402  交易所官方三榜（SHFE/CZCE/GFEX），DCE 仍走新浪
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, "raw_capflow")
@@ -91,8 +92,29 @@ def _load_main_contract(code):
     return None
 
 
-def _fetch_hold_pos(contract, date, sym):
-    """抓取某一口径（多单持仓/空单持仓/成交量）的会员排名，失败返回 None。"""
+def _fetch_hold_pos(contract, date, sym, code=None):
+    """抓取某一口径（多单持仓/空单持仓/成交量）的会员排名，失败返回 None。
+
+    SHFE/CZCE/GFEX：走交易所官方接口，一次拿三榜后按口径返回（与新浪 DataFrame
+    同构：会员简称 / 多单持仓|空单持仓|成交量 / 比上交易增减）。
+    DCE：官方下载口 412 反爬，仍走新浪镜像；新浪空榜返回 None（失败保留旧文件）。
+    """
+    if code and er.exchange_of(code) != "DCE":
+        rank = er.fetch_exchange_day(code, date)
+        rec = rank.get(str(contract).upper()) if rank else None
+        if rec:
+            col = {"多单持仓": ("long", "多单持仓"),
+                   "空单持仓": ("short", "空单持仓"),
+                   "成交量": ("vol", "成交量")}.get(sym)
+            if col:
+                key, val_col = col
+                rows = rec.get(key) or []
+                if rows:
+                    return pd.DataFrame([
+                        {"会员简称": r["name"], val_col: r["val"], "比上交易增减": r["chg"]}
+                        for r in rows
+                    ])
+        return None
     try:
         df = ak.futures_hold_pos_sina(symbol=sym, contract=contract, date=date)
         if df is None or len(df) == 0:
@@ -243,11 +265,11 @@ def _total_position_series(sina_symbol, snap_date):
     }
 
 
-def _tier_net_at_date(contract, date):
+def _tier_net_at_date(contract, date, code=None):
     """抓取指定日期的三套排名，计算分层净持仓（用于历史回溯）。失败返回 None。"""
-    long_df = _fetch_hold_pos(contract, date, "多单持仓")
-    short_df = _fetch_hold_pos(contract, date, "空单持仓")
-    vol_df = _fetch_hold_pos(contract, date, "成交量")
+    long_df = _fetch_hold_pos(contract, date, "多单持仓", code)
+    short_df = _fetch_hold_pos(contract, date, "空单持仓", code)
+    vol_df = _fetch_hold_pos(contract, date, "成交量", code)
     if long_df is None and short_df is None:
         return None
     members = _build_member_table(long_df, short_df, vol_df)
@@ -262,9 +284,13 @@ def _build_capflow(cfg, with_history=False):
     contract = _sina_contract(mc)
     date = SNAP_DATE.replace("-", "")
 
+    _exch = er.exchange_of(code)
+    _src = ("AKShare·期货交易所会员持仓排名（新浪镜像，与奇货可查同源）" if _exch == "DCE" else
+            "AKShare·%s交易所官方会员持仓排名" %
+            {"SHFE": "上海期货", "CZCE": "郑州商品", "GFEX": "广州期货"}.get(_exch, "交易所"))
     result = {
         "available": False,
-        "source": "AKShare·期货交易所会员持仓排名（新浪镜像，与奇货可查同源）",
+        "source": _src,
         "code": code,
         "contract": contract,
         "main_contract": mc,
@@ -280,9 +306,9 @@ def _build_capflow(cfg, with_history=False):
     result["total_position"] = tp
 
     # 2) 当日会员持仓排名 → 净持仓分布 / 大单动向
-    long_df = _fetch_hold_pos(contract, date, "多单持仓")
-    short_df = _fetch_hold_pos(contract, date, "空单持仓")
-    vol_df = _fetch_hold_pos(contract, date, "成交量")
+    long_df = _fetch_hold_pos(contract, date, "多单持仓", code)
+    short_df = _fetch_hold_pos(contract, date, "空单持仓", code)
+    vol_df = _fetch_hold_pos(contract, date, "成交量", code)
     if long_df is None and short_df is None:
         result["note"] = f"持仓排名抓取失败（contract={contract}, date={date}）。"
         return result
@@ -327,7 +353,7 @@ def _build_capflow(cfg, with_history=False):
             for idx in sample_idx:
                 d = base_dates[idx].replace("-", "")
                 snap_d = base_dates[idx]
-                tmap = _tier_net_at_date(contract, d)
+                tmap = _tier_net_at_date(contract, d, code)
                 if tmap:
                     row = {"date": snap_d}
                     row.update(tmap)
