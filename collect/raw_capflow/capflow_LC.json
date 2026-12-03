@@ -1,5 +1,5 @@
 {
-  "available": false,
+  "available": true,
   "source": "AKShare·广州期货交易所官方会员持仓排名",
   "code": "LC",
   "contract": "lc2701",
@@ -316,5 +316,262 @@
     ],
     "as_of": "2026-12-02"
   },
-  "note": "持仓排名抓取失败（contract=lc2701, date=20261202）。"
+  "member_count": 29,
+  "tiers": [
+    {
+      "tier": "超大户/机构",
+      "count": 5,
+      "net": 42493,
+      "net_chg": -3673,
+      "long": 128087,
+      "short": 85594,
+      "long_chg": -4669,
+      "short_chg": -996
+    },
+    {
+      "tier": "大户",
+      "count": 5,
+      "net": -35995,
+      "net_chg": -3260,
+      "long": 30134,
+      "short": 66129,
+      "long_chg": -628,
+      "short_chg": 2632
+    },
+    {
+      "tier": "中户",
+      "count": 5,
+      "net": -4189,
+      "net_chg": 2464,
+      "long": 14153,
+      "short": 18342,
+      "long_chg": 766,
+      "short_chg": -1698
+    },
+    {
+      "tier": "散户/中小",
+      "count": 5,
+      "net": -11830,
+      "net_chg": 1193,
+      "long": 8166,
+      "short": 19996,
+      "long_chg": -223,
+      "short_chg": -1416
+    }
+  ],
+  "institutional_vs_retail": {
+    "institutional": {
+      "count": 5,
+      "net": 42493,
+      "net_chg": -3673,
+      "long": 128087,
+      "short": 85594
+    },
+    "retail": {
+      "count": 24,
+      "net": -49643,
+      "net_chg": 1426,
+      "long": 85942,
+      "short": 135585
+    }
+  },
+  "large_orders": {
+    "top_net_increase": [
+      {
+        "name": "永安期货",
+        "net_chg": 1973,
+        "net": -3340
+      },
+      {
+        "name": "方正中期",
+        "net_chg": 1799,
+        "net": 6603
+      },
+      {
+        "name": "宝城期货",
+        "net_chg": 1512,
+        "net": -4787
+      },
+      {
+        "name": "建信期货",
+        "net_chg": 1256,
+        "net": -3682
+      },
+      {
+        "name": "瑞达期货",
+        "net_chg": 1105,
+        "net": -7833
+      }
+    ],
+    "top_net_decrease": [
+      {
+        "name": "中信期货",
+        "net_chg": -4812,
+        "net": 17547
+      },
+      {
+        "name": "中信建投",
+        "net_chg": -2051,
+        "net": -3535
+      },
+      {
+        "name": "银河期货",
+        "net_chg": -1990,
+        "net": -6750
+      },
+      {
+        "name": "东证期货",
+        "net_chg": -1288,
+        "net": -7245
+      },
+      {
+        "name": "广发期货",
+        "net_chg": -1087,
+        "net": -7551
+      }
+    ],
+    "volume_leaders": [
+      {
+        "name": "国泰君安期货",
+        "volume": 92253,
+        "vol_chg": 27476,
+        "net": 33559
+      },
+      {
+        "name": "中信期货",
+        "volume": 84367,
+        "vol_chg": 16928,
+        "net": 17547
+      },
+      {
+        "name": "东证期货",
+        "volume": 44608,
+        "vol_chg": 10736,
+        "net": -7245
+      },
+      {
+        "name": "银河期货",
+        "volume": 23400,
+        "vol_chg": 7749,
+        "net": -6750
+      },
+      {
+        "name": "广发期货",
+        "volume": 22467,
+        "vol_chg": 5540,
+        "net": -7551
+      }
+    ]
+  },
+  "top_members": [
+    {
+      "name": "国泰君安期货",
+      "long": 59675,
+      "long_chg": -420,
+      "short": 26116,
+      "short_chg": -198,
+      "net": 33559,
+      "net_chg": -222
+    },
+    {
+      "name": "中信期货",
+      "long": 41512,
+      "long_chg": -4702,
+      "short": 23965,
+      "short_chg": 110,
+      "net": 17547,
+      "net_chg": -4812
+    },
+    {
+      "name": "国贸期货",
+      "long": 3033,
+      "long_chg": 61,
+      "short": 14936,
+      "short_chg": 265,
+      "net": -11903,
+      "net_chg": -204
+    },
+    {
+      "name": "浙商期货",
+      "long": 16143,
+      "long_chg": 541,
+      "short": 4352,
+      "short_chg": -113,
+      "net": 11791,
+      "net_chg": 654
+    },
+    {
+      "name": "华泰期货",
+      "long": 7724,
+      "long_chg": -149,
+      "short": 16225,
+      "short_chg": -1060,
+      "net": -8501,
+      "net_chg": 911
+    },
+    {
+      "name": "瑞达期货",
+      "long": 2894,
+      "long_chg": 405,
+      "short": 10727,
+      "short_chg": -700,
+      "net": -7833,
+      "net_chg": 1105
+    },
+    {
+      "name": "广发期货",
+      "long": 6854,
+      "long_chg": -152,
+      "short": 14405,
+      "short_chg": 935,
+      "net": -7551,
+      "net_chg": -1087
+    },
+    {
+      "name": "东证期货",
+      "long": 11788,
+      "long_chg": -790,
+      "short": 19033,
+      "short_chg": 498,
+      "net": -7245,
+      "net_chg": -1288
+    },
+    {
+      "name": "银河期货",
+      "long": 8598,
+      "long_chg": -91,
+      "short": 15348,
+      "short_chg": 1899,
+      "net": -6750,
+      "net_chg": -1990
+    },
+    {
+      "name": "一德期货",
+      "long": 0,
+      "long_chg": 0,
+      "short": 6616,
+      "short_chg": 0,
+      "net": -6616,
+      "net_chg": 0
+    },
+    {
+      "name": "方正中期",
+      "long": 6603,
+      "long_chg": 1799,
+      "short": 0,
+      "short_chg": 0,
+      "net": 6603,
+      "net_chg": 1799
+    },
+    {
+      "name": "中粮期货",
+      "long": 0,
+      "long_chg": 0,
+      "short": 5419,
+      "short_chg": -287,
+      "net": -5419,
+      "net_chg": 287
+    }
+  ],
+  "summary": "截至2026-12-02，前5席位合计净持仓 42,493 手（净多），当日净持仓变化 -3,673 手；其余 24 个席位合计净持仓 -49,643 手（净空），当日净持仓变化 +1,426 手。净持仓变化 = 多头增仓 − 空头增仓；两组席位方向相反，分歧加大。"
 }
