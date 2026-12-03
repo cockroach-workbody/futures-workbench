@@ -27,10 +27,14 @@ from datetime import date, datetime
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_ROOT = os.path.join(BASE, "data")
-# 缠论引擎路径：优先用环境变量；本地有则用之，云端/其他机器回退到项目内可选目录（缺失则优雅降级）。
+# 缠论引擎路径：项目内 chanlun/ 为自包含首选（2026-12-03 纳入版本库，
+# 使 GitHub Actions 干净检出也能算出缠论，不再依赖本机 skill 目录）。
+# 优先级：环境变量 WB_CHANLUN_PATH > 项目内 chanlun/ > 本机 skill 目录（历史兼容）。
+_PROJECT_CHANLUN = os.path.join(BASE, "chanlun")
 _CHANLUN_LOCAL = "C:/Users/zzq/.workbuddy/skills/chanlun/scripts"
 CHANLUN_PATH = os.environ.get("WB_CHANLUN_PATH") or (
-    _CHANLUN_LOCAL if os.path.isdir(_CHANLUN_LOCAL) else os.path.join(BASE, "chanlun")
+    _PROJECT_CHANLUN if os.path.isdir(_PROJECT_CHANLUN)
+    else (_CHANLUN_LOCAL if os.path.isdir(_CHANLUN_LOCAL) else _PROJECT_CHANLUN)
 )
 NEODATA_DIR = os.path.join(BASE, "collect")
 
