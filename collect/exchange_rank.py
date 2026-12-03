@@ -144,7 +144,9 @@ def fetch_exchange_day(code, date8):
     import time
     result = {}
     last_err = None
-    for attempt in range(2):
+    # 广期所官方接口偶发限流（返回空 dict 而非抛异常），单靠 1 次请求不稳定。
+    # 2026-12-03 加强：最多 3 次、空结果也重试、递增退避（0.8/1.6s）。
+    for attempt in range(3):
         with _get_sem():
             try:
                 if exch == "GFEX":
@@ -165,14 +167,21 @@ def fetch_exchange_day(code, date8):
                         if rank["long"] or rank["short"] or rank["vol"]:
                             result[sym] = rank
                 last_err = None
-                break
+                if result:
+                    break  # 真正拿到数据才停；空结果继续重试
+                last_err = TimeoutError("官方接口返回空榜（疑似限流），重试")
             except Exception as e:
                 last_err = e
                 result = {}
         if last_err:
-            time.sleep(0.5)
-    # 只有请求成功（哪怕返回空榜）才缓存；异常失败不缓存，留待下次重试
-    if last_err is None:
+            time.sleep(0.8 * (attempt + 1))
+    # 缓存策略（2026-12-03 修正）：
+    # 广期所官方接口对并发敏感——预热阶段多线程打过去会限流，返回空 dict（非异常）。
+    # 若把空结果也缓存，后续并发阶段会命中空缓存而永久跳过该 (品种,日期)，
+    # 这正是 12-02 广期所三榜全空、rank_month_count=0 的根因。
+    # 修正：只有真正取到榜（result 非空）才缓存；空结果不缓存，给后续重试机会。
+    # 代价：确实无榜的日期（如节假日/无持仓）会多请求几次，但正确性优先。
+    if last_err is None and result:
         _MEM_CACHE[key] = result
     return result
 
