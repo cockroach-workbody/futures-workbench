@@ -1,6 +1,6 @@
 {
   "code": "SR",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 叩富问财 / 同花顺财经 / 新浪财经 + 多源保留",
   "views": [
     {
@@ -52,6 +52,42 @@
       "url": "http://mp.weixin.qq.com/s?__biz=MzY5ODAyNTcwNQ==&mid=2247575784&idx=1&sn=8f39a04846a9394893adb1286f03a116"
     },
     {
+      "institution": "广发期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "白糖机构观点(奇货可查)",
+      "summary": "国际食糖供需缺口仍在，中期上行基础尚未破坏；但巴西中南部食糖产量同比大增、新糖集中放量，下游仅刚需采购；糖厂套保意愿增强压制郑糖，预计区间震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "白糖机构观点(奇货可查)",
+      "summary": "国内高产和阶段性供给增强，配额外进口倒挂和国产糖成本支撑下，内糖反弹承压震荡运行；全球食糖供给紧缺预期扩大，但北半球开榨供给增强；新榨季国内糖产量同比继续增强，供给宽松；配额外进口成本较高，内外倒挂，国产糖成本支撑糖价脱离底部。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "白糖机构观点(奇货可查)",
+      "summary": "海外糖市多空消息交织，整体氛围偏弱；外盘提振力度减弱；国内弱现实压制，南方糖厂开机数量增加，新糖上市压力显现；短期缺乏实际利好提振，但进一步下行需新的利空落地。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%99%BD%E7%B3%96"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "白糖机构观点(奇货可查)",
+      "summary": "国内新榨季预计增产至1360万吨左右，内外盘延续外强内弱；广西糖厂开榨同比增加，增产与累库压力待释放；全球糖供应缺口预估扩大，巴西产量预期下调，外盘偏强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
+    },
+    {
       "institution": "南华期货",
       "date": "2026-12-02",
       "stance": "neutral",
@@ -59,15 +95,6 @@
       "title": "白糖机构观点(奇货可查)",
       "summary": "新糖进入集中放量期，广西、云南开榨增加，需求承接有限，供应压力边际抬升；外盘回落、郑糖减仓滞涨，5200一线承压，短线转入区间弱势整理；配额外进口倒挂、陈糖清库及印度泰国减产预期提供下方支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "白糖机构观点(奇货可查)",
-      "summary": "国内新糖生产陆续推进，供给逐步增强，阶段性供给压力制约反弹空间；配额外进口成本较高、内外倒挂，国产糖成本支撑糖价脱离底部；全球食糖供给紧缺预期扩大，印度产量下降、巴西压榨下调。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
     },
     {
       "institution": "光大期货",
@@ -79,31 +106,13 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
     },
     {
-      "institution": "格林大华",
-      "date": "2026-12-02",
+      "institution": "华泰期货",
+      "date": "2026-11-23",
       "stance": "neutral",
-      "intensity": "中等",
-      "title": "白糖机构观点(奇货可查)",
-      "summary": "巴西、印度增产消息对外盘糖价形成短暂施压；国内南方糖厂开机数量逐渐增加，新糖上市压力逐渐显现；终端以刚需采购为主，备货旺季尚未来临，短期注意回调行情；中长线郑糖估值偏低且下方相对坚挺，远月行情仍有向上期待。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%99%BD%E7%B3%96"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "白糖机构观点(奇货可查)",
-      "summary": "国内新榨季预计增产至1360万吨左右，内外盘延续外强内弱格局；短线以观望为主，待广西集中开榨、增产与累库压力充分释放、现货止跌企稳后，再择机轻仓试多远月合约。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "白糖机构观点(奇货可查)",
-      "summary": "全球食糖供需缺口仍在，中期上行基础尚未破坏；印度主产邦提前压榨，10-11月产糖量同比大增，短期供应预期转松；巴西下一季食糖产量预计显著增加，对原糖形成压制；国内新榨季开榨糖厂增多，新糖上市供给压力逐步显现；终端以刚需补库为主，大规模节前备货未开启，糖厂套保意愿抬升。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96"
+      "title": "农产品周报：郑棉仓单偏紧受支撑 需求疲软未改善（白糖观点）",
+      "summary": "白糖2701合约收5056元/吨、环比下跌90元/吨、跌幅1.75%；广西南宁现货5100元/吨、基差SR01+44。原糖方面巴西出口、产量大幅下降，印度开榨偏晚、马邦产糖量预估同比下降约100万吨，泰国新榨季同样预计减产，但原油下跌压制乙醇、雷亚尔贬值使原糖在18美分附近反复；国内农业农村部上调26/27榨季产量预测67万吨，需求未明显回暖，但盘面跌水现货、糖厂惜售挺价叠加广西干旱题材约束下跌空间，策略中性。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848734747697/index.phtml",
+      "source": "新浪财经"
     },
     {
       "institution": "华泰期货",
@@ -331,6 +340,69 @@
       "source": "叩富问财"
     },
     {
+      "institution": "五矿期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "11月20日白糖最新观点汇总：五矿期货短线观望为主",
+      "summary": "郑糖短线以观望为主，待11月下旬广西集中开榨、增产与累库压力充分释放、现货止跌企稳后，再择机轻仓试多远月合约。国内新榨季预计增产至1360万吨左右，叠加近八年高位结转库存，内外盘延续外强内弱格局；泰国、印度2026/27榨季减产预期强化，原糖偏强运行。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3539557.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "11月20日白糖最新观点汇总：中原期货称不宜追空",
+      "summary": "白糖盘面延续低位偏弱震荡、反弹承压特征，策略上不宜追空，可在5000—5060区域分批轻仓试多并严控仓位。国际端巴西中南部减产逐步兑现、印度泰国新榨季减产预期强；国内旧作工业库存同比接近翻倍、广西即将集中开榨，但配额外进口利润倒挂及5000元/吨历史低位产业支撑、政策托底构成下方缓冲。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3539557.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "11月20日白糖最新观点汇总：广发期货称底部震荡",
+      "summary": "白糖糖价大概率维持底部震荡格局。国内白糖基本面利多有限，随着新榨季糖源持续释放，供给增量成为短期核心矛盾；天气预报显示未来15天巴西大部分甘蔗产区降水显著高于常年均值，市场逐步形成对巴西27/28榨季的增产一致预期，持续压制原糖上方估值空间。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3539557.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "11月20日白糖最新观点汇总：光大期货称维持弱势行情",
+      "summary": "受雷亚尔走弱与油价下行打压，近期原糖期价持续偏弱、昨日大幅下跌近5%完全打破前期盘整区间；国内新榨季开机陆续推进、广西已有14家糖厂开榨、同比增加5家，集团现货稳中有降、陈糖去库意愿较强，结转库存与新糖集中上市继续压制上方空间，成本支撑尚存但缺乏新驱动，预计近期白糖维持弱势行情。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3539557.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "11月20日白糖最新观点汇总：信达期货称震荡偏弱",
+      "summary": "整体糖市供应边际宽松但天气和政策扰动仍存，短期震荡偏弱，关注新糖开榨进度与需求启动。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3539557.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-19",
+      "stance": "neutral",
+      "title": "白糖：11月19日多家期货公司晨报观点汇总：南华期货区间震荡",
+      "summary": "郑糖减仓止跌收复5100元、空头趋势现裂缝，短线转入5050-5150区间震荡；国产增产与高结转压制未解、反弹受限，关注广西开秤价与开榨集中度。",
+      "url": "https://licai.cofool.com/user/guide_view_3537760.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "正信期货研究院",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "白糖：11月19日多家期货公司晨报观点汇总：正信期货偏空",
+      "summary": "北半球榨季开启，印度累计产糖242.1万吨、同比增55%，新季供应集中增加，国内白糖期现双弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3537760.html",
+      "source": "叩富问财"
+    },
+    {
       "institution": "南华期货",
       "date": "2026-11-19",
       "stance": "neutral",
@@ -653,6 +725,15 @@
       "summary": "估值已入低估值区，利空被预期且在衰减、属最后一杀；老糖甩货与新糖开榨是本轮错杀主因，定价权后续回归集团糖厂，价格将获维稳。",
       "url": "http://mp.weixin.qq.com/s?__biz=Mzg3NjMyNzc1Nw==&mid=2247499473&idx=2&sn=f726008748baa0b0c3c17990847115a8",
       "source": "微信公众号"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-17",
+      "stance": "neutral",
+      "title": "11月17日白糖最新观点汇总：银河期货预计区间震荡",
+      "summary": "郑糖价格趋势性走弱，短期在5000-5100元/吨附近存在较强支撑，预计区间震荡。新榨季陆续开启、旧季库存相对高位叠加新季增产预期持续压制盘面；产业客户虽偏空看待白糖行情，但普遍将下方目标区间看在5000-5100元/吨，该区间存在较强承接。",
+      "url": "https://licai.cofool.com/user/guide_view_3535769.html",
+      "source": "叩富问财"
     },
     {
       "institution": "银河期货",
@@ -1464,6 +1545,33 @@
       "source": "同花顺财经"
     },
     {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "白糖：11月12日多家期货公司晨报观点汇总：广州期货偏空",
+      "summary": "国内旧榨季1295万吨供应充沛、高库存待消化，新季蔗糖将上市且暂无大幅减产预期，供应增加令郑糖承压；但外糖与新糖成本仍有支撑。",
+      "url": "https://m.10jqka.com.cn/20261112/c681736548.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "白糖：11月12日多家期货公司晨报观点汇总：兴业期货偏多",
+      "summary": "国外暂无增量利空、原油止跌，国内供应宽松但海外减产未证伪；糖价低于成本限制下行，盘面增仓企稳，向下空间小于向上。",
+      "url": "https://m.10jqka.com.cn/20261112/c681736548.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "混沌天成研究",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "白糖：11月12日多家期货公司晨报观点汇总：混沌天成中性",
+      "summary": "南宁白糖现货持平、郑糖主连跌9元/吨，期现基差-36元/吨、较昨日涨9元/吨，暂无明确方向。",
+      "url": "https://m.10jqka.com.cn/20261112/c681736548.shtml",
+      "source": "同花顺财经"
+    },
+    {
       "institution": "信达期货",
       "date": "2026-11-11",
       "stance": "bullish",
@@ -1588,6 +1696,33 @@
       "summary": "夜盘增仓下行再创新低，南宁现货跟跌至5150元、昆明中间价跌破5000元；新糖预售价下调，广西即将开榨使供应压力前移，短期缺乏止跌信号。",
       "url": "https://licai.cofool.com/user/guide_view_3529670.html",
       "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "11月11日白糖最新观点汇总：东证期货称下方空间有限",
+      "summary": "郑糖短期处于弱势格局，但当前盘面低估新糖价格，下方空间预计有限。",
+      "url": "https://m.10jqka.com.cn/20261111/c681701415.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "11月11日白糖最新观点汇总：申银万国称盘整为主",
+      "summary": "郑糖短期盘整为主。",
+      "url": "https://m.10jqka.com.cn/20261111/c681701415.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "大陆期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日白糖最新观点汇总：大陆期货称轻仓试空",
+      "summary": "预计短期国内白糖主力2701合约价格区间(5120,5240)，下方第一支撑位置在5180附近。操作建议：不建议追空，远月合约可轻仓试空。",
+      "url": "https://m.10jqka.com.cn/20261111/c681701415.shtml",
+      "source": "同花顺财经"
     },
     {
       "institution": "东证期货",
