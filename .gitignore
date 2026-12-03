@@ -19,6 +19,10 @@ collect/raw/
 collect/raw_capflow/*
 !collect/raw_capflow/hist_*.json
 !collect/raw_capflow/scoreinput_*.json
+# 41 品种资金主文件 capflow_*.json 已解禁入库（2026-12-03）：本机采集的资金快照
+# 是 CI 构建 divergence.covered 的数据源；若排除，GitHub 干净检出拿不到，只能现抓，
+# 叠加 DCE 数据源停更，离线版资金覆盖只剩 6 个品种。纳入版本库后与在线版同源。
+!collect/raw_capflow/capflow_*.json
 # 全月份数据源：产物 + 月份日线 + 逐日三榜缓存，均为幂等可复用缓存，纳入版本库，
 # 避免云端 CI 首次运行时重抓 41 品种 × 22 交易日 × 多个月份三榜。
 !collect/raw_capflow/allmonths_*.json
