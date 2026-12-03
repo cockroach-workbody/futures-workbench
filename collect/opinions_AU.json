@@ -13,6 +13,24 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "沪金机构观点(奇货可查)",
+      "summary": "美联储票委鹰派、CPI超预期，连续加息预期升温，黄金价格回调。；中东、俄乌局势升级及美伊不确定性仍在，央行购金和去美元化未变，短期延续震荡。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "沪金机构观点(奇货可查)",
+      "summary": "中期仍受制于加息周期以及高企美债实际利率约束；美联储加息预期快速升温，美元指数强势，实际利率高企压制估值；AI科技股去杠杆引发贵金属流动性抛压；ADP弱于预期短期推升金银，但若非农高于预期涨幅可能回吐。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -65,24 +83,6 @@
       "title": "沪金机构观点(奇货可查)",
       "summary": "贵金属上周走出V形反转，超跌后进入震荡整理，并存在反弹空间，短期难以跌破前期低点；美股若继续大跌，政府救市可能性不低，股市平仓对贵金属构成的风险相应减轻；美联储实际意图可能比鹰派标题更温和，其目标是撤回一剂宽松而非引发经济衰退。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E6%B2%AA%E9%87%91"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "沪金机构观点(奇货可查)",
-      "summary": "美联储票委鹰派，10月CPI环比超预期，连续加息预期升温，金价回调；中东、俄乌及美伊局势不确定，美国财政和美联储独立性担忧，央行购金和去美元化未变；加息周期延续，预计黄金短期延续震荡，关注美国11月非农。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-02",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "沪金机构观点(奇货可查)",
-      "summary": "中期仍受加息周期和高企美债实际利率约束，上行环境不具备；美元指数走强、美债收益率上行压制金银；地缘油价升温带来支撑，但被美元强势对冲，年内大概率筑底。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91"
     },
     {
       "institution": "光大期货",
@@ -148,6 +148,24 @@
       "source": "新浪财经"
     },
     {
+      "institution": "五矿期货",
+      "date": "2026-11-24",
+      "stance": "neutral",
+      "title": "贵金属早报",
+      "summary": "贵金属在前一轮大幅回撤后受风险情绪修复带动盘中走强，但纽约联储主席威廉姆斯表态达到通胀目标仍有工作要做，FedWatch显示12月加息25bp概率回升至95.1%；短期震荡下行压力仍存，策略建议保持观望，沪金参考700-850元/克。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848825271504/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-23",
+      "stance": "bullish",
+      "title": "有色金属行业周报:流动性冲击压制金属价格,关注贵金属、铜的低位布局机会",
+      "summary": "贵金属板块长期逻辑仍在，关注美联储加息预期触顶后金价回补机会，建议逢低抄底；短期关键点位破位引发资金追空，黄金仍有下行压力。",
+      "url": "https://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=XLKvlebKpMcbbD5m557ZPBFwyKaVLh/QfkV8D6Eomhg=",
+      "source": "东方财富网"
+    },
+    {
       "institution": "中邮证券",
       "date": "2026-11-23",
       "stance": "bullish",
@@ -326,6 +344,105 @@
       "summary": "给出反弹机会与中期震荡并存的判断；美国就业与通胀偏强经由加息预期、实际利率和美元压制黄金，原油回落则为阶段性反弹创造条件，COMEX黄金投机净多头处年内低位存资金回补空间。",
       "url": "https://www.163.com/dy/article/LCBV3JCN05198CJN.html",
       "source": "财联社/网易财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-11-22",
+      "stance": "bearish",
+      "title": "有色及贵金属周报:合集",
+      "summary": "黄金偏弱，伦敦金现失守3800-3850美元后一度触及3500附近、全周跌约9%；支撑空头的宏观条件短期较难改变，科技股下跌和持仓调整放大跌幅，策略以逢高加空对待，金价3500美元为关键支撑。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "渤海证券",
+      "date": "2026-11-22",
+      "stance": "bearish",
+      "title": "黄金承压,抄底还是等待?券商短期判断分歧显现",
+      "summary": "美债收益率高位、美元偏强，预计金价偏弱震荡；此前曾关注美国中期选举后的反弹，但随后重新强调利率约束，并未确认趋势反转。",
+      "url": "https://www.163.com/dy/article/LCBV3JCN05198CJN.html",
+      "source": "财联社/网易财经"
+    },
+    {
+      "institution": "太平洋证券",
+      "date": "2026-11-22",
+      "stance": "neutral",
+      "title": "黄金承压,抄底还是等待?券商短期判断分歧显现",
+      "summary": "给出反弹机会与中期震荡并存的判断；美国就业与通胀偏强经由加息预期、实际利率和美元压制黄金，原油回落则为阶段性反弹创造条件，COMEX黄金投机净多头处年内低位存资金回补空间。",
+      "url": "https://www.163.com/dy/article/LCBV3JCN05198CJN.html",
+      "source": "财联社/网易财经"
+    },
+    {
+      "institution": "卓创资讯",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "金价跌破3550美元,分析称短期下行未逆转",
+      "summary": "分析师黄加奇称11月以来10年期美债收益率上行、通胀预期回落、实际利率从2.6%升至2.88%，叠加美元指数触及年内高点103.974，黄金估值明显承压；从当前货币环境看黄金大概率承压至明年。",
+      "url": "https://www.cnenergynews.cn/article/4U7y1rXFJuP",
+      "source": "中国能源网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "金价跌破3550美元,分析称短期下行未逆转",
+      "summary": "自八月末以来贵金属下跌分为三个阶段，前两个阶段跌的是加息，第三个阶段跌的是流动性；短期下行趋势尚未逆转。",
+      "url": "https://www.cnenergynews.cn/article/4U7y1rXFJuP",
+      "source": "中国能源网"
+    },
+    {
+      "institution": "东方金诚",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "金价跌破3550美元,分析称短期下行未逆转",
+      "summary": "高级副总监瞿瑞认为行情已由宏观利率压制演变为利率上行、技术破位和交易减仓相互强化的加速下跌，不能仅凭历史跌幅接近就推断见底；3500美元为首要支撑，中期低位宽幅震荡反复筑底。",
+      "url": "https://www.cnenergynews.cn/article/4U7y1rXFJuP",
+      "source": "中国能源网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "机构看金市:11月20日",
+      "summary": "美联储官员古尔斯比表示高通胀下所有选项均在考虑范围内、不排除大幅加息，叠加AI股票抛售引发的市场波动蔓延、年末流动性需求促使投资者抛售黄金筹集现金，金银整体弱势格局延续。",
+      "url": "https://m.cnfin.com/dz-lb//zixun/20261120/4498058_1.html",
+      "source": "中国金融信息网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "机构看金市:11月20日",
+      "summary": "在加息预期持续升温、地缘局势恶化压制风险偏好、全球股市回调导致市场流动性收紧三大因素共同作用下贵金属进一步下行，短期情绪偏悲观、宏观环境偏紧，后续大概率维持震荡下行。",
+      "url": "https://m.cnfin.com/dz-lb//zixun/20261120/4498058_1.html",
+      "source": "中国金融信息网"
+    },
+    {
+      "institution": "中信证券",
+      "date": "2026-11-20",
+      "stance": "bullish",
+      "title": "机构看金市:11月20日",
+      "summary": "2027年黄金仍看好但预计幅度弱于2025年，启动要等美元利率预期由降转宽松、美股和原油行情走完两个条件反转；央行购金逆势加速托住底部，黄金胜率足够但短期赔率缺乏吸引力。",
+      "url": "https://m.cnfin.com/dz-lb//zixun/20261120/4498058_1.html",
+      "source": "中国金融信息网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "商品日报(11月20日):贵金属全线大跌 双焦超跌反弹",
+      "summary": "中期黄金仍受制于加息周期以及高企美债实际利率约束，美联储鹰派立场难扭转，叠加金融市场AI科技股去杠杆，贵金属上行环境尚不具备，年内大概率维持寻底过程。",
+      "url": "https://m.cnfin.com/yw-lb//zixun/20261120/4498323_1.html",
+      "source": "中国金融信息网"
+    },
+    {
+      "institution": "高盛",
+      "date": "2026-11-20",
+      "stance": "bullish",
+      "title": "金属集体大跌,机构却看法不一:金银铜后市分歧在哪?",
+      "summary": "加息阶段金价波动加大、承压运行，仅靠央行持续购金支撑底部；预计2027年末开启降息后黄金有望在2028年底站上5600美元，2027年底目标4650美元，目标价已在11天内第二次下调。",
+      "url": "https://www.huxiu.com/article/4907226.html",
+      "source": "虎嗅网"
     },
     {
       "institution": "卓创资讯",
@@ -1757,6 +1874,15 @@
       "summary": "美伊谈判尚未进入实质阶段，市场对鹰派加息预期再度强化施压贵金属；12月加息已完全定价，加息对黄金形成中期压制，贵金属中期或依然震荡。",
       "url": "https://m.10jqka.com.cn/20261112/c681747470.shtml",
       "source": "同花顺财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "【品种策略】贵金属:11月12日多家期货公司晨报观点汇总",
+      "summary": "美联储官员鹰派表态、加息预期令金价承压，央行持续购金则形成下方支撑，金价或宽幅震荡。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736540.shtml",
+      "source": "同花顺期货通"
     },
     {
       "institution": "广州期货",

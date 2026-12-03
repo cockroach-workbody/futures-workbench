@@ -4,6 +4,15 @@
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货资讯 / 金十期货 + 多源保留",
   "views": [
     {
+      "institution": "光大期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "intensity": "弱",
+      "title": "沪铜机构观点(奇货可查)",
+      "summary": "美国11月ADP新增就业低于预期且10月数据下修，就业数据偏弱，但美联储12月加息预期基本被定价，宏观反复限制反弹意愿；国内精炼铜现货进口窗口持续打开，现货维持高升水，市场货源偏紧，企业按需采购；Comex-LME价差收窄，铜价存在反弹修复需求，但库存有增加、反弹意愿仍较薄弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -11,6 +20,15 @@
       "title": "沪铜机构观点(奇货可查)",
       "summary": "国内低库存和现货高升水支撑价格，下游采购改善、加工开工回暖、逢低补库；但中期投机溢价未完全出清，美联储加息预期压制估值；库存失衡矛盾仍需时间消化。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "沪铜机构观点(奇货可查)",
+      "summary": "美国通胀高位、加息预期升温，宏观利空主导，铜关税支撑边际弱化。；铜矿供应偏紧、加工费历史新低、冶炼检修使产量下降，库存偏低提供支撑；但消费淡季线缆开工走弱，高铜价和高升水抑制接货，产业支撑回落。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
     },
     {
       "institution": "五矿期货",
@@ -22,6 +40,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "沪铜机构观点(奇货可查)",
+      "summary": "上期所仓单仅2020吨，近端可交割资源结构性紧张；现货升水2600-3400元/吨、基差率5.47%，现货紧俏支撑盘面；矿端TC深度负值，原料约束延续；进口窗口打开后海外货源回流预期抑制升水及盘面弹性。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -29,33 +56,6 @@
       "title": "沪铜机构观点(奇货可查)",
       "summary": "宏观情绪回暖带动铜价向上修复，但美联储加息预期、AI叙事转向及美铜关税延期仍构成潜在压力；矿端紧缺格局延续，TC现货报价仍处低位，但冶炼厂检修后有所回升；需求端铜价及升水回落后下游购销改善，社会库存明显去化；短期铜价以宽幅震荡运行为主，关注非农数据指引。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "intensity": "中等",
-      "title": "沪铜机构观点(奇货可查)",
-      "summary": "现货基差大幅走强、进口盈利高位、洋山溢价走强、下游逢低补库，支撑近月；TC深度负值强化矿紧叙事；美国交易所库存超100万吨、LME累库、CFTC净多回落及制造业PMI低于荣枯线压制反弹高度。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "沪铜机构观点(奇货可查)",
-      "summary": "美国通胀高位、加息预期升温，宏观利空主导，AI做空情绪及铜关税支撑边际弱化压制铜价；铜矿端供应偏紧，铜精矿加工费历史新低，冶炼检修使产量下降；但消费淡季下游对高铜价承接谨慎，产业支撑回落；铜矿紧平衡和非美库存紧张提供下方支撑，但需求淡季及海外铜流入增加，预计偏弱运行。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "沪铜机构观点(奇货可查)",
-      "summary": "国内精炼铜现货进口窗口持续打开，现货维持高升水，国内铜货源偏紧；LME铜库存继续增加，Comex铜库存上升，美铜边际流向出现变化；美国制造业PMI和职位空缺数据显韧性，但宏观情绪偏谨慎；中东冲突升级风险回升，原油异常波动增加市场谨慎情绪；铜价持续反弹信心不足，向上修正需宏观压力边际转弱。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C"
     },
     {
       "institution": "东海期货",
@@ -220,6 +220,42 @@
       "source": "东方财富网"
     },
     {
+      "institution": "宁证期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "铜周度跟踪报告2026.11.23",
+      "summary": "宏观利空主导、低库支撑有限；上周沪铜周跌12.13%，美联储鹰派信号、12月加息概率升至九成以上、美元站上103叠加AI板块集中抛售压制盘面；极低库存限制深跌空间，短期铜价震荡偏弱运行。",
+      "url": "https://www.nzfco.com/research/topics/30461",
+      "source": "宁证期货官网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "title": "有色金属早报",
+      "summary": "宏观情绪持续压制下短期铜价跌幅超预期，当前利空情绪有一定消化但风险释放可能未结束；铜矿供应维持紧张，进口货源补充预计增多构成上方压制，今日沪铜主力参考90000-93500元/吨。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848738634585/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "title": "有色金属行业周报:流动性冲击压制金属价格,关注贵金属、铜的低位布局机会",
+      "summary": "沪铜周线跌逾12%为2010年以来最大单周跌幅，海外加息预期升温、美元升至十九个月高位叠加AI交易降温，金融属性主导估值下修；短期宏观压力占上风，铜价或宽幅震荡、重心下移，中长期矿端约束与电网新能源需求仍提供支撑。",
+      "url": "https://data.eastmoney.com/report/zw_industry.jshtml?encodeUrl=XLKvlebKpMcbbD5m557ZPBFwyKaVLh/QfkV8D6Eomhg=",
+      "source": "东方财富网"
+    },
+    {
+      "institution": "东吴证券",
+      "date": "2026-11-22",
+      "stance": "neutral",
+      "title": "券商观点|有色金属行业跟踪周报:鹰派政策预期压制金属价格表现",
+      "summary": "本周沪铜收于92420元/吨，美国通胀黏性及美联储鹰派立场压制风险偏好；进口铜精矿TC降至-241.5美元/干吨、冶炼减产预期强化、国内库存极低形成支撑，高现货升水抑制下游采购，短期铜价震荡运行。",
+      "url": "https://m.10jqka.com.cn/20261123/c682080730.shtml",
+      "source": "同花顺财经"
+    },
+    {
       "institution": "东吴证券",
       "date": "2026-11-22",
       "stance": "neutral",
@@ -272,6 +308,42 @@
       "title": "沪铜机构观点(奇货可查)",
       "summary": "美国加征铜关税概率下降，积压在美国的天量铜库存开始涌出；2027年铜消费将缺少美国的量；传统经济被动收缩、流动性收紧，叠加美国AI基建放缓预期，有色金属向下破位；铜价急跌后或有短线反复，但基本面已转弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E6%B2%AA%E9%93%9C"
+    },
+    {
+      "institution": "安粮期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "加息预期与美元走强压制 金银铜价格齐跌",
+      "summary": "前期由货权集中与极低仓单支撑的极端紧张格局出现方向性松动；TC仍处-246美元深度负值、矿紧锭松逻辑未变，库存外累内紧撕裂格局延续，主力合约以震荡偏弱对待。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqem6398273.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "新湖期货",
+      "date": "2026-11-19",
+      "stance": "neutral",
+      "title": "宏观面多重利空诱导下 沪铜期货价格或仍持续承压",
+      "summary": "近期铜价大跌主要受宏观面恐慌情绪主导，多头被动止损离场；但国内供应紧张格局未明显缓解，冶炼减产、港口库存极低，短期供应紧张格局不会有实质性改变，单边操作需谨慎。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfytz0399202.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "宏观面多重利空诱导下 沪铜期货价格或仍持续承压",
+      "summary": "强现实与弱预期并存，货币偏紧及投资走弱担忧未解前远月铜价或持续承压，策略上可逢高做空远月，并择机关注跨期正套机会。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfytz0399202.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "法国巴黎银行",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "宏观面多重利空诱导下 沪铜期货价格或仍持续承压",
+      "summary": "法国巴黎银行表示人工智能对铜的需求略微被过分炒作；国家统计局数据显示中国10月精炼铜产量122.20万吨、同比增1.80%，1-10月累计同比增2.70%。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfytz0399202.shtml",
+      "source": "新浪财经"
     },
     {
       "institution": "安粮期货",
@@ -749,6 +821,33 @@
       "summary": "美国通胀强化加息预期、美元走强拖累有色；国内旺季消退且高升水使去库放缓，供需边际转弱，铜价调整风险仍存。",
       "url": "https://goodsfu.10jqka.com.cn/20261116/c681842122.shtml",
       "source": "同花顺期货通"
+    },
+    {
+      "institution": "中信建投证券",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【异动解读】AI叙事松动叠加库存外流忧虑 沪铜重挫3%创单月最大跌幅",
+      "summary": "铜精矿现货TC跌至246美元/干吨低位，CFTC基金净多头持续回落带来下行压力；AI景气叙事松动导致铜远期需求收缩忧虑升温，铜头寸可能持续低迷。",
+      "url": "https://t.10jqka.com.cn/pid_728852823.shtml",
+      "source": "同花顺投顾平台"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "强现实弱预期情况或维持 沪铜保持谨慎偏空思路",
+      "summary": "矿端TC深度负值、国内低库存、冶炼检修构成现货支撑，但宏观加息预期升温、海外累库与资金降温压制上方；投机端保持谨慎偏空思路、不宜过度追空，产业客户按需采购逢低分批补库。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwza8960390.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "宏观利空扰动不休 铜铝价格维持震荡偏弱",
+      "summary": "美国PPI同比创新高但加息预期降温，美元高位与科技板块利空压制；铜精矿加工费下探或加大冶炼减产、LME库存持续回升，震荡偏弱、下方103000元/吨支撑，关注低多。",
+      "url": "https://www.cei.cn//defaultsite/s/article/2026/11/16/4b4ff607-9d914745-01a1-f7909d1a-30df_2026.html?columnId=4028c7ca-37115425-0137-115c1299-10c2&referCode=fnfxqh",
+      "source": "中国经济信息网"
     },
     {
       "institution": "中信建投证券",
@@ -1039,6 +1138,15 @@
       "source": "慧博投研资讯"
     },
     {
+      "institution": "浙商期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "浙商期货-沪铜:美元走强叠加现货升水坍塌,铜价短期承压-261113",
+      "summary": "现货升水从历史极值2615元快速回落至275元，挤仓行情终结；美元走强至103.17、LME库存续增至32.86万吨使短期明显承压，但矿端TC再创新低、国内社库低分位构成中期底部支撑，操作上不宜单边追多。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=0871f3b31fbe02ddaa6088fb23c005b4",
+      "source": "慧博投研资讯"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-11-12",
       "stance": "neutral",
@@ -1172,6 +1280,24 @@
       "summary": "沪铜隔夜震荡，矿紧预期支撑成本，国内精铜供给量或有所收敛；年末电力电网与新兴制造业需求仍释放，但传统行业偏弱、下游多刚需补库，基本面处于供给收敛、需求持稳阶段。",
       "url": "https://m.10jqka.com.cn/20261112/c681734111.shtml",
       "source": "同花顺财经"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "【品种策略】铜:11月12日多家期货公司晨报观点汇总",
+      "summary": "科技股上行缓和AI基建担忧，数据中心用铜逻辑修复；现货库存低、升水创纪录偏紧，但加息预期及AI叙事脆弱扰动，短期高波动震荡，CU2612参考10.3-10.8万。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736535.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "【品种策略】铜:11月12日多家期货公司晨报观点汇总",
+      "summary": "美国通胀超预期、12月加息预期升温宏观压制铜价；矿端加工费-247美元/吨、废铜紧、冶炼减产及国内库存降仅支撑升水价差，绝对价格承压，逢高沽空。",
+      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736535.shtml",
+      "source": "同花顺期货通"
     },
     {
       "institution": "广州期货",
@@ -2036,6 +2162,15 @@
       "summary": "宏观压制与现货挤压拉锯，矿紧、低库存、高升水构筑底部，宏观利空与海外累库压制上方；铜价多空博弈后有一定修复空间，10.6万上方不追多，下游可在10.45万下方点价分批买入。",
       "url": "https://goodsfu.10jqka.com.cn/20261106/c681546942.shtml",
       "source": "同花顺期货通"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "浙商期货-沪铜:内外库存分化,现货维持大升水,铜价高位震荡-261106",
+      "summary": "国内社库去库至8.64万吨、现货升水飙升至历史极值、矿端TC再创新低，矿端硬约束与现货紧张构成中期底部支撑；综合倾向中期多配、短期高位宽幅震荡，不宜追高。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c16f13f71dfa560eaea5f84c5b378ced",
+      "source": "慧博投研资讯"
     },
     {
       "institution": "浙商期货",
