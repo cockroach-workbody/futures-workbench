@@ -95,11 +95,12 @@ def _load_main_contract(code):
 def _fetch_hold_pos(contract, date, sym, code=None):
     """抓取某一口径（多单持仓/空单持仓/成交量）的会员排名，失败返回 None。
 
-    SHFE/CZCE/GFEX：走交易所官方接口，一次拿三榜后按口径返回（与新浪 DataFrame
-    同构：会员简称 / 多单持仓|空单持仓|成交量 / 比上交易增减）。
-    DCE：官方下载口 412 反爬，仍走新浪镜像；新浪空榜返回 None（失败保留旧文件）。
+    2026-12-03 起所有交易所统一走 er.fetch_exchange_day：
+      SHFE/CZCE/GFEX 交易所官方接口；DCE 东方财富官方接口（官网瑞数 WAF 不可直抓）。
+    一次拿三榜后按口径返回（与新浪 DataFrame 同构：会员简称 / 多单持仓|空单持仓|
+    成交量 / 比上交易增减）。取不到返回 None（失败保留旧文件）。
     """
-    if code and er.exchange_of(code) != "DCE":
+    if code:
         rank = er.fetch_exchange_day(code, date)
         rec = rank.get(str(contract).upper()) if rank else None
         if rec:
@@ -285,9 +286,11 @@ def _build_capflow(cfg, with_history=False):
     date = SNAP_DATE.replace("-", "")
 
     _exch = er.exchange_of(code)
-    _src = ("AKShare·期货交易所会员持仓排名（新浪镜像，与奇货可查同源）" if _exch == "DCE" else
-            "AKShare·%s交易所官方会员持仓排名" %
-            {"SHFE": "上海期货", "CZCE": "郑州商品", "GFEX": "广州期货"}.get(_exch, "交易所"))
+    _src_map = {"DCE": "东方财富期货会员持仓排名（大商所数据，东方财富官方接口）",
+                "SHFE": "AKShare·上海期货交易所官方会员持仓排名",
+                "CZCE": "AKShare·郑州商品交易所官方会员持仓排名",
+                "GFEX": "AKShare·广州期货交易所官方会员持仓排名"}
+    _src = _src_map.get(_exch, "AKShare·交易所官方会员持仓排名")
     result = {
         "available": False,
         "source": _src,

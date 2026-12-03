@@ -262,9 +262,10 @@ def fetch_rank_day(code, date, syms, force=False, delay=0.02):
     if not need:
         return cache
 
-    # 1) 官方接口（非 DCE）：按品种批量取，写入需要的合约
-    is_dce = er.exchange_of(code) == "DCE"
-    official = {} if is_dce else er.fetch_exchange_day(code, date)
+    # 1) 交易所/东财官方源：按品种批量取，写入需要的合约
+    # 2026-12-03：DCE 也走 er.fetch_exchange_day（内部改为东财源），
+    # 官网瑞数 WAF + 新浪断档已不可用，不再在此跳过。
+    official = er.fetch_exchange_day(code, date)
     # official 非空说明官方接口本次确实取到了数据；此时未命中的合约可判定为
     # "官方确认无榜"，打标记避免下次无限重抓。为空则可能是接口失败，不标记。
     official_ok = bool(official)
@@ -447,9 +448,11 @@ def assemble(code, as_of, days, months_daily, rank_by_date, main_contract):
     months_view.sort(key=lambda x: x["hold"], reverse=True)
 
     _exch = er.exchange_of(code)
-    _src = ("新浪财经（逐月合约日线 + 三榜会员排名）" if _exch == "DCE" else
-            "%s交易所官方会员持仓排名（逐月合约日线仍用新浪主连）" %
-            {"SHFE": "上海期货", "CZCE": "郑州商品", "GFEX": "广州期货"}.get(_exch, "交易所"))
+    _src_map = {"DCE": "东方财富期货会员持仓排名（大商所数据，东方财富官方接口）",
+                "SHFE": "上海期货交易所官方会员持仓排名",
+                "CZCE": "郑州商品交易所官方会员持仓排名",
+                "GFEX": "广州期货交易所官方会员持仓排名"}
+    _src = "%s（逐月合约日线仍用新浪主连）" % _src_map.get(_exch, "交易所官方会员持仓排名")
     obj = {
         "code": code, "as_of": as_of, "source": _src,
         "scope": "all_months", "main_contract": main_contract,
@@ -519,8 +522,8 @@ def main():
                 tasks.append((c, d, syms))
     print(f"[2/3] 逐日三榜任务 {len(tasks)} 个（品种×交易日）...", flush=True)
     # 官方接口按「品种+交易日」返回全部合约，预热后同品种多合约共用一次请求；
-    # DCE 品种自动跳过（仍走新浪）。缓存未命中不影响正确性，仅多一次请求。
-    _need_prefetch = sorted({c for c, _, _ in tasks if er.exchange_of(c) != "DCE"})
+    # 2026-12-03：DCE 已接入东财源，纳入官方预热（不再跳过）。
+    _need_prefetch = sorted({c for c, _, _ in tasks})
     _all_dates = sorted({d for _, d, _ in tasks})
     _pw = 0
     for _d in _all_dates:
