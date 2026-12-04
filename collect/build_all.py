@@ -399,7 +399,10 @@ def is_recent_opinion(view, ref, days=30):
 
 
 # 动态可刷新来源族群（每次刷新只替换同族群，不影响其他族群）：与 apply_websearch_opinions.py 保持一致。
-FRESH_SOURCE_FAMILIES = ("websearch全网", "金十期货", "东方财富期货资讯", "文华财经")
+FRESH_SOURCE_FAMILIES = (
+    "websearch全网", "金十期货", "东方财富期货资讯", "文华财经",
+    "99期货", "交易可查",
+)
 
 
 def _source_priority(v):

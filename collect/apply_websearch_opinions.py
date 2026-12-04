@@ -49,7 +49,10 @@ PATCH_PATH = os.path.join(COLLECT_DIR, "_websearch_opinions.json")
 WS_TAG = "websearch全网"
 
 # 动态可刷新来源族群：每次刷新只替换同族群观点，不影响其他族群。
-FRESH_SOURCES = {"websearch全网", "金十期货", "东方财富期货资讯", "文华财经"}
+FRESH_SOURCES = {
+    "websearch全网", "金十期货", "东方财富期货资讯", "文华财经",
+    "99期货", "交易可查",
+}
 
 STANCE_MAP = {
     "看多": "bullish", "强烈看多": "bullish", "偏多": "bullish", "多": "bullish",
