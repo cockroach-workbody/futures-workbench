@@ -67,8 +67,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # 硬超时保护：即使某个采集脚本卡住，也在 25 分钟内结束，避免挂到 1.5 小时
-    timeout-minutes: 25
+    # 硬超时保护：数据主跑随历史累积与观点库扩大，耗时已从 4.6 分钟涨到 25 分钟。
+    # 25 分钟太紧（12-03 险过 24.9 分、12-04 连续两次超时被取消），放宽到 45 分钟；
+    # 各采集子进程内部仍有各自 timeout（最长 1800s），不会真挂到 1.5 小时。
+    timeout-minutes: 45
     steps:
       - name: 检出仓库（含历史曲线与缓存）
         uses: actions/checkout@v4
@@ -92,6 +94,7 @@ jobs:
       - name: 数据刷新 + 构建 dist
         env:
           TZ: Asia/Shanghai
+          PYTHONUNBUFFERED: '1'   # 日志实时刷出，卡住时能定位到具体步骤
           EVENT_SCHEDULE: ${{ github.event.schedule }}
           INPUT_MODE: ${{ inputs.mode }}
           # workflow_dispatch 的 boolean 输入为 true 时强制周末主跑；其它事件为空
@@ -162,8 +165,8 @@ jobs:
           path: public
 
       # 失败时把编排器报告与抓取日志打包，便于直接定位是哪一步、哪个品种挂了
-      - name: 上传刷新诊断日志（仅失败时）
-        if: failure()
+      - name: 上传刷新诊断日志（失败或超时取消时）
+        if: failure() || cancelled()
         uses: actions/upload-artifact@v4
         with:
           name: cron-diag-${{ github.run_id }}
