@@ -1,6 +1,6 @@
 {
   "code": "PP",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 先锋期货 / 叩富问财/光大期货 / 叩富问财/华泰期货 / 叩富问财/国信期货 / 叩富问财/广发期货 / 叩富问财/招商期货 / 叩富问财/方正中期期货 / 叩富问财/申银万国期货 / 叩富问财/长江期货 / 慧博投研资讯/信达期货 / 新浪财经/市场资讯 / 瑞达期货 + 多源保留",
   "views": [
     {
@@ -12,31 +12,58 @@
       "url": "https://fxbaogao.com/detail/5780077"
     },
     {
-      "institution": "申银万国",
-      "date": "2026-12-03",
+      "institution": "南华期货",
+      "date": "2026-12-04",
       "stance": "bullish",
-      "intensity": "中等",
+      "intensity": "弱",
       "title": "PP机构观点(奇货可查)",
-      "summary": "聚烯烃期货收阳，短期仍在反弹过程当中；原油对化工影响仍在延续，油价止跌反弹对聚烯烃止跌有所帮助；市场关注基差以及估值的双重修复，但修复程度受到多因素制约；实际需求兑现程度和存量消化情况仍需观察。",
+      "summary": "现货普遍大涨，基差走阔至939元/吨，短期或对盘面形成支撑；油制毛利回落，CTO维持盈利，MTO、PDH及外采丙烯制亏损收窄；供应扰动增加，但社会、港口及贸易商库存小幅累积，高价下下游承接待观察。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PP"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "intensity": "弱",
+      "title": "PP机构观点(奇货可查)",
+      "summary": "聚烯烃期货收阳，短期仍处于反弹过程；拉丝PP现货报价上调，原油暂时止跌反弹带动聚烯烃多头人气；市场关注实际需求兑现及基差、估值双重修复，但修复程度受多因素制约。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PP"
     },
     {
       "institution": "广发期货",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "stance": "neutral",
       "intensity": "中等",
       "title": "PP机构观点(奇货可查)",
-      "summary": "上游检修增多带动供应边际收缩，古雷投产推迟使12月累库幅度或收窄；但下游开工处于年内低位，库存持续累积，现货结构偏弱；远期供应增量预期仍重。",
+      "summary": "上游检修增多带动供应边际收缩，生产企业库存去化；下游开工处年内低位，累库压力仍存，现货结构偏弱；成本端原油、丙烷偏强，PDH利润差仍有停车预期；远期供应增量预期仍重。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=PP"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-03",
+      "institution": "东海期货",
+      "date": "2026-12-04",
       "stance": "neutral",
-      "intensity": "中等",
+      "intensity": "弱",
       "title": "PP机构观点(奇货可查)",
-      "summary": "拉丝现货小幅反弹，基差收敛；油制毛利回落，CTO、MTO及外采丙烯制亏损收窄，PDH仍深亏，利润分化；广州石化、广西石化、广东石化装置停车，独山子、中韩石化计划重启，供应扰动增加；下游开工42.78%，需求平淡限制反弹高度。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PP"
+      "summary": "PP多装置停车、供应缩量；需求分化但膜厂订单不足，现货弱、库存或升，边际转弱；绝对价格有支撑，限制下行空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=PP"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "PP机构观点(奇货可查)",
+      "summary": "近端受益于集中检修与低开工率，叠加产业库存中性偏低，供应收缩现实支撑较强；远端受制于四季度新增产能确定性投放，压制整体估值天花板；PP下游利润亏损严重、需求传导断裂；单边地缘主导节奏，套利维度关注L-PP价差走弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PP"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "PP机构观点(奇货可查)",
+      "summary": "2026年四季度产能投放计划较多，供应端压力凸显；下游开工率处于季节性淡季，需求端无亮点；长期矛盾从成本端主导行情转向投产错配。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PP"
     },
     {
       "institution": "光大期货",
@@ -46,33 +73,6 @@
       "title": "PP机构观点(奇货可查)",
       "summary": "12月检修装置不会大幅度变动，部分检修装置复产，预计产量有小幅回升；12月多数下游进入淡季，订单持续性较弱，美伊局势不明朗及制品利润同比较差导致观望情绪较强，补库需求偏弱；12月供应有继续回升预期，需求进入淡季，炼厂去库压力增加，基差和月差维持逐步修复。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=PP"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "PP机构观点(奇货可查)",
-      "summary": "PP多装置停车、供应缩量，绝对价格有支撑；需求分化但膜厂订单不足，现货弱、库存或升；边际转弱，短期缺乏明显上行驱动。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=PP"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "PP机构观点(奇货可查)",
-      "summary": "近端供应收缩和库存偏低提供支撑，远端新增产能投放压制估值。；PP下游利润亏损严重、需求传导断裂，单边受地缘主导节奏。。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PP"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "PP机构观点(奇货可查)",
-      "summary": "成本端EIA月报指出四季度温和增产，供应过剩幅度或将缓解；供应端2026年四季度产能投放计划较多，压力凸显；需求端下游开工率在季节性淡季无亮点；短期地缘冲突影响回归，长期矛盾从成本端主导行情转移至投产错配。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PP"
     },
     {
       "institution": "中泰期货",
@@ -273,6 +273,24 @@
       "source": "叩富问财/长江期货"
     },
     {
+      "institution": "信达期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "聚丙烯早报:油价横盘震荡,累库压制PP偏弱运行-261120",
+      "summary": "全国PP商业库存66.077万吨环比+4.39%，下游塑编开工40.97%、BOPP 42.00%、注塑44.76%仍处低位；现货拉丝货源充足，成本震荡、需求无向上拉动，维持偏弱偏空思路，反弹承压轻仓试空、不追空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2153d29281616ab1dc50d7354fe05935",
+      "source": "慧博投研资讯/信达期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "11月20日聚丙烯最新观点汇总——长江期货:聚烯烃地缘加剧波动,现货近强远弱",
+      "summary": "近端受益于集中检修与低开工率，叠加产业库存中性偏低，供应收缩现实支撑较强；远端受制于四季度新增产能确定性投放，压制整体估值天花板。",
+      "url": "https://licai.cofool.com/user/guide_view_3539594.html",
+      "source": "叩富问财/长江期货"
+    },
+    {
       "institution": "方正中期期货",
       "date": "2026-11-18",
       "stance": "neutral",
@@ -359,6 +377,15 @@
       "stance": "bearish",
       "title": "聚丙烯早报:油价大幅回落,成本拖累PP偏弱运行-261117",
       "summary": "布伦特01收91.75美元/桶跌4.71%,油价大幅回落；美联储鹰派表态叠加PP大幅累库、下游需求低迷,基本面偏弱。整体维持偏弱偏空思路,反弹承压轻仓试空、不追空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=244659513f47c4e51c0c2367de829da4",
+      "source": "慧博投研资讯/信达期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "聚丙烯早报:油价大幅回落,成本拖累PP偏弱运行-261117",
+      "summary": "布伦特01收91.75美元/桶跌4.71%，油价大幅回落；美联储鹰派表态叠加PP大幅累库、下游需求低迷，基本面偏弱。整体维持偏弱偏空思路，反弹承压轻仓试空、不追空。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=244659513f47c4e51c0c2367de829da4",
       "source": "慧博投研资讯/信达期货"
     },
@@ -539,6 +566,24 @@
       "stance": "neutral",
       "title": "先锋期货2026-11-16策略会议纪要——PP:主连大幅回落,建议观望",
       "summary": "PP主连大幅回落,建议观望,下方关键支撑8600。利多为供应同比大降15%、PDH/MTO深度亏损停产；利空为下游利润处历史极低分位、产业链利润严重向上游倾斜。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要——聚丙烯:商业库存环比上涨15.4%",
+      "summary": "PP周产量67.23万吨延续下降、产能利用率64.10%；下游开工降至43.07%，商业库存63.3万吨环比+15.4%，供应端重启预期叠加需求走弱，短期偏弱震荡。",
+      "url": "https://www.rdqh.com/content/show/61/206507",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "先锋期货2026-11-16策略会议纪要——PP:主连大幅回落,建议观望",
+      "summary": "PP主连大幅回落，建议观望，下方关键支撑8600。利多为供应同比大降15%、PDH/MTO深度亏损停产；利空为下游利润处历史极低分位、产业链利润严重向上游倾斜。",
       "url": "https://www.xfqh.cn/dt/317.59586.html",
       "source": "先锋期货"
     },
@@ -1655,6 +1700,69 @@
       "stance": "bearish",
       "title": "PP短期地缘因素主导,盘面快速回调释放风险",
       "summary": "PP短期地缘因素主导,盘面快速回调释放风险,建议暂时观望,高位卖出套保根据基差适当减仓。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/国信期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "华泰商品多因子模型:本周建议多配聚丙烯",
+      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯，给予偏多配置观点。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/华泰期货"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "短期产业链库存小幅去化,库存偏低、基差走强且偏大",
+      "summary": "短期产业链库存小幅去化、库存偏低，基差走强且偏大，供需偏紧，美伊局势预期缓和，临近交割月，短期盘面震荡为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/招商期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "PP总库存供应压力不高,基差呈现强现实弱预期",
+      "summary": "PP原料供应受限导致企业开工同比偏低，但下游开工同比下滑且受高价原料压制；总库存供应压力不高，未来库存低位震荡，基差呈现强现实弱预期。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/光大期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "PP受意外检修托底短期抗跌,但成本与需求双弱终将压制上方空间",
+      "summary": "PP受意外检修托底短期抗跌，但成本与需求双弱终将压制上方空间，整体以震荡看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/广发期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "成本支撑不足,但地缘仍存不确定性,短期聚烯烃或波动加剧",
+      "summary": "成本支撑不足，但地缘仍存不确定性，短期聚烯烃或波动加剧，建议谨慎对待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/方正中期期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "聚烯烃期货偏弱运行,成本支撑弱化驱动开始",
+      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，建议中性策略为主，偏空看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/申银万国期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "PP短期地缘因素主导,盘面快速回调释放风险",
+      "summary": "PP短期地缘因素主导，盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。",
       "url": "https://licai.cofool.com/user/guide_view_3527641.html",
       "source": "叩富问财/国信期货"
     },
@@ -3428,6 +3536,24 @@
       "stance": "bearish",
       "title": "2026年下半年产能投放计划较多,压力凸显",
       "summary": "EIA月报称四季度温和增产、过剩幅度或缓解；但下半年产能投放计划较多压力凸显,下游开工在季节性旺季表现大不如往年,长期矛盾从成本端主导转移至投产错配。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行——中期右侧考虑逢高空",
+      "summary": "塔里木二期、利华益已投产，原预计10-11月装置推迟至11月底-12月，投产不及预期；中期现货紧、复产慢格局难改，矛盾落在需求端，若需求走弱累库斜率增加，中期右侧考虑逢高空。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "2026年下半年产能投放计划较多,压力凸显",
+      "summary": "EIA月报称四季度温和增产、过剩幅度或缓解；但下半年产能投放计划较多压力凸显，下游开工在季节性旺季表现大不如往年，长期矛盾从成本端主导转移至投产错配。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
       "source": "新浪财经/市场资讯"
     },
