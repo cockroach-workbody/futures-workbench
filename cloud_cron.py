@@ -190,6 +190,9 @@ def mode_opinion():
         return ok
     # 1) qhkch 每日直抓（最佳努力）
     rc1, _, _ = run("refresh_opinions_daily.py")
+    # 1.5) 全网机构观点纯 HTTP 抓取：替代停摆的代理 WebSearch，
+    #      本机无代理 WebSearch 时也能每天产出新鲜全网补丁（→ 分片 → 合并）。最佳努力。
+    run("refresh_opinions_web.py")
     # 2) 动态门户观点合并（WebSearch全网 / 金十期货 / 东方财富期货资讯）：
     #    各补丁若存在则调用 apply_websearch_opinions.py 按「来源族群」安全合并，
     #    仅替换同族群观点，保留 qhkch 与多源（见 collect/apply_websearch_opinions.py）。

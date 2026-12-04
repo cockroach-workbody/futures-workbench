@@ -293,6 +293,30 @@ def main():
             op_ok = False
             log(f"[警告] {op_msg}")
 
+    # 3.65) 全网机构观点纯 HTTP 抓取（refresh_opinions_web.py）：
+    #       替代停摆的代理 WebSearch，CI 干净检出无代理也能每天产出新鲜全网补丁。
+    #       抓 qhkch 41 品种 → 写 6 板块分片 → 合并 _websearch_opinions.json。最佳努力。
+    web_ok = None
+    web_msg = "跳过（--no-websearch）"
+    if not args.no_websearch:
+        log("全网机构观点纯 HTTP 抓取（41 品种） ...")
+        try:
+            r_web = subprocess.run([sys.executable, os.path.join(COLLECT_DIR, "refresh_opinions_web.py")],
+                                   cwd=BASE, capture_output=True, text=True, timeout=600)
+            tail = (r_web.stdout or "")[-900:]
+            if r_web.returncode != 0:
+                web_msg = f"全网HTTP抓取异常(rc={r_web.returncode})，保留旧补丁:\n{tail}"
+                web_ok = False
+                log(f"[警告] {web_msg}")
+            else:
+                web_ok = True
+                web_msg = "全网HTTP抓取完成（41 品种→分片→补丁）"
+                log(f"{web_msg}:\n{tail}")
+        except Exception as e:  # noqa
+            web_msg = f"全网HTTP抓取运行异常(已跳过): {e}"
+            web_ok = False
+            log(f"[警告] {web_msg}")
+
     # 3.7) 动态门户观点合并（WebSearch全网 / 金十期货 / 东方财富期货资讯；若存在补丁；最佳努力，build_all 前）
     ws_msg = "跳过（--no-websearch）"
     if not args.no_websearch:

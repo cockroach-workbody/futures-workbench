@@ -4,7 +4,10 @@
 WorkBuddy SessionStart 钩子：运行 WorkBuddy 后自动抓取机构观点（全网 WebSearch + qhkch 直抓，来源不缩水）。
 
 机制：只要运行 WorkBuddy、打开任意会话（不限项目、不限工作目录、含 resume/clear/compact）
-即触发一次。脚本检查"今天是否已抓过观点"（以 collect/opinions_RB.json / opinions_CU.json 的 mtime 日期为准）。
+即触发一次。脚本检查"今天是否真正完成全网抓取"，判据是【三件事同时满足】：
+  1) collect/_websearch_opinions.json 的 mtime 是今天（6 板块合并已执行）；
+  2) 6 个 collect/_websearch_partial_<板块>.json 中至少 5 个 mtime 是今天（真正跑过 WebSearch）；
+  3) collect/opinions_RB.json / opinions_CU.json 的 mtime 是今天（观点已合并进库）。
 - 今天已抓：静默输出 continue=true，不打扰会话。
 - 今天未抓：向会话注入一条完整指令，由当前代理执行与旧 08:30 定时任务等价的全流程：
   WebSearch 按 6 板块分批检索 41 品种观点 -> _merge_websearch.py 合并 ->
@@ -18,6 +21,13 @@ WorkBuddy SessionStart 钩子：运行 WorkBuddy 后自动抓取机构观点（�
   本项目的对话"才会触发，导致 11-25 之后 8 天未抓、在线版快照停在 11-19。
 - 新：matcher="*"（覆盖 startup/resume/clear/compact）+ 脚本不再校验 cwd，
   只要运行 WorkBuddy、打开任意会话即判断；指令内写死工作区绝对路径，代理会自动切到本项目执行。
+
+判据修复（2026-12-04，用户追问"WebSearch 为何停摆"）：
+- 旧判据仅看 opinions_RB/CU 的 mtime，但 cloud_cron.py opinion 每天只合并【旧补丁】+ qhkch
+  直抓也会刷新这两个文件，导致 11-24~12-03 全网补丁停在 579 条/11-24 却天天被判"已抓"，
+  WebSearch 全网抓取静默停摆 10 天。
+- 新判据要求分片(≥5/6) + 合并补丁 + 观点库三者 mtime 均为今天，缺任一即注入补跑指令；
+  单独跑 cloud_cron.py opinion 不再能骗过钩子。
 
 防重复触发：WebSearch 全流程耗时较长（约 10-20 分钟），期间若用户新开会话，
 opinions mtime 尚未更新，会重复注入。故额外用系统临时目录里的 stamp 记录"今天已注入"，
@@ -34,11 +44,19 @@ import tempfile
 import time
 
 PROJECT_DIR = r"E:\workbuddy\2026-10-28-11-22-26"
-# 用多个品种的观点文件任一为今天即视为"今天已抓"，主判据 RB，兜底 CU
+# 观点库落地标记（RB 主，CU 兜底）——必须配合全网分片与合并补丁才算完成
 SENTINELS = [
     os.path.join(PROJECT_DIR, "collect", "opinions_RB.json"),
     os.path.join(PROJECT_DIR, "collect", "opinions_CU.json"),
 ]
+# 真正跑过 WebSearch 的标记：6 个板块分片至少 5 个今天写入（留 1 个板块容错）
+PARTS = [
+    os.path.join(PROJECT_DIR, "collect", f"_websearch_partial_{k}.json")
+    for k in ("black", "agria", "agrib", "chem", "metal", "gfex")
+]
+MIN_PARTS_FRESH = 5
+# 6 板块合并产物：由 collect/_merge_websearch.py 写，cloud_cron.py opinion 只读不写
+PATCH = os.path.join(PROJECT_DIR, "collect", "_websearch_opinions.json")
 # "当天已注入"锁：放系统临时目录，按项目路径哈希命名，不污染项目 git 工作区
 STAMP = os.path.join(
     tempfile.gettempdir(),
@@ -47,8 +65,11 @@ STAMP = os.path.join(
 STAMP_TTL_SEC = 90 * 60  # 90 分钟内不重复注入；超时视为失败允许补跑
 
 INSTRUCTION = (
-    "【开机自动任务·机构观点全网抓取】检测到今天尚未抓取机构观点，请自动执行以下完整流程，"
-    "完成后简要汇报结果（无需等待用户确认）：\n"
+    "【开机自动任务·机构观点全网抓取】检测到今天尚未完成 WebSearch 全网抓取，"
+    "请自动执行以下完整流程，完成后简要汇报结果（无需等待用户确认）：\n"
+    "★ 必须按 1→2→3→4→5 顺序完整执行。禁止跳过第 1、2 步直接跑第 3 步："
+    "cloud_cron.py opinion 只合并已有补丁，跳过前两步不会抓取任何新观点，"
+    "且会被开机钩子判定为未完成而在下次会话重复注入。\n"
     "1) 在工作区 E:/workbuddy/2026-10-28-11-22-26，用 WebSearch 按以下 6 个板块【分批】检索 41 品种"
     "最新机构研报与多空观点，【每批单独写入对应板块的部分文件】（不要一次把全部 41 品种写进一个文件，"
     "避免单次输出过长被截断）：\n"
@@ -64,6 +85,11 @@ INSTRUCTION = (
     "\"summary\":摘要,\"url\":来源链接,\"source\":来源名},...],...}\n"
     "   ★ 每品种至少 10-15 条观点，尽量覆盖 5 家以上不同机构，优先近 30 天有明确立场者；"
     "未检索到的品种不要写；不要编造或重复同一条。\n"
+    "   ★ 搜索源清单（按优先级，尽量覆盖）：99期货(99qh.com)、交易可查(qhkch.com)、"
+    "东方财富、新浪财经、同花顺期货通、金十数据、文华财经、曲合网、叩富问财、"
+    "慧博投研资讯、发现报告、期货公司官方研报（中信/瑞达/南华/五矿/国投/银河/华泰等）；"
+    "每条观点的 source 字段按实际网站名填写（如「99期货」「交易可查」「东方财富期货资讯」），"
+    "便于族群合并；同一网站同一品种可多条，但不要跨网站重复同一篇。\n"
     "2) 6 个板块全部写完后，运行 python collect/_merge_websearch.py "
     "合并为 collect/_websearch_opinions.json。\n"
     "3) 运行 python cloud_cron.py opinion（qhkch 直抓 + 按来源安全合并 WebSearch/金十/东方财富补丁"
@@ -85,7 +111,10 @@ INSTRUCTION = (
     "cloud_cron 返回码、合并是否成功、部署是否成功、GitHub 同步是否成功、"
     "线上 7 日净情绪最新观点日期与结论。"
     "（若 IMA 知识库当前不可用，跳过此步，不影响抓取与发布。）\n"
-    "7) 若 WebSearch、抓取或部署失败，保留上一次好数据，不要清空；简要说明失败原因即可。"
+    "7) 完成后自检：确认 collect/_websearch_partial_*.json（至少 5 个）、"
+    "collect/_websearch_opinions.json、collect/opinions_RB.json 的修改时间均为今天；"
+    "若任一不是今天，说明上述步骤未真正落地，请补齐后再结束。\n"
+    "8) 若 WebSearch、抓取或部署失败，保留上一次好数据，不要清空；简要说明失败原因即可。"
 )
 
 
@@ -99,6 +128,18 @@ def is_fresh(path, today):
         return mtime_day == today
     except OSError:
         return False
+
+
+def websearch_done_today(today):
+    """真正完成全网抓取才返回 True：分片(≥5/6) + 合并补丁 + 观点库 三者 mtime 均为今天。
+
+    单独跑 cloud_cron.py opinion 只会刷新观点库，不会刷新分片与补丁，故无法再骗过本判据。
+    """
+    if not is_fresh(PATCH, today):
+        return False
+    if sum(1 for p in PARTS if is_fresh(p, today)) < MIN_PARTS_FRESH:
+        return False
+    return any(is_fresh(p, today) for p in SENTINELS)
 
 
 def injected_recently(today):
@@ -133,8 +174,8 @@ def main():
         pass
 
     today = today_str()
-    # 观点 mtime 已是今天 -> 抓完了，静默
-    if any(is_fresh(p, today) for p in SENTINELS):
+    # 全网分片 + 合并补丁 + 观点库 三者均为今天 -> 真正抓完了，静默
+    if websearch_done_today(today):
         print(json.dumps({"continue": True}, ensure_ascii=False))
         return 0
     # 今天已注入且未超时 -> 全流程进行中，静默，避免重复触发
