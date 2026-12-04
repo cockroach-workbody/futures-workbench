@@ -1,7 +1,7 @@
 {
   "code": "AG",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国金融信息网 / 同花顺期货通 / 同花顺股票/申银万国期货 / 同花顺财经 / 同花顺财经/浙商银行 / 新浪财经 / 新浪财经/21世纪经济报道 / 新浪财经/五矿期货 / 新浪财经/国泰君安期货 / 证券时报网 / 金十期货 / 金投网 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货 / 中国金融信息网 / 交易可查 / 同花顺 / 同花顺期货通 / 同花顺股票/申银万国期货 / 同花顺财经 / 同花顺财经/浙商银行 / 微信公众号（佛山金控期货） / 慧博投研资讯 / 新华财经 / 新浪财经 / 新浪财经/21世纪经济报道 / 新浪财经/五矿期货 / 新浪财经/国泰君安期货 / 证券时报网 / 金十数据 / 金十期货 / 金投网 + 多源保留",
   "views": [
     {
       "institution": "广发期货",
@@ -85,13 +85,31 @@
       "source": "同花顺股票/申银万国期货"
     },
     {
-      "institution": "一德期货",
+      "institution": "五矿期货",
       "date": "2026-12-04",
       "stance": "neutral",
-      "title": "超跌修复后 贵金属和铂族金属反弹的持续性待验证",
-      "summary": "贵金属分析师张晨表示，随着科技股调整结束、市场流动性修复，金属价格反弹呈现调整多、反弹多的特征；白银此前较年内高点下跌超70%在一定程度上激发需求，CME白银库存持续去化、注册仓单占比持续下滑，需求边际好转成为反弹动力之一。但本轮反弹面临非农、议息会议及通胀数据检验，反弹持续性存疑，若就业继续走弱、加息预期回落则上行空间有望打开。",
-      "url": "https://m.cnfin.com/dz-lb/zixun/20261204/4504399_1.html",
-      "source": "中国金融信息网"
+      "title": "贵金属早报",
+      "summary": "沪银涨3.62%报11010元/千克，COMEX银涨3.11%报46.12美元/盎司。偏弱ADP落地，市场提前计价非农走弱预期推升反弹，白银租赁利率上行带来现货紧俏催化、加密资产板块资金轮动切换共同推动反弹；但ADP薪资分项仍显刚性、通胀压力未消散，美债收益率与美元仍存上行弹性，贵金属后续等待非农验证，策略建议保持观望，沪银主力参考9000-12000元/千克。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849684812375/index.phtml",
+      "source": "新浪财经/五矿期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "白银:跟随黄金,注意延续性；黄金:突破关键压力,关注反弹持续性。整体看贵金属处于超跌修复阶段，白银跟随黄金波动，需关注反弹的延续性。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "申万期货早间评论-20261204",
+      "summary": "夜盘贵金属继续反弹，直接触发因素是美国11月ADP私营就业仅新增7.6万人低于预期8万、10月自8.6万下修至6.7万，边际缓解市场加息预期；前期拥挤的空头仓位集中回补，叠加比特币大跌触发避险需求，形成超跌修复行情。在加息预期降温之前，美元指数和美债利率高位运行，贵金属预计维持区间震荡；白银、铂金、钯金兼具金融与工业双重属性，整体跟随贵金属板块运行，向上弹性打开依赖工业需求的配合。",
+      "url": "https://stock.10jqka.com.cn/20261204/c682529756.shtml",
+      "source": "同花顺股票/申银万国期货"
     },
     {
       "institution": "五矿期货",
@@ -128,6 +146,78 @@
       "summary": "贵金属分析师张晨表示，随着科技股调整结束、市场流动性修复，金属价格反弹呈现调整多、反弹多的特征；白银此前较年内高点下跌超70%在一定程度上激发需求，CME白银库存持续去化、注册仓单占比持续下滑，需求边际好转成为反弹动力之一。但本轮反弹面临非农、议息会议及通胀数据检验，反弹持续性存疑，若就业继续走弱、加息预期回落则上行空间有望打开。",
       "url": "https://m.cnfin.com/dz-lb/zixun/20261204/4504399_1.html",
       "source": "中国金融信息网"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "机构看金市:12月4日",
+      "summary": "金瑞期货表示，金银延续强势反弹，与宏观定价进一步背离。美国11月ISM服务业PMI升至55.8，初请失业金人数降至18.1万人，经济韧性继续支撑加息预期。金银上涨的重要催化来自加密货币市场的资产安全性冲击，强化黄金作为不依赖数字加密技术及交易对手信用的储备资产的配置价值。短期来看，金银反弹仍有望延续，但货币紧缩环境尚未实质性转变，重点关注今晚美国非农就业数据。",
+      "url": "https://www.cnfin.com/dz-lb/detail/20261204/4504539_1.html",
+      "source": "中国金融信息网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "2026年12月4日金十期货早餐",
+      "summary": "光大期货分析指出，周四贵金属集体走强，沪银主力合约盘中涨超5%，外围伦敦现货白银、COMEX白银同步上行。近期白银弹性显著高于黄金，伦敦金银比维持在82附近。白银市场投机盘占比更高、前期超跌幅度更深，叠加兼具金融与工业双重属性，基于强美元背景以及下周美联储议息会议召开，短期沪银受情绪驱动偏强，预估非农前波动放大，不宜追高。",
+      "url": "https://xnews.jin10.com/details/236812",
+      "source": "金十数据"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "【观点精粹】避险情绪抬升金属价格,油价承压震荡调整",
+      "summary": "佛山金控期货周度观点：贵金属方面，市场对美联储连续加息预期依旧较强，等待美国非农数据，短期内贵金属反弹空间有限；整体以震荡思路对待。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d",
+      "source": "微信公众号（佛山金控期货）"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "前期金融和工业属性双杀后，价格大幅回调可能刺激光伏和实物消费需求；国内库存回落、印度消费回暖；短线可逢低做多，上方阶段阻力49美元。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "避险资金转向黄金和白银，COMEX白银大幅上涨带动沪银；美元指数上涨及美联储加息预期限制贵金属上行空间；白银ETF持仓减少，资金面支撑弱于黄金；报告判断金银短线或震荡，需关注美股和中东局势变化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "贵金属短期延续反弹偏强行情，区间高抛低吸合适；本轮中期调整行情暂难言结束，可能出现二次回落，观望等待更合适配置机会；美国初请失业金人数强劲、美元指数和美债收益率偏强形成利空，但加密货币回落与避险配置需求增加支撑贵金属；美联储加息预期仍强，中东地缘局势未有效缓解，美元美债维持高位；长期经济、政策与不确定性利好仍在，年底行情仍存反弹预期。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "贵金属整体上行环境尚不具备，年内筑底；加密安全恐慌推升避险需求，白银反弹强于黄金；美元偏强和美债实际利率高企仍压制估值。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "白银兼具金融与工业双重属性，整体跟随贵金属板块运行。；向上弹性打开依赖工业需求配合，加息预期降温前预计区间震荡。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
     },
     {
       "institution": "长江期货",
@@ -211,6 +301,60 @@
       "source": "同花顺财经/浙商银行"
     },
     {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "白银:等待方向选择；黄金:震荡交投。贵金属短期缺乏明确驱动，白银处于方向选择阶段。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "格林大华期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "银价大涨!反弹空间有多大?",
+      "summary": "研究院刘洋认为，美国11月ADP新增就业7.6万人低于预期，强化了劳动力市场降温的迹象，但金银价格短线或延续震荡态势，需关注美股和中东局势变化；11月ISM制造业PMI仍高达55.4、处于近四年高位，美国经济尚未显现失速迹象。",
+      "url": "https://liuqian@stcn.com/article/detail/4365359.html",
+      "source": "证券时报网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "银价大涨!反弹空间有多大?",
+      "summary": "研究院高级总监夏莹莹认为，此前科技股去杠杆引发的流动性抛压是贵金属板块快速走弱的重要原因，本轮反弹的技术性修复特征明显、不排除空头回补成分；受制于加息周期与高企的美债实际收益率，黄金价格上行环境尚不具备，年内大概率继续震荡筑底。",
+      "url": "https://liuqian@stcn.com/article/detail/4365359.html",
+      "source": "证券时报网"
+    },
+    {
+      "institution": "浙商银行",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "浙商银行FICC·贵金属深度报告:高波寻底,静待定调",
+      "summary": "白银从38美元附近迅速反弹，月末隐含波动率指数仍高于50，单次反弹幅度对判断趋势反转的参考价值有限；若银价站稳44.6-45.0美元、回调低点逐步抬高、金银比开始回落，则白银相对转强的依据更充分。上方关注44.6-45.0美元近期反弹高点区间、47美元中期均线压力，前低在38.2美元附近；若黄金率先企稳而白银仍反复考验前低，维持12月相对看好黄金的判断。",
+      "url": "https://m.10jqka.com.cn/20261203/c682520906.shtml",
+      "source": "同花顺财经/浙商银行"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "ADP就业数据不及预期 贵金属期货集体异动",
+      "summary": "光大期货认为，美国11月ADP私营就业新增7.6万低于预期8万，10月数据下修至6.7万，给市场对非农预测带来不确定性。市场对12月FOMC几乎完全定价加息25bp，加息本身的“利空出尽”效应可能大于新增压制。对黄金来说，该位置是否为短期底部区域仍在反复确认中，可适当轻仓配置博弈“加息落地”，但更宜“右侧信号”确认后再考虑。银铂钯本轮跌幅更深，企稳以黄金为先决条件。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946359620.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "ADP就业弱于预期、加息节奏担忧暂缓；中东地缘风险升温提振避险需求；白银受工业属性与供应缺口预期弹性更大；操作上短期反弹、轻仓参与。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
       "institution": "紫金天风",
       "date": "2026-12-02",
       "stance": "bullish",
@@ -229,22 +373,13 @@
       "source": "金投网"
     },
     {
-      "institution": "新湖期货",
+      "institution": "大有期货",
       "date": "2026-12-02",
       "stance": "neutral",
-      "title": "贵金属价格反弹高度受限",
-      "summary": "贵金属研究员肖静瑜表示，白银反弹幅度更大但本月跌幅仍远超黄金，涨跌幅在黄金2倍左右为正常区间；现货白银自年内高点下跌约64%、11月跌12%。白银工业需求面临下降风险，光伏少银化、去银化持续推进叠加装机增速放缓，用银预计同比下滑，AI数据中心等增量短期难弥补缺口，供需缺口收窄；当前金银比83附近处近10年中位数上沿，并非配置金银比策略好机会，建议关注明年一季度宏观变化，耐心等待右侧击球点。",
-      "url": "https://www.cnfin.com/dz-lb/detail/20261202/4503203_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "徽商期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "贵金属价格反弹高度受限",
-      "summary": "贵金属分析师从姗姗表示，金银反弹核心原因是美联储加息预期已被市场计价，利空落地后有修复需求；白银兼具金融与工业双重属性、波动较大，只有工业需求回暖且黄金趋势上行才具备走出独立中期行情的基础。短期贵金属或以区间震荡为主、反弹高度受限；只有美联储释放明确暂停加息信号、实际利率回落，价格才有望继续反弹。",
-      "url": "https://www.cnfin.com/dz-lb/detail/20261202/4503203_1.html",
-      "source": "中国金融信息网"
+      "title": "大有期货:金银内外分化震荡",
+      "summary": "贵金属期货呈现明显内外盘分化走势，外盘黄金冲高回落、整体震荡偏弱；国内沪金、沪银同步收红、表现强于外盘，其中白银弹性优势凸显、涨幅明显高于黄金，金银比价小幅修复。当前宏观核心逻辑未变，美国经济数据韧性支撑利率高位预期，持续限制金价上行空间，贵金属整体尚未走出趋势性行情，以区间震荡消化宏观预期为主，短期观望情绪浓厚，等待非农数据指引。",
+      "url": "https://www.cngold.org/c/2026-12-02/c10918301.html",
+      "source": "金投网"
     },
     {
       "institution": "大有期货",
@@ -274,6 +409,51 @@
       "source": "中国金融信息网"
     },
     {
+      "institution": "华泰期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "华泰期货:美国经济成色数据偏强 贵金属反弹遭压制",
+      "summary": "华泰期货策略指出，白银:中性。当下白银与黄金逻辑类似，美国较强的就业与经济成色数据或将支撑美联储持续推进鹰派的货币政策进程，对于白银投资的需求或略有减弱，价格预计同样维持震荡格局。 Briefly, 黄金亦为中性，预计震荡格局为主。",
+      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-02/doc-inkatexm2587834.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "国泰君安期货商品研究晨报观点：黄金关注下方关键支持，白银跟随黄金冲高回落。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849519420239/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "东方财富证券",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:高利率预期压制 黄金配置机会渐近",
+      "summary": "东方财富证券行业周报指出，贵金属高利率预期压制。当周SHFE黄金/伦敦现货黄金收于839.0元/克、3871.9美元/盎司，周环比-3.5%/-4.5%。美国10月CPI月率0.4%高于预测值0.3%，核心CPI月率0.3%高于预测值0.2%。黄金波动率略有下行。",
+      "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/849583303540/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "贵金属超跌后存在反弹空间，短期难以跌破前期低点；若美股保持技术性修复，白银因工业属性在风险偏好修复时弹性更大，表现将优于黄金；美股反弹减轻了股市平仓对贵金属构成的风险。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "金瑞期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "机构看金市:12月1日",
+      "summary": "金瑞期货表示，金银价格小幅回落，主要受到美元进一步走强及前期反弹后资金获利了结的影响。美元指数一度升至104.59创20个月新高。目前市场已充分定价美联储12月加息25BP。短期来看，前期跨资产去杠杆压力有所缓解，宏观存量利空亦得到较充分计价，金银进一步下行动力减弱，但强美元及高利率环境仍将限制反弹空间，预计短期维持高波动震荡。",
+      "url": "https://m.cnfin.com/dz-lb/zixun/20261201/4502679_1.html",
+      "source": "中国金融信息网"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-11-30",
       "stance": "neutral",
@@ -281,6 +461,15 @@
       "title": "沪银机构观点(奇货可查)",
       "summary": "白银本轮跌幅更深，企稳以黄金为先决条件；高贝塔属性使其在下跌中首当其冲，但一旦金价确认企稳，修复弹性也将更为剧烈；当前尚未确认黄金企稳，白银独立企稳条件不足。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-30",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "白银本轮跌幅更深，企稳以黄金为先决条件；高贝塔属性使其在下跌中首当其冲，但一旦金价确认企稳，修复弹性也将更为剧烈；当前尚未确认黄金企稳，白银独立企稳条件不足。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
     },
     {
       "institution": "国联期货",
@@ -292,112 +481,13 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6"
     },
     {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-22",
-      "stance": "bearish",
-      "title": "有色及贵金属周报:合集",
-      "summary": "强弱分析为黄金偏弱、白银偏弱；本周贵金属延续跌势，白银跌幅明显大于黄金，支撑空头的宏观条件短期较难改变，策略上以逢高加空思路对待，短线防范集中回补引发的快速反弹。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848697180248/index.phtml",
-      "source": "新浪财经"
+      "institution": "国联期货",
+      "date": "2026-11-29",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "白银具有金融、工业双属性，对流动性高度敏感，价格弹性高；贵金属整体等待美联储议息会议，假期流动性偏紧；报告仅提示金银比套利暂时观望，未给出白银单边方向。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
     },
     {
       "institution": "国泰君安期货",
@@ -470,780 +560,6 @@
       "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
       "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
       "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银在工业光伏的刚性需求放缓情况下投资需求暂无起色，海内外显性库存持续增加或维持偏高水平；当前金融属性的利空影响仍有压制，白银缺乏有力多头支撑表现更弱，空头继续持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "短期贵金属震荡下行的压力仍存，策略上建议偏空配；沪银主力合约参考运行区间9000-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美联储纪要鹰派，加息预期叠加AI基建需求疑虑，银价继续大幅下挫，短期偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "贵金属板块整体处于金融属性主导下行、工业属性不再托底的承压状态，预计价格明显下跌，建议关注逢高沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "银铂钯等工业贵金属整体跟随黄金波动，但欧美央行紧缩也会削弱其工业需求预期，预计金银比值有进一步上升的空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-20",
-      "stance": "bearish",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "白银整体跟随贵金属板块运行，短期受宏观利空影响走弱，向上弹性依赖工业需求配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-20",
-      "stance": "neutral",
-      "title": "【研报观点】11月20日沪银最新观点汇总",
-      "summary": "美国10月CPI与非农数据超预期，市场预期12月加息25基点，白银价格回调；近期白银工业需求偏弱，预计短期仍延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261120/c682043793.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州金控期货",
-      "date": "2026-11-18",
-      "stance": "neutral",
-      "title": "贵金属日度报告：金银触底反弹但板块分化",
-      "summary": "广金期货表示，油价大跌使通胀压力缓和、科技股重挫引发避险、12月加息50bp概率降至4.3%，金银触底反弹；但美元指数创19个月新高，铂钯延续弱势，金银短期震荡修复，后续关注零售销售与议息会议。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-18/doc-inizcexi1219116.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州金控期货",
-      "date": "2026-11-18",
-      "stance": "neutral",
-      "title": "贵金属日度报告：金银触底反弹但板块分化",
-      "summary": "广金期货表示，油价大跌使通胀压力缓和、科技股重挫引发避险、12月加息50bp概率降至4.3%，金银触底反弹；但美元指数创19个月新高，铂钯延续弱势，金银短期震荡修复，后续关注零售销售与议息会议。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-18/doc-inizcexi1219116.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "上海大陆期货",
@@ -1253,15 +569,6 @@
       "summary": "上海大陆期货投资咨询部认为，投机净多头仓位接近两年低位，新增空头明显增加，一旦需求预期改善，累积空头头寸可能面临回补，为白银带来新上涨动力；主力02合约跌至11000附近跌势过速，短期阻力12700，关注潜在反弹机会。",
       "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
       "source": "同花顺"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "加息预期升温叠加AI叙事动摇，金银延续承压状态",
-      "summary": "国泰君安期货陈骏昊表示，12月FOMC加息预期升温、沃什就AI发声使流动性风险仍存、地缘支撑减弱，金银延续承压，COMEX白银已跌破50美元关口，若加息预期继续上修需警惕贵金属进一步承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-17/doc-iniyzswf7650216.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中衍期货",
@@ -1282,15 +589,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "国泰君安期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "加息预期升温叠加AI叙事动摇，金银延续承压状态",
-      "summary": "国泰君安期货陈骏昊表示，12月FOMC加息预期升温、沃什就AI发声使流动性风险仍存、地缘支撑减弱，金银延续承压，COMEX白银已跌破50美元关口，若加息预期继续上修需警惕贵金属进一步承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-17/doc-iniyzswf7650216.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "中衍期货",
       "date": "2026-11-17",
       "stance": "bearish",
@@ -1300,294 +598,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "同花顺机构研报",
-      "date": "2026-11-17",
-      "stance": "bullish",
-      "title": "白银向AI电力系统核心材料升级",
-      "summary": "近期研报指出白银正升级为AI电力系统核心材料，美国将其纳入关键矿产清单；短期受美元走强压制但回调近尾声，中长期AI算力+去美元化+央行购金构成三重支撑。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "高盛",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "白银对鹰派信号反应温和，敏感度下降",
-      "summary": "高盛认为与此前通胀意外引发的大幅下跌相比，白银此次对鹰派货币政策信号反应相对温和，反映市场对利空消息敏感度下降，但单日反弹尚不能证明已摆脱美元走强和利率上升压力。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺机构研报",
-      "date": "2026-11-17",
-      "stance": "bullish",
-      "title": "白银向AI电力系统核心材料升级",
-      "summary": "近期研报指出白银正升级为AI电力系统核心材料，美国将其纳入关键矿产清单；短期受美元走强压制但回调近尾声，中长期AI算力+去美元化+央行购金构成三重支撑。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "高盛",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "白银对鹰派信号反应温和，敏感度下降",
-      "summary": "高盛认为与此前通胀意外引发的大幅下跌相比，白银此次对鹰派货币政策信号反应相对温和，反映市场对利空消息敏感度下降，但单日反弹尚不能证明已摆脱美元走强和利率上升压力。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺机构研报",
-      "date": "2026-11-17",
-      "stance": "bullish",
-      "title": "白银向AI电力系统核心材料升级",
-      "summary": "近期研报指出白银正升级为AI电力系统核心材料，美国将其纳入关键矿产清单；短期受美元走强压制但回调近尾声，中长期AI算力+去美元化+央行购金构成三重支撑。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "高盛",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "白银对鹰派信号反应温和，敏感度下降",
-      "summary": "高盛认为与此前通胀意外引发的大幅下跌相比，白银此次对鹰派货币政策信号反应相对温和，反映市场对利空消息敏感度下降，但单日反弹尚不能证明已摆脱美元走强和利率上升压力。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺机构研报",
-      "date": "2026-11-17",
-      "stance": "bullish",
-      "title": "白银向AI电力系统核心材料升级",
-      "summary": "近期研报指出白银正升级为AI电力系统核心材料，美国将其纳入关键矿产清单；短期受美元走强压制但回调近尾声，中长期AI算力+去美元化+央行购金构成三重支撑。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "高盛",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "白银对鹰派信号反应温和，敏感度下降",
-      "summary": "高盛认为与此前通胀意外引发的大幅下跌相比，白银此次对鹰派货币政策信号反应相对温和，反映市场对利空消息敏感度下降，但单日反弹尚不能证明已摆脱美元走强和利率上升压力。",
-      "url": "https://m.10jqka.com.cn/20261117/c681892032.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "白银短线弱震荡运行，关注油价走势和10月FOMC会议纪要指引；加息预期押注升温、美债收益率上行与地缘局势反复压制，AI叙事松动带来的风险偏好下行尚未完全消化，对银价形成额外拖累。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "【收评】沪银日内下跌2.44% 机构称降息预期弱 贵金属短期偏弱震荡",
-      "summary": "强美元、高油价与居高不下的通胀共同构成三重压力，美元流动性转弱的压力持续释放，预计短期贵金属延续震荡偏弱的态势。",
-      "url": "https://m.10jqka.com.cn/20261117/c681901457.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-11-17",
       "stance": "bearish",
@@ -1640,114 +650,6 @@
       "summary": "MetalsFocus董事总经理纽曼表示即便工业需求走弱、供需缺口收窄，白银长期前景依旧乐观；机构资金缺席下银价仍处历史高位是强信号，一旦资金回流上行空间充足。",
       "url": "http://wellxin.com/index.php/index/show?catname=gjszx&id=37618",
       "source": "威尔鑫黄金投资研究院"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "加息预期升温 沪银盘中大跌6%创近一年新低",
-      "summary": "白银受工业属性与流动性双重拖累，波动极大，暂以观望为主；沪银主力短期参考运行区间11000-12000元/千克。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7H62FKW8K097597X6FYK1XQ",
-      "source": "同花顺财经"
     },
     {
       "institution": "国信期货",
@@ -1831,24 +733,6 @@
       "source": "慧博投研资讯"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "货币政策紧缩担忧再起 贵金属承压",
-      "summary": "沃勒鹰派表态叠加CPI超预期，货币紧缩担忧再起，黄金投资需求略有减弱，预计白银价格维持震荡格局。",
-      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-11-11/doc-iniyipkf1953399.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "货币政策紧缩担忧再起 贵金属承压",
-      "summary": "沃勒鹰派表态叠加CPI超预期，货币紧缩担忧再起，黄金投资需求略有减弱，预计白银价格维持震荡格局。",
-      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-11-11/doc-iniyipkf1953399.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "招商期货",
       "date": "2026-11-11",
       "stance": "bearish",
@@ -1867,31 +751,40 @@
       "source": "慧博投研资讯"
     },
     {
-      "institution": "华泰期货",
+      "institution": "光大期货",
       "date": "2026-11-10",
-      "stance": "bullish",
-      "title": "美伊核谈判取得进展 黄金震荡偏强",
-      "summary": "流动性冲击对贵金属价格压制趋缓,白银与黄金逻辑类似,白银价格预计同样维持震荡偏强格局。",
-      "url": "https://finance.sina.cn/2026-11-10/detail-iniyfkmh9372082.d.html",
-      "source": "新浪财经"
+      "stance": "neutral",
+      "title": "贵金属晨报观点：金价或缓步震荡上行",
+      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
+      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "华泰期货",
+      "institution": "光大期货",
       "date": "2026-11-10",
-      "stance": "bullish",
-      "title": "美伊核谈判取得进展 黄金震荡偏强",
-      "summary": "流动性冲击对贵金属价格压制趋缓,白银与黄金逻辑类似,白银价格预计同样维持震荡偏强格局。",
-      "url": "https://finance.sina.cn/2026-11-10/detail-iniyfkmh9372082.d.html",
-      "source": "新浪财经"
+      "stance": "neutral",
+      "title": "贵金属晨报观点：金价或缓步震荡上行",
+      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
+      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "华泰期货",
+      "institution": "光大期货",
       "date": "2026-11-10",
-      "stance": "bullish",
-      "title": "美伊核谈判取得进展 黄金震荡偏强",
-      "summary": "流动性冲击对贵金属价格压制趋缓,白银与黄金逻辑类似,白银价格预计同样维持震荡偏强格局。",
-      "url": "https://finance.sina.cn/2026-11-10/detail-iniyfkmh9372082.d.html",
-      "source": "新浪财经"
+      "stance": "neutral",
+      "title": "贵金属晨报观点：金价或缓步震荡上行",
+      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
+      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "贵金属晨报观点：金价或缓步震荡上行",
+      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
+      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
+      "source": "叩富问财"
     },
     {
       "institution": "华泰期货",
@@ -1930,42 +823,6 @@
       "source": "慧博投研资讯"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-11-10",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价或缓步震荡上行",
-      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
-      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-10",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价或缓步震荡上行",
-      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
-      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-10",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价或缓步震荡上行",
-      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
-      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-10",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价或缓步震荡上行",
-      "summary": "地缘缓和、12月加息接近充分定价及美元美债收益率回落提供反弹契机，但经济韧性与加息叙事压制，金价或缓步震荡上行；黄金企稳下银铂钯抛售风险降低，存小幅修复。",
-      "url": "https://licai.cofool.com/user/guide_view_3528499.html",
-      "source": "叩富问财"
-    },
-    {
       "institution": "大有期货",
       "date": "2026-11-09",
       "stance": "neutral",
@@ -2072,24 +929,6 @@
       "summary": "白银跟随黄金运行,关注反弹延续性。",
       "url": "https://www.gtjaqh.com/pc/reportDetail/c80187113048ed9ebe3c4496f7db23a6",
       "source": "国泰君安期货"
-    },
-    {
-      "institution": "浙商银行FICC",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "宏观企稳，利空消退",
-      "summary": "金银触底反弹，通胀数据仍支持12月加息但中东局势缓和，贵金属或在磨底后寻找利多逻辑，预计波动率下行，建议轻仓灵活进出。",
-      "url": "https://finance.sina.com.cn/roll/2026-11-09/doc-iniyears6409092.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "浙商银行FICC",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "宏观企稳，利空消退",
-      "summary": "金银触底反弹，通胀数据仍支持12月加息但中东局势缓和，贵金属或在磨底后寻找利多逻辑，预计波动率下行，建议轻仓灵活进出。",
-      "url": "https://finance.sina.com.cn/roll/2026-11-09/doc-iniyears6409092.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中信建投期货",
@@ -2272,15 +1111,6 @@
       "source": "上海证券报"
     },
     {
-      "institution": "东证期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "多空力量互相制衡，白银走势充满不确定性",
-      "summary": "东证期货宏观策略首席分析师徐颖表示近期白银价格主要受宏观流动性和资金流影响，工业需求对价格影响偏弱；过去两年银价上涨对光伏等工业需求产生抑制，预计工业需求仍然偏弱，难以对银价构成支撑。",
-      "url": "https://finance.sina.com.cn/roll/2026-11-06/doc-inixucth5592206.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "东证期货（徐颖）",
       "date": "2026-11-06",
       "stance": "neutral",
@@ -2353,76 +1183,31 @@
       "source": "新浪财经/上海证券报"
     },
     {
-      "institution": "广州期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：多重因素交织，贵金属或宽幅震荡",
-      "summary": "中期选举后财政扩张预期降温、通胀风险缓和，与美联储鹰派表态、避险买盘及油价反弹交织，贵金属或宽幅震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价年内料低位区间震荡",
-      "summary": "油价回落带来反弹动能，但就业韧性及美联储鹰派加息预期形成压制，叠加流动性和中东局势风险，金价年内料低位区间震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：建议多头继续持有",
-      "summary": "油价回落推动贵金属反弹，国会分权制衡令美债收益率下行、政策不确定性上升，利好避险需求，建议多头继续持有，关注美伊谈判及油价上行风险。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：金银超跌反弹修复",
-      "summary": "金银超跌反弹修复、宏观压制暂缓，但美联储偏鹰、地缘风险及非农和CPI数据可能限制上行，中线关注美元与美债收益率走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "财达期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：央行购金等因素支撑金银长期走势",
-      "summary": "美国中期选举或制衡关税与战争政策、利于控通胀，缓解后续加息压力；全球央行购金、去美元化及避险需求支撑金银长期走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：短期贵金属偏强震荡，银强于金",
-      "summary": "美联储降息预期偏弱、地区风险部分放缓，油价偏弱震荡、美债收益率震荡且美元兑日元走强；短期贵金属偏强震荡，银强于金。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：高利率预期未变，整体震荡偏弱",
-      "summary": "美债利率与美元回落支撑黄金，但美股抛售收紧流动性、拖累白银；高利率预期未变，地缘扰动加剧波动，贵金属整体震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
+      "institution": "富宝资讯（史哲旗）",
       "date": "2026-11-06",
       "stance": "bearish",
-      "title": "贵金属晨报观点：短期上行空间有限",
-      "summary": "地缘缓和预期及油价跌破100美元削弱通胀支撑，但美伊局势仍不确定、美国就业韧性或压制反弹，贵金属短期上行空间有限。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
+      "title": "多空力量互相制衡 白银走势充满不确定性",
+      "summary": "美债收益率高位、12月加息预期犹在、美元强势，持有无息资产白银机会成本过高；反弹属脉冲式修复，技术面进入阻力区，结构上仍只是修正而非趋势反转。",
+      "url": "https://www.163.com/dy/article/LB1TCK1N05567I2C.html",
+      "source": "上海证券报/网易"
+    },
+    {
+      "institution": "华源期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "白银结构性短缺逻辑遭摩根大通下调需求冲击",
+      "summary": "摩根大通8月大幅下调今年光伏用银需求预测，由2亿盎司降至1.4亿盎司，彻底扭转市场对白银多年紧缺格局的预期。",
+      "url": "https://www.163.com/dy/article/LB1TCK1N05567I2C.html",
+      "source": "上海证券报/网易"
+    },
+    {
+      "institution": "齐盛期货（刘旭峰）",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "白银弹性显著强于黄金，中长期绿色产业占优",
+      "summary": "美国中选推升财政赤字与债务担忧，带动美元走弱、美债实际收益率回落，金银同步上涨且白银弹性更强；若全球财政、绿色产业政策推进，银价弹性将继续占优。",
+      "url": "https://www.163.com/dy/article/LB1TCK1N05567I2C.html",
+      "source": "上海证券报/网易"
     },
     {
       "institution": "富宝资讯（史哲旗）",
@@ -2452,78 +1237,6 @@
       "source": "上海证券报/网易"
     },
     {
-      "institution": "广州期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：多重因素交织，贵金属或宽幅震荡",
-      "summary": "中期选举后财政扩张预期降温、通胀风险缓和，与美联储鹰派表态、避险买盘及油价反弹交织，贵金属或宽幅震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价年内料低位区间震荡",
-      "summary": "油价回落带来反弹动能，但就业韧性及美联储鹰派加息预期形成压制，叠加流动性和中东局势风险，金价年内料低位区间震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：建议多头继续持有",
-      "summary": "油价回落推动贵金属反弹，国会分权制衡令美债收益率下行、政策不确定性上升，利好避险需求，建议多头继续持有，关注美伊谈判及油价上行风险。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：金银超跌反弹修复",
-      "summary": "金银超跌反弹修复、宏观压制暂缓，但美联储偏鹰、地缘风险及非农和CPI数据可能限制上行，中线关注美元与美债收益率走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "财达期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：央行购金等因素支撑金银长期走势",
-      "summary": "美国中期选举或制衡关税与战争政策、利于控通胀，缓解后续加息压力；全球央行购金、去美元化及避险需求支撑金银长期走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：短期贵金属偏强震荡，银强于金",
-      "summary": "美联储降息预期偏弱、地区风险部分放缓，油价偏弱震荡、美债收益率震荡且美元兑日元走强；短期贵金属偏强震荡，银强于金。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：高利率预期未变，整体震荡偏弱",
-      "summary": "美债利率与美元回落支撑黄金，但美股抛售收紧流动性、拖累白银；高利率预期未变，地缘扰动加剧波动，贵金属整体震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "贵金属晨报观点：短期上行空间有限",
-      "summary": "地缘缓和预期及油价跌破100美元削弱通胀支撑，但美伊局势仍不确定、美国就业韧性或压制反弹，贵金属短期上行空间有限。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "富宝资讯（史哲旗）",
       "date": "2026-11-06",
       "stance": "bearish",
@@ -2549,177 +1262,6 @@
       "summary": "美国中选推升财政赤字与债务担忧，带动美元走弱、美债实际收益率回落，金银同步上涨且白银弹性更强；若全球财政、绿色产业政策推进，银价弹性将继续占优。",
       "url": "https://www.163.com/dy/article/LB1TCK1N05567I2C.html",
       "source": "上海证券报/网易"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：多重因素交织，贵金属或宽幅震荡",
-      "summary": "中期选举后财政扩张预期降温、通胀风险缓和，与美联储鹰派表态、避险买盘及油价反弹交织，贵金属或宽幅震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价年内料低位区间震荡",
-      "summary": "油价回落带来反弹动能，但就业韧性及美联储鹰派加息预期形成压制，叠加流动性和中东局势风险，金价年内料低位区间震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：建议多头继续持有",
-      "summary": "油价回落推动贵金属反弹，国会分权制衡令美债收益率下行、政策不确定性上升，利好避险需求，建议多头继续持有，关注美伊谈判及油价上行风险。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：金银超跌反弹修复",
-      "summary": "金银超跌反弹修复、宏观压制暂缓，但美联储偏鹰、地缘风险及非农和CPI数据可能限制上行，中线关注美元与美债收益率走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "财达期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：央行购金等因素支撑金银长期走势",
-      "summary": "美国中期选举或制衡关税与战争政策、利于控通胀，缓解后续加息压力；全球央行购金、去美元化及避险需求支撑金银长期走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：短期贵金属偏强震荡，银强于金",
-      "summary": "美联储降息预期偏弱、地区风险部分放缓，油价偏弱震荡、美债收益率震荡且美元兑日元走强；短期贵金属偏强震荡，银强于金。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：高利率预期未变，整体震荡偏弱",
-      "summary": "美债利率与美元回落支撑黄金，但美股抛售收紧流动性、拖累白银；高利率预期未变，地缘扰动加剧波动，贵金属整体震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "贵金属晨报观点：短期上行空间有限",
-      "summary": "地缘缓和预期及油价跌破100美元削弱通胀支撑，但美伊局势仍不确定、美国就业韧性或压制反弹，贵金属短期上行空间有限。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "富宝资讯（史哲旗）",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "多空力量互相制衡 白银走势充满不确定性",
-      "summary": "美债收益率高位、12月加息预期犹在、美元强势，持有无息资产白银机会成本过高；反弹属脉冲式修复，技术面进入阻力区，结构上仍只是修正而非趋势反转。",
-      "url": "https://www.163.com/dy/article/LB1TCK1N05567I2C.html",
-      "source": "上海证券报/网易"
-    },
-    {
-      "institution": "华源期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "白银结构性短缺逻辑遭摩根大通下调需求冲击",
-      "summary": "摩根大通8月大幅下调今年光伏用银需求预测，由2亿盎司降至1.4亿盎司，彻底扭转市场对白银多年紧缺格局的预期。",
-      "url": "https://www.163.com/dy/article/LB1TCK1N05567I2C.html",
-      "source": "上海证券报/网易"
-    },
-    {
-      "institution": "齐盛期货（刘旭峰）",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "白银弹性显著强于黄金，中长期绿色产业占优",
-      "summary": "美国中选推升财政赤字与债务担忧，带动美元走弱、美债实际收益率回落，金银同步上涨且白银弹性更强；若全球财政、绿色产业政策推进，银价弹性将继续占优。",
-      "url": "https://www.163.com/dy/article/LB1TCK1N05567I2C.html",
-      "source": "上海证券报/网易"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：多重因素交织，贵金属或宽幅震荡",
-      "summary": "中期选举后财政扩张预期降温、通胀风险缓和，与美联储鹰派表态、避险买盘及油价反弹交织，贵金属或宽幅震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：金价年内料低位区间震荡",
-      "summary": "油价回落带来反弹动能，但就业韧性及美联储鹰派加息预期形成压制，叠加流动性和中东局势风险，金价年内料低位区间震荡。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：建议多头继续持有",
-      "summary": "油价回落推动贵金属反弹，国会分权制衡令美债收益率下行、政策不确定性上升，利好避险需求，建议多头继续持有，关注美伊谈判及油价上行风险。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：金银超跌反弹修复",
-      "summary": "金银超跌反弹修复、宏观压制暂缓，但美联储偏鹰、地缘风险及非农和CPI数据可能限制上行，中线关注美元与美债收益率走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "财达期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "贵金属晨报观点：央行购金等因素支撑金银长期走势",
-      "summary": "美国中期选举或制衡关税与战争政策、利于控通胀，缓解后续加息压力；全球央行购金、去美元化及避险需求支撑金银长期走势。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：短期贵金属偏强震荡，银强于金",
-      "summary": "美联储降息预期偏弱、地区风险部分放缓，油价偏弱震荡、美债收益率震荡且美元兑日元走强；短期贵金属偏强震荡，银强于金。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "贵金属晨报观点：高利率预期未变，整体震荡偏弱",
-      "summary": "美债利率与美元回落支撑黄金，但美股抛售收紧流动性、拖累白银；高利率预期未变，地缘扰动加剧波动，贵金属整体震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "贵金属晨报观点：短期上行空间有限",
-      "summary": "地缘缓和预期及油价跌破100美元削弱通胀支撑，但美伊局势仍不确定、美国就业韧性或压制反弹，贵金属短期上行空间有限。",
-      "url": "https://m.10jqka.com.cn/20261106/c681537311.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "富宝资讯（史哲旗）",
@@ -2785,33 +1327,6 @@
       "source": "中国经济网"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "金融与工业属性双重打压，白银后市延续弱势",
-      "summary": "广发期货剖析，白银在工业光伏刚性需求放缓下投资需求亦不容乐观，海内外显性库存持续增加，金融和工业属性形成双重打压，投机空头加仓，白银后市将延续弱势；年末在高增长高通胀高利率打压下贵金属维持弱势震荡。",
-      "url": "https://xincai.com/article/nixicie7323560",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "止损盘集中出清非趋势转向，11月白银存反弹可能",
-      "summary": "光大期货认为当前是止损盘集中出清而非基本面趋势彻底转向，11月存在反弹可能，反弹窗口集中在选举落地至12月议息前的数据观察期；若黄金出现反弹契机，银铂钯价格也将有所修复。",
-      "url": "https://xincai.com/article/nixicie7323560",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "创元期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "短期利空仍在，白银技术面偏弱需耐心等待筑底",
-      "summary": "创元期货表示，短期利空因素仍然存在，技术面遭遇突破，短期或仍偏弱运行，需耐心等待筑底，中长期维持前期观点不变，关注美国就业和PMI数据。",
-      "url": "https://xincai.com/article/nixicie7323560",
-      "source": "新浪财经"
-    },
-    {
       "institution": "东证期货",
       "date": "2026-11-06",
       "stance": "bearish",
@@ -2846,33 +1361,6 @@
       "summary": "富宝资讯镍及贵金属高级分析师史哲旗表示，美债收益率仍在高位、美联储12月加息预期犹在、美元强势不改，持有黄金白银等无息资产机会成本过高，资金偏好用美债避险。",
       "url": "https://finance.ce.cn/futures/qhgdbd/202611/t20261106_3285682.shtml",
       "source": "中国经济网"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "金融与工业属性双重打压，白银后市延续弱势",
-      "summary": "广发期货剖析，白银在工业光伏刚性需求放缓下投资需求亦不容乐观，海内外显性库存持续增加，金融和工业属性形成双重打压，投机空头加仓，白银后市将延续弱势；年末在高增长高通胀高利率打压下贵金属维持弱势震荡。",
-      "url": "https://xincai.com/article/nixicie7323560",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-06",
-      "stance": "bullish",
-      "title": "止损盘集中出清非趋势转向，11月白银存反弹可能",
-      "summary": "光大期货认为当前是止损盘集中出清而非基本面趋势彻底转向，11月存在反弹可能，反弹窗口集中在选举落地至12月议息前的数据观察期；若黄金出现反弹契机，银铂钯价格也将有所修复。",
-      "url": "https://xincai.com/article/nixicie7323560",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "创元期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "短期利空仍在，白银技术面偏弱需耐心等待筑底",
-      "summary": "创元期货表示，短期利空因素仍然存在，技术面遭遇突破，短期或仍偏弱运行，需耐心等待筑底，中长期维持前期观点不变，关注美国就业和PMI数据。",
-      "url": "https://xincai.com/article/nixicie7323560",
-      "source": "新浪财经"
     },
     {
       "institution": "东证期货",
@@ -3035,6 +1523,33 @@
       "summary": "贵金属首席分析师刘旭峰表示，本轮反弹短期催化来自美国中期选举预期，财政赤字与债务风险担忧推升，带动美元走弱、美债实际收益率回落，金银同步上涨且白银弹性显著强于黄金。",
       "url": "https://finance.ce.cn/futures/qhgdbd/202611/t20261106_3285682.shtml",
       "source": "中国经济网"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "多空力量互相制衡 白银走势充满不确定性",
+      "summary": "宏观策略首席徐颖表示，近期白银主要受宏观流动性和资金流影响，工业需求对价格影响偏弱；过去两年上涨抑制光伏等工业需求，2025年工业需求同比减弱，预计仍偏弱，很难对银价构成支撑。",
+      "url": "https://finance.sina.com.cn/roll/2026-11-06/doc-inixucth5592206.shtml",
+      "source": "新浪财经/21世纪经济报道"
+    },
+    {
+      "institution": "富宝资讯",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "多空力量互相制衡 白银走势充满不确定性",
+      "summary": "镍及贵金属高级分析师史哲旗称，美债收益率仍在高位、美联储12月加息预期犹在、美元强势不改，持有金银等无息资产机会成本过高；技术面反弹进入阻力区，结构上仍是修正，不能确认趋势反转。",
+      "url": "https://finance.sina.com.cn/roll/2026-11-06/doc-inixucth5592206.shtml",
+      "source": "新浪财经/21世纪经济报道"
+    },
+    {
+      "institution": "齐盛期货",
+      "date": "2026-11-06",
+      "stance": "bullish",
+      "title": "多空力量互相制衡 白银走势充满不确定性",
+      "summary": "贵金属首席分析师刘旭峰表示，本轮反弹短期催化来自美国中期选举预期，市场预判国会权力格局变化推升财政赤字与债务风险担忧，带动美元走弱、美债实际收益率回落，金银同步上涨且白银弹性显著强于黄金。",
+      "url": "https://finance.sina.com.cn/roll/2026-11-06/doc-inixucth5592206.shtml",
+      "source": "新浪财经/21世纪经济报道"
     },
     {
       "institution": "东证期货",
@@ -3651,13 +2166,58 @@
       "source": "先锋期货"
     },
     {
-      "institution": "同花顺(交易早参)",
+      "institution": "兴业期货",
       "date": "2026-11-02",
       "stance": "bearish",
-      "title": "交易早参:宏观情绪扰动贵金属及有色板块估值",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,杠杆做多资金与欧美ETF买盘加速离场,延续谨慎看跌观点。",
-      "url": "https://m.10jqka.com.cn/20261102/c681336283.shtml",
-      "source": "同花顺财经"
+      "title": "兴业期货日度策略(2026.11.2)",
+      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,延续谨慎看跌,建议继续持有白银期货12月合约上的卖出虚值看涨期权头寸。",
+      "url": "https://www.cifutures.com.cn/upload/pdf/1793581869343-xingyeqihuoriducel%C3%BCe-20261102.pdf",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "为何白银跌幅远超黄金?(光大期货)",
+      "summary": "金价上行乏力跌破整数关口触发程序化止损放大跌幅;当前为一次止损盘集中出清,并非基本面趋势彻底转向,11月存在反弹可能性,核心锚定中期选举与12月利率路径。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "为何白银跌幅远超黄金?(创元期货)",
+      "summary": "美伊可能在美国中期选举后再次爆发冲突,原油上涨,全球风险资产回调,流动性再次冲击;短期利空因素仍存在,技术面遭遇突破,短期或将仍偏弱运行,需耐心等待筑底。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
+      "source": "创元期货/上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "11月商品展望:两只靴子下的贵金属与有色金属",
+      "summary": "白银兼具金融与工业双重属性,工业属性使其对需求走弱更敏感,降幅往往大于黄金、反弹弹性也更大;配置节奏上先黄金后白银更稳妥。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4OTAyODEzMQ==&mid=2658953659&idx=1&sn=a573958727641b232c8f524570acfaeb&chksm=8a8b8b372718cb4e06ca89ecfd91927bb43da02e7039001893cb449e8ce64f75d569e2e74dd4#rd",
+      "source": "一德期货"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压,关注宏观、供给等边际变化",
+      "summary": "美国AI叙事走弱、全球流动性冲击,白银承压跌破关键位;但央行越跌越买、持续抄底构成底部支撑,短期跌幅有限,等待预期修复。",
+      "url": "https://www.toutiao.com/article/7703465785007587866/",
+      "source": "中邮证券/今日头条"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "先锋期货2026-11-02 策略会议纪要",
+      "summary": "贵金属高位回落呈震荡偏弱格局,利率逻辑压制地缘避险,白银支撑关注10500-10800区域,短期超跌或有反弹但趋势反转信号尚未出现。",
+      "url": "https://www.xfqh.cn/dt/317.59552.html",
+      "source": "先锋期货"
     },
     {
       "institution": "兴业期货",
@@ -3714,13 +2274,58 @@
       "source": "先锋期货"
     },
     {
-      "institution": "同花顺(交易早参)",
+      "institution": "兴业期货",
       "date": "2026-11-02",
       "stance": "bearish",
-      "title": "交易早参:宏观情绪扰动贵金属及有色板块估值",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,杠杆做多资金与欧美ETF买盘加速离场,延续谨慎看跌观点。",
-      "url": "https://m.10jqka.com.cn/20261102/c681336283.shtml",
-      "source": "同花顺财经"
+      "title": "兴业期货日度策略(2026.11.2)",
+      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,延续谨慎看跌,建议继续持有白银期货12月合约上的卖出虚值看涨期权头寸。",
+      "url": "https://www.cifutures.com.cn/upload/pdf/1793581869343-xingyeqihuoriducel%C3%BCe-20261102.pdf",
+      "source": "兴业期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "为何白银跌幅远超黄金?(光大期货)",
+      "summary": "金价上行乏力跌破整数关口触发程序化止损放大跌幅;当前为一次止损盘集中出清,并非基本面趋势彻底转向,11月存在反弹可能性,核心锚定中期选举与12月利率路径。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
+      "source": "光大期货/新浪财经"
+    },
+    {
+      "institution": "创元期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "为何白银跌幅远超黄金?(创元期货)",
+      "summary": "美伊可能在美国中期选举后再次爆发冲突,原油上涨,全球风险资产回调,流动性再次冲击;短期利空因素仍存在,技术面遭遇突破,短期或将仍偏弱运行,需耐心等待筑底。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
+      "source": "创元期货/上海金属网"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "11月商品展望:两只靴子下的贵金属与有色金属",
+      "summary": "白银兼具金融与工业双重属性,工业属性使其对需求走弱更敏感,降幅往往大于黄金、反弹弹性也更大;配置节奏上先黄金后白银更稳妥。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4OTAyODEzMQ==&mid=2658953659&idx=1&sn=a573958727641b232c8f524570acfaeb&chksm=8a8b8b372718cb4e06ca89ecfd91927bb43da02e7039001893cb449e8ce64f75d569e2e74dd4#rd",
+      "source": "一德期货"
+    },
+    {
+      "institution": "中邮证券",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "有色金属行业周报:有色承压,关注宏观、供给等边际变化",
+      "summary": "美国AI叙事走弱、全球流动性冲击,白银承压跌破关键位;但央行越跌越买、持续抄底构成底部支撑,短期跌幅有限,等待预期修复。",
+      "url": "https://www.toutiao.com/article/7703465785007587866/",
+      "source": "中邮证券/今日头条"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "先锋期货2026-11-02 策略会议纪要",
+      "summary": "贵金属高位回落呈震荡偏弱格局,利率逻辑压制地缘避险,白银支撑关注10500-10800区域,短期超跌或有反弹但趋势反转信号尚未出现。",
+      "url": "https://www.xfqh.cn/dt/317.59552.html",
+      "source": "先锋期货"
     },
     {
       "institution": "兴业期货",
@@ -3777,15 +2382,6 @@
       "source": "先锋期货"
     },
     {
-      "institution": "同花顺(交易早参)",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "交易早参:宏观情绪扰动贵金属及有色板块估值",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,杠杆做多资金与欧美ETF买盘加速离场,延续谨慎看跌观点。",
-      "url": "https://m.10jqka.com.cn/20261102/c681336283.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "兴业期货",
       "date": "2026-11-02",
       "stance": "bearish",
@@ -3838,141 +2434,6 @@
       "summary": "贵金属高位回落呈震荡偏弱格局,利率逻辑压制地缘避险,白银支撑关注10500-10800区域,短期超跌或有反弹但趋势反转信号尚未出现。",
       "url": "https://www.xfqh.cn/dt/317.59552.html",
       "source": "先锋期货"
-    },
-    {
-      "institution": "同花顺(交易早参)",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "交易早参:宏观情绪扰动贵金属及有色板块估值",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,杠杆做多资金与欧美ETF买盘加速离场,延续谨慎看跌观点。",
-      "url": "https://m.10jqka.com.cn/20261102/c681336283.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "兴业期货日度策略(2026.11.2)",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,延续谨慎看跌,建议继续持有白银期货12月合约上的卖出虚值看涨期权头寸。",
-      "url": "https://www.cifutures.com.cn/upload/pdf/1793581869343-xingyeqihuoriducel%C3%BCe-20261102.pdf",
-      "source": "兴业期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金?(光大期货)",
-      "summary": "金价上行乏力跌破整数关口触发程序化止损放大跌幅;当前为一次止损盘集中出清,并非基本面趋势彻底转向,11月存在反弹可能性,核心锚定中期选举与12月利率路径。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "光大期货/新浪财经"
-    },
-    {
-      "institution": "创元期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金?(创元期货)",
-      "summary": "美伊可能在美国中期选举后再次爆发冲突,原油上涨,全球风险资产回调,流动性再次冲击;短期利空因素仍存在,技术面遭遇突破,短期或将仍偏弱运行,需耐心等待筑底。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "创元期货/上海金属网"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "11月商品展望:两只靴子下的贵金属与有色金属",
-      "summary": "白银兼具金融与工业双重属性,工业属性使其对需求走弱更敏感,降幅往往大于黄金、反弹弹性也更大;配置节奏上先黄金后白银更稳妥。",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA4OTAyODEzMQ==&mid=2658953659&idx=1&sn=a573958727641b232c8f524570acfaeb&chksm=8a8b8b372718cb4e06ca89ecfd91927bb43da02e7039001893cb449e8ce64f75d569e2e74dd4#rd",
-      "source": "一德期货"
-    },
-    {
-      "institution": "中邮证券",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "有色金属行业周报:有色承压,关注宏观、供给等边际变化",
-      "summary": "美国AI叙事走弱、全球流动性冲击,白银承压跌破关键位;但央行越跌越买、持续抄底构成底部支撑,短期跌幅有限,等待预期修复。",
-      "url": "https://www.toutiao.com/article/7703465785007587866/",
-      "source": "中邮证券/今日头条"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "先锋期货2026-11-02 策略会议纪要",
-      "summary": "贵金属高位回落呈震荡偏弱格局,利率逻辑压制地缘避险,白银支撑关注10500-10800区域,短期超跌或有反弹但趋势反转信号尚未出现。",
-      "url": "https://www.xfqh.cn/dt/317.59552.html",
-      "source": "先锋期货"
-    },
-    {
-      "institution": "同花顺(交易早参)",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "交易早参:宏观情绪扰动贵金属及有色板块估值",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,杠杆做多资金与欧美ETF买盘加速离场,延续谨慎看跌观点。",
-      "url": "https://m.10jqka.com.cn/20261102/c681336283.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "兴业期货日度策略(2026.11.2)",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,延续谨慎看跌,建议继续持有白银期货12月合约上的卖出虚值看涨期权头寸。",
-      "url": "https://www.cifutures.com.cn/upload/pdf/1793581869343-xingyeqihuoriducel%C3%BCe-20261102.pdf",
-      "source": "兴业期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金?(光大期货)",
-      "summary": "金价上行乏力跌破整数关口触发程序化止损放大跌幅;当前为一次止损盘集中出清,并非基本面趋势彻底转向,11月存在反弹可能性,核心锚定中期选举与12月利率路径。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "光大期货/新浪财经"
-    },
-    {
-      "institution": "创元期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金?(创元期货)",
-      "summary": "美伊可能在美国中期选举后再次爆发冲突,原油上涨,全球风险资产回调,流动性再次冲击;短期利空因素仍存在,技术面遭遇突破,短期或将仍偏弱运行,需耐心等待筑底。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "创元期货/上海金属网"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "11月商品展望:两只靴子下的贵金属与有色金属",
-      "summary": "白银兼具金融与工业双重属性,工业属性使其对需求走弱更敏感,降幅往往大于黄金、反弹弹性也更大;配置节奏上先黄金后白银更稳妥。",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzA4OTAyODEzMQ==&mid=2658953659&idx=1&sn=a573958727641b232c8f524570acfaeb&chksm=8a8b8b372718cb4e06ca89ecfd91927bb43da02e7039001893cb449e8ce64f75d569e2e74dd4#rd",
-      "source": "一德期货"
-    },
-    {
-      "institution": "中邮证券",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "有色金属行业周报:有色承压,关注宏观、供给等边际变化",
-      "summary": "美国AI叙事走弱、全球流动性冲击,白银承压跌破关键位;但央行越跌越买、持续抄底构成底部支撑,短期跌幅有限,等待预期修复。",
-      "url": "https://www.toutiao.com/article/7703465785007587866/",
-      "source": "中邮证券/今日头条"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "先锋期货2026-11-02 策略会议纪要",
-      "summary": "贵金属高位回落呈震荡偏弱格局,利率逻辑压制地缘避险,白银支撑关注10500-10800区域,短期超跌或有反弹但趋势反转信号尚未出现。",
-      "url": "https://www.xfqh.cn/dt/317.59552.html",
-      "source": "先锋期货"
-    },
-    {
-      "institution": "同花顺(交易早参)",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "交易早参:宏观情绪扰动贵金属及有色板块估值",
-      "summary": "白银买盘支撑相对弱于黄金、价格波动率更高,杠杆做多资金与欧美ETF买盘加速离场,延续谨慎看跌观点。",
-      "url": "https://m.10jqka.com.cn/20261102/c681336283.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "兴业期货",
@@ -4281,24 +2742,6 @@
       "source": "SHMET上海金属网"
     },
     {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "本次议息决议增量信息相对有限，资金面和技术面是推动贵金属特别是白银走弱的主要因素，目前盘面尚未看到明确技术筑底信号，宏观层面也缺乏足以扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "宏观负面情绪升温 白银维持弱势格局",
-      "summary": "中国10月制造业PMI低于预期、美伊外围谈判继续，短期内宏观面负面情绪升温、AI担忧扩散，白银出现快速大幅下跌已跌至2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "华源期货",
       "date": "2026-11-02",
       "stance": "neutral",
@@ -4344,24 +2787,6 @@
       "source": "SHMET上海金属网"
     },
     {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "本次议息决议增量信息相对有限，资金面和技术面是推动贵金属特别是白银走弱的主要因素，目前盘面尚未看到明确技术筑底信号，宏观层面也缺乏足以扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "宏观负面情绪升温 白银维持弱势格局",
-      "summary": "中国10月制造业PMI低于预期、美伊外围谈判继续，短期内宏观面负面情绪升温、AI担忧扩散，白银出现快速大幅下跌已跌至2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "申银万国期货",
       "date": "2026-11-02",
       "stance": "neutral",
@@ -4603,33 +3028,6 @@
       "summary": "金银快速下探触发止损盘集中出清非基本面转向，11月存在反弹可能，核心锚定中期选举与利率路径。",
       "url": "https://finance.sina.cn/2026-11-02/detail-inixiiqx2333610.d.html",
       "source": "光大期货/新浪财经"
-    },
-    {
-      "institution": "长城期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "研报观点11月2日沪银最新观点汇总",
-      "summary": "沪银整体趋势处在下行通道、短期偏弱运行,建议观望、逢高沽空为主;鹰派暂停后12月加息预期升温、跨资产去杠杆与流动性冲击主导定价,白银还叠加空头主动加仓等额外压力。",
-      "url": "https://m.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长城期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "研报观点11月2日沪银最新观点汇总",
-      "summary": "沪银整体趋势处在下行通道、短期偏弱运行,建议观望、逢高沽空为主;鹰派暂停后12月加息预期升温、跨资产去杠杆与流动性冲击主导定价,白银还叠加空头主动加仓等额外压力。",
-      "url": "https://m.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长城期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "研报观点11月2日沪银最新观点汇总",
-      "summary": "沪银整体趋势处在下行通道、短期偏弱运行,建议观望、逢高沽空为主;鹰派暂停后12月加息预期升温、跨资产去杠杆与流动性冲击主导定价,白银还叠加空头主动加仓等额外压力。",
-      "url": "https://m.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "国贸期货",
@@ -4641,51 +3039,6 @@
       "source": "国贸期货研究院"
     },
     {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "沪银研报观点汇总：看多2篇",
-      "summary": "新湖期货在11月2日沪银观点汇总中持看多，认为若油价回落、收紧预期真正降温，金价有望率先企稳，银价修复弹性可能更大，但需警惕流动性冲击反复带来的二次抛压。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "为何白银跌幅远超黄金（光大期货）",
-      "summary": "白银止损盘集中出清而非基本面趋势彻底转向，11月存在反弹可能，核心锚定中期选举与12月利率路径。",
-      "url": "https://finance.sina.com.cn/money/nmetal/gjshz/2026-11-02/doc-inixicie7323560.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "为何白银跌幅远超黄金（广发期货）",
-      "summary": "工业光伏刚性需求放缓叠加投资需求不振、海内外显性库存增加，金融与工业属性双重打压，白银后市延续弱势。",
-      "url": "https://finance.sina.com.cn/money/nmetal/gjshz/2026-11-02/doc-inixicie7323560.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宏源期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金（宏源期货）",
-      "summary": "美国科技企业资本开支与现金流转负引发AI担忧，财政部现金规模增加使流动性转紧，贵金属价格震荡偏弱。",
-      "url": "https://finance.sina.com.cn/money/nmetal/gjshz/2026-11-02/doc-inixicie7323560.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "创元期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金（创元期货）",
-      "summary": "短期利空因素仍存在，技术面突破后短期或仍偏弱运行，需耐心等待筑底，中长期维持原观点。",
-      "url": "https://finance.sina.com.cn/money/nmetal/gjshz/2026-11-02/doc-inixicie7323560.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "华源期货",
       "date": "2026-11-02",
       "stance": "bearish",
@@ -4695,42 +3048,6 @@
       "source": "新浪财经/上海证券报"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银金融与工业属性双承压，后市延续弱势",
-      "summary": "工业光伏刚性需求放缓、投资需求不乐观，海内外显性库存持续增加，金融和工业属性双重打压，投机空头加仓，白银后市延续弱势。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "金银急跌系止损盘集中出清，11月存反弹可能",
-      "summary": "本轮下跌是止盈止损盘集中出清而非趋势彻底转向，反弹窗口集中在选举落地至12月议息前的数据观察期，若黄金反弹银铂钯将跟随修复。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "创元期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "短期利空仍在，白银需耐心等待筑底",
-      "summary": "美伊可能在中期选举后再度冲突推升油价，流动性或再受冲击，技术面遭遇突破，短期偏弱运行，需耐心等待筑底。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宏源期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "流动性转紧，贵金属震荡偏弱",
-      "summary": "科技企业资本开支趋增但现金流转负引发AI回报担忧，财政部一般账户现金激增导致流动性转紧，压制贵金属震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
       "institution": "华源期货",
       "date": "2026-11-02",
       "stance": "bearish",
@@ -4738,204 +3055,6 @@
       "summary": "摩根大通8月大幅下调今年光伏用银需求预测，由2亿盎司降至1.4亿盎司，彻底扭转市场对白银多年紧缺格局的预期。",
       "url": "https://finance.sina.com.cn/money/bond/2026-11-06/doc-inixtxmh8988452.shtml",
       "source": "新浪财经/上海证券报"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银金融与工业属性双承压，后市延续弱势",
-      "summary": "工业光伏刚性需求放缓、投资需求不乐观，海内外显性库存持续增加，金融和工业属性双重打压，投机空头加仓，白银后市延续弱势。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "金银急跌系止损盘集中出清，11月存反弹可能",
-      "summary": "本轮下跌是止盈止损盘集中出清而非趋势彻底转向，反弹窗口集中在选举落地至12月议息前的数据观察期，若黄金反弹银铂钯将跟随修复。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "创元期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "短期利空仍在，白银需耐心等待筑底",
-      "summary": "美伊可能在中期选举后再度冲突推升油价，流动性或再受冲击，技术面遭遇突破，短期偏弱运行，需耐心等待筑底。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宏源期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "流动性转紧，贵金属震荡偏弱",
-      "summary": "科技企业资本开支趋增但现金流转负引发AI回报担忧，财政部一般账户现金激增导致流动性转紧，压制贵金属震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "资金面和技术面是推动白银走弱的主要因素，盘面尚未看到明确技术筑底信号，宏观层面也缺乏足以扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "预计白银短期仍延续震荡",
-      "summary": "美联储延续鹰派、中东局势升温、通胀担忧升温，央行购金和去美元化未改，但近期白银工业需求偏弱，预计白银短期仍延续震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "预计白银维持弱势格局",
-      "summary": "宏观面负面情绪升温、AI担忧扩散，白银出现快速大幅下跌，已跌落到2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "资金面和技术面是推动白银走弱的主要因素，盘面尚未看到明确技术筑底信号，宏观层面也缺乏足以扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "预计白银短期仍延续震荡",
-      "summary": "美联储延续鹰派、中东局势升温、通胀担忧升温，央行购金和去美元化未改，但近期白银工业需求偏弱，预计白银短期仍延续震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "预计白银维持弱势格局",
-      "summary": "宏观面负面情绪升温、AI担忧扩散，白银出现快速大幅下跌，已跌落到2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "资金面和技术面是推动白银走弱的主要因素，盘面尚未看到明确技术筑底信号，宏观层面也缺乏足以扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "预计白银短期仍延续震荡",
-      "summary": "美联储延续鹰派、中东局势升温、通胀担忧升温，央行购金和去美元化未改，但近期白银工业需求偏弱，预计白银短期仍延续震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "预计白银维持弱势格局",
-      "summary": "宏观面负面情绪升温、AI担忧扩散，白银出现快速大幅下跌，已跌落到2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "资金面和技术面是推动白银走弱的主要因素，盘面尚未看到明确技术筑底信号，宏观层面也缺乏足以扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "预计白银短期仍延续震荡",
-      "summary": "美联储延续鹰派、中东局势升温、通胀担忧升温，央行购金和去美元化未改，但近期白银工业需求偏弱，预计白银短期仍延续震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "预计白银维持弱势格局",
-      "summary": "宏观面负面情绪升温、AI担忧扩散，白银出现快速大幅下跌，已跌落到2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "金信期货认为，议息决议增量信息有限，资金面和技术面是推动白银走弱主因，盘面尚未看到明确技术筑底信号，宏观层面也缺乏扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "预计白银短期仍延续震荡",
-      "summary": "长江期货表示，美联储10月议息维持利率不变但延续鹰派，中东紧张局势升温、油价高位、通胀担忧与中期选举临近使白银回调；市场对财政和美联储独立性担忧、央行购金和去美元化未改，但近期工业需求偏弱，预计白银短期仍延续震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "预计白银维持弱势格局",
-      "summary": "华联期货认为，短期宏观负面情绪升温、AI担忧扩散，白银快速大幅下跌已跌至2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "金信期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "白银价格短期可能继续承压",
-      "summary": "金信期货认为，议息决议增量信息有限，资金面和技术面是推动白银走弱主因，盘面尚未看到明确技术筑底信号，宏观层面也缺乏扭转下行趋势的超预期利好，价格短期可能继续承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "预计白银短期仍延续震荡",
-      "summary": "长江期货表示，美联储10月议息维持利率不变但延续鹰派，中东紧张局势升温、油价高位、通胀担忧与中期选举临近使白银回调；市场对财政和美联储独立性担忧、央行购金和去美元化未改，但近期工业需求偏弱，预计白银短期仍延续震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "预计白银维持弱势格局",
-      "summary": "华联期货认为，短期宏观负面情绪升温、AI担忧扩散，白银快速大幅下跌已跌至2025年11月位置，预计维持弱势格局，观察连续下跌后是否转入震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwv2256648.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "华源期货",
@@ -4983,105 +3102,6 @@
       "source": "中国经济网"
     },
     {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "美股与黄金相关度近期走高，白银受股市影响更大；若油价回落、收紧预期真正降温，金价有望率先企稳，银价修复弹性可能更大，策略上可考虑做多金银比。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "贵金属此前剧烈下跌后短期或存在修复反弹机会，但整体上行空间承压，建议短期保持观望；沪银主力合约参考运行区间11900-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银、铂金、钯金兼具金融与工业双重属性，整体跟随贵金属板块运行，向上弹性打开依赖工业需求的配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "短时内风险资产存在回落风险，由于白银本身波动相对较大且价格逻辑与黄金类似，暂时以观望态度为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长城期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "沪银期货整体趋势处在下行通道，短期偏弱运行，建议观望，逢高沽空为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银弹性增强，或将进一步下移，短期进一步下行的可能性偏高。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银回调幅度超过黄金，金银比向上攀升，短期面临调整压力。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银短期趋势看空，建议空单持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银基本面偏空，价格向下破位，市场情绪较为悲观，建议逢反弹布空。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "为何白银跌幅远超黄金？投机空头大举加仓、工业需求降温，沪银下行空间到底还有多大？",
-      "summary": "白银在工业光伏刚性需求放缓下投资需求亦不容乐观，海内外显性库存持续增加，金融与工业属性形成双重打压，投机空头加仓，白银后市将延续弱势。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宏源期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金？投机空头大举加仓、工业需求降温，沪银下行空间到底还有多大？",
-      "summary": "美国部分科技企业三季度资本开支趋增但现金流转负，引发AI融资与回报担忧；美财政部一般账户现金规模增至1万亿美元以上引发金融市场流动性转紧，或使贵金属价格震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
       "institution": "华源期货",
       "date": "2026-11-02",
       "stance": "neutral",
@@ -5091,103 +3111,13 @@
       "source": "中国经济网"
     },
     {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "美股与黄金相关度近期走高，白银受股市影响更大；若油价回落、收紧预期真正降温，金价有望率先企稳，银价修复弹性可能更大，策略上可考虑做多金银比。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
+      "institution": "华源期货",
       "date": "2026-11-02",
       "stance": "neutral",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "贵金属此前剧烈下跌后短期或存在修复反弹机会，但整体上行空间承压，建议短期保持观望；沪银主力合约参考运行区间11900-13000元/千克。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银、铂金、钯金兼具金融与工业双重属性，整体跟随贵金属板块运行，向上弹性打开依赖工业需求的配合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "短时内风险资产存在回落风险，由于白银本身波动相对较大且价格逻辑与黄金类似，暂时以观望态度为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长城期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "沪银期货整体趋势处在下行通道，短期偏弱运行，建议观望，逢高沽空为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银弹性增强，或将进一步下移，短期进一步下行的可能性偏高。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银回调幅度超过黄金，金银比向上攀升，短期面临调整压力。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银短期趋势看空，建议空单持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "【研报观点】11月2日沪银最新观点汇总",
-      "summary": "白银基本面偏空，价格向下破位，市场情绪较为悲观，建议逢反弹布空。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352469.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "为何白银跌幅远超黄金？投机空头大举加仓、工业需求降温，沪银下行空间到底还有多大？",
-      "summary": "白银在工业光伏刚性需求放缓下投资需求亦不容乐观，海内外显性库存持续增加，金融与工业属性形成双重打压，投机空头加仓，白银后市将延续弱势。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宏源期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "为何白银跌幅远超黄金？投机空头大举加仓、工业需求降温，沪银下行空间到底还有多大？",
-      "summary": "美国部分科技企业三季度资本开支趋增但现金流转负，引发AI融资与回报担忧；美财政部一般账户现金规模增至1万亿美元以上引发金融市场流动性转紧，或使贵金属价格震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-02/detail-inixicie7323560.d.html",
-      "source": "新浪财经"
+      "title": "多空力量互相制衡 白银走势充满不确定性",
+      "summary": "11月2日研报认为，自2021年起全球白银持续陷入结构性短缺，光伏高速扩张带来的海量用银需求是多年牛市核心支柱；但今年8月摩根大通将今年光伏用银需求预测由2亿盎司下调至1.4亿盎司，彻底扭转市场预期。",
+      "url": "https://finance.sina.com.cn/roll/2026-11-06/doc-inixucth5592206.shtml",
+      "source": "新浪财经/21世纪经济报道"
     },
     {
       "institution": "华源期货",
@@ -5791,60 +3721,6 @@
       "url": "https://finance.sina.com.cn/jjxw/2026-10-22/doc-iniwchpf5854380.shtml"
     },
     {
-      "institution": "中国金融信息网",
-      "date": "2026-10-22",
-      "stance": "neutral",
-      "title": "白银价格持续承压,反弹需等待哪些信号?",
-      "summary": "摩根大通、荷兰国际、瑞银、中信、光大、银河等多机构观点:高利率限制上行空间,供应缺口提供下方支撑,白银更可能维持宽幅震荡。",
-      "url": "https://m.cnfin.com/gs-lb//zixun/20261022/4485051_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "中国金融信息网",
-      "date": "2026-10-22",
-      "stance": "neutral",
-      "title": "白银价格持续承压,反弹需等待哪些信号?",
-      "summary": "摩根大通、荷兰国际、瑞银、中信、光大、银河等多机构观点:高利率限制上行空间,供应缺口提供下方支撑,白银更可能维持宽幅震荡。",
-      "url": "https://m.cnfin.com/gs-lb//zixun/20261022/4485051_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "中国金融信息网",
-      "date": "2026-10-22",
-      "stance": "neutral",
-      "title": "白银价格持续承压,反弹需等待哪些信号?",
-      "summary": "摩根大通、荷兰国际、瑞银、中信、光大、银河等多机构观点:高利率限制上行空间,供应缺口提供下方支撑,白银更可能维持宽幅震荡。",
-      "url": "https://m.cnfin.com/gs-lb//zixun/20261022/4485051_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "中国金融信息网",
-      "date": "2026-10-22",
-      "stance": "neutral",
-      "title": "白银价格持续承压,反弹需等待哪些信号?",
-      "summary": "摩根大通、荷兰国际、瑞银、中信、光大、银河等多机构观点:高利率限制上行空间,供应缺口提供下方支撑,白银更可能维持宽幅震荡。",
-      "url": "https://m.cnfin.com/gs-lb//zixun/20261022/4485051_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "中国金融信息网",
-      "date": "2026-10-22",
-      "stance": "neutral",
-      "title": "白银价格持续承压,反弹需等待哪些信号?",
-      "summary": "摩根大通、荷兰国际、瑞银、中信、光大、银河等多机构观点:高利率限制上行空间,供应缺口提供下方支撑,白银更可能维持宽幅震荡。",
-      "url": "https://m.cnfin.com/gs-lb//zixun/20261022/4485051_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "中国金融信息网",
-      "date": "2026-10-22",
-      "stance": "neutral",
-      "title": "白银价格持续承压,反弹需等待哪些信号?",
-      "summary": "摩根大通、荷兰国际、瑞银、中信、光大、银河等多机构观点:高利率限制上行空间,供应缺口提供下方支撑,白银更可能维持宽幅震荡。",
-      "url": "https://m.cnfin.com/gs-lb//zixun/20261022/4485051_1.html",
-      "source": "中国金融信息网"
-    },
-    {
       "institution": "瑞银(UBS)",
       "date": "2026-10-22",
       "stance": "bullish",
@@ -5897,15 +3773,6 @@
       "summary": "高利率限制上涨空间，供应缺口提供一定下方支撑；急跌后可能出现修复性反弹，但持续上涨需等货币政策改善。",
       "url": "https://www.cnfin.com/gs-lb/detail/20261022/4485051_1.html",
       "source": "新华财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-21",
-      "stance": "neutral",
-      "title": "贵金属偏弱运行（华联期货）",
-      "summary": "伦金进入前期底部4000-4200区间，建议轻仓操作；中期地缘政治扰动与美元信用下降使黄金长期逻辑未变。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-21/doc-inivyh6252647.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中信期货",

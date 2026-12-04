@@ -1,7 +1,7 @@
 {
   "code": "L",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国金融信息网 / 先锋期货 / 同花顺期货通/光大期货 / 同花顺期货通/弘业期货 / 同花顺财经/上海中期期货 / 微信公众号/佛山金控期货 / 慧博投研资讯/国投期货 / 慧博投研资讯/大越期货 / 慧博投研资讯/招商期货 / 新浪财经/中信建投期货 / 新浪财经/光大期货 / 新浪财经/国泰君安期货 / 新浪财经/广发期货 / 新浪财经/财信期货 / 曲合网/中财期货 / 曲合网/华泰期货 / 曲合网/国投期货 / 曲合网/银河期货 / 瑞达期货 / 网易/中信建投期货 / 迈博汇金/大越期货 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国金融信息网 / 交易可查 / 先锋期货 / 同花顺期货通 / 同花顺期货通/光大期货 / 同花顺期货通/弘业期货 / 同花顺财经 / 同花顺财经/上海中期期货 / 微信公众号/佛山金控期货 / 慧博投研资讯 / 慧博投研资讯/国投期货 / 慧博投研资讯/大越期货 / 慧博投研资讯/招商期货 / 新浪财经 / 新浪财经/中信建投期货 / 新浪财经/光大期货 / 新浪财经/国泰君安期货 / 新浪财经/广发期货 / 新浪财经/财信期货 / 曲合网 / 曲合网/中财期货 / 曲合网/华泰期货 / 曲合网/国投期货 / 曲合网/银河期货 / 瑞达期货 / 网易/中信建投期货 / 迈博汇金 / 迈博汇金/大越期货 + 多源保留",
   "views": [
     {
       "institution": "南华期货",
@@ -157,6 +157,132 @@
       "source": "新浪财经/中信建投期货"
     },
     {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略:LLDPE个别切产标品,成交继续缩量",
+      "summary": "国泰君安期货12月4日晨报指出LLDPE个别切产标品、成交继续缩量，塑料以区间思路对待，关注成交与库存变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "上海中期期货早盘短评20261204-塑料延续偏弱整理",
+      "summary": "美国原油库存回升、产量创新高使昨夜布伦特跌3%。PE检修损失量环比增加、生产商库存压力不大、进口体量有限，但地膜需求未大量启动、包装膜处淡季，期货L2701贴水现货，预计塑料延续偏弱整理。",
+      "url": "https://m.10jqka.com.cn/20261204/c682530037.shtml",
+      "source": "同花顺财经/上海中期期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-聚烯烃供应回升需求淡季",
+      "summary": "12月检修装置不会大幅变动、部分复产使产量小幅回升；多数下游进入淡季、订单持续性弱，美伊局势不明朗及制品利润同比差使观望情绪浓、补库偏弱。炼厂去库压力增加，基差和月差逐步修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "聚烯烃月报:成本支撑不稳,库存分化,12月或先扬后抑-PE",
+      "summary": "12月成本端支撑不稳定，前期检修装置基本回归、新增产能集中放量、部分企业为完成年度任务提高排产使产量或环比增加；农膜旺季尾声、包装膜订单后劲不足，下游开工或继续下降。低库存与油制降负形成支撑，但整体先扬后抑、震荡偏弱。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=3&sn=3454ffba0b99cf065ab82f57d193b72e&chksm=bda0e2a65229c85337a02e5169d1678a1b180822e12c3d4692d67510b948dd3ac528c6c207de#rd",
+      "source": "微信公众号/佛山金控期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "中信建投期货12月04日能化早报-L2701震荡偏多",
+      "summary": "LLDPE华东基差走强46元/吨至1178元/吨。油价震荡、开工修复不及预期、现货紧缺仍存，01合约临近交割，盘面存向上修复基差动能。观点震荡偏多，L2701参考8200-9200元/吨。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxtci1852243.d.html",
+      "source": "新浪财经/中信建投期货"
+    },
+    {
+      "institution": "同花顺财经",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "【交易参考】12.4：聚烯烃成本下降价格承压",
+      "summary": "原油下跌令油制烯烃成本下降，四季度新增产能集中投放、开工率有回升预期；下游开工偏低需求偏弱，库存偏低但有累库压力，中期供强需弱格局不变，预计价格震荡，区间操作。",
+      "url": "https://m.10jqka.com.cn/20261204/c682529587.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "20261204商品期货多数收涨：聚烯烃高位承压",
+      "summary": "聚乙烯与聚丙烯检修装置增多、产量及开工负荷回落，供给压力暂不突出；生产企业与商业库存下降、社会库存小幅累积；成本端支撑尚存但持续性待观察，聚烯烃高位承压。",
+      "url": "https://goodsfu.10jqka.com.cn/20261204/c682532870.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "交易指引：聚烯烃地缘加剧波动，现货近强远弱",
+      "summary": "长江期货12月4日交易指引认为聚烯烃地缘加剧波动、现货近强远弱。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "各区域现货普遍大涨，油制、煤制毛利回升，总库存环比去化；短期现货走强或带动盘面偏强运行；中期投产与检修节奏决定供应弹性，需求偏弱或限制价格重心抬升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "原油供应问题仍未有低成本解决方案，国内现货供应紧张略有松动但未根本扭转；价格下跌后仍能刺激下游需求走强，后期大概率转入偏强震荡，且可能小幅反弹；短期受美伊战争影响较大，盘面对消息敏感，上游意外检修带来的利多在继续，现货价格涨幅较大并带动盘面；长期仍需关注中东态势、原油供应恢复节奏及上游提负荷节奏；行情受情绪影响大，需谨防回调风险。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "聚烯烃期货收阳，短期仍处于反弹过程；线性LL现货报价上调，原油暂时止跌反弹带动聚烯烃多头人气；市场关注实际需求兑现及基差、估值双重修复，但修复程度受多因素制约。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "装置集中检修带来供给收缩，外购乙烯制PE加工利润修复；低到港、生产企业库存去化，12月平衡表转向去库预期；终端需求整体偏弱，现货跟涨乏力、成交转淡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "PE检修增多、产量下降，企业去库快、库存低；成本与现货偏紧支撑，基差PE强PP弱、远月贴水扩大；下游按需采购，需求端增量有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "PE估值向下空间仍存；地缘冲突影响反复，化工品回归基本面交易逻辑；仓单数量历史同期高位回落，对盘面压制减轻；2026年上半年仅巴斯夫一套装置已投产落地，煤制库存大幅去化，对价格有支撑；季节性淡季，下游整体开工率无亮点。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -184,6 +310,33 @@
       "source": "新浪财经/国泰君安期货"
     },
     {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "商品研究晨报:能源化工观点与策略-LLDPE高价成交转弱",
+      "summary": "国泰君安期货12月3日晨报指出LLDPE个别切产标品、高价成交转弱，聚烯烃短期基差修复动能与需求偏弱相互博弈。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报：LLDPE高价成交转弱",
+      "summary": "国泰君安期货12月3日晨报指出LLDPE个别切产标品、高价成交转弱。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "12月检修装置不会大幅度变动，部分检修装置复产，预计产量有小幅回升；12月多数下游进入淡季，订单持续性较弱，美伊局势不明朗及制品利润同比较差导致观望情绪较强，补库需求偏弱；12月供应有继续回升预期，需求进入淡季，炼厂去库压力增加，基差和月差维持逐步修复。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
       "institution": "中信建投期货",
       "date": "2026-12-02",
       "stance": "bullish",
@@ -218,6 +371,105 @@
       "summary": "中东地缘再度升级、OPEC+维持一季度配额使油价自低位反弹，成本支撑回升。PE临时检修增多、产能利用率降至近五年低位，但12月检修回归与新装置投产在即；农膜开工见顶回落。L01基差965偏多、主力持仓净多，预计区间震荡。",
       "url": "https://wap.microbell.com/data/ea3ffbff415a309c6fdcf0919c77824d.html",
       "source": "迈博汇金/大越期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "中信建投期货12月02日能化早报-聚烯烃震荡偏多",
+      "summary": "油价维持90-100美元/桶震荡中枢，区间底部反弹带动聚烯烃修复；利润制约下开工修复不及预期，现货紧缺现实仍存。01合约临近交割，现货坚挺下盘面存向上修复基差动能，观点震荡偏多，L2701参考8000-9000元/吨。",
+      "url": "https://www.163.com/dy/article/LD5TL1CG05568W0A.html",
+      "source": "网易/中信建投期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "大越期货聚烯烃早报261202-塑料区间震荡",
+      "summary": "中东地缘再度升级、OPEC+维持一季度配额使油价自低位反弹，成本支撑回升。PE临时检修增多、产能利用率降至近五年低位，但12月检修回归与新装置投产在即；农膜开工见顶回落。L01基差965偏多、主力持仓净多，预计区间震荡。",
+      "url": "https://wap.microbell.com/data/ea3ffbff415a309c6fdcf0919c77824d.html",
+      "source": "迈博汇金/大越期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "商品研究晨报：LLDPE标品排产下滑，现货正反馈延续",
+      "summary": "国泰君安期货12月2日晨报指出LLDPE标品排产下滑、现货正反馈延续。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849519420239/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "同花顺财经",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "【交易参考】12.2：聚烯烃需求回升预期叠加基差修复",
+      "summary": "原油反弹令油制烯烃成本企稳，开工率偏低、进口供应偏低但新增产能集中投放；供应增加大于需求增加有累库压力，低产量高基差带来支撑，预计价格震荡，区间操作。",
+      "url": "https://m.10jqka.com.cn/20261202/c682434135.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "12月2日期市收评：聚乙烯偏强震荡",
+      "summary": "弘业期货12月2日行情观点汇总中将聚乙烯列为偏强震荡。",
+      "url": "https://www.quheqihuo.com/news/202612024505343.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "中信期货能源化工策略日报：塑料短停检修增多，PE反弹",
+      "summary": "化工品期货延续偏强震荡，高基差品种偏强；塑料短停检修增多明显，PE反弹。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=77d49b6b6fa833b11cab67220421c9d2",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-01",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.1：聚烯烃供应回升需求淡季",
+      "summary": "12月检修装置变动不大、部分复产，产量小幅回升；多数下游进入淡季、订单持续性弱，观望情绪强导致补库偏弱，炼厂去库压力增加，基差月差逐步修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsp2975091.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "华泰期货聚烯烃日报：供应缩减叠加成本抬升，聚烯烃盘面走强",
+      "summary": "短期PE供应压力缓解、12月华南检修量提升，供应减量支撑近端价格；中长期新投产兑现、检修装置回归叠加需求偏弱，PE库存压力或逐步累积。",
+      "url": "http://m.microbell.com/wap_detail.aspx?id=9e8ef15f14c3c6590f389838f43ca462",
+      "source": "迈博汇金"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "招商期货-商品期货早班车-261120:LLDPE短期震荡偏弱,中期逢高做空",
+      "summary": "短期产业链库存小幅累库、基差走弱但偏强、供需边际走弱，美伊局势缓和叠加美联储加息超预期致工业品大跌，短期震荡偏弱；中期新装置投产后供需走弱，逢高做空或月差反套为主。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=48909ab7d0462f7af52128371c21776b",
+      "source": "慧博投研资讯/招商期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "大越期货-塑料日报:高开后震荡运行-261120",
+      "summary": "塑料开工率维持80.5%左右，PE下游开工率环比-0.7个百分点至41.99%，农膜订单开始回落；石化库存环比降2万吨至80万吨、同比高11万吨，去库受阻。成本支撑有限，预计塑料价格偏弱震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6b583bb0c2609e413718f5245b619680",
+      "source": "慧博投研资讯/大越期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "国投期货-化工日报-261120:聚烯烃价格高位区间内宽幅震荡",
+      "summary": "聚乙烯周度产量和下游需求同步下滑，价格下跌后下游备货使企业和社会库存均有下降；后市关注新装置投产计划，预期供需转弱。海峡尚未解封前供应偏低，价格高位区间内宽幅波动。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=33a623234576b8e19390a14f0b0c2789",
+      "source": "慧博投研资讯/国投期货"
     },
     {
       "institution": "招商期货",
@@ -913,6 +1165,24 @@
       "source": "先锋期货"
     },
     {
+      "institution": "瑞达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要观点20261116——塑料:短期LLDPE价格预计偏弱震荡",
+      "summary": "PE产量环比+3.59%、产能利用率79.42%，生产企业库存环比+7.29%，棚膜需求高峰已过、包装膜新订单不足。油制利润修复给到估值压缩空间，短期LLDPE偏弱震荡。",
+      "url": "https://www.rdqh.com/content/show/61/206507",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "先锋期货2026-11-16策略会议纪要——PE:主连大幅回落,建议观望",
+      "summary": "PE主连大幅回落，建议观望，下方关键支撑8100。利多为进口通道受阻致库存同比大降44%；利空为下游开工降至44%、上游库存开始累积。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货"
+    },
+    {
       "institution": "中信期货",
       "date": "2026-11-13",
       "stance": "neutral",
@@ -1246,6 +1516,15 @@
       "source": "新浪财经/财信期货"
     },
     {
+      "institution": "财信期货",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "每日期货短评20261113——塑料:震荡",
+      "summary": "LLDPE膜料1190-1240美元/吨，国内线型成交9400-9800元/吨；成本端支撑转强、下游小幅补库，但供需边际小幅转弱。地缘溢价松动、畏高情绪仍存，预计塑料震荡运行。",
+      "url": "https://finance.sina.com.cn/money/future/roll/2026-11-13/doc-iniyqwtt0968794.shtml",
+      "source": "新浪财经/财信期货"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-11-12",
       "stance": "bearish",
@@ -1280,24 +1559,6 @@
       "summary": "塑料供应小幅提升、需求季节性转弱、短期货源偏紧，但进口集中到港有冲击；油价走弱震荡整理，短期跟随震荡，L1/5反套机会。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d07a4a7889eb5beae0a3a4f8cee9881e",
       "source": "慧博投研资讯（方正中期期货）"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "中信建投期货：11月12日能化系早报",
-      "summary": "油价企稳聚烯烃跟随回升，01合约前供应增量有限；需求旺季向淡季切换、下游开工走弱，基差高位。短期转入震荡，L2701参考7600-9000元/吨。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniymsim1868157.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "中信建投期货：11月12日能化系早报",
-      "summary": "油价企稳聚烯烃跟随回升，01合约前供应增量有限；需求旺季向淡季切换、下游开工走弱，基差高位。短期转入震荡，L2701参考7600-9000元/吨。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniymsim1868157.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "方正中期期货",
@@ -1374,42 +1635,6 @@
     {
       "institution": "方正中期期货",
       "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价持续走弱、成本支撑不足，聚烯烃短期或跟随弱势整理。美伊谈判暂无实质成果，建议双买虚值期权进行风险管理，套利关注L1/5反套机会。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价持续走弱、成本支撑不足，聚烯烃短期或跟随弱势整理。美伊谈判暂无实质成果，建议双买虚值期权进行风险管理，套利关注L1/5反套机会。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价持续走弱、成本支撑不足，聚烯烃短期或跟随弱势整理。美伊谈判暂无实质成果，建议双买虚值期权进行风险管理，套利关注L1/5反套机会。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价持续走弱、成本支撑不足，聚烯烃短期或跟随弱势整理。美伊谈判暂无实质成果，建议双买虚值期权进行风险管理，套利关注L1/5反套机会。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
       "stance": "bearish",
       "title": "方正中期期货-聚烯烃日度策略报告-261111",
       "summary": "油价持续走弱成本支撑不足，塑料后期新投产计划偏多供应紧张有望缓解，聚烯烃短期或跟随弱势整理；建议双买虚值期权进行风险管理，套利关注L1/5反套机会。",
@@ -1471,78 +1696,6 @@
       "source": "中国金融信息网（宝城期货）"
     },
     {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "11月供给趋于宽松、需求旺季收尾，市场从紧平衡转向弱宽松，持续压制反弹高度。短期锚定原油、跌幅有望收窄，中长期油价中枢下行、塑料高成本时代或逐步落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "聚烯烃跟随成本端大跌，LLDPE主力收8276元/吨、跌4.56%。油价持续走弱、成本支撑不足，上游下调出厂价、下游谨慎观望，聚烯烃短期或跟随弱势调整。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "11月供给趋于宽松、需求旺季收尾，市场从紧平衡转向弱宽松，持续压制反弹高度。短期锚定原油、跌幅有望收窄，中长期油价中枢下行、塑料高成本时代或逐步落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "聚烯烃跟随成本端大跌，LLDPE主力收8276元/吨、跌4.56%。油价持续走弱、成本支撑不足，上游下调出厂价、下游谨慎观望，聚烯烃短期或跟随弱势调整。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "11月供给趋于宽松、需求旺季收尾，市场从紧平衡转向弱宽松，持续压制反弹高度。短期锚定原油、跌幅有望收窄，中长期油价中枢下行、塑料高成本时代或逐步落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "聚烯烃跟随成本端大跌，LLDPE主力收8276元/吨、跌4.56%。油价持续走弱、成本支撑不足，上游下调出厂价、下游谨慎观望，聚烯烃短期或跟随弱势调整。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "11月供给趋于宽松、需求旺季收尾，市场从紧平衡转向弱宽松，持续压制反弹高度。短期锚定原油、跌幅有望收窄，中长期油价中枢下行、塑料高成本时代或逐步落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "聚烯烃跟随成本端大跌，LLDPE主力收8276元/吨、跌4.56%。油价持续走弱、成本支撑不足，上游下调出厂价、下游谨慎观望，聚烯烃短期或跟随弱势调整。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "方正中期期货",
       "date": "2026-11-10",
       "stance": "bearish",
@@ -1577,132 +1730,6 @@
       "summary": "油价持续走弱成本支撑不足，上游厂商持续下调出厂价、下游谨慎观望，聚烯烃短期或跟随弱势调整；建议双买虚值期权，地缘预期缓和关注反套机会。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
       "source": "慧博投研/方正中期期货"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快,中煤榆林二期、裕龙石化等落地放量,11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。短期锚定原油震荡磨底、跌幅收窄,中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快,中煤榆林二期、裕龙石化等落地放量,11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。短期锚定原油震荡磨底、跌幅收窄,中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "国际原油迎来重新定价窗口 塑料产业链高成本时代或逐步落幕",
-      "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
-      "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
-      "source": "中国金融信息网"
     },
     {
       "institution": "宝城期货",
@@ -1721,78 +1748,6 @@
       "summary": "2026年新增产能投放加快，中煤榆林二期、裕龙石化等落地放量，11月供给趋于宽松；北方大棚膜旺季尾声、包装注塑需求平淡。中长期油价中枢下行令塑料高成本时代落幕。",
       "url": "https://m.cnfin.com/dz-lb//zixun/20261110/4493236_1.html",
       "source": "中国金融信息网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日塑料最新观点汇总",
-      "summary": "PE下游开工边际放缓、将逐步走弱，总库存企业去库压力增加，LLDPE基差呈现强现实弱预期特征，价格上方承压。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日塑料最新观点汇总（研报观点）",
-      "summary": "聚乙烯预计高位震荡、重心小幅下移。11月检修装置集中回归、新装置陆续投放、供应环比增加，但油制亏损限制开工弹性，库存同比仍低。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日塑料最新观点汇总",
-      "summary": "PE下游开工边际放缓、将逐步走弱，总库存企业去库压力增加，LLDPE基差呈现强现实弱预期特征，价格上方承压。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日塑料最新观点汇总（研报观点）",
-      "summary": "聚乙烯预计高位震荡、重心小幅下移。11月检修装置集中回归、新装置陆续投放、供应环比增加，但油制亏损限制开工弹性，库存同比仍低。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日塑料最新观点汇总",
-      "summary": "PE下游开工边际放缓、将逐步走弱，总库存企业去库压力增加，LLDPE基差呈现强现实弱预期特征，价格上方承压。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日塑料最新观点汇总（研报观点）",
-      "summary": "聚乙烯预计高位震荡、重心小幅下移。11月检修装置集中回归、新装置陆续投放、供应环比增加，但油制亏损限制开工弹性，库存同比仍低。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日塑料最新观点汇总",
-      "summary": "PE下游开工边际放缓、将逐步走弱，总库存企业去库压力增加，LLDPE基差呈现强现实弱预期特征，价格上方承压。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日塑料最新观点汇总（研报观点）",
-      "summary": "聚乙烯预计高位震荡、重心小幅下移。11月检修装置集中回归、新装置陆续投放、供应环比增加，但油制亏损限制开工弹性，库存同比仍低。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "银河期货",
@@ -1899,6 +1854,24 @@
       "stance": "bearish",
       "title": "PE下游开工边际放缓,将逐步走弱;PE总库存企业去库压力增加",
       "summary": "11月6日下游综合开工率43.25%环比-2.02%,PE总库存73.684万吨环比+4.24%,LLDPE企业权益库存17.42万吨环比+19.40%；基差呈强现实弱预期特征,偏空看待。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
+      "source": "同花顺期货通/光大期货"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "聚乙烯预计高位震荡、重心小幅下移",
+      "summary": "11月检修装置集中回归、新装置陆续投放，供应环比+5.53%，但油制亏损限制开工弹性；农膜仍在旺季高位，库存同比仍低四成，价格具备一定基本面基础。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
+      "source": "同花顺期货通/弘业期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "PE下游开工边际放缓,将逐步走弱;PE总库存企业去库压力增加",
+      "summary": "11月6日下游综合开工率43.25%环比-2.02%，PE总库存73.684万吨环比+4.24%，LLDPE企业权益库存17.42万吨环比+19.40%；基差呈强现实弱预期特征，偏空看待。",
       "url": "https://goodsfu.10jqka.com.cn/20261109/c681606701.shtml",
       "source": "同花顺期货通/光大期货"
     },
@@ -2875,6 +2848,42 @@
       "source": "曲合网/银河期货"
     },
     {
+      "institution": "中财期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "成本端支撑大幅减弱,预计PE价格偏弱走势",
+      "summary": "油价受美伊局势影响偏弱运行、煤价震荡，成本端支撑大幅减弱；市场情绪谨慎，预计PE价格偏弱走势。",
+      "url": "https://m.quheqihuo.com/news/202611064500641.html",
+      "source": "曲合网/中财期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "PE进口回流预期升温,供应预期转向宽松压制价格",
+      "summary": "化工分析师庞春艳指出，PE大量货源来自中东，局势缓和后进口回流预期升温；石脑油供应增长，PDH、乙烯裂解、MTO装置具备提负空间，供应预期转向宽松直接压制PE价格。",
+      "url": "https://m.quheqihuo.com/news/202611064500641.html",
+      "source": "曲合网/国投期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "下游整体开工环比回落,农膜见顶回落、需求负反馈仍存",
+      "summary": "下游整体开工环比回落，农膜开工季节性见顶回落，包装膜同期偏弱、刚需支撑为主，需求负反馈仍存，对价格形成压制。",
+      "url": "https://m.quheqihuo.com/news/202611064500641.html",
+      "source": "曲合网/华泰期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-06",
+      "stance": "bearish",
+      "title": "地缘降温预期下,短期PE价格预计仍将偏空运行",
+      "summary": "地缘降温预期下成本支撑松动，叠加供应转松与需求负反馈，短期PE价格预计仍将偏空运行。",
+      "url": "https://m.quheqihuo.com/news/202611064500641.html",
+      "source": "曲合网/银河期货"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-11-05",
       "stance": "neutral",
@@ -3055,42 +3064,6 @@
       "source": "国元期货/新浪财经"
     },
     {
-      "institution": "方正中期期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261104",
-      "summary": "塑料供应小幅调整、需求见顶小幅走弱，短期货源偏紧但新投产计划偏多，供应紧张中长期有望缓解。油价高位回落成本支撑不足，建议多看少动或用双买期权管理风险。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e57cfc57857c88de7ca9da0072e9e9f8",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261104",
-      "summary": "塑料供应小幅调整、需求见顶小幅走弱，短期货源偏紧但新投产计划偏多，供应紧张中长期有望缓解。油价高位回落成本支撑不足，建议多看少动或用双买期权管理风险。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e57cfc57857c88de7ca9da0072e9e9f8",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261104",
-      "summary": "塑料供应小幅调整、需求见顶小幅走弱，短期货源偏紧但新投产计划偏多，供应紧张中长期有望缓解。油价高位回落成本支撑不足，建议多看少动或用双买期权管理风险。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e57cfc57857c88de7ca9da0072e9e9f8",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261104",
-      "summary": "塑料供应小幅调整、需求见顶小幅走弱，短期货源偏紧但新投产计划偏多，供应紧张中长期有望缓解。油价高位回落成本支撑不足，建议多看少动或用双买期权管理风险。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=e57cfc57857c88de7ca9da0072e9e9f8",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "瑞达期货",
       "date": "2026-11-04",
       "stance": "neutral",
@@ -3332,60 +3305,6 @@
       "summary": "油制成本支撑犹存、供给大幅释放空间有限、旺季刚需消化，11月PE预计延续偏强震荡格局；策略观望。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
       "source": "新浪财经（广发期货）"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-03",
-      "stance": "bullish",
-      "title": "LLDPE：短期供需双增，价格跟随原油波动",
-      "summary": "成本端油制支撑犹存、供应增量可控、旺季刚需消化，11月PE若无新增重大利空，预计延续偏强震荡格局；策略观望。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-03",
-      "stance": "bullish",
-      "title": "LLDPE：短期供需双增，价格跟随原油波动",
-      "summary": "成本端油制支撑犹存、供应增量可控、旺季刚需消化，11月PE若无新增重大利空，预计延续偏强震荡格局；策略观望。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-03",
-      "stance": "bullish",
-      "title": "LLDPE：短期供需双增，价格跟随原油波动",
-      "summary": "成本端油制支撑犹存、供应增量可控、旺季刚需消化，11月PE若无新增重大利空，预计延续偏强震荡格局；策略观望。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-03",
-      "stance": "bullish",
-      "title": "LLDPE：短期供需双增，价格跟随原油波动",
-      "summary": "成本端油制支撑犹存、供应增量可控、旺季刚需消化，11月PE若无新增重大利空，预计延续偏强震荡格局；策略观望。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-03",
-      "stance": "bullish",
-      "title": "LLDPE：短期供需双增，价格跟随原油波动",
-      "summary": "油制成本支撑犹存、供应增量可控、旺季刚需消化，11月PE预计延续偏强震荡格局；策略观望。产能利用率76.22%，下游开工44.14%。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-03",
-      "stance": "bullish",
-      "title": "LLDPE：短期供需双增，价格跟随原油波动",
-      "summary": "油制成本支撑犹存、供应增量可控、旺季刚需消化，11月PE预计延续偏强震荡格局；策略观望。产能利用率76.22%，下游开工44.14%。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "广发期货",
@@ -3402,6 +3321,15 @@
       "stance": "bullish",
       "title": "LLDPE:短期供需双增,价格跟随原油波动",
       "summary": "产能利用率76.22%,PE下游开工率44.14%；中东局势不稳使油制成本支撑犹存,油制企业亏损约束下供给释放空间有限,农膜维持高位、11月出口预估环比+6.72%。预计11月延续偏强震荡格局,策略观望。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
+      "source": "新浪财经/广发期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-03",
+      "stance": "bullish",
+      "title": "LLDPE:短期供需双增,价格跟随原油波动",
+      "summary": "产能利用率76.22%，PE下游开工率44.14%；中东局势不稳使油制成本支撑犹存，油制企业亏损约束下供给释放空间有限，农膜维持高位、11月出口预估环比+6.72%。预计11月延续偏强震荡格局。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqe2312706.shtml",
       "source": "新浪财经/广发期货"
     },
@@ -4220,15 +4148,6 @@
       "source": "五矿期货/同花顺期货通"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "塑料：供应回升偏缓 库存低位支撑",
-      "summary": "短期塑料主要仍受供应回升偏缓、现实库存低位支撑，盘面深度贴水结构下或继续向上修复基差，但下游需求难以持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
       "institution": "方正中期期货",
       "date": "2026-11-02",
       "stance": "bullish",
@@ -4238,51 +4157,6 @@
       "source": "方正中期期货"
     },
     {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "塑料主力合约盘面高位偏强",
-      "summary": "基差偏多、库存偏多，预计L01走势偏强，地缘风险升温成本支撑强劲，农膜旺季开工高位。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "PE供需紧平衡 短期震荡偏强",
-      "summary": "PE供需紧平衡、基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "塑料资金博弈上涨预期",
-      "summary": "塑料资金博弈上涨预期，盘面偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "盘面深度贴水背景下预计高位偏强震荡",
-      "summary": "盘面深度贴水背景下预计塑料高位偏强震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "塑料：供应回升偏缓 库存低位支撑",
-      "summary": "短期塑料主要仍受供应回升偏缓、现实库存低位支撑，盘面深度贴水结构下或继续向上修复基差，但下游需求难以持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
       "institution": "方正中期期货",
       "date": "2026-11-02",
       "stance": "bullish",
@@ -4290,42 +4164,6 @@
       "summary": "塑料供应小幅调整、下游需求边际改善，短期货源维持偏紧，谨慎偏多对待，谨防价格高位回落风险。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=2d770b1c91a2ae337a693400bb9113f5",
       "source": "方正中期期货"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "塑料主力合约盘面高位偏强",
-      "summary": "基差偏多、库存偏多，预计L01走势偏强，地缘风险升温成本支撑强劲，农膜旺季开工高位。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "PE供需紧平衡 短期震荡偏强",
-      "summary": "PE供需紧平衡、基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "塑料资金博弈上涨预期",
-      "summary": "塑料资金博弈上涨预期，盘面偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "盘面深度贴水背景下预计高位偏强震荡",
-      "summary": "盘面深度贴水背景下预计塑料高位偏强震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "方正中期",
@@ -4785,402 +4623,6 @@
       "summary": "产业链库存小幅去化、库存偏低、基差偏大、供需偏紧，美伊局势加剧，短期盘面震荡偏强；LLDPE受亚洲炼厂开工下降与中东到港减少支撑。",
       "url": "https://m.10jqka.com.cn/20261102/c681352467.shtml",
       "source": "同花顺（招商期货）"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总",
-      "summary": "塑料主力合约盘面高位偏强，基差偏多、库存偏多，预计L01当日走势偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "聚烯烃期价承载的成本驱动及供应偏紧支撑，大于现货淡季需求下的回调压力，或延续高位运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "短期塑料受供应回升偏缓、现实库存低位支撑，成本端支撑仍存，盘面深度贴水下或继续向上修复基差，但需求难持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "产业链库存小幅去化、基差走弱仍偏强、供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "PE供需紧平衡、基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总",
-      "summary": "塑料主力合约盘面高位偏强，基差偏多、库存偏多，预计L01当日走势偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "聚烯烃期价承载的成本驱动及供应偏紧支撑，大于现货淡季需求下的回调压力，或延续高位运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "短期塑料受供应回升偏缓、现实库存低位支撑，成本端支撑仍存，盘面深度贴水下或继续向上修复基差，但需求难持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "产业链库存小幅去化、基差走弱仍偏强、供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "PE供需紧平衡、基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总",
-      "summary": "塑料主力合约盘面高位偏强，基差偏多、库存偏多，预计L01当日走势偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "聚烯烃期价承载的成本驱动及供应偏紧支撑，大于现货淡季需求下的回调压力，或延续高位运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "短期塑料受供应回升偏缓、现实库存低位支撑，成本端支撑仍存，盘面深度贴水下或继续向上修复基差，但需求难持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "产业链库存小幅去化、基差走弱仍偏强、供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "PE供需紧平衡、基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总",
-      "summary": "塑料主力合约盘面高位偏强，基差偏多、库存偏多，预计L01当日走势偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "聚烯烃期价承载的成本驱动及供应偏紧支撑，大于现货淡季需求下的回调压力，或延续高位运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "短期塑料受供应回升偏缓、现实库存低位支撑，成本端支撑仍存，盘面深度贴水下或继续向上修复基差，但需求难持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "产业链库存小幅去化、基差走弱仍偏强、供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "11月2日塑料最新观点汇总（研报观点）",
-      "summary": "PE供需紧平衡、基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "塑料主力合约盘面高位偏强，基差偏多、库存偏多，预计L01今日走势偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "聚烯烃期价承载的成本驱动及供应偏紧支撑大于现货淡季需求回调压力，或延续高位运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "L震荡偏强，单边跟随成本震荡偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "聚乙烯短期趋势看多，建议多单持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "短期塑料受供应回升偏缓、现实库存低位支撑，成本端支撑仍存，盘面深度贴水下或继续向上修复基差，但下游需求难持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "产业链库存小幅去库，基差走弱仍偏强，供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "PE供需紧平衡，基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "LLDPE谨慎偏多，谨防价格高位回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "盘面深度贴水背景下预计高位偏强震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "塑料短期震荡偏强，但无明确方向性策略建议。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "11月供应压力不高，炼厂去库压力不大，基差和月差维持高位震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "PE短期地缘因素主导，盘面贴水牵引下持续修复基差，但高位波动风险加大，操作上建议暂时观望。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "塑料主力合约盘面高位偏强，基差偏多、库存偏多，预计L01今日走势偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "恒力期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "聚烯烃期价承载的成本驱动及供应偏紧支撑大于现货淡季需求回调压力，或延续高位运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "L震荡偏强，单边跟随成本震荡偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "聚乙烯短期趋势看多，建议多单持有。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "短期塑料受供应回升偏缓、现实库存低位支撑，成本端支撑仍存，盘面深度贴水下或继续向上修复基差，但下游需求难持续跟进压制上方空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "产业链库存小幅去库，基差走弱仍偏强，供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "PE供需紧平衡，基差维持高位，短期价格震荡偏强运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "LLDPE谨慎偏多，谨防价格高位回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "盘面深度贴水背景下预计高位偏强震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "塑料短期震荡偏强，但无明确方向性策略建议。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "11月供应压力不高，炼厂去库压力不大，基差和月差维持高位震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "研报观点：11月2日塑料最新观点汇总",
-      "summary": "PE短期地缘因素主导，盘面贴水牵引下持续修复基差，但高位波动风险加大，操作上建议暂时观望。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352473.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "建信期货",

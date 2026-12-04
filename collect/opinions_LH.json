@@ -1,7 +1,7 @@
 {
   "code": "LH",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国经济网 / 同花顺财经 / 慧博投研资讯 / 新浪财经 / 曲合网 / 猪好多网 / 瑞达期货 / 网易财经 / 迈博汇金 / 金十期货 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国经济网 / 交易可查 / 华安期货 / 同花顺 / 同花顺期货通 / 同花顺财经 / 慧博投研资讯 / 新浪财经 / 曲合网 / 猪好多网 / 瑞达期货 / 网易财经 / 迈博汇金 / 金十期货 + 多源保留",
   "views": [
     {
       "institution": "南华期货",
@@ -67,24 +67,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%94%9F%E7%8C%AA"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "交易指引：生猪主力03反弹滚动空，05震荡，07/09/11短线滚动低多",
-      "summary": "长江期货12月4日交易指引：生猪主力03淡季合约反弹滚动空思路，05震荡为主，07、09、11短线滚动低多。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-12-04",
-      "stance": "bullish",
-      "title": "12月4日早间期货品种策略：生猪谨慎看多，暂以反弹看待",
-      "summary": "现货带动期价小幅收跌、基差走强；计划出栏与出栏体重相对乐观但冻品库存与资金疫情变数较大，维持谨慎看多、暂以反弹看待，激进投资者持有前期多单、谨慎投资者波段操作。",
-      "url": "https://m.10jqka.com.cn/20261204/c682530442.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "瑞达期货",
       "date": "2026-12-04",
       "stance": "neutral",
@@ -94,13 +76,22 @@
       "source": "瑞达期货"
     },
     {
-      "institution": "上海中期期货",
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "华安早盘速览：供应宽松格局，生猪期价偏强受限",
+      "summary": "三季度末能繁母猪存栏3602万头同比降10.7%支撑猪价，但出栏依旧偏多、压制上行幅度；供应宽松格局下生猪期价偏强受限。",
+      "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "瑞达期货",
       "date": "2026-12-04",
       "stance": "neutral",
-      "title": "早盘短评：区间弱势震荡，反弹高度受限",
-      "summary": "全国生猪出栏均价9.66元/公斤环比涨7.10%、同比跌15.41%；供应偏充裕、冻品库存偏高，腌腊季节性需求有支撑但强度有限，短期区间弱势震荡、反弹高度受限。",
-      "url": "https://m.10jqka.com.cn/20261204/c682530037.shtml",
-      "source": "同花顺财经"
+      "title": "晨会纪要：短期震荡中重心略有上移",
+      "summary": "12月计划出栏1461.57万头环比跌4.47%，短期供应放缓但均重偏高、冻品库容高位；腌腊灌肠逐步启动但高峰期未至，供应偏松与终端承接有限制约上涨，短期震荡中重心略有上移。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
     },
     {
       "institution": "华安期货",
@@ -202,6 +193,96 @@
       "source": "网易财经"
     },
     {
+      "institution": "华泰期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "农产品日报：供需僵持 猪价偏弱震荡",
+      "summary": "生猪2703合约收9335元/吨、跌1.37%。11–12月出栏节奏平稳但12月、1月供给压力未实质消解；腌腊备货拉动力度有限，短期价格回暖后偏大供给压力仍可能压制猪价，预计宽幅震荡。策略中性。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849699906869/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "华安期货早盘策略分析2026-12-04（生猪）",
+      "summary": "12月3日全国外三元生猪出栏均价9.88元/公斤、环比下调0.05元。能繁母猪存栏同比降10.7%支撑猪价，但出栏依旧偏多压制上行幅度，政策端利好；市场展望为供应宽松格局、生猪期价偏强受限。",
+      "url": "https://www.haqh.com/col11/18649.html",
+      "source": "华安期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "农业策略日报：多品种触及区间上沿后回落（生猪）",
+      "summary": "生猪体重继续增加、盘面承压；饲料养殖供应压力仍大，总体偏空配置。本周板块策略建议：生猪各合约逢高空。农产品缺乏趋势性驱动，机会更多来自品种间相对强弱。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692088173/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "安粮期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "安粮观市：生猪震荡偏弱 观望为宜",
+      "summary": "头部养殖集团月初减量、散户挺价，但规模场年度出栏收官，压栏与二次育肥积累的大体重猪源需集中释放；南方腌腊未集中放量、冻品库存同比偏高。标肥价差由高位转为收窄，参考建议：震荡偏弱，观望为宜。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849684812367/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "【交易参考】12.4：生猪多空博弈 猪价上方空间受限",
+      "summary": "出栏均重仍在高位、二育截流只是后移出栏时点，冻品库存待消化；南方腌腊与北方灌肠启动但终端承接有限。现货偏强与盘面谨慎的背离短期难解，主力或区间震荡、上方受限，压力位参考10000附近。",
+      "url": "https://m.10jqka.com.cn/20261204/c682529587.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "现货冲高遇阻、期货延续回落，旺季驱动退潮；供给宽松、冻品偏高、出栏均重偏大的约束重新占据主导；反弹更多是旺季备货与惜售催化的阶段性修复，预计高位震荡、重心温和下移。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "当前市场供给仍较充裕，反弹空间不宜过分乐观；四季度及明年一季度供给仍较充足，仍处供给端去库存阶段；出栏体重仍处高位、冻品库存高企，盘面或维持宽幅区间运行；6月末母猪加速去化对应2027年二季度以后供给或明显减少，明年下半年猪价预期向好。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "集团出栏有增有减，整体供应稳定但基数仍高，出栏后置压制反弹；气温偏高，腌腊及囤货需求受限，12月屠宰增量不及往年；养殖利润亏损、仔猪补栏信心边际回暖，可逢低少量布局05多单。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "整体市场货源供给充裕，短期生猪供应压力仍存；此前压栏及二次育肥导致供应压力后置，预计12月中旬迎来大猪相对集中出栏；需求端提振有限，或对猪价造成打压。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "市场整体供应相对稳定，需求提振一般。；12月消费趋势变化不大，气温偏高及限制猪肉消费影响，屠宰量增幅弱于往年。；实质性需求提振需等待1月务工人员返乡。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-03",
       "stance": "bullish",
@@ -220,6 +301,33 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "冻品库存压力仍存 生猪趋势反转暂未确认",
+      "summary": "LH2703收9465元/吨、涨0.32%，反弹力度温和。能繁母猪绝对量仍高、出栏均重偏高、冻品库容约32%，供给宽松边际去化偏慢；供需双弱格局未变，现货在10元关口附近反复，趋势反转未确认。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-03/doc-inkavunm0376945.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "11月中旬开始现货猪价上涨，二次育肥增加节流部分标猪采购需求；市场流通货源收紧，由被动压价抛售转为主动延后销售，短期供应偏紧支撑价格；养殖户惜售、抗价情绪升温，集团厂前期出栏偏快，下旬出栏压力减轻；元旦、春节假期临近，二次育肥入场增加；猪价震荡磨底，短期难以构成反转条件，关注期价能否持续跟涨。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "预计现货价格震荡为主，关注冬至预期兑现情况，期货市场波动率可能抬升；出栏均重仍处高位，市场普遍认为12月将有一轮出栏降重过程，对现货价格构成压力；12月将进入冬至预期兑现阶段，市场对需求增量抱有期待；现货快速上涨后企业出栏计划完成率降低，下游负反馈压制涨幅。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
       "institution": "华泰期货",
       "date": "2026-12-02",
       "stance": "neutral",
@@ -256,58 +364,22 @@
       "source": "曲合网"
     },
     {
-      "institution": "华泰期货",
+      "institution": "华安期货",
       "date": "2026-12-02",
       "stance": "neutral",
-      "title": "农产品日报：供需双增，猪价震荡运行",
-      "summary": "生猪2703合约收9435元跌1.20%；11-12月出栏节奏平稳但12月、1月供给压力未实质消解，后续存在集中出栏风险，预计短期宽幅震荡，策略中性。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849520915667/index.phtml",
+      "title": "华安期货早盘策略分析2026-12-02（生猪）",
+      "summary": "12月1日全国外三元均价9.86元/公斤。三季度末能繁母猪存栏3602万头同比降10.7%、为正常保有量96%，支撑猪价；但出栏依旧偏多压制上行幅度，政策端利好。市场展望：供应宽松格局，期价偏强受限。",
+      "url": "https://www.haqh.com/col11/18646.html",
+      "source": "华安期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "生猪日度策略报告",
+      "summary": "12月出栏量预计环比升1%-2%，体重压力高位、出栏压力有增无减，春节前现货反弹空间有限。远月对现货维持升水但绝对价格较低；谨慎者观望，激进者可买1抛3正套，2705在10000-10200区间逢低轻仓买入。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849539717474/index.phtml",
       "source": "新浪财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "每日观点：生猪供需有望逐步改善，震荡反弹为主",
-      "summary": "生猪供需有望逐步改善，震荡反弹为主。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-12-02/doc-inkatvvi0934822.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-12-02",
-      "stance": "bearish",
-      "title": "农业策略日报：生猪现货惜售反弹，库存施压盘面",
-      "summary": "现货惜售带动反弹，但库存压力施压盘面；板块策略建议生猪各合约逢高空。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=0953802244eae6005df2afbd0be0176e",
-      "source": "迈博汇金"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "12月2日期市收评研报观点汇总：生猪低位震荡",
-      "summary": "曲合网统计国内商品期货研报观点，弘业期货对生猪给出低位震荡观点。",
-      "url": "https://www.quheqihuo.com/news/202612024505343.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "格林大华期货",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "早盘提示玉米生猪鸡蛋：明年二季度前去库存为主线，宽幅区间运行",
-      "summary": "月末出栏缩量叠加新一轮降温支撑短期猪价震荡偏强，但供给仍充裕、反弹空间不宜过分乐观；2701压力10000-10400、支撑9400-9600，盘面或维持宽幅区间运行。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6d4c8c548c9f4bcb51b03765686180ff",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "生猪期货早报：冲高回落后回归区间震荡，LH2703 9400-9800",
-      "summary": "供应减少支撑现货但需求淡季回升，预计本周供应有所减少、需求低位回升，猪价短期低位反弹后或回归区间震荡；LH2703在9400-9800附近区间震荡，中性。",
-      "url": "https://wap.microbell.cn/data/f79a3d2244e792dd06e1145a4b80eb83.html",
-      "source": "迈博汇金"
     },
     {
       "institution": "格林大华期货",
@@ -454,67 +526,13 @@
       "source": "中国经济网"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "农产品日报：需求略有转好 猪价维持震荡",
-      "summary": "邓绍瑞等认为本轮猪价上行来自出栏节奏阶段性调整，非基本面趋势扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848238788589/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "农产品日报：需求略有转好 猪价维持震荡",
-      "summary": "邓绍瑞等认为本轮猪价上行来自出栏节奏阶段性调整，非基本面趋势扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848238788589/index.phtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "紫金天风期货",
-      "date": "2026-11-17",
+      "date": "2026-11-19",
       "stance": "neutral",
-      "title": "生猪：阶段性反弹 但压力仍在",
-      "summary": "天气降温、腌腊启动与空头离场推动超跌反弹，但出栏均重环比增加、冻品库存历史高位、11月供应无缺口；2701合约短期仍以底部震荡为主，反弹空间不大。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-17/doc-iniyzswc5442215.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "紫金天风期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "生猪：阶段性反弹 但压力仍在",
-      "summary": "天气降温、腌腊启动与空头离场推动超跌反弹，但出栏均重环比增加、冻品库存历史高位、11月供应无缺口；2701合约短期仍以底部震荡为主，反弹空间不大。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-17/doc-iniyzswc5442215.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "华泰期货：需求提振支撑，生猪价格宽幅震荡",
-      "summary": "薛钧元认为本轮猪价上行更多来自出栏节奏阶段性调整、出栏均重结构变化及压栏行为，并非基本面趋势性扭转；四季度出栏压力未实质缓解，供强需弱格局或维持，猪价震荡运行，策略中性。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzf1282486.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（南华期货）",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转，关注主力能否站稳10000元及腌腊备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（光大期货·王娜）",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
+      "title": "阶段性反弹 但压力仍在",
+      "summary": "近期气温走低带动需求回暖、二次育肥进场意愿上升推动现货企稳回升，但属超跌后技术性修复而非反转；11月出栏量环比增加、高位冻品库存待消化，猪肉并不紧缺，短期反弹不意味转入供给偏紧。",
+      "url": "https://www.ce.cn/cysc/sp/info/202611/t20261119_3299263.shtml",
+      "source": "中国经济网"
     },
     {
       "institution": "安粮期货",
@@ -526,33 +544,6 @@
       "source": "同花顺投顾平台"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "华泰期货：需求提振支撑，生猪价格宽幅震荡",
-      "summary": "薛钧元认为本轮猪价上行更多来自出栏节奏阶段性调整、出栏均重结构变化及压栏行为，并非基本面趋势性扭转；四季度出栏压力未实质缓解，供强需弱格局或维持，猪价震荡运行，策略中性。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzf1282486.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（南华期货）",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转，关注主力能否站稳10000元及腌腊备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（光大期货·王娜）",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "安粮期货",
       "date": "2026-11-16",
       "stance": "bullish",
@@ -560,438 +551,6 @@
       "summary": "现货止跌回升由降温、缩量与腌腊启动三方面共同推动，基本面边际改善确立，但供给压力尚未实质缓解；放量突破，短期强势确立。",
       "url": "https://t.10jqka.com.cn/pid_725594143.shtml",
       "source": "同花顺投顾平台"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "短期猪价底部抬升 震荡偏强",
-      "summary": "短期猪价底部抬升、震荡偏强；反弹属预期与情绪驱动的底部修复而非趋势反转。关注主力能否站稳10000元关口及腌腊集中备货能否实质放量，追多需谨慎。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "生猪短线反弹 暂短多参与",
-      "summary": "现货猪价延续下跌，生猪期价企稳反弹；生猪市场短线反弹，暂短多参与。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "本轮上行来自出栏节奏调整 整体震荡",
-      "summary": "本轮猪价上行更多来自出栏节奏的阶段性调整，并不意味着供需基本面发生趋势性扭转；供强需弱格局或将维持，猪价整体以震荡运行为主，策略中性。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "供需基本面未实质反转 短期低位区间整理",
-      "summary": "规模场出栏意愿偏强、出栏均重同期高位、冻品高库存构成隐性供给，供应充裕难以快速扭转；需求端季节性改善但真实增量有限，不足以驱动趋势性上涨，短期大概率延续低位区间整理。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywwzi2473700.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "南华期货",
@@ -1041,42 +600,6 @@
       "institution": "开源证券",
       "date": "2026-11-15",
       "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（开源证券·陈雪丽）",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹，产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（天风证券·吴立团队）",
-      "summary": "打破悲观预期，去化蓄势大周期；截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期，生产效率提升边际放缓，去化净值优于上一轮。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（开源证券·陈雪丽）",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹，产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "生猪期货是反弹还是反转（天风证券·吴立团队）",
-      "summary": "打破悲观预期，去化蓄势大周期；截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期，生产效率提升边际放缓，去化净值优于上一轮。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
       "title": "猪价或探明阶段底部 维持看好",
       "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
       "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
@@ -1092,220 +615,40 @@
       "source": "同花顺财经"
     },
     {
-      "institution": "开源证券",
-      "date": "2026-11-15",
+      "institution": "华泰证券",
+      "date": "2026-11-14",
       "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
+      "title": "产能去化或超预期 重申生猪板块布局机会",
+      "summary": "猪价二次探底超市场与产业预期、四季度旺季不旺基本确立；随着猪价与仔猪价格刷新前低、现金流亏损加剧，或带动能繁母猪产能去化超预期，为远期猪价弹性打开空间。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
     },
     {
-      "institution": "天风证券",
-      "date": "2026-11-15",
+      "institution": "申万宏源",
+      "date": "2026-11-14",
       "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
+      "title": "本轮去化约11% 2027年均价有望同比上升30%",
+      "summary": "本轮能繁母猪自2025年中高点已累计去化约11%、幅度超前两轮周期；中性假设下2027年猪肉产量同比下降约5%，下半年供给明显收缩，全年生猪均价有望同比上升30%。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
     },
     {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
+      "institution": "卓创资讯",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "11月上旬冲量集中 猪价或继续下探",
+      "summary": "11月上旬规模场冲量集中释放、腌腊尚未全面开启，猪价或继续下探；下旬随气温回落与腌腊启动才有望回暖，月内均价或维持在8.9元/公斤左右，整体呈小幅上涨。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
     },
     {
-      "institution": "天风证券",
-      "date": "2026-11-15",
+      "institution": "信达期货",
+      "date": "2026-11-14",
       "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "猪价或探明阶段底部 维持看好",
-      "summary": "猪价或探明阶段底部，消费与惜售支撑反弹、产能去化延续；10月能繁延续去化，高胎淘母折价系数降至65.06%，维持看好。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "天风证券",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "打破悲观预期 去化蓄势大周期",
-      "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
-      "source": "同花顺财经"
+      "title": "猪周期拐点或出现在2027年二季度",
+      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度；机构对产能持续去化、底部临近判断趋于一致，分歧在反转时点。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
     },
     {
       "institution": "华泰证券",
@@ -2037,42 +1380,6 @@
       "source": "微信公众号（国联期货）"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "主力升水高位 追多需谨慎",
-      "summary": "主力升水高位，反弹由远期能繁去化预期及空头回补推动，但现货磨底、出栏均重126公斤与冻品库容32%压制，近月承压，追多需谨慎。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "现货涨跌互现 建议观望",
-      "summary": "生猪现货区域涨跌互现、仔猪母猪价跌，规模企业出栏正常、体重高位，供应压力仍存，二次育肥偏慢，盘面阶段性偏强但持续性有限，建议观望。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "供强需弱 反弹承压",
-      "summary": "能繁母猪虽连续去化，但生产效率提升、新生仔猪偏高、出栏均重缓增，短期供给压力大；消费平淡、腌腊未启动、冻品库存高企，反弹承压。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "现货低迷 消费受抑",
-      "summary": "现货持续低迷，气温偏高抑制季节性消费，腌腊启动推迟，替代蛋白分流增强，冻品库存高位，终端消费承接能力受抑制。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "华泰证券",
       "date": "2026-11-13",
       "stance": "bullish",
@@ -2098,168 +1405,6 @@
       "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度，远期产能去化逻辑获认可。",
       "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
       "source": "猪好多网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "主力升水高位 追多需谨慎",
-      "summary": "主力升水高位，反弹由远期能繁去化预期及空头回补推动，但现货磨底、出栏均重126公斤与冻品库容32%压制，近月承压，追多需谨慎。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "现货涨跌互现 建议观望",
-      "summary": "生猪现货区域涨跌互现、仔猪母猪价跌，规模企业出栏正常、体重高位，供应压力仍存，二次育肥偏慢，盘面阶段性偏强但持续性有限，建议观望。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "供强需弱 反弹承压",
-      "summary": "能繁母猪虽连续去化，但生产效率提升、新生仔猪偏高、出栏均重缓增，短期供给压力大；消费平淡、腌腊未启动、冻品库存高企，反弹承压。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "现货低迷 消费受抑",
-      "summary": "现货持续低迷，气温偏高抑制季节性消费，腌腊启动推迟，替代蛋白分流增强，冻品库存高位，终端消费承接能力受抑制。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰证券",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "二次探底或带动产能去化超预期",
-      "summary": "猪价二次探底超预期，四季度旺季不旺基本确立；随猪价与仔猪价格刷新前低，现金流亏损加剧或带动能繁去化超预期，为远期猪价弹性与持续性打开空间。",
-      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
-      "source": "猪好多网"
-    },
-    {
-      "institution": "申万宏源",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "2027下半年供给收缩 均价有望升30%",
-      "summary": "本轮能繁自2025年中高点累计去化约11%，超前两轮周期；中性假设下2027年猪肉产量同比降约5%，二季度后供需转向均衡，全年生猪均价有望同比升30%。",
-      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
-      "source": "猪好多网"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "猪周期拐点或在2027年二季度",
-      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度，远期产能去化逻辑获认可。",
-      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
-      "source": "猪好多网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "主力升水高位 追多需谨慎",
-      "summary": "主力升水高位，反弹由远期能繁去化预期及空头回补推动，但现货磨底、出栏均重126公斤与冻品库容32%压制，近月承压，追多需谨慎。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "现货涨跌互现 建议观望",
-      "summary": "生猪现货区域涨跌互现、仔猪母猪价跌，规模企业出栏正常、体重高位，供应压力仍存，二次育肥偏慢，盘面阶段性偏强但持续性有限，建议观望。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "供强需弱 反弹承压",
-      "summary": "能繁母猪虽连续去化，但生产效率提升、新生仔猪偏高、出栏均重缓增，短期供给压力大；消费平淡、腌腊未启动、冻品库存高企，反弹承压。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "现货低迷 消费受抑",
-      "summary": "现货持续低迷，气温偏高抑制季节性消费，腌腊启动推迟，替代蛋白分流增强，冻品库存高位，终端消费承接能力受抑制。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "华泰证券",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "二次探底或带动产能去化超预期",
-      "summary": "猪价二次探底超预期，四季度旺季不旺基本确立；随猪价与仔猪价格刷新前低，现金流亏损加剧或带动能繁去化超预期，为远期猪价弹性与持续性打开空间。",
-      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
-      "source": "猪好多网"
-    },
-    {
-      "institution": "申万宏源",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "2027下半年供给收缩 均价有望升30%",
-      "summary": "本轮能繁自2025年中高点累计去化约11%，超前两轮周期；中性假设下2027年猪肉产量同比降约5%，二季度后供需转向均衡，全年生猪均价有望同比升30%。",
-      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
-      "source": "猪好多网"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "猪周期拐点或在2027年二季度",
-      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度，远期产能去化逻辑获认可。",
-      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
-      "source": "猪好多网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "主力升水高位 追多需谨慎",
-      "summary": "主力升水高位，反弹由远期能繁去化预期及空头回补推动，但现货磨底、出栏均重126公斤与冻品库容32%压制，近月承压，追多需谨慎。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "现货涨跌互现 建议观望",
-      "summary": "生猪现货区域涨跌互现、仔猪母猪价跌，规模企业出栏正常、体重高位，供应压力仍存，二次育肥偏慢，盘面阶段性偏强但持续性有限，建议观望。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "供强需弱 反弹承压",
-      "summary": "能繁母猪虽连续去化，但生产效率提升、新生仔猪偏高、出栏均重缓增，短期供给压力大；消费平淡、腌腊未启动、冻品库存高企，反弹承压。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "现货低迷 消费受抑",
-      "summary": "现货持续低迷，气温偏高抑制季节性消费，腌腊启动推迟，替代蛋白分流增强，冻品库存高位，终端消费承接能力受抑制。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784787.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "华泰证券",
@@ -2292,37 +1437,55 @@
       "institution": "华泰证券",
       "date": "2026-11-13",
       "stance": "bullish",
-      "title": "产能去化或超预期 重申生猪板块布局机会",
-      "summary": "10月以来猪价二次探底超预期、四季度旺季不旺基本确立；但猪价与仔猪价格刷新前低，行业现金流亏损加剧，或带动能繁去化超预期，为远期猪价弹性打开空间，重申布局机会。",
-      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-11-13/doc-iniypzqi1353357.shtml",
-      "source": "新浪财经"
+      "title": "二次探底或带动产能去化超预期",
+      "summary": "猪价二次探底超预期，四季度旺季不旺基本确立；随猪价与仔猪价格刷新前低，现金流亏损加剧或带动能繁去化超预期，为远期猪价弹性与持续性打开空间。",
+      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
+      "source": "猪好多网"
+    },
+    {
+      "institution": "申万宏源",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "2027下半年供给收缩 均价有望升30%",
+      "summary": "本轮能繁自2025年中高点累计去化约11%，超前两轮周期；中性假设下2027年猪肉产量同比降约5%，二季度后供需转向均衡，全年生猪均价有望同比升30%。",
+      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
+      "source": "猪好多网"
     },
     {
       "institution": "信达期货",
       "date": "2026-11-13",
       "stance": "bullish",
-      "title": "猪周期拐点或出现在2027年二季度",
-      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度；机构对产能持续去化、底部临近判断趋于一致，分歧在反转时点。",
-      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-11-13/doc-iniypzqi1353357.shtml",
-      "source": "新浪财经"
+      "title": "猪周期拐点或在2027年二季度",
+      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度，远期产能去化逻辑获认可。",
+      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
+      "source": "猪好多网"
     },
     {
       "institution": "华泰证券",
       "date": "2026-11-13",
       "stance": "bullish",
-      "title": "产能去化或超预期 重申生猪板块布局机会",
-      "summary": "10月以来猪价二次探底超预期、四季度旺季不旺基本确立；但猪价与仔猪价格刷新前低，行业现金流亏损加剧，或带动能繁去化超预期，为远期猪价弹性打开空间，重申布局机会。",
-      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-11-13/doc-iniypzqi1353357.shtml",
-      "source": "新浪财经"
+      "title": "二次探底或带动产能去化超预期",
+      "summary": "猪价二次探底超预期，四季度旺季不旺基本确立；随猪价与仔猪价格刷新前低，现金流亏损加剧或带动能繁去化超预期，为远期猪价弹性与持续性打开空间。",
+      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
+      "source": "猪好多网"
+    },
+    {
+      "institution": "申万宏源",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "2027下半年供给收缩 均价有望升30%",
+      "summary": "本轮能繁自2025年中高点累计去化约11%，超前两轮周期；中性假设下2027年猪肉产量同比降约5%，二季度后供需转向均衡，全年生猪均价有望同比升30%。",
+      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
+      "source": "猪好多网"
     },
     {
       "institution": "信达期货",
       "date": "2026-11-13",
       "stance": "bullish",
-      "title": "猪周期拐点或出现在2027年二季度",
-      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度；机构对产能持续去化、底部临近判断趋于一致，分歧在反转时点。",
-      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-11-13/doc-iniypzqi1353357.shtml",
-      "source": "新浪财经"
+      "title": "猪周期拐点或在2027年二季度",
+      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度，远期产能去化逻辑获认可。",
+      "url": "https://www.yangzhu360.com/toutiao/20261113/908853.html",
+      "source": "猪好多网"
     },
     {
       "institution": "大地期货",
@@ -2460,150 +1623,6 @@
       "source": "中信期货"
     },
     {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情",
-      "summary": "盘面延续反弹、远月力度较大；仔猪价格持续下跌、行业深度亏损加快母猪淘汰，10月能繁降幅环比扩大，产能加速去化支撑远月。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情（五矿观点）",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大而消费明显走弱，去库效果不明显；盘面仍升水现货、估值不低且驱动向下，建议弱势对待、近弱远强。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情",
-      "summary": "盘面延续反弹、远月力度较大；仔猪价格持续下跌、行业深度亏损加快母猪淘汰，10月能繁降幅环比扩大，产能加速去化支撑远月。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情（五矿观点）",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大而消费明显走弱，去库效果不明显；盘面仍升水现货、估值不低且驱动向下，建议弱势对待、近弱远强。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情",
-      "summary": "盘面延续反弹、远月力度较大；仔猪价格持续下跌、行业深度亏损加快母猪淘汰，10月能繁降幅环比扩大，产能加速去化支撑远月。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "行业产能加速去化（银河期货观点）",
-      "summary": "市场接受度增加带动价格小幅上涨，但出栏完成基本正常、后续压力仍存；现货预计震荡运行、涨跌空间有限，出栏体重偏高、二育入场偏慢，近月下行压力较大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "行业产能加速去化（五矿期货观点）",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大而消费明显走弱，去库效果不明显；盘面仍升水现货、估值不低且驱动向下，建议弱势对待、近弱远强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情",
-      "summary": "盘面延续反弹、远月力度较大；仔猪价格持续下跌、行业深度亏损加快母猪淘汰，10月能繁降幅环比扩大，产能加速去化支撑远月。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "行业产能加速去化（银河期货观点）",
-      "summary": "市场接受度增加带动价格小幅上涨，但出栏完成基本正常、后续压力仍存；现货预计震荡运行、涨跌空间有限，出栏体重偏高、二育入场偏慢，近月下行压力较大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "行业产能加速去化（五矿期货观点）",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大而消费明显走弱，去库效果不明显；盘面仍升水现货、估值不低且驱动向下，建议弱势对待、近弱远强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情",
-      "summary": "盘面延续反弹、远月力度较大；仔猪价格持续下跌、行业深度亏损加快母猪淘汰，10月能繁降幅环比扩大，产能加速去化支撑远月。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "行业产能加速去化（银河期货观点）",
-      "summary": "市场接受度增加带动价格小幅上涨，但出栏完成基本正常、后续压力仍存；现货预计震荡运行、涨跌空间有限，出栏体重偏高、二育入场偏慢，近月下行压力较大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "行业产能加速去化（五矿期货观点）",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大而消费明显走弱，去库效果不明显；盘面仍升水现货、估值不低且驱动向下，建议弱势对待、近弱远强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪期货盘面将延续反弹行情",
-      "summary": "盘面延续反弹、远月力度较大；仔猪价格持续下跌、行业深度亏损加快母猪淘汰，10月能繁降幅环比扩大，产能加速去化支撑远月。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "行业产能加速去化（银河期货观点）",
-      "summary": "市场接受度增加带动价格小幅上涨，但出栏完成基本正常、后续压力仍存；现货预计震荡运行、涨跌空间有限，出栏体重偏高、二育入场偏慢，近月下行压力较大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "行业产能加速去化（五矿期货观点）",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大而消费明显走弱，去库效果不明显；盘面仍升水现货、估值不低且驱动向下，建议弱势对待、近弱远强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "华泰证券",
       "date": "2026-11-11",
       "stance": "bullish",
@@ -2620,132 +1639,6 @@
       "summary": "截至11月9日涌益全国生猪均价8.6元/公斤跌破本轮周期前次低点，二次探底超预期；四季度旺季不旺基本确立，现金流亏损加剧或带动能繁去化超预期，重申生猪板块布局机会。",
       "url": "https://stcn.com/article/kx-tag-detail.html?tag=h_MEpmghbDDB",
       "source": "证券时报网"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "估值不低驱动向下 弱势对待",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大，消费走弱承接有限；盘面仍升水现货、估值不低且驱动向下，建议整体弱势对待，近弱远强思路。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "产能加速去化 远月反弹力度大",
-      "summary": "生猪盘面延续反弹、远月反弹力度较大；仔猪价格持续下跌、行业产能加速去化，10月能繁母猪降幅环比扩大，但四季度标猪供应充裕、冻品库存高企，现货压力仍大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "估值不低驱动向下 弱势对待",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大，消费走弱承接有限；盘面仍升水现货、估值不低且驱动向下，建议整体弱势对待，近弱远强思路。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "产能加速去化 远月反弹力度大",
-      "summary": "生猪盘面延续反弹、远月反弹力度较大；仔猪价格持续下跌、行业产能加速去化，10月能繁母猪降幅环比扩大，但四季度标猪供应充裕、冻品库存高企，现货压力仍大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "估值不低驱动向下 弱势对待",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大，消费走弱承接有限；盘面仍升水现货、估值不低且驱动向下，建议整体弱势对待，近弱远强思路。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "产能加速去化 远月反弹力度大",
-      "summary": "生猪盘面延续反弹、远月反弹力度较大；仔猪价格持续下跌、行业产能加速去化，10月能繁母猪降幅环比扩大，但四季度标猪供应充裕、冻品库存高企，现货压力仍大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "估值不低驱动向下 弱势对待",
-      "summary": "节后供应减量不明显、均重仍增、屠宰量偏大，消费走弱承接有限；盘面仍升水现货、估值不低且驱动向下，建议整体弱势对待，近弱远强思路。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "产能加速去化 远月反弹力度大",
-      "summary": "生猪盘面延续反弹、远月反弹力度较大；仔猪价格持续下跌、行业产能加速去化，10月能繁母猪降幅环比扩大，但四季度标猪供应充裕、冻品库存高企，现货压力仍大。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniykehe9081825.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪盘面延续反弹",
-      "summary": "全国出栏均价跌破4月低点、供过于求矛盾突出；仔猪价格持续下跌、行业产能加速去化，涌益及钢联数据显示10月能繁降幅环比扩大，远月反弹力度相对较大。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "现货预计震荡运行 涨跌空间有限",
-      "summary": "市场接受度增加带动价格小幅上涨，但出栏完成情况基本正常、后续压力仍存、出栏体重偏高，二育入场偏慢；近期现货震荡运行、涨跌空间有限，近月短期仍有压力。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "估值不低且驱动向下 整体弱势对待",
-      "summary": "节后供应减量不明显、均重仍处增势、屠宰量偏大而消费走弱，去库效果不明显、二育栏位偏低；盘面仍升水现货、估值不低且驱动向下，建议整体弱势对待、近弱远强思路。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "行业产能加速去化 生猪盘面延续反弹",
-      "summary": "全国出栏均价跌破4月低点、供过于求矛盾突出；仔猪价格持续下跌、行业产能加速去化，涌益及钢联数据显示10月能繁降幅环比扩大，远月反弹力度相对较大。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "现货预计震荡运行 涨跌空间有限",
-      "summary": "市场接受度增加带动价格小幅上涨，但出栏完成情况基本正常、后续压力仍存、出栏体重偏高，二育入场偏慢；近期现货震荡运行、涨跌空间有限，近月短期仍有压力。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "估值不低且驱动向下 整体弱势对待",
-      "summary": "节后供应减量不明显、均重仍处增势、屠宰量偏大而消费走弱，去库效果不明显、二育栏位偏低；盘面仍升水现货、估值不低且驱动向下，建议整体弱势对待、近弱远强思路。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-11/detail-iniykehe9081825.d.html",
-      "source": "新浪财经"
     },
     {
       "institution": "微信公众号·农产品日报",
@@ -2919,33 +1812,6 @@
       "source": "新浪财经/光大期货"
     },
     {
-      "institution": "中原期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "盘面低位震荡偏弱，供给宽松难改",
-      "summary": "中原期货认为，前期积压大肥猪与二次育肥猪等待旺季出栏、集团场出栏稳定，整体供应充足；腌腊尚处初期、南方气温偏高使旺季需求释放不及预期，冻品库存高位，盘面低位震荡偏弱概率较大。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606700.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "盘面低位震荡偏弱，供给宽松难改",
-      "summary": "中原期货认为，前期积压大肥猪与二次育肥猪等待旺季出栏、集团场出栏稳定，整体供应充足；腌腊尚处初期、南方气温偏高使旺季需求释放不及预期，冻品库存高位，盘面低位震荡偏弱概率较大。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606700.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "盘面低位震荡偏弱，供给宽松难改",
-      "summary": "中原期货认为，前期积压大肥猪与二次育肥猪等待旺季出栏、集团场出栏稳定，整体供应充足；腌腊尚处初期、南方气温偏高使旺季需求释放不及预期，冻品库存高位，盘面低位震荡偏弱概率较大。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606700.shtml",
-      "source": "同花顺期货通"
-    },
-    {
       "institution": "广发期货",
       "date": "2026-11-09",
       "stance": "bearish",
@@ -2989,6 +1855,33 @@
       "summary": "当前生猪价格虽已深陷极度疲弱底部区间，但供强需弱尚未发生根本改变，对价格底部反转预期保持谨慎，唯有产能去化红利兑现并形成明确证据方可修正观点，操作上建议暂观望。",
       "url": "https://qihuo.jin10.com/articleDetail.html?id=1129540",
       "source": "金十期货(引正信期货)"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "盘面低位震荡偏弱，供给宽松难改",
+      "summary": "中原期货认为，前期积压大肥猪与二次育肥猪等待旺季出栏、集团场出栏稳定，整体供应充足；腌腊尚处初期、南方气温偏高使旺季需求释放不及预期，冻品库存高位，盘面低位震荡偏弱概率较大。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606700.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "盘面低位震荡偏弱，供给宽松难改",
+      "summary": "中原期货认为，前期积压大肥猪与二次育肥猪等待旺季出栏、集团场出栏稳定，整体供应充足；腌腊尚处初期、南方气温偏高使旺季需求释放不及预期，冻品库存高位，盘面低位震荡偏弱概率较大。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606700.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "中原期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "盘面低位震荡偏弱，供给宽松难改",
+      "summary": "中原期货认为，前期积压大肥猪与二次育肥猪等待旺季出栏、集团场出栏稳定，整体供应充足；腌腊尚处初期、南方气温偏高使旺季需求释放不及预期，冻品库存高位，盘面低位震荡偏弱概率较大。",
+      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606700.shtml",
+      "source": "同花顺期货通"
     },
     {
       "institution": "同花顺",
@@ -3126,42 +2019,6 @@
       "source": "东方财富网/一德期货"
     },
     {
-      "institution": "新湖期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "新湖期货-新湖农产（生猪）日报-261106",
-      "summary": "产能调控效果显现、基础产能低于合理水平，但生产效率提升使利好反应平淡；四季度乐观行情被弱现实证伪，盘面接连走低，预计仍以偏弱震荡为主，建议看多主体谨慎操作。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=92f212500b6e12ebce0e7a0a2f5319f4",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "新湖期货-新湖农产（生猪）日报-261106",
-      "summary": "产能调控效果显现、基础产能低于合理水平，但生产效率提升使利好反应平淡；四季度乐观行情被弱现实证伪，盘面接连走低，预计仍以偏弱震荡为主，建议看多主体谨慎操作。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=92f212500b6e12ebce0e7a0a2f5319f4",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "新湖期货-新湖农产（生猪）日报-261106",
-      "summary": "产能调控效果显现、基础产能低于合理水平，但生产效率提升使利好反应平淡；四季度乐观行情被弱现实证伪，盘面接连走低，预计仍以偏弱震荡为主，建议看多主体谨慎操作。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=92f212500b6e12ebce0e7a0a2f5319f4",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "新湖期货-新湖农产（生猪）日报-261106",
-      "summary": "产能调控效果显现、基础产能低于合理水平，但生产效率提升使利好反应平淡；四季度乐观行情被弱现实证伪，盘面接连走低，预计仍以偏弱震荡为主，建议看多主体谨慎操作。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=92f212500b6e12ebce0e7a0a2f5319f4",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "华泰期货",
       "date": "2026-11-05",
       "stance": "neutral",
@@ -3439,24 +2296,6 @@
       "summary": "11月规模企业出栏环比增加、体重增、冻品库存待释放，供应宽松短期难缓解；腌腊灌肠需11月下旬启动，盘面暂估值合理，建议按波段交易。",
       "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-04/doc-inixqnsq9315803.shtml",
       "source": "新浪财经/紫金天风期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "11月生猪预计低位震荡寻底 等待供需共振信号",
-      "summary": "供给持续放量、出栏均重升至2022年底以来最高，需求阶段性回落；能繁存栏降至保有量以下，中期供给收缩确定性增强。11月以低位震荡寻底为主，短期建议观望，不宜追空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixprpa6225954.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "11月生猪预计低位震荡寻底 等待供需共振信号",
-      "summary": "供给持续放量、出栏均重升至2022年底以来最高，需求阶段性回落；能繁存栏降至保有量以下，中期供给收缩确定性增强。11月以低位震荡寻底为主，短期建议观望，不宜追空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixprpa6225954.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中信期货",
@@ -3468,114 +2307,6 @@
       "source": "websearch全网"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "猪价近月大跌远期微涨,近弱远强延续;能繁降至3602万头同比降10.7%跌破红线,产能去化斜率走陡;强预期弱现实格局不变。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "生猪期现价仍承压运行;能繁降至正常保有量96%,但生产效率提升新生仔猪偏高,出栏均重缓增,短期供给压力较大,冻品库存高企。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "猪价近月大跌远期微涨,近弱远强延续;能繁降至3602万头同比降10.7%跌破红线,产能去化斜率走陡;强预期弱现实格局不变。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "生猪期现价仍承压运行;能繁降至正常保有量96%,但生产效率提升新生仔猪偏高,出栏均重缓增,短期供给压力较大,冻品库存高企。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "猪价近月大跌远期微涨,近弱远强延续;能繁降至3602万头同比降10.7%跌破红线,产能去化斜率走陡;强预期弱现实格局不变。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "生猪期现价仍承压运行;能繁降至正常保有量96%,但生产效率提升新生仔猪偏高,出栏均重缓增,短期供给压力较大,冻品库存高企。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "猪价近月大跌远期微涨,近弱远强延续;能繁降至3602万头同比降10.7%跌破红线,产能去化斜率走陡;强预期弱现实格局不变。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "生猪期现价仍承压运行;能繁降至正常保有量96%,但生产效率提升新生仔猪偏高,出栏均重缓增,短期供给压力较大,冻品库存高企。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "猪价近月大跌远期微涨,近弱远强延续;能繁降至3602万头同比降10.7%跌破红线,产能去化斜率走陡;强预期弱现实格局不变。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "生猪期现价仍承压运行;能繁降至正常保有量96%,但生产效率提升新生仔猪偏高,出栏均重缓增,短期供给压力较大,冻品库存高企。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "猪价近月大跌远期微涨,近弱远强延续;能繁降至3602万头同比降10.7%跌破红线,产能去化斜率走陡;强预期弱现实格局不变。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "生猪期现价仍承压运行;能繁降至正常保有量96%,但生产效率提升新生仔猪偏高,出栏均重缓增,短期供给压力较大,冻品库存高企。",
-      "url": "https://cj.sina.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fmoney%2Ffuture%2Ffmnews%2F2026-11-03%2Fdoc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "银河期货",
       "date": "2026-11-03",
       "stance": "bearish",
@@ -3736,60 +2467,6 @@
       "summary": "产能去化持续但去产不流畅，叠加库存扰动，现货暂未摆脱磨底之势，关注养殖端决策。",
       "url": "https://jinguxun.com/article/news/11022896",
       "source": "永安研究"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "猪价承压调整，强预期弱现实格局不变",
-      "summary": "光大期货指出，农业农村部数据显示三季度末能繁母猪存栏降至3602万头、同比降幅扩大至10.7%，首次跌破正常保有量红线；但十一过后供应端持续增重、现货季节性下跌，强预期弱现实格局不变、猪价承压调整。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "生猪期现价仍承压运行",
-      "summary": "国都期货认为，能繁母猪存栏降至正常保有量96%、产能持续去化，但生产效率提升使新生仔猪仍偏高、出栏均重缓增，短期供给压力较大；消费平淡、冻品库存高企，供强需弱格局延续、期现价仍承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "猪价承压调整，强预期弱现实格局不变",
-      "summary": "光大期货指出，农业农村部数据显示三季度末能繁母猪存栏降至3602万头、同比降幅扩大至10.7%，首次跌破正常保有量红线；但十一过后供应端持续增重、现货季节性下跌，强预期弱现实格局不变、猪价承压调整。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "生猪期现价仍承压运行",
-      "summary": "国都期货认为，能繁母猪存栏降至正常保有量96%、产能持续去化，但生产效率提升使新生仔猪仍偏高、出栏均重缓增，短期供给压力较大；消费平淡、冻品库存高企，供强需弱格局延续、期现价仍承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "猪价承压调整，强预期弱现实格局不变",
-      "summary": "光大期货指出，农业农村部数据显示三季度末能繁母猪存栏降至3602万头、同比降幅扩大至10.7%，首次跌破正常保有量红线；但十一过后供应端持续增重、现货季节性下跌，强预期弱现实格局不变、猪价承压调整。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "生猪期现价仍承压运行",
-      "summary": "国都期货认为，能繁母猪存栏降至正常保有量96%、产能持续去化，但生产效率提升使新生仔猪仍偏高、出栏均重缓增，短期供给压力较大；消费平淡、冻品库存高企，供强需弱格局延续、期现价仍承压。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml.md",
-      "source": "新浪财经"
     },
     {
       "institution": "国新国证期货",
@@ -3799,96 +2476,6 @@
       "summary": "供应端虽部分猪企有惜售挺价情绪,但整体供应压力仍存在,出栏均重提高,供应面临压力;需求端支撑偏弱,南方腌腊旺季一般11月中下旬才逐步启动,气温下降带动需求回暖但增量有限,生猪价格缺乏驱动力。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
       "source": "新浪财经/市场资讯"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "三季度末能繁母猪存栏降至3602万头同比降10.7%，产能去化加速但价格低位震荡，十一过后供应端持续增重、现货季节性下跌，猪价承压调整，强预期弱现实格局不变。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "国新国证期货：生猪价格缺乏驱动力",
-      "summary": "部分猪企惜售挺价但整体供应压力仍存，自然育肥增重加快、出栏均重提高；需求端南方腌腊旺季一般11月中下旬才启动，增量有限，生猪价格缺乏驱动力。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "国都期货：生猪期现价仍承压运行",
-      "summary": "能繁母猪存栏降至3602万头为正常保有量96%，产能持续去化，但新生仔猪数量仍偏高、出栏均重缓增，短期供给压力大，消费平淡、冻品库存高企，期现价承压运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 生猪期现货价格仍承压运行",
-      "summary": "三季度末能繁母猪存栏降至3602万头同比降10.7%，产能去化加速但价格低位震荡，十一过后供应端持续增重、现货季节性下跌，猪价承压调整，强预期弱现实格局不变。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "国新国证期货：生猪价格缺乏驱动力",
-      "summary": "部分猪企惜售挺价但整体供应压力仍存，自然育肥增重加快、出栏均重提高；需求端南方腌腊旺季一般11月中下旬才启动，增量有限，生猪价格缺乏驱动力。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "国都期货：生猪期现价仍承压运行",
-      "summary": "能繁母猪存栏降至3602万头为正常保有量96%，产能持续去化，但新生仔猪数量仍偏高、出栏均重缓增，短期供给压力大，消费平淡、冻品库存高企，期现价承压运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 期现承压",
-      "summary": "三季度末能繁母猪存栏3602万头同比降10.7%，产能去化加速但价格低位震荡；十一后供应增重、现货季节性下跌，猪价承压，强预期弱现实格局不变。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 期现承压",
-      "summary": "三季度末能繁母猪存栏3602万头同比降10.7%，产能去化加速但价格低位震荡；十一后供应增重、现货季节性下跌，猪价承压，强预期弱现实格局不变。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 期现承压",
-      "summary": "三季度末能繁母猪存栏3602万头同比降10.7%，产能去化加速但价格低位震荡；十一后供应增重、现货季节性下跌，猪价承压，强预期弱现实格局不变。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "强预期弱现实格局不变 期现承压",
-      "summary": "三季度末能繁母猪存栏3602万头同比降10.7%，产能去化加速但价格低位震荡；十一后供应增重、现货季节性下跌，猪价承压，强预期弱现实格局不变。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmxcz8702806.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "南华期货",
@@ -3907,60 +2494,6 @@
       "url": "https://news.10jqka.com.cn/20261102/c681334024.shtml"
     },
     {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休!猪价跌至9元/公斤 行情见底了吗?",
-      "summary": "生猪养殖拐点将至;短期猪价低迷叠加政策驱动,产能去化有望加速,新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休!猪价跌至9元/公斤 行情见底了吗?",
-      "summary": "生猪养殖拐点将至;短期猪价低迷叠加政策驱动,产能去化有望加速,新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休!猪价跌至9元/公斤 行情见底了吗?",
-      "summary": "生猪养殖拐点将至;短期猪价低迷叠加政策驱动,产能去化有望加速,新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休!猪价跌至9元/公斤 行情见底了吗?",
-      "summary": "生猪养殖拐点将至;短期猪价低迷叠加政策驱动,产能去化有望加速,新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休!猪价跌至9元/公斤 行情见底了吗?",
-      "summary": "生猪养殖拐点将至;短期猪价低迷叠加政策驱动,产能去化有望加速,新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休!猪价跌至9元/公斤 行情见底了吗?",
-      "summary": "生猪养殖拐点将至;短期猪价低迷叠加政策驱动,产能去化有望加速,新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "中原期货",
       "date": "2026-11-02",
       "stance": "neutral",
@@ -4112,60 +2645,6 @@
       "summary": "生猪持仓量PCR位于历史低位，看涨情绪积累，认为盘面存在修复机会。",
       "url": "https://m.10jqka.com.cn/20261102/c681352464.shtml",
       "source": "同花顺财经/东证期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "生猪近弱远强、反套为主",
-      "summary": "10月猪价震荡下行、养殖端降价走量,近月尾盘跳水近6%,期现恐慌主导;远期合约升水现货,导致期价持续承压,近弱远强、反套为主。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "生猪养殖拐点将至,新一轮周期上行可期",
-      "summary": "生猪养殖拐点将至;短期猪价低迷叠加政策驱动,产能去化有望进一步加速,新一轮周期上行可期。机构一致看多2027,但认为当前并非V型底。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国盛证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "生猪产业出清催化已在眼前",
-      "summary": "标猪供给充沛,大猪结构性短缺很难拉动旺季反弹;产业脆弱信心与现金流无法支撑大规模压栏,短期仍以低价运行为主,产业出清催化已在眼前。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "跌跌不休！猪价跌至9元/公斤 行情见底了吗？",
-      "summary": "10月猪价震荡下行、养殖端降价走量，近月尾盘跳水近6%，期现恐慌主导；远期合约升水现货导致期价持续承压，策略上近弱远强、反套为主。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休！猪价跌至9元/公斤 行情见底了吗？（国金证券观点）",
-      "summary": "生猪养殖拐点将至；短期猪价低迷叠加政策驱动，产能去化有望进一步加速，新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国盛证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休！猪价跌至9元/公斤 行情见底了吗？（国盛证券观点）",
-      "summary": "标猪供给充沛、大猪结构性短缺难拉动旺季反弹，产业脆弱信心与现金流无法支撑大规模压栏，短期低价运行；产业出清催化已在眼前，看好周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
     },
     {
       "institution": "长江期货",
@@ -4177,33 +2656,6 @@
       "source": "同花顺期货通"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "跌跌不休！猪价跌至9元/公斤 行情见底了吗？",
-      "summary": "10月猪价震荡下行、养殖端降价走量，近月尾盘跳水近6%，期现恐慌主导；远期合约升水现货导致期价持续承压，策略上近弱远强、反套为主。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休！猪价跌至9元/公斤 行情见底了吗？（国金证券观点）",
-      "summary": "生猪养殖拐点将至；短期猪价低迷叠加政策驱动，产能去化有望进一步加速，新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国盛证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "跌跌不休！猪价跌至9元/公斤 行情见底了吗？（国盛证券观点）",
-      "summary": "标猪供给充沛、大猪结构性短缺难拉动旺季反弹，产业脆弱信心与现金流无法支撑大规模压栏，短期低价运行；产业出清催化已在眼前，看好周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "长江期货",
       "date": "2026-11-02",
       "stance": "bearish",
@@ -4211,78 +2663,6 @@
       "summary": "生猪短期震荡磨底，01、03合约反弹逢高偏空；集团出栏及二育猪源释放、出栏体重高位、供应宽松，终端需求疲弱压制猪价。",
       "url": "https://goodsfu.10jqka.com.cn/20261102/c681352464.shtml",
       "source": "同花顺期货通"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "中原期货-晨会纪要-261102（生猪）",
-      "summary": "10月30日全国均价9.19元/公斤周环比降4.9%，出栏均重125.64公斤，屠企开工37.16%；盘面2701收9550元跌2.95%，预计无单边驱动，价格重心偏低位拉锯。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8385850474d8fa804b3cd07f74c48cb7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "中原期货-晨会纪要-261102（生猪）",
-      "summary": "10月30日全国均价9.19元/公斤周环比降4.9%，出栏均重125.64公斤，屠企开工37.16%；盘面2701收9550元跌2.95%，预计无单边驱动，价格重心偏低位拉锯。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=8385850474d8fa804b3cd07f74c48cb7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "10月猪价震荡下行 近弱远强反套为主",
-      "summary": "10月猪价震荡下行、养殖端降价走量，近月尾盘跳水近6%，期现恐慌主导；远期合约升水现货导致期价持续承压，策略近弱远强、反套为主。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "生猪养殖拐点将至 新一轮周期上行可期",
-      "summary": "短期猪价低迷叠加政策驱动，产能去化有望进一步加速，新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国盛证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "产业出清催化已在眼前",
-      "summary": "标猪供给充沛，大猪结构性短缺难拉动旺季反弹；产业脆弱信心与现金流无法支撑大规模压栏，短期仍低价运行，产业出清催化已在眼前。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "10月猪价震荡下行 近弱远强反套为主",
-      "summary": "10月猪价震荡下行、养殖端降价走量，近月尾盘跳水近6%，期现恐慌主导；远期合约升水现货导致期价持续承压，策略近弱远强、反套为主。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国金证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "生猪养殖拐点将至 新一轮周期上行可期",
-      "summary": "短期猪价低迷叠加政策驱动，产能去化有望进一步加速，新一轮周期上行可期。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国盛证券",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "产业出清催化已在眼前",
-      "summary": "标猪供给充沛，大猪结构性短缺难拉动旺季反弹；产业脆弱信心与现金流无法支撑大规模压栏，短期仍低价运行，产业出清催化已在眼前。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M6DBV639VCJ9S9V29AES13MD",
-      "source": "同花顺财经"
     },
     {
       "institution": "先锋期货",
@@ -4417,222 +2797,6 @@
       "url": "https://finance.sina.com.cn/money/future/roll/2026-10-27/doc-iniwsmwu3806924.shtml"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "养殖端有挺价意愿,生猪远期价格在低位存在支撑,关注去产能节奏对远月提振。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-10-27",
-      "stance": "neutral",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "低位资金博弈带动情绪修复,非基本面反转;反转需现货抬升与出栏均重回落两信号确认。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-10-27",
-      "stance": "bearish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "年内出栏基数庞大,供给实质收缩需等到2027上半年;盘面上涨更多是预期修复。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "2026Q3能繁去化明显加速,淘母屠宰量高位验证产能收缩,看好2027年猪周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "养殖端有挺价意愿,生猪远期价格在低位存在支撑,关注去产能节奏对远月提振。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-10-27",
-      "stance": "neutral",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "低位资金博弈带动情绪修复,非基本面反转;反转需现货抬升与出栏均重回落两信号确认。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-10-27",
-      "stance": "bearish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "年内出栏基数庞大,供给实质收缩需等到2027上半年;盘面上涨更多是预期修复。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "2026Q3能繁去化明显加速,淘母屠宰量高位验证产能收缩,看好2027年猪周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "养殖端有挺价意愿,生猪远期价格在低位存在支撑,关注去产能节奏对远月提振。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-10-27",
-      "stance": "neutral",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "低位资金博弈带动情绪修复,非基本面反转;反转需现货抬升与出栏均重回落两信号确认。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-10-27",
-      "stance": "bearish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "年内出栏基数庞大,供给实质收缩需等到2027上半年;盘面上涨更多是预期修复。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "2026Q3能繁去化明显加速,淘母屠宰量高位验证产能收缩,看好2027年猪周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "养殖端有挺价意愿,生猪远期价格在低位存在支撑,关注去产能节奏对远月提振。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-10-27",
-      "stance": "neutral",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "低位资金博弈带动情绪修复,非基本面反转;反转需现货抬升与出栏均重回落两信号确认。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-10-27",
-      "stance": "bearish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "年内出栏基数庞大,供给实质收缩需等到2027上半年;盘面上涨更多是预期修复。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "2026Q3能繁去化明显加速,淘母屠宰量高位验证产能收缩,看好2027年猪周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "养殖端有挺价意愿,生猪远期价格在低位存在支撑,关注去产能节奏对远月提振。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-10-27",
-      "stance": "neutral",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "低位资金博弈带动情绪修复,非基本面反转;反转需现货抬升与出栏均重回落两信号确认。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-10-27",
-      "stance": "bearish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "年内出栏基数庞大,供给实质收缩需等到2027上半年;盘面上涨更多是预期修复。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "2026Q3能繁去化明显加速,淘母屠宰量高位验证产能收缩,看好2027年猪周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "养殖端有挺价意愿,生猪远期价格在低位存在支撑,关注去产能节奏对远月提振。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-10-27",
-      "stance": "neutral",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "低位资金博弈带动情绪修复,非基本面反转;反转需现货抬升与出栏均重回落两信号确认。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-10-27",
-      "stance": "bearish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "年内出栏基数庞大,供给实质收缩需等到2027上半年;盘面上涨更多是预期修复。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "开源证券",
-      "date": "2026-10-27",
-      "stance": "bullish",
-      "title": "暴力拉升4%!生猪要见底了吗?",
-      "summary": "2026Q3能繁去化明显加速,淘母屠宰量高位验证产能收缩,看好2027年猪周期上行。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M603KJ56D7CV80QR09MQT634",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "华泰期货",
       "date": "2026-10-26",
       "stance": "neutral",
@@ -4745,114 +2909,6 @@
       "title": "生猪：供应峰值临近，短期观望为主",
       "summary": "能繁母猪存栏较前期高点累计去化7.35%、仔猪出生量连续4个月下降，中长期推断供应峰值或出现在9-10月、此后供给有望缓慢下降；短期暂无明确驱动，现货维持震荡、建议观望。",
       "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-10-14",
-      "stance": "bearish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "四季度猪周期继续磨底,商品猪出栏量充裕,消费旺季支撑价格低位震荡;供应拐点预计2026年末兑现,2027年出栏压力减轻;策略四季度逢高布空,2027合约围绕去产能节奏交易。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-10-14",
-      "stance": "bullish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "期现货逐步跌破去年同期低点,远月05逼近成本线;10月出栏体重压力反复,现货季节性反弹涨幅有限;操作2701回调至成本下方轻仓布局,中期反转确立后加仓2705及以后。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-10-14",
-      "stance": "bearish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "四季度猪周期继续磨底,商品猪出栏量充裕,消费旺季支撑价格低位震荡;供应拐点预计2026年末兑现,2027年出栏压力减轻;策略四季度逢高布空,2027合约围绕去产能节奏交易。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-10-14",
-      "stance": "bullish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "期现货逐步跌破去年同期低点,远月05逼近成本线;10月出栏体重压力反复,现货季节性反弹涨幅有限;操作2701回调至成本下方轻仓布局,中期反转确立后加仓2705及以后。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-10-14",
-      "stance": "bearish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "四季度猪周期继续磨底,商品猪出栏量充裕,消费旺季支撑价格低位震荡;供应拐点预计2026年末兑现,2027年出栏压力减轻;策略四季度逢高布空,2027合约围绕去产能节奏交易。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-10-14",
-      "stance": "bullish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "期现货逐步跌破去年同期低点,远月05逼近成本线;10月出栏体重压力反复,现货季节性反弹涨幅有限;操作2701回调至成本下方轻仓布局,中期反转确立后加仓2705及以后。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-10-14",
-      "stance": "bearish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "四季度猪周期继续磨底,商品猪出栏量充裕,消费旺季支撑价格低位震荡;供应拐点预计2026年末兑现,2027年出栏压力减轻;策略四季度逢高布空,2027合约围绕去产能节奏交易。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-10-14",
-      "stance": "bullish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "期现货逐步跌破去年同期低点,远月05逼近成本线;10月出栏体重压力反复,现货季节性反弹涨幅有限;操作2701回调至成本下方轻仓布局,中期反转确立后加仓2705及以后。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-10-14",
-      "stance": "bearish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "四季度猪周期继续磨底,商品猪出栏量充裕,消费旺季支撑价格低位震荡;供应拐点预计2026年末兑现,2027年出栏压力减轻;策略四季度逢高布空,2027合约围绕去产能节奏交易。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-10-14",
-      "stance": "bullish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "期现货逐步跌破去年同期低点,远月05逼近成本线;10月出栏体重压力反复,现货季节性反弹涨幅有限;操作2701回调至成本下方轻仓布局,中期反转确立后加仓2705及以后。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-10-14",
-      "stance": "bearish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "四季度猪周期继续磨底,商品猪出栏量充裕,消费旺季支撑价格低位震荡;供应拐点预计2026年末兑现,2027年出栏压力减轻;策略四季度逢高布空,2027合约围绕去产能节奏交易。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-10-14",
-      "stance": "bullish",
-      "title": "猪价跌破10元!逼近历史低位,生猪期货底在何方?",
-      "summary": "期现货逐步跌破去年同期低点,远月05逼近成本线;10月出栏体重压力反复,现货季节性反弹涨幅有限;操作2701回调至成本下方轻仓布局,中期反转确立后加仓2705及以后。",
-      "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M4ZDJPJGEZYHKGSJW20M1KTQ",
-      "source": "同花顺财经"
     },
     {
       "institution": "华联期货",

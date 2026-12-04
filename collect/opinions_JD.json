@@ -1,7 +1,7 @@
 {
   "code": "JD",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中信期货 / 同花顺财经 / 慧博投研资讯 / 新浪财经 / 曲合网 / 网易财经 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中信期货 / 交易可查 / 华安期货 / 同花顺 / 同花顺期货通 / 同花顺财经 / 慧博投研资讯 / 新浪财经 / 曲合网 / 瑞达期货 / 网易财经 + 多源保留",
   "views": [
     {
       "institution": "格林大华",
@@ -58,22 +58,22 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
-      "institution": "长江期货",
+      "institution": "中信期货",
       "date": "2026-12-04",
       "stance": "bearish",
-      "title": "交易指引：鸡蛋远月宜反弹偏空对待",
-      "summary": "长江期货12月4日交易指引认为鸡蛋远月宜反弹偏空对待；供应端在产存栏偏高、需求淡季，反弹缺乏持续驱动。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
-      "source": "新浪财经"
+      "title": "淡季磨底，鸡蛋：躺平也是一种态度",
+      "summary": "低库存更多是贸易商不敢囤、不愿囤的谨慎结果而非走货加快，生产端小幅累库说明货源由紧转松，一旦备货证伪库存或继续往2天靠，淡季磨底。",
+      "url": "https://www.citicsf.com/e-futures/content/000508/827261",
+      "source": "中信期货"
     },
     {
-      "institution": "广州期货",
+      "institution": "华安期货",
       "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "12月4日早间期货品种策略：鸡蛋现货趋于稳定，期价震荡偏强",
-      "summary": "鸡蛋主产区均价持平3.80元/斤、主销区持平4元/斤，鸡蛋期价震荡偏强、各合约小幅收涨。",
-      "url": "https://m.10jqka.com.cn/20261204/c682530442.shtml",
-      "source": "同花顺财经"
+      "stance": "bearish",
+      "title": "华安早盘速览：供应宽松格局，蛋价偏强受限",
+      "summary": "10月末在产蛋鸡存栏12.45亿只环比减少0.64%，但淘汰日龄497天偏高、养殖盈利-0.56元/斤，成本支撑有限，供应宽松格局下蛋价偏强受限。",
+      "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
+      "source": "网易财经"
     },
     {
       "institution": "中信期货",
@@ -128,6 +128,87 @@
       "summary": "10月末在产蛋鸡存栏12.45亿只环比减少0.64%，但淘汰日龄497天偏高、养殖盈利-0.56元/斤，成本支撑有限，供应宽松格局下蛋价偏强受限。",
       "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
       "source": "网易财经"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "终端走货仍较乏力 鸡蛋期价或将维持震荡格局",
+      "summary": "鸡蛋2701收3151元/500千克、涨0.38%。气温转凉带动终端需求边际回暖但食品加工企业刚需补货为主，贸易商趋观望。供需基本面出现明确改善信号前，鸡蛋价格或将维持震荡格局。策略中性。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxtct5831650.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "【交易参考】12.4：鸡蛋备货空窗叠加延淘 蛋价反弹乏力",
+      "summary": "需求处元旦备货启动前空窗期，食品厂订单缩量；淘汰日龄小幅上升、延淘惜售增多，11月在产存栏出现7月以来首次环比回升，产能去化放缓。现货成本线附近有支撑，短期偏弱震荡，主力支撑参考3000附近。",
+      "url": "https://m.10jqka.com.cn/20261204/c682529587.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "上海中期期货——早盘短评20261204（鸡蛋）",
+      "summary": "鸡蛋期货主力合约震荡运行。主产区均价4.09元/斤环比跌2.62%，主销区均价4.14元/斤跌2.82%；截至11月27日生产环节库存0.95天、流通环节库存1.35天，供应仍处相对高位。",
+      "url": "https://m.10jqka.com.cn/20261204/c682530037.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要观点20261204：鸡蛋震荡略偏弱",
+      "summary": "10月在产蛋鸡存栏量虽降至年内最低，仍处五年同期偏高水平；老母鸡出栏减少、气温下降产蛋率提高使产能保持高位，替代品价格低、终端需求一般。双十二与元旦备货预期或限制跌幅，预计震荡略偏弱。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "进入12月双节备货或提振下游消费，供需格局或相对趋紧，或支撑蛋价阶段性偏强、重心上移；近月合约交易基差修复逻辑；远月合约关注淘鸡节奏和力度；今年二季度结构性上涨行情驱动养殖端积极补栏，对应四季度供给有望持续恢复，11月在产蛋鸡存栏预期小幅增加。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "供给宽松、老鸡延淘、需求疲软的格局未改；反弹属超跌修复而非现货驱动；预计短期低位弱势震荡，追空谨慎并关注超跌反弹。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "消费偏弱，鸡蛋现货或进入震荡格局，春节前现货价格重心逐步下移，市场预期偏弱；鸡蛋当前供需尚偏宽松，蛋鸡阶段性开产和老鸡均偏多，预计在产存栏阶段性变化幅度不大；新鸡开产或维持偏高水平，鸡蛋供应压力仍呈增加趋势；养殖利润尚可，老鸡占比多，近期淘汰节奏加快，产业库存增加但压力有限；替代品猪肉和蔬菜价格偏低拖累消费，市场对明年上半年存在供应过剩偏弱预期，中长期压力较大。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "产区货源供应稳定，在产蛋鸡存栏延续缓增；下游按需采购、主动备货意愿不强，暂无集中备货；预计2701合约偏弱震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "供应端受新开产和老鸡延淘压力影响，存栏缓慢增加但整体基数不大；需求端受替代品价格偏低抑制，季节性需求仍在，短期蛋价涨跌调整为主；盘面提前计价供增需弱预期，近远月明显贴水，中期等待淡季合约反弹后抛空。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
     },
     {
       "institution": "光大期货",
@@ -148,13 +229,13 @@
       "source": "新浪财经"
     },
     {
-      "institution": "华泰期货",
+      "institution": "光大期货",
       "date": "2026-12-03",
       "stance": "neutral",
-      "title": "供需基本面出现明确改善信号前 鸡蛋预期偏谨慎",
-      "summary": "终端需求边际回暖但贸易商采购趋观望，需求反弹空间受限；在供需基本面出现明确改善信号前市场预期偏谨慎，鸡蛋价格或维持震荡格局，策略中性。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-03/doc-inkaviwn9126711.shtml",
-      "source": "新浪财经"
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "鸡蛋货源供应稳定，市场走货速度一般；现货价格整体稳定，局部下跌；元旦节前备货需求将对现货价格形成提振；中长期期价持震荡偏强预期，短期受现货价格影响大概率震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
     },
     {
       "institution": "华泰期货",
@@ -193,39 +274,39 @@
       "source": "曲合网"
     },
     {
-      "institution": "华泰期货",
+      "institution": "方正中期期货",
       "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "农产品日报：供需双增，猪价震荡运行（鸡蛋部分）",
-      "summary": "鸡蛋2701合约收3133元跌2.06%；气温转凉带动需求边际回暖但贸易商采购趋观望，需求反弹空间受限，鸡蛋价格或维持震荡格局，策略中性。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849520915667/index.phtml",
-      "source": "新浪财经"
+      "stance": "bullish",
+      "title": "方正中期期货-鸡蛋日度策略报告-261201",
+      "summary": "鸡蛋期价对现货贴水约500点，绝对价格已偏低，养殖成本难显著回落使远月继续下跌空间受限。谨慎投资者观望，激进投资者波段逢低做多2701或买1抛3正套，2701支撑3000-3100、压力3450-3550。",
+      "url": "https://www.hibor.com.cn/data/23dea5d8ba986295b6d1d92bc77adf07.html",
+      "source": "慧博投研资讯"
     },
     {
-      "institution": "南华期货",
+      "institution": "华安期货",
       "date": "2026-12-02",
       "stance": "bearish",
-      "title": "养殖利润持续收窄 鸡蛋短期重心继续下移",
-      "summary": "JD2701放量下挫2.06%跌破3150元；供给宽松、老鸡延淘、需求偏弱格局未改，养殖利润收窄尚未形成实质去化，预计短期弱势下探、重心下移，追空需谨慎。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatmfn9587803.shtml",
-      "source": "新浪财经"
+      "title": "华安期货早盘策略分析2026-12-02（鸡蛋）",
+      "summary": "10月末在产蛋鸡存栏约12.45亿只环比减少0.64%，高位有所缓解；但养殖成本3.42元/斤处历年低位、支撑有限，淘汰日龄偏高加大供应压力。市场展望：供应宽松格局，蛋价偏强受限。",
+      "url": "https://www.haqh.com/col11/18646.html",
+      "source": "华安期货"
+    },
+    {
+      "institution": "建信期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "建信期货-鸡蛋日评-261201",
+      "summary": "电商备货结束至双旦前需求空窗，供应上量背景下现货或延续季节性走弱；期货已打入高贴水，近月合约处偏低位置，若12月现货企稳或向上收基差，远月相对弱势。操作上适当持有近远月正套组合。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=1c6920a4ab2d8453a50b350422bfcc5d",
+      "source": "慧博投研资讯"
     },
     {
       "institution": "弘业期货",
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "stance": "neutral",
-      "title": "12月2日期市收评研报观点汇总：鸡蛋震荡",
-      "summary": "曲合网统计国内商品期货研报观点，弘业期货对鸡蛋给出震荡观点。",
-      "url": "https://www.quheqihuo.com/news/202612024505343.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "长安期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "12月2日商品期货早间看盘：鸡蛋短差操作，日K线震荡",
-      "summary": "长安期货早间看盘建议鸡蛋短差操作，日K线趋势震荡。",
-      "url": "https://www.quheqihuo.com/news/202612024505132.html",
+      "title": "12月1日商品期货行情观点汇总：鸡蛋震荡",
+      "summary": "弘业期货在商品期货行情观点汇总中，对鸡蛋的核心观点为震荡。",
+      "url": "https://m.quheqihuo.com/news/202612014504878.html",
       "source": "曲合网"
     },
     {
@@ -238,13 +319,13 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
+      "institution": "紫金天风",
+      "date": "2026-11-26",
       "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "11月中旬双11备货后库存累积，短期供应宽松，高价区现货进入回调节奏；低价区现货相对坚挺，主产区现货高于养殖成本，养殖利润偏高，淘鸡节奏有所放缓；肉类及蔬菜价格便宜，终端需求同比下降，中下游采购谨慎，元旦及春节前需求暂无亮点；新增产能较大，供需略显宽松，各环节生产及流通库存小幅累积；期货贴水已兑现产能环比增加及替代需求冲击，2612估值相对合理，若淘鸡加快2701可能被小幅低估。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
     },
     {
       "institution": "方正中期期货",
@@ -254,114 +335,6 @@
       "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
       "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "鸡蛋日度策略：期价贴水 波段逢低做多",
-      "summary": "双十一促销结束、消费阶段性转弱，全国均价约4.10元/斤。新增开产环比上升但老鸡淘汰同步增加，在产存栏环比增幅有限；期价已大幅贴水、绝对价格回到历史中性偏低区间，谨慎者观望，激进者波段逢低做多2612或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=842cbb6d71b08f8cfbb0cded4f02c245",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "光大期货农产品类20261116（鸡蛋）",
-      "summary": "分析师认为供给端支撑、蛋价回调幅度有限：11月13日褐壳蛋均价4.07元/斤较11月6日跌0.23元但下跌有限，6-10月补栏下降对应四季度新增开产减少、淘鸡高位延续，短期维持震荡偏强预期。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywstm2572848.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "瑞达期货",
@@ -373,31 +346,13 @@
       "source": "瑞达期货"
     },
     {
-      "institution": "建信期货",
+      "institution": "瑞达期货",
       "date": "2026-11-16",
       "stance": "neutral",
-      "title": "建信期货-每日观点2026/11/16（鸡蛋）",
-      "summary": "给出“现货稳，正套格局持续”的判断，认为现货企稳背景下近远月正套（近强远弱）格局延续，单边以震荡对待。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-16/doc-iniyxpwz2402834.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大有期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有观点：商品市场分化，黑色系承压（鸡蛋，2026.11.16）",
-      "summary": "10月末在产蛋鸡存栏环比微降但11月拐点已现、预计小幅回升，叠加产蛋率修复供给宽松延续；双十一后备货退潮走货放缓、替代分流，短期12合约区间震荡，关注3200-3850一线。",
-      "url": "https://m.10jqka.com.cn/20261116/c681853406.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "光大期货农产品类20261116（鸡蛋）",
-      "summary": "分析师认为供给端支撑、蛋价回调幅度有限：11月13日褐壳蛋均价4.07元/斤较11月6日跌0.23元但下跌有限，6-10月补栏下降对应四季度新增开产减少、淘鸡高位延续，短期维持震荡偏强预期。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywstm2572848.shtml",
-      "source": "新浪财经"
+      "title": "瑞达期货晨会纪要观点20261116（鸡蛋）",
+      "summary": "前期老鸡淘汰较快使短期供应边际收缩、10月在产蛋鸡存栏降至年内最低，生产流通环节库存偏低、贸易商逢低补货支撑蛋价；但补货结束后需求或再转弱、补栏情绪回暖，反弹持续性有限，预计震荡运行。",
+      "url": "https://www.rdqh.com/content/show/61/206507",
+      "source": "瑞达期货"
     },
     {
       "institution": "瑞达期货",
@@ -409,33 +364,6 @@
       "source": "瑞达期货"
     },
     {
-      "institution": "建信期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "建信期货-每日观点2026/11/16（鸡蛋）",
-      "summary": "给出“现货稳，正套格局持续”的判断，认为现货企稳背景下近远月正套（近强远弱）格局延续，单边以震荡对待。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-16/doc-iniyxpwz2402834.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大有期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有观点：商品市场分化，黑色系承压（鸡蛋，2026.11.16）",
-      "summary": "10月末在产蛋鸡存栏环比微降但11月拐点已现、预计小幅回升，叠加产蛋率修复供给宽松延续；双十一后备货退潮走货放缓、替代分流，短期12合约区间震荡，关注3200-3850一线。",
-      "url": "https://m.10jqka.com.cn/20261116/c681853406.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "光大期货农产品类20261116（鸡蛋）",
-      "summary": "分析师认为供给端支撑、蛋价回调幅度有限：11月13日褐壳蛋均价4.07元/斤较11月6日跌0.23元但下跌有限，6-10月补栏下降对应四季度新增开产减少、淘鸡高位延续，短期维持震荡偏强预期。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywstm2572848.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "瑞达期货",
       "date": "2026-11-16",
       "stance": "neutral",
@@ -443,60 +371,6 @@
       "summary": "前期老鸡淘汰较快使短期供应边际收缩、10月在产蛋鸡存栏降至年内最低，生产流通环节库存偏低、贸易商逢低补货支撑蛋价；但补货结束后需求或再转弱、补栏情绪回暖，反弹持续性有限，预计震荡运行。",
       "url": "https://www.rdqh.com/content/show/61/206507",
       "source": "瑞达期货"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "建信期货-每日观点2026/11/16（鸡蛋）",
-      "summary": "给出“现货稳，正套格局持续”的判断，认为现货企稳背景下近远月正套（近强远弱）格局延续，单边以震荡对待。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-16/doc-iniyxpwz2402834.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大有期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有观点：商品市场分化，黑色系承压（鸡蛋，2026.11.16）",
-      "summary": "10月末在产蛋鸡存栏环比微降但11月拐点已现、预计小幅回升，叠加产蛋率修复供给宽松延续；双十一后备货退潮走货放缓、替代分流，短期12合约区间震荡，关注3200-3850一线。",
-      "url": "https://m.10jqka.com.cn/20261116/c681853406.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "光大期货农产品类20261116（鸡蛋）",
-      "summary": "分析师认为供给端支撑、蛋价回调幅度有限：11月13日褐壳蛋均价4.07元/斤较11月6日跌0.23元但下跌有限，6-10月补栏下降对应四季度新增开产减少、淘鸡高位延续，短期维持震荡偏强预期。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniywstm2572848.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "瑞达期货晨会纪要观点20261116（鸡蛋）",
-      "summary": "前期老鸡淘汰较快使短期供应边际收缩、10月在产蛋鸡存栏降至年内最低，生产流通环节库存偏低、贸易商逢低补货支撑蛋价；但补货结束后需求或再转弱、补栏情绪回暖，反弹持续性有限，预计震荡运行。",
-      "url": "https://www.rdqh.com/content/show/61/206507",
-      "source": "瑞达期货"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "建信期货-每日观点2026/11/16（鸡蛋）",
-      "summary": "给出“现货稳，正套格局持续”的判断，认为现货企稳背景下近远月正套（近强远弱）格局延续，单边以震荡对待。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-16/doc-iniyxpwz2402834.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大有期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有观点：商品市场分化，黑色系承压（鸡蛋，2026.11.16）",
-      "summary": "10月末在产蛋鸡存栏环比微降但11月拐点已现、预计小幅回升，叠加产蛋率修复供给宽松延续；双十一后备货退潮走货放缓、替代分流，短期12合约区间震荡，关注3200-3850一线。",
-      "url": "https://m.10jqka.com.cn/20261116/c681853406.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "微信公众号·持仓日报",
@@ -506,51 +380,6 @@
       "summary": "JD2701收3297元涨1.51%、增仓8406手，前20多头加5229手至101959手、空头加3420手至100994手，两端双双突破10万手；净持仓从净空844手翻成净多965手，为6月11日以来首次转净多。",
       "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTY0MDMxMg==&mid=2247484745&idx=1&sn=494c14a40b01206f80fa76c343240f44",
       "source": "微信公众号·持仓日报"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "光大期货：农产品类日报11.13（鸡蛋）",
-      "summary": "分析师孔海兰指出鸡蛋2612合约日涨1.79%报3639元，全国鸡蛋4.07元/斤趋稳；短期供给稳定、需求无新增亮点，期货在移仓过程中反弹，关注现货与情绪能否支撑走强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-13/doc-iniypzqc1088915.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "光大期货：农产品类日报11.13（鸡蛋）",
-      "summary": "分析师孔海兰指出鸡蛋2612合约日涨1.79%报3639元，全国鸡蛋4.07元/斤趋稳；短期供给稳定、需求无新增亮点，期货在移仓过程中反弹，关注现货与情绪能否支撑走强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-13/doc-iniypzqc1088915.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "市场预期反复，鸡蛋盘面震荡拉锯",
-      "summary": "首创期货称，11月12日鸡蛋2612合约涨超2%；供应端新开产增量或略高于老鸡淘汰去化量、存栏环比微增，需求端双十一落幕、淡季延续，近期市场预期反复、盘面震荡拉锯，建议观望。",
-      "url": "https://news.10jqka.com.cn/20261112/c681746305.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "市场预期反复，鸡蛋盘面震荡拉锯",
-      "summary": "首创期货称，11月12日鸡蛋2612合约涨超2%；供应端新开产增量或略高于老鸡淘汰去化量、存栏环比微增，需求端双十一落幕、淡季延续，近期市场预期反复、盘面震荡拉锯，建议观望。",
-      "url": "https://news.10jqka.com.cn/20261112/c681746305.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "市场预期反复，鸡蛋盘面震荡拉锯",
-      "summary": "首创期货称，11月12日鸡蛋2612合约涨超2%；供应端新开产增量或略高于老鸡淘汰去化量、存栏环比微增，需求端双十一落幕、淡季延续，近期市场预期反复、盘面震荡拉锯，建议观望。",
-      "url": "https://news.10jqka.com.cn/20261112/c681746305.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "中原期货",
@@ -580,33 +409,6 @@
       "source": "新浪财经/市场资讯"
     },
     {
-      "institution": "中信期货",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "鸡蛋近月偏多思路,远月谨慎追高",
-      "summary": "现货10天涨近7%、20天涨超16%,期现基差偏高,期货存在向现货修复动能;10月CPI中鸡蛋同比涨12.3%验证现货强势。短期盘面偏强,近月偏多思路对待,远月谨慎追高,关注在产蛋鸡存栏恢复对远月压制。",
-      "url": "https://t.10jqka.com.cn/pid_724078045.shtml",
-      "source": "同花顺"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "鸡蛋现货走高驱动上涨,短线轻仓参与近月多头",
-      "summary": "鸡蛋现货价格持续走高是本轮期货上涨核心逻辑,8.88元/公斤现货对应盘面仍有修复空间,基差收敛支撑近月。但蛋价高位或刺激补栏,中长期产能恢复限制远月上方空间,短线可轻仓参与近月多头。",
-      "url": "https://t.10jqka.com.cn/pid_724078045.shtml",
-      "source": "同花顺"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "鸡蛋主连放量上行,短期趋势偏强",
-      "summary": "10月CPI数据显示鸡蛋同比涨12.3%,食品端结构性涨价特征明显,现货景气度较高正向传导期货。主连放量上行突破前期震荡区间,短期趋势偏强,但警惕高位波动加大,多单设置好止盈止损。",
-      "url": "https://t.10jqka.com.cn/pid_724078045.shtml",
-      "source": "同花顺"
-    },
-    {
       "institution": "长江期货",
       "date": "2026-11-12",
       "stance": "bearish",
@@ -634,6 +436,33 @@
       "source": "中金网(引中原期货)"
     },
     {
+      "institution": "中信期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "鸡蛋近月偏多思路,远月谨慎追高",
+      "summary": "现货10天涨近7%、20天涨超16%,期现基差偏高,期货存在向现货修复动能;10月CPI中鸡蛋同比涨12.3%验证现货强势。短期盘面偏强,近月偏多思路对待,远月谨慎追高,关注在产蛋鸡存栏恢复对远月压制。",
+      "url": "https://t.10jqka.com.cn/pid_724078045.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "鸡蛋现货走高驱动上涨,短线轻仓参与近月多头",
+      "summary": "鸡蛋现货价格持续走高是本轮期货上涨核心逻辑,8.88元/公斤现货对应盘面仍有修复空间,基差收敛支撑近月。但蛋价高位或刺激补栏,中长期产能恢复限制远月上方空间,短线可轻仓参与近月多头。",
+      "url": "https://t.10jqka.com.cn/pid_724078045.shtml",
+      "source": "同花顺"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-12",
+      "stance": "bullish",
+      "title": "鸡蛋主连放量上行,短期趋势偏强",
+      "summary": "10月CPI数据显示鸡蛋同比涨12.3%,食品端结构性涨价特征明显,现货景气度较高正向传导期货。主连放量上行突破前期震荡区间,短期趋势偏强,但警惕高位波动加大,多单设置好止盈止损。",
+      "url": "https://t.10jqka.com.cn/pid_724078045.shtml",
+      "source": "同花顺"
+    },
+    {
       "institution": "同花顺",
       "date": "2026-11-12",
       "stance": "bearish",
@@ -643,636 +472,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存累积、小码蛋占比偏高，处于季节性消费淡季缺乏增量需求；现货处阶段性低位，下方受成本端制约，预计短期低位震荡偏强，关注库存去化与淘鸡节奏。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（长江期货观点）",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，存栏存修复预期；电商备货脉冲结束、替代需求偏弱，远月宜反弹偏空对待，中长期新增产能持续投放。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（华联期货观点）",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度受限；主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存累积、小码蛋占比偏高，处于季节性消费淡季缺乏增量需求；现货处阶段性低位，下方受成本端制约，预计短期低位震荡偏强，关注库存去化与淘鸡节奏。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（长江期货观点）",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，存栏存修复预期；电商备货脉冲结束、替代需求偏弱，远月宜反弹偏空对待，中长期新增产能持续投放。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（华联期货观点）",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度受限；主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存累积、小码蛋占比偏高，处于季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本端制约，预计短期低位震荡偏强，关注库存去化与淘鸡节奏。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（长江期货观点）",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，存栏存修复预期；电商备货脉冲结束、替代需求偏弱，远月宜反弹偏空对待，中长期新增产能持续投放。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（华联期货观点）",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度受限；主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存累积、小码蛋占比偏高，处于季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本端制约，预计短期低位震荡偏强，关注库存去化与淘鸡节奏。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（长江期货观点）",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，存栏存修复预期；电商备货脉冲结束、替代需求偏弱，远月宜反弹偏空对待，中长期新增产能持续投放。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（华联期货观点）",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度受限；主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存累积、小码蛋占比偏高，处于季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本端制约，预计短期低位震荡偏强，关注库存去化与淘鸡节奏。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（长江期货观点）",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，存栏存修复预期；电商备货脉冲结束、替代需求偏弱，远月宜反弹偏空对待，中长期新增产能持续投放。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（华联期货观点）",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度受限；主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存累积、小码蛋占比偏高，处于季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本端制约，预计短期低位震荡偏强，关注库存去化与淘鸡节奏。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（长江期货观点）",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，存栏存修复预期；电商备货脉冲结束、替代需求偏弱，远月宜反弹偏空对待，中长期新增产能持续投放。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强（华联期货观点）",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度受限；主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-12/detail-iniynawz1185003.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存有所累积、小码蛋占比偏高，供应压力逐步显现；季节性消费淡季缺乏增量需求；现货处阶段性低位，下方受成本制约，预计短期低位震荡偏强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "长江期货：远月宜反弹偏空对待",
-      "summary": "6月补栏鸡苗于11月集中开产，小码蛋货源增多、供给恢复；电商节备货脉冲结束、替代需求偏弱；开产逐渐增多、存栏存在修复预期，远月宜反弹偏空对待。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "华联期货：短期蛋价或延续低位修复",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "部分养殖企业延淘 短期鸡蛋期货低位震荡偏强",
-      "summary": "产区库存有所累积、小码蛋占比偏高，供应压力逐步显现；季节性消费淡季缺乏增量需求；现货处阶段性低位，下方受成本制约，预计短期低位震荡偏强。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "长江期货：远月宜反弹偏空对待",
-      "summary": "6月补栏鸡苗于11月集中开产，小码蛋货源增多、供给恢复；电商节备货脉冲结束、替代需求偏弱；开产逐渐增多、存栏存在修复预期，远月宜反弹偏空对待。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "华联期货：短期蛋价或延续低位修复",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位，下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位，下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "现货震荡 盘面波动加剧 远月宜反弹偏空",
-      "summary": "6月补栏鸡苗11月集中开产、小码蛋增多，部分企业延淘；电商节备货脉冲结束、替代需求偏弱。短期现货震荡、盘面波动加剧，观望为主，存栏修复预期下远月宜反弹偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中原期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "低位震荡偏强 关注库存去化与老鸡淘汰",
-      "summary": "产区库存累积、小码蛋占比偏高，季节性消费淡季缺乏增量需求；现货处阶段性低位、下方受成本制约，预计短期维持低位震荡偏强，关注库存去化速度及老鸡淘汰节奏。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "短期蛋价低位修复 反弹高度受限",
-      "summary": "短期蛋价或延续低位修复，但供应宽松的中期格局未改，反弹高度或受限，主力合约短期支撑位参考3100附近。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185003.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "长江期货",
       "date": "2026-11-12",
       "stance": "bearish",
@@ -1804,78 +1003,6 @@
       "source": "同花顺期货通"
     },
     {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加，待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月已低于5月且同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加，待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月已低于5月且同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
@@ -1917,8 +1044,8 @@
       "stance": "neutral",
       "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
       "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
+      "source": "同花顺期货通"
     },
     {
       "institution": "五矿期货",
@@ -1926,8 +1053,8 @@
       "stance": "neutral",
       "title": "鸡蛋短期方向性策略无 波动性策略观望",
       "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
+      "source": "同花顺期货通"
     },
     {
       "institution": "广发期货",
@@ -1935,8 +1062,8 @@
       "stance": "bearish",
       "title": "预计2612合约维持震荡偏弱行情",
       "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
+      "source": "同花顺期货通"
     },
     {
       "institution": "建信期货",
@@ -1944,620 +1071,8 @@
       "stance": "bearish",
       "title": "处于熊市增产周期 远月逢反弹布空",
       "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期基本面相对稳定 期货价格震荡调整",
-      "summary": "终端消化平淡、贸易商采购谨慎、现货有稳有落；短期基本面相对稳定，期货震荡调整，若现货延续回落，期货价格或将震荡偏弱。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "鸡蛋短期方向性策略无 波动性策略观望",
-      "summary": "jd2612合约收盘3441元、跌0.60%，期权持仓量PCR报0.9064位于近一年73.47%水位；方向性策略无，波动性策略观望。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计2612合约维持震荡偏弱行情",
-      "summary": "双十一备货落幕、电商拉动减弱，商超餐饮补货低迷、终端需求难有增量；供需格局逐步宽松，跌势放缓但预计2612合约维持震荡偏弱，存在反复可能。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "处于熊市增产周期 远月逢反弹布空",
-      "summary": "整体处于熊市增产周期，建议逢反弹或逢基差走弱时对远月合约布空，临近交割月时可适当持有近远月正套组合。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701384.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "预计明年上半年蛋价仍面临较大下行压力",
-      "summary": "10月起新开产压力持续增加、待淘汰老鸡数量仍多；下半年补栏同比大增，未来新开产持续高于待淘汰量，明年上半年蛋价面临较大下行压力，盘面反弹结束建议偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "鸡蛋盘面维持谨慎看多观点",
-      "summary": "8月以来蛋鸡苗价格回落、老龄蛋鸡淘汰量处历史高位，在产蛋鸡存栏8-10月环比下降、10月同比降超7%，实际供需仍趋紧；维持谨慎看多，前期多单可持有。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxw5272810.shtml",
-      "source": "新浪财经"
+      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701384.shtml",
+      "source": "同花顺期货通"
     },
     {
       "institution": "光大期货",
@@ -2623,150 +1138,6 @@
       "source": "微信公众号·农产品日报"
     },
     {
-      "institution": "建信期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "建信期货-鸡蛋每日报告-261110",
-      "summary": "整体处于熊市增产周期，远月基差大不能仅凭基本面偏空做空；建议逢反弹或基差走弱时对远月合约布空，临近交割月可持近远月正套组合。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=fb5474d8c8c19565063581970c0756cc",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "建信期货-鸡蛋每日报告-261110",
-      "summary": "整体处于熊市增产周期，远月基差大不能仅凭基本面偏空做空；建议逢反弹或基差走弱时对远月合约布空，临近交割月可持近远月正套组合。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=fb5474d8c8c19565063581970c0756cc",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "银河期货鸡蛋日报：逢高空12月合约",
-      "summary": "供应量增加、需求偏弱、生鲜品下跌带动蛋价走低；10月在产蛋鸡存栏12.67亿只、近月补栏较大，预计短期虽反弹但高度有限，单边可考虑逢高空12月合约。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=b6fa725b74fa7df8783d055cd7d0cc4d",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "银河期货",
       "date": "2026-11-10",
       "stance": "bearish",
@@ -2810,60 +1181,6 @@
       "summary": "不过后市新鸡开产或维持偏高水平，鸡蛋供应压力仍呈增加趋势，叠加替代品猪肉和蔬菜价格偏低拖累鸡蛋消费，市场对后市存在供应过剩的偏弱预期，鸡蛋中长期压力仍或较大。",
       "url": "https://m.10jqka.com.cn/20261109/c681588638.shtml",
       "source": "同花顺"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "双十一备货逐步启动 鸡蛋期货或维持震荡运行",
-      "summary": "短期备货需求对蛋价形成支撑，但食品厂刚需补库为主、贸易商采购趋观望，反弹力度有明显约束；供需基本面明确改善前维持震荡运行，策略谨慎偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazeh3385404.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "双十一备货逐步启动 鸡蛋期货或维持震荡运行",
-      "summary": "短期备货需求对蛋价形成支撑，但食品厂刚需补库为主、贸易商采购趋观望，反弹力度有明显约束；供需基本面明确改善前维持震荡运行，策略谨慎偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazeh3385404.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "双十一备货逐步启动 鸡蛋期货或维持震荡运行",
-      "summary": "短期备货需求对蛋价形成支撑，但食品厂刚需补库为主、贸易商采购趋观望，反弹力度有明显约束；供需基本面明确改善前维持震荡运行，策略谨慎偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazeh3385404.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "双十一备货逐步启动 鸡蛋期货或维持震荡运行",
-      "summary": "短期备货需求对蛋价形成支撑，但食品厂刚需补库为主、贸易商采购趋观望，反弹力度有明显约束；供需基本面明确改善前维持震荡运行，策略谨慎偏空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazeh3385404.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "方正中期期货-鸡蛋日度策略报告-261109",
-      "summary": "鸡蛋绝对价格回到历史中性区间、波动率高位；下半年现货阶段性供需拐点出现，期价短期跟随现货偏强震荡，饲料价格边际支撑。谨慎投资者观望，激进投资者波段逢低做多2612合约或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=13973b672a96e35a3e962ce156247710",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "方正中期期货-鸡蛋日度策略报告-261109",
-      "summary": "鸡蛋绝对价格回到历史中性区间、波动率高位；下半年现货阶段性供需拐点出现，期价短期跟随现货偏强震荡，饲料价格边际支撑。谨慎投资者观望，激进投资者波段逢低做多2612合约或买1抛3正套。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=13973b672a96e35a3e962ce156247710",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "华泰期货",
@@ -3053,132 +1370,6 @@
       "summary": "期货正套策略逻辑基础仍成立，但价差已在历史高位、追多赔率不佳，可等回落再介入；现货反弹持续性待观察。",
       "url": "https://licai.cofool.com/user/guide_view_3526141.html",
       "source": "叩富问财"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "鸡蛋正处于上半年补栏的兑现期 短期预计宽幅震荡",
-      "summary": "鸡蛋期货正套策略逻辑基础依然成立，但价差已在历史高位，追多价差赔率不佳，可等回落再介入。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "建信期货：正处于上半年补栏的兑现期",
-      "summary": "市场整体以熊市周期判断，高基差使交易难度提升；关注现货反弹持续性，近远月可适当持有正套，建议仓位控制或带止损。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "宁证期货：鸡蛋短期宽幅震荡",
-      "summary": "现货端再度走高，需求备货及低价补库需求或有减速，低价猪肉蔬菜替代上升；供给增加预期仍存，预计鸡蛋短期宽幅震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "鸡蛋正处于上半年补栏的兑现期 短期预计宽幅震荡",
-      "summary": "鸡蛋期货正套策略逻辑基础依然成立，但价差已在历史高位，追多价差赔率不佳，可等回落再介入。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "建信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "建信期货：正处于上半年补栏的兑现期",
-      "summary": "市场整体以熊市周期判断，高基差使交易难度提升；关注现货反弹持续性，近远月可适当持有正套，建议仓位控制或带止损。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "宁证期货：鸡蛋短期宽幅震荡",
-      "summary": "现货端再度走高，需求备货及低价补库需求或有减速，低价猪肉蔬菜替代上升；供给增加预期仍存，预计鸡蛋短期宽幅震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "短期宽幅震荡 关注淘鸡节奏",
-      "summary": "现货再度走高但淡季拖累，备货及低价补库需求或减速，猪肉蔬菜替代效应上升；供给增加预期仍存，预计短期宽幅震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "正套逻辑成立 追多赔率不佳",
-      "summary": "鸡蛋期货正套策略逻辑基础依然成立，但价差已在历史高位，追多价差赔率不佳，可等回落再介入。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "短期宽幅震荡 关注淘鸡节奏",
-      "summary": "现货再度走高但淡季拖累，备货及低价补库需求或减速，猪肉蔬菜替代效应上升；供给增加预期仍存，预计短期宽幅震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "正套逻辑成立 追多赔率不佳",
-      "summary": "鸡蛋期货正套策略逻辑基础依然成立，但价差已在历史高位，追多价差赔率不佳，可等回落再介入。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "短期宽幅震荡 关注淘鸡节奏",
-      "summary": "现货再度走高但淡季拖累，备货及低价补库需求或减速，猪肉蔬菜替代效应上升；供给增加预期仍存，预计短期宽幅震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "正套逻辑成立 追多赔率不佳",
-      "summary": "鸡蛋期货正套策略逻辑基础依然成立，但价差已在历史高位，追多价差赔率不佳，可等回落再介入。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "短期宽幅震荡 关注淘鸡节奏",
-      "summary": "现货再度走高但淡季拖累，备货及低价补库需求或减速，猪肉蔬菜替代效应上升；供给增加预期仍存，预计短期宽幅震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "正套逻辑成立 追多赔率不佳",
-      "summary": "鸡蛋期货正套策略逻辑基础依然成立，但价差已在历史高位，追多价差赔率不佳，可等回落再介入。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuqhs8231746.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中泰期货",
@@ -3404,447 +1595,6 @@
       "summary": "现货涨势暂歇、走货放缓且库存加速累积，新开产持续增加，蛋价上行动能减弱；短期以震荡对待。",
       "url": "https://m.gdflooring.com/user/guide_view_3524542.html",
       "source": "叩富问财"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 鸡蛋短期以低位震荡为主",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升、淘鸡放量有限，供应偏宽松；双11促销带动阶段性补货、盘面贴水限制下探空间，短期以低位震荡为主，期价绝对估值偏高。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-05",
-      "stance": "bearish",
-      "title": "预计鸡蛋短期反弹高度有限",
-      "summary": "12月合约跌至3100附近有超跌反弹、现货上涨且属旺季合约带动盘面走高；但10月在产蛋鸡存栏12.67亿只、鸡苗销量同比增10%，近几月补栏较大使新开产产能增加，预计短期反弹高度相对有限。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 鸡蛋短期以低位震荡为主",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升、淘鸡放量有限，供应偏宽松；双11促销带动阶段性补货、盘面贴水限制下探空间，短期以低位震荡为主，期价绝对估值偏高。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-05",
-      "stance": "bearish",
-      "title": "预计鸡蛋短期反弹高度有限",
-      "summary": "12月合约跌至3100附近有超跌反弹、现货上涨且属旺季合约带动盘面走高；但10月在产蛋鸡存栏12.67亿只、鸡苗销量同比增10%，近几月补栏较大使新开产产能增加，预计短期反弹高度相对有限。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 鸡蛋短期以低位震荡为主",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升、淘鸡放量有限，供应偏宽松；双11促销带动阶段性补货、盘面贴水限制下探空间，短期以低位震荡为主，期价绝对估值偏高。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-05",
-      "stance": "bearish",
-      "title": "预计鸡蛋短期反弹高度有限",
-      "summary": "12月合约跌至3100附近有超跌反弹、现货上涨且属旺季合约带动盘面走高；但10月在产蛋鸡存栏12.67亿只、鸡苗销量同比增10%，近几月补栏较大使新开产产能增加，预计短期反弹高度相对有限。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 鸡蛋短期以低位震荡为主",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升、淘鸡放量有限，供应偏宽松；双11促销带动阶段性补货、盘面贴水限制下探空间，短期以低位震荡为主，期价绝对估值偏高。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-05",
-      "stance": "bearish",
-      "title": "预计鸡蛋短期反弹高度有限",
-      "summary": "12月合约跌至3100附近有超跌反弹、现货上涨且属旺季合约带动盘面走高；但10月在产蛋鸡存栏12.67亿只、鸡苗销量同比增10%，近几月补栏较大使新开产产能增加，预计短期反弹高度相对有限。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 鸡蛋短期以低位震荡为主",
-      "summary": "供应端新开产蛋鸡陆续开产、产蛋率季节性回升、淘鸡放量有限，供应偏宽松；需求处季节性淡季但双11带动阶段性补货；盘面贴水现货限制下探空间，短期低位震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "银河期货：预计鸡蛋短期反弹高度有限",
-      "summary": "12月合约跌至3100附近有超跌反弹迹象，叠加现货上涨及旺季合约属性盘面上涨；但10月在产蛋鸡存栏12.67亿只，补栏量较大未来新开产增加，预计反弹高度有限。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 鸡蛋短期以低位震荡为主",
-      "summary": "供应端新开产蛋鸡陆续开产、产蛋率季节性回升、淘鸡放量有限，供应偏宽松；需求处季节性淡季但双11带动阶段性补货；盘面贴水现货限制下探空间，短期低位震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "银河期货：预计鸡蛋短期反弹高度有限",
-      "summary": "12月合约跌至3100附近有超跌反弹迹象，叠加现货上涨及旺季合约属性盘面上涨；但10月在产蛋鸡存栏12.67亿只，补栏量较大未来新开产增加，预计反弹高度有限。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 低位震荡",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升，供应偏宽松；双11带动阶段性补货但需求仍处淡季，盘面贴水现货限制下探空间，短期低位震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 低位震荡",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升，供应偏宽松；双11带动阶段性补货但需求仍处淡季，盘面贴水现货限制下探空间，短期低位震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 低位震荡",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升，供应偏宽松；双11带动阶段性补货但需求仍处淡季，盘面贴水现货限制下探空间，短期低位震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国元期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "供应压力叠加需求一般 低位震荡",
-      "summary": "新开产蛋鸡陆续开产、产蛋率季节性回升，供应偏宽松；双11带动阶段性补货但需求仍处淡季，盘面贴水现货限制下探空间，短期低位震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiy9503546.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "鸡蛋净多收窄，需谨慎对待上涨持续性",
-      "summary": "光大期货提示需谨慎对待鸡蛋上涨持续性；曲合网综述称低价蛋刺激终端需求、双十一备货支撑现货，但供给端名义去化实质增量，9月末在产蛋鸡存栏12.67亿只仍偏高，反弹基础不牢。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "供需宽松格局未变，缺乏持续上涨动力",
-      "summary": "首创期货认为鸡蛋供需宽松格局没有实质改变、缺乏持续上涨动力；支撑端在现货触底回升与双十一备货，压制端在供给名义去化实质增量，机构分歧点在反弹持续性。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速、震荡偏强",
-      "summary": "南华期货称鸡蛋累库加速、震荡偏强；曲合网综述指出机构对反弹高度持谨慎态度，低价蛋提振需求与双十一促销带动局部消费回暖，但11月处传统消费淡季、新增产能压力犹存。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "鸡蛋净多收窄，需谨慎对待上涨持续性",
-      "summary": "光大期货提示需谨慎对待鸡蛋上涨持续性；曲合网综述称低价蛋刺激终端需求、双十一备货支撑现货，但供给端名义去化实质增量，9月末在产蛋鸡存栏12.67亿只仍偏高，反弹基础不牢。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "供需宽松格局未变，缺乏持续上涨动力",
-      "summary": "首创期货认为鸡蛋供需宽松格局没有实质改变、缺乏持续上涨动力；支撑端在现货触底回升与双十一备货，压制端在供给名义去化实质增量，机构分歧点在反弹持续性。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速、震荡偏强",
-      "summary": "南华期货称鸡蛋累库加速、震荡偏强；曲合网综述指出机构对反弹高度持谨慎态度，低价蛋提振需求与双十一促销带动局部消费回暖，但11月处传统消费淡季、新增产能压力犹存。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "鸡蛋净多收窄，需谨慎对待上涨持续性",
-      "summary": "光大期货提示需谨慎对待鸡蛋上涨持续性；曲合网综述称低价蛋刺激终端需求、双十一备货支撑现货，但供给端名义去化实质增量，9月末在产蛋鸡存栏12.67亿只仍偏高，反弹基础不牢。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "供需宽松格局未变，缺乏持续上涨动力",
-      "summary": "首创期货认为鸡蛋供需宽松格局没有实质改变、缺乏持续上涨动力；支撑端在现货触底回升与双十一备货，压制端在供给名义去化实质增量，机构分歧点在反弹持续性。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速、震荡偏强",
-      "summary": "南华期货称鸡蛋累库加速、震荡偏强；曲合网综述指出机构对反弹高度持谨慎态度，低价蛋提振需求与双十一促销带动局部消费回暖，但11月处传统消费淡季、新增产能压力犹存。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "供需宽松格局没有实质改变 缺乏持续上涨动力",
-      "summary": "鸡蛋主力空头前20席位增仓快于多头、净多单收窄3858手；供给端名义去化、实质增量，11月新开产增量或略高于老鸡淘汰去化量，叠加消费淡季与替代品压制，反弹基础不牢固，缺乏持续上涨动力。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "累库加速 震荡偏强",
-      "summary": "低价蛋刺激终端需求、商超电商带动小码蛋走货，深度贴水对空头继续压价形成硬约束；但供给端存栏仍处同期偏高、消费淡季压制，机构分歧在反弹持续性，短期累库加速、震荡偏强。",
-      "url": "https://www.quheqihuo.com/news/202611044500156.html",
-      "source": "曲合网"
     },
     {
       "institution": "首创期货",
@@ -4784,60 +2534,6 @@
       "title": "鸡蛋周报：基差走弱，盘面弱势寻底",
       "summary": "鸡蛋市场维持反向市场结构，供应宽松中的情绪修复，盘面易走贴水修复但旺季预期未回归前逢高套保压力仍在；养殖利润正反馈促使补栏维持、延迟淘汰推迟，继续偏空对待、JD阶段反套、卖出看涨期权。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2cfe4cc5d02046ba4be1b1285f453778"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-19",
-      "stance": "bearish",
-      "title": "市场交易供给宽松预期 短期鸡蛋盘面驱动依旧向下",
-      "summary": "需求淡季,贸易商库存累积,蛋价偏弱;春季补栏鸡苗进入开产高峰,10月在产存栏或小幅增加,市场交易供给宽松预期;主力短期支撑参考3300。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-19/detail-inivtynk0917670.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-19",
-      "stance": "bearish",
-      "title": "市场交易供给宽松预期 短期鸡蛋盘面驱动依旧向下",
-      "summary": "需求淡季,贸易商库存累积,蛋价偏弱;春季补栏鸡苗进入开产高峰,10月在产存栏或小幅增加,市场交易供给宽松预期;主力短期支撑参考3300。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-19/detail-inivtynk0917670.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-19",
-      "stance": "bearish",
-      "title": "市场交易供给宽松预期 短期鸡蛋盘面驱动依旧向下",
-      "summary": "需求淡季,贸易商库存累积,蛋价偏弱;春季补栏鸡苗进入开产高峰,10月在产存栏或小幅增加,市场交易供给宽松预期;主力短期支撑参考3300。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-19/detail-inivtynk0917670.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-19",
-      "stance": "bearish",
-      "title": "市场交易供给宽松预期 短期鸡蛋盘面驱动依旧向下",
-      "summary": "需求淡季,贸易商库存累积,蛋价偏弱;春季补栏鸡苗进入开产高峰,10月在产存栏或小幅增加,市场交易供给宽松预期;主力短期支撑参考3300。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-19/detail-inivtynk0917670.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-19",
-      "stance": "bearish",
-      "title": "市场交易供给宽松预期 短期鸡蛋盘面驱动依旧向下",
-      "summary": "需求淡季,贸易商库存累积,蛋价偏弱;春季补栏鸡苗进入开产高峰,10月在产存栏或小幅增加,市场交易供给宽松预期;主力短期支撑参考3300。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-19/detail-inivtynk0917670.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-19",
-      "stance": "bearish",
-      "title": "市场交易供给宽松预期 短期鸡蛋盘面驱动依旧向下",
-      "summary": "需求淡季,贸易商库存累积,蛋价偏弱;春季补栏鸡苗进入开产高峰,10月在产存栏或小幅增加,市场交易供给宽松预期;主力短期支撑参考3300。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-10-19/detail-inivtynk0917670.d.html",
-      "source": "新浪财经"
     },
     {
       "institution": "东证期货",

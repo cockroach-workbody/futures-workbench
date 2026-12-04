@@ -1,7 +1,7 @@
 {
   "code": "RB",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货资讯 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货资讯 / 交易可查 / 同花顺 / 同花顺期货通 / 同花顺财经 / 慧博投研 / 慧博投研资讯 / 新浪财经 / 曲合网 / 迈博汇金 + 多源保留",
   "views": [
     {
       "institution": "瑞达期货",
@@ -91,6 +91,87 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "淡季需求现实与成本支撑、政策预期博弈，供需双弱底部磨底；钢厂亏损下减产意愿增强，建材需求边际走弱，库存后续可能进入淡季累库拐点；近期反弹更多是超跌后情绪修复与资金推动，上方仍有压力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "本周表需回升、去库加速，但淡季来临后持续性存疑；产量环比下降，钢厂利润难以持续走扩，成本支撑偏弱；单边建议观望，关注5月卷螺价差走扩。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "钢材市场成交量低位运行，需求边际改善但弱需求仍对价格形成压制；五大品种表观消费环比回升约10万吨，产量环比回落5万吨，库存去化加快；成本线上移形成支撑，但后续需看宏观面是否有新的驱动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "五大材总产量下降、总需求增加、总库存继续去化，对供需有所利多；现货需求不温不火，部分地区降价出货；房屋新开工同比降幅较大，基建投资增速回落，建材需求疲弱；机械造船用钢需求强势、家电企稳，但汽车等下游消费下滑；铁水产量下降、高炉盈利率低位，成本端铁矿中长期偏弱、煤焦震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "钢厂亏损面超九成，叠加北方环保限产，供应持续走弱；终端进入淡季，铁水连续下降，负反馈预期加强，但螺纹表需环比小幅回升；螺纹厂库、社库均下降，库存压力有所缓和；煤焦偏强提供成本支撑，短期盘面反弹后波动加剧，节奏易反复，方向驱动不足。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "【月报 黑色金属】反弹不是反转,上方空间或有限(2026年12月)",
+      "summary": "煤炭和铁矿推高钢价、盘面部分空头离场，但预计钢价上方空间有限，考虑逢高试空并做好风险管控；弱需求情况下钢价难起，重点关注政策消息，关注螺纹厂库连增2周与冬储无想象空间。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=5&sn=4cd42a713149dea535da76a971d7873e",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "【月报 黑色金属】反弹不是反转,上方空间或有限(2026年12月)",
+      "summary": "煤炭和铁矿推高钢价、盘面部分空头离场，但预计钢价上方空间有限，考虑逢高试空并做好风险管控；弱需求情况下钢价难起，重点关注政策消息，关注螺纹厂库连增2周与冬储无想象空间。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=5&sn=4cd42a713149dea535da76a971d7873e",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "【月报 黑色金属】反弹不是反转,上方空间或有限(2026年12月)",
+      "summary": "煤炭和铁矿推高钢价、盘面部分空头离场，但预计钢价上方空间有限，考虑逢高试空并做好风险管控；弱需求情况下钢价难起，重点关注政策消息，关注螺纹厂库连增2周与冬储无想象空间。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=5&sn=4cd42a713149dea535da76a971d7873e",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "华安期货早盘策略分析2026-12-04：钢材短期偏强运行",
+      "summary": "螺纹供给、需求、库存三低格局，基本面驱动偏弱、更多跟随成本端变动；短期钢材市场或阶段性筑底，市场展望短期偏强运行，观望为主。",
+      "url": "https://www.haqh.com/col11/18649.html",
+      "source": "华安期货"
+    },
+    {
       "institution": "国都期货",
       "date": "2026-12-04",
       "stance": "neutral",
@@ -145,76 +226,49 @@
       "source": "同花顺期货通"
     },
     {
-      "institution": "佛山金控期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "【月报 黑色金属】反弹不是反转,上方空间或有限(2026年12月)",
-      "summary": "煤炭和铁矿推高钢价、盘面部分空头离场，但预计钢价上方空间有限，考虑逢高试空并做好风险管控；弱需求情况下钢价难起，重点关注政策消息，关注螺纹厂库连增2周与冬储无想象空间。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=5&sn=4cd42a713149dea535da76a971d7873e",
-      "source": "微信公众号"
-    },
-    {
-      "institution": "国都期货",
+      "institution": "南华期货",
       "date": "2026-12-04",
       "stance": "neutral",
-      "title": "黑色金属期货日报:淡水河谷预估2027年铁矿产量",
-      "summary": "螺纹基本面钢材供需双增、去库放缓、厂库连续两周累积；成本端焦强矿弱，焦煤大涨但现货仍偏弱。操作上以窄幅震荡思路对待，不建议追涨杀跌，关注3000元/吨、热卷3050元/吨附近支撑。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849684812364/index.phtml",
-      "source": "新浪财经"
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "淡季需求现实与成本支撑、政策预期博弈，供需双弱底部磨底；钢厂亏损下减产意愿增强，建材需求边际走弱，库存后续可能进入淡季累库拐点；近期反弹更多是超跌后情绪修复与资金推动，上方仍有压力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
     },
     {
-      "institution": "五矿期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "黑色建材早报",
-      "summary": "地产下行加深、竣工投资销售跌幅均扩大；铁水延续下滑、盈利率低位。成材矛盾在于淡季需求回落压力较大，钢厂未形成一致性减产，一旦需求转弱去库斜率将放缓甚至累库。策略上维持逢高试空，反弹至压力区可轻仓介入。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849677303484/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
+      "institution": "广发期货",
       "date": "2026-12-04",
       "stance": "neutral",
-      "title": "光大期货矿钢煤焦类日报12.4",
-      "summary": "螺纹产量环比回落1.2万吨至187.84万吨、社库厂库双降、表需回升4.64万吨至195.8万吨，供需数据中性偏强；市场仍处供需双弱局面、钢厂挺价意愿增强，预计短期螺纹盘面窄幅震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtck8644786.shtml",
-      "source": "新浪财经"
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "本周表需回升、去库加速，但淡季来临后持续性存疑；产量环比下降，钢厂利润难以持续走扩，成本支撑偏弱；单边建议观望，关注5月卷螺价差走扩。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
     },
     {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bullish",
-      "title": "商品研究晨报观点与策略",
-      "summary": "螺纹钢：成本推动，震荡走高。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
+      "institution": "东海期货",
       "date": "2026-12-04",
       "stance": "neutral",
-      "title": "交易指引",
-      "summary": "黑色建材：螺纹 震荡运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
-      "source": "新浪财经"
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "钢材市场成交量低位运行，需求边际改善但弱需求仍对价格形成压制；五大品种表观消费环比回升约10万吨，产量环比回落5万吨，库存去化加快；成本线上移形成支撑，但后续需看宏观面是否有新的驱动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
     },
     {
-      "institution": "同花顺期货通",
+      "institution": "中泰期货",
       "date": "2026-12-04",
-      "stance": "bullish",
-      "title": "【交易早参】贵金属板块偏强运行,有色品种震荡分化-20261204",
-      "summary": "宏观情绪回暖、炉料价格偏强；五大品种钢材供需双增、去库加快、热卷去库好于螺纹，冬储补库需求待释放强化成本支撑。螺纹、热卷观点维持谨慎看涨，关注01合约螺纹能否突破3100、热卷能否突破3220-3240阻力。",
-      "url": "https://m.10jqka.com.cn/20261204/c682530160.shtml",
-      "source": "同花顺期货通"
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "五大材总产量下降、总需求增加、总库存继续去化，对供需有所利多；现货需求不温不火，部分地区降价出货；房屋新开工同比降幅较大，基建投资增速回落，建材需求疲弱；机械造船用钢需求强势、家电企稳，但汽车等下游消费下滑；铁水产量下降、高炉盈利率低位，成本端铁矿中长期偏弱、煤焦震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
     },
     {
-      "institution": "佛山金控期货",
+      "institution": "格林大华",
       "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "【月报 黑色金属】反弹不是反转,上方空间或有限(2026年12月)",
-      "summary": "煤炭和铁矿推高钢价、盘面部分空头离场，但预计钢价上方空间有限，考虑逢高试空并做好风险管控；弱需求情况下钢价难起，重点关注政策消息，关注螺纹厂库连增2周与冬储无想象空间。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=5&sn=4cd42a713149dea535da76a971d7873e",
-      "source": "微信公众号"
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "钢厂亏损面超九成，叠加北方环保限产，供应持续走弱；终端进入淡季，铁水连续下降，负反馈预期加强，但螺纹表需环比小幅回升；螺纹厂库、社库均下降，库存压力有所缓和；煤焦偏强提供成本支撑，短期盘面反弹后波动加剧，节奏易反复，方向驱动不足。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
     },
     {
       "institution": "光大期货",
@@ -226,13 +280,40 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2"
     },
     {
-      "institution": "格林大华期货",
+      "institution": "广发期货",
       "date": "2026-12-03",
       "stance": "neutral",
-      "title": "格林大华期市早班车-钢矿",
-      "summary": "12月2日夜盘螺纹主力RB2705收3057元/吨。钢材供需双降、去库放缓，短期钢价震荡运行为主；螺纹下方3000元附近关注支撑。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849604380148/index.phtml",
-      "source": "新浪财经"
+      "title": "广发期货:钢材建议单边观望,关注5月卷螺价差走扩机会",
+      "summary": "钢材产量持稳、表需回升、去库加速，价格持续上涨引发下游拿货；但淡季来临表需或难持续改善，1-5月价差走弱、5月补涨，卷螺差止跌回升。建议单边观望，关注5月卷螺价差走扩机会。",
+      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
+      "source": "我的钢铁网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "瑞达期货:钢材短期震荡偏强",
+      "summary": "RB2705合约震荡偏强；螺纹钢产量上调、产能利用率41.44%、库存下降，但南北需求季节性分化，成本及冬储预期对钢价仍有支撑。",
+      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
+      "source": "我的钢铁网"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "广发期货:钢材建议单边观望,关注5月卷螺价差走扩机会",
+      "summary": "钢材产量持稳、表需回升、去库加速，价格持续上涨引发下游拿货；但淡季来临表需或难持续改善，1-5月价差走弱、5月补涨，卷螺差止跌回升。建议单边观望，关注5月卷螺价差走扩机会。",
+      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
+      "source": "我的钢铁网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "瑞达期货:钢材短期震荡偏强",
+      "summary": "RB2705合约震荡偏强；螺纹钢产量上调、产能利用率41.44%、库存下降，但南北需求季节性分化，成本及冬储预期对钢价仍有支撑。",
+      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
+      "source": "我的钢铁网"
     },
     {
       "institution": "广发期货",
@@ -262,22 +343,40 @@
       "source": "新浪财经"
     },
     {
-      "institution": "广发期货",
+      "institution": "光大期货",
       "date": "2026-12-03",
       "stance": "neutral",
-      "title": "广发期货:钢材建议单边观望,关注5月卷螺价差走扩机会",
-      "summary": "钢材产量持稳、表需回升、去库加速，价格持续上涨引发下游拿货；但淡季来临表需或难持续改善，1-5月价差走弱、5月补涨，卷螺差止跌回升。建议单边观望，关注5月卷螺价差走扩机会。",
-      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
-      "source": "我的钢铁网"
+      "title": "市场仍处供需双弱局面，短期螺纹窄幅震荡",
+      "summary": "目前市场整体仍处于供需双弱局面，钢厂挺价意愿增强，预计短期螺纹盘面仍将窄幅震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202612034505397.html",
+      "source": "曲合网"
     },
     {
-      "institution": "瑞达期货",
+      "institution": "中金财富期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "若表需继续回落、库存去化放缓，钢价反弹空间或受限",
+      "summary": "关注钢联周度数据，若表需继续回落、库存去化进一步放缓，钢价反弹空间或受限，预计短期维持震荡运行。",
+      "url": "https://www.quheqihuo.com/news/202612034505397.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "钢材现实需求偏弱，盘面反弹高度有限",
+      "summary": "钢材现实需求仍然偏弱，铁水产量环比继续回落，原料端需求下降，负反馈逻辑中期仍有望延续；盘面反弹基差收缩，短期反弹高度有限。",
+      "url": "https://www.quheqihuo.com/news/202612034505397.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华宝期货",
       "date": "2026-12-03",
       "stance": "bullish",
-      "title": "瑞达期货:钢材短期震荡偏强",
-      "summary": "RB2705合约震荡偏强；螺纹钢产量上调、产能利用率41.44%、库存下降，但南北需求季节性分化，成本及冬储预期对钢价仍有支撑。",
-      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
-      "source": "我的钢铁网"
+      "title": "成材晨报：成本支撑增强，钢价底部企稳",
+      "summary": "供需双弱延续，成本端煤焦铁矿偏强使钢价重心上移，但缺乏单边驱动；预计短期钢价窄幅震荡、重心小幅上移，螺纹略强于热卷，回调短多、追高谨慎。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849617597410/index.phtml",
+      "source": "新浪财经"
     },
     {
       "institution": "紫金天风",
@@ -289,6 +388,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2"
     },
     {
+      "institution": "紫金天风",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "钢材核心观点偏弱，成材端整体承压；螺纹产量小幅增加、库存持续去化、终端需求小幅增加，供需矛盾不突出但缺乏向上驱动；原料端煤焦与铁矿盘面价格上行，长流程钢企利润边际压缩；短流程钢企利润持续好转，可能制约减产空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
       "institution": "兴业期货",
       "date": "2026-12-02",
       "stance": "neutral",
@@ -307,22 +415,103 @@
       "source": "迈博汇金"
     },
     {
-      "institution": "兴业期货",
+      "institution": "宝城期货",
       "date": "2026-12-02",
       "stance": "neutral",
-      "title": "铁矿石冬储补库预期发酵 焦煤贴水修复接近尾声",
-      "summary": "钢材供需结构边际转弱、去库放缓但库存拐点尚未确认；成本端冬储补库需求待释放。预计钢材价格短多长空，中期下行压力需供需矛盾进一步积累，关注螺纹3100、热卷3220-3240附近压力。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatexh7005959.shtml",
+      "title": "淡季钢价易承压，成本端走强支撑短期震荡企稳",
+      "summary": "螺纹基本面表现偏弱，淡季钢价仍易承压；相对利好在于成本端走强，短期走势或维持震荡企稳态势，高度谨慎乐观。",
+      "url": "https://www.quheqihuo.com/news/202612024505140.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "宁证期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "钢价或窄幅震荡运行，涨跌空间有限",
+      "summary": "机构汇总认为钢价或窄幅震荡运行，涨跌空间有限。",
+      "url": "https://www.quheqihuo.com/news/202612024505140.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "title": "钢材&铁矿石日度策略报告：短期轻仓试空",
+      "summary": "短期螺纹以成本推动下的超跌反弹看待，伴随原料修复基差涨势可能放缓；短期05合约压力3060-3100元、支撑2900-2930元，操作上轻仓试空。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849539717884/index.phtml",
       "source": "新浪财经"
     },
     {
-      "institution": "中信期货",
+      "institution": "中信建投期货",
       "date": "2026-12-02",
       "stance": "bullish",
-      "title": "中信期货-黑色建材策略日报:成本推动预期减弱,价格反弹有顶-261202",
-      "summary": "受蒙煤进口不确定性提升影响，焦煤偏强给予钢材成本支撑；螺纹表需好于预期、社库持续去化至同期低位，供给面临阶段性回升压力。进入12月市场逻辑从现货切换为预期，盘面有低位探涨迹象，预计更多以阶段性反弹形式体现。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=fd8e0ded414fd13aea8b1146197aeb60",
-      "source": "迈博汇金"
+      "title": "12月02日黑色系早报：螺纹盘面震荡偏强运行",
+      "summary": "煤焦反弹推升成本，叠加钢材持续去库托底盘面，成本支撑走强，但终端需求偏弱约束上行空间，螺纹盘面震荡偏强运行；2701合约参考3000-3100区间。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkasyrp2661412.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "紫金天风",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "钢材核心观点偏弱，成材端整体承压；螺纹产量小幅增加、库存持续去化、终端需求小幅增加，供需矛盾不突出但缺乏向上驱动；原料端煤焦与铁矿盘面价格上行，长流程钢企利润边际压缩；短流程钢企利润持续好转，可能制约减产空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "预计螺纹、热卷仍以区间震荡，下方空间有限，上方受制于终端承接能力",
+      "summary": "机构汇总认为本轮反弹由情绪与修复支撑而非基本面好转，螺纹区间震荡、下方空间有限，上方受终端承接能力制约。",
+      "url": "https://www.quheqihuo.com/news/202612014504886.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-01",
+      "stance": "bearish",
+      "title": "上周成材反弹更多是低价修复和情绪支撑，基本面并未改善",
+      "summary": "成材价格反弹主要来自低价修复和情绪支撑，基本面并未发生改善，上方仍有压力，需关注政策预期改善的交易机会。",
+      "url": "https://www.quheqihuo.com/news/202612014504886.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "钢价大幅上涨但缺乏进一步上行驱动，短期维持区间震荡",
+      "summary": "受资本市场上行、移仓基差收敛及原料供应收紧预期影响钢价大涨，但盘面缺乏进一步上行驱动，冬储意愿弱，警惕移仓过后下行压力。",
+      "url": "https://www.quheqihuo.com/news/202612014504886.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "铜冠金源期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "资金移仓换月，盘面震荡为主，上方关注前高压力",
+      "summary": "近日资金移仓换月，螺纹盘面震荡为主，上方关注前高压力。",
+      "url": "https://www.quheqihuo.com/news/202612014504886.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-12-01",
+      "stance": "bearish",
+      "title": "宏观情绪修复但需求拖累仍在，钢价反弹力度偏弱",
+      "summary": "本周供应下滑、需求持平、库存压力继续缓解，叠加成本支撑钢价整体反弹；尽管宏观情绪修复，需求拖累仍在，预计反弹力度仍然偏弱。",
+      "url": "https://www.quheqihuo.com/news/202612014504886.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "弱需求强成本格局下，螺纹维持低位偏强震荡",
+      "summary": "终端淡季需求走弱限制反弹高度，但煤焦成本抬升叠加供给收缩、低库存托底，整体在成本支撑下维持低位偏强震荡走势。",
+      "url": "https://www.quheqihuo.com/news/202612014504886.html",
+      "source": "曲合网"
     },
     {
       "institution": "国联期货",
@@ -334,328 +523,22 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2"
     },
     {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
+      "institution": "国联期货",
+      "date": "2026-11-27",
       "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "国内宏观总体基调偏暖，房地产政策陆续出台；26年产能置换新政和双碳评价等供给面存在压减预期；出口整体好于预期；现货利润低、铁水下降、盈利率低、绝对价格低，估值偏低；秋冬季大气因素可能带来减产；国际形势多变，美联储加息、缩表仍可能有负面影响；国内宏观政策未有超预期，房地产基建时代已过；中钢协将严格实施出口许可证制度，反倾销压力不减，钢坯出口也可能受限，出口可能回落；整体需求不旺，冬季来临，矿石整体供过于求。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
     },
     {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
+      "institution": "国联期货",
+      "date": "2026-11-27",
       "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "冠通期货黑色系多品种汇编：螺纹中期震荡偏弱",
-      "summary": "螺纹2701减仓缩量震荡，基本面延续供需双弱，下方支撑2980附近、上方压力3040附近，均线看短期中期震荡偏弱；短期价格震荡企稳，后续看需求释放与减产落地。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848785215114/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华宝期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华宝期货成材晨报：淡季需求承压，钢价震荡磨底",
-      "summary": "螺纹产量处近四年同期低位、低库存托底，但淡季需求下滑加快、表需环比降5.44%、厂库由降转增，供需双弱未改；预计短期钢价震荡磨底，上方3000元关口承压。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848751370496/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "华安期货：钢材反复低位震荡，趋势性条件尚不具备",
-      "summary": "终端需求持续走弱、螺纹表需环比下降5.44%；成本支撑走弱压缩钢价上方空间，但短期估值已降至较低水平，阶段性筑底概率较大，或阶段性企稳但趋势性走强条件不足。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqh5523748.shtml",
-      "source": "新浪财经"
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "国内宏观总体基调偏暖，房地产政策陆续出台；26年产能置换新政和双碳评价等供给面存在压减预期；出口整体好于预期；现货利润低、铁水下降、盈利率低、绝对价格低，估值偏低；秋冬季大气因素可能带来减产；国际形势多变，美联储加息、缩表仍可能有负面影响；国内宏观政策未有超预期，房地产基建时代已过；中钢协将严格实施出口许可证制度，反倾销压力不减，钢坯出口也可能受限，出口可能回落；整体需求不旺，冬季来临，矿石整体供过于求。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
     },
     {
       "institution": "冠通期货",
@@ -863,15 +746,6 @@
       "summary": "房地产市场依旧偏弱，需求季节性偏空，建议震荡偏空思路对待。",
       "url": "https://www.quheqihuo.com/news/202611184502522.html",
       "source": "曲合网/大越期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：11月18日矿钢煤焦日报，螺纹钢弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱。预计短期螺纹盘面依然弱势难改。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm7009028.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "国泰君安期货",
@@ -881,15 +755,6 @@
       "summary": "商品研究晨报指出钢材预期转弱、价格下跌，螺纹钢延续弱势运行。",
       "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzMxNTAwNg==&mid=2247485355&idx=3&sn=f2ec572b0ac09380395b9a015c722521",
       "source": "微信公众号（期货投研日报）"
-    },
-    {
-      "institution": "上海中期期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "上海中期期货：早盘短评，钢材跌破3000短期偏空",
-      "summary": "螺纹主力2701增仓下行，期价跌破3000一线关口支撑，短期偏空运行；当前供需双双回落、基本面矛盾尚不明显，预计钢价维持偏弱震荡。",
-      "url": "https://m.10jqka.com.cn/20261118/c681931038.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "五矿期货",
@@ -910,24 +775,6 @@
       "source": "微信公众号（期货投研日报）"
     },
     {
-      "institution": "宝城期货",
-      "date": "2026-11-18",
-      "stance": "neutral",
-      "title": "宝城期货：钢材&铁矿石日报，产业格局弱稳钢矿低位震荡",
-      "summary": "螺纹供应再度收缩、需求走弱，基本面延续偏弱，成本下行拖累，产业格局弱稳，钢价继续承压、震荡寻底。",
-      "url": "https://www.hibor.com.cn/data/80acaa54be6422d07ea54aa7835b4f10.html",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：11月18日矿钢煤焦日报，螺纹钢弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱。预计短期螺纹盘面依然弱势难改。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm7009028.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "国泰君安期货",
       "date": "2026-11-18",
       "stance": "bearish",
@@ -935,15 +782,6 @@
       "summary": "商品研究晨报指出钢材预期转弱、价格下跌，螺纹钢延续弱势运行。",
       "url": "http://mp.weixin.qq.com/s?__biz=MzUyMzMxNTAwNg==&mid=2247485355&idx=3&sn=f2ec572b0ac09380395b9a015c722521",
       "source": "微信公众号（期货投研日报）"
-    },
-    {
-      "institution": "上海中期期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "上海中期期货：早盘短评，钢材跌破3000短期偏空",
-      "summary": "螺纹主力2701增仓下行，期价跌破3000一线关口支撑，短期偏空运行；当前供需双双回落、基本面矛盾尚不明显，预计钢价维持偏弱震荡。",
-      "url": "https://m.10jqka.com.cn/20261118/c681931038.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "五矿期货",
@@ -964,553 +802,22 @@
       "source": "微信公众号（期货投研日报）"
     },
     {
-      "institution": "宝城期货",
-      "date": "2026-11-18",
-      "stance": "neutral",
-      "title": "宝城期货：钢材&铁矿石日报，产业格局弱稳钢矿低位震荡",
-      "summary": "螺纹供应再度收缩、需求走弱，基本面延续偏弱，成本下行拖累，产业格局弱稳，钢价继续承压、震荡寻底。",
-      "url": "https://www.hibor.com.cn/data/80acaa54be6422d07ea54aa7835b4f10.html",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "东吴期货",
+      "institution": "上海中期期货",
       "date": "2026-11-18",
       "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
+      "title": "上海中期期货：早盘短评，钢材跌破3000短期偏空",
+      "summary": "螺纹主力2701增仓下行，期价跌破3000一线关口支撑，短期偏空运行；当前供需双双回落、基本面矛盾尚不明显，预计钢价维持偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261118/c681931038.shtml",
+      "source": "同花顺财经"
     },
     {
-      "institution": "光大期货",
+      "institution": "上海中期期货",
       "date": "2026-11-18",
       "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "需求淡季叠加成本下移 螺纹钢短期震荡偏弱延续",
-      "summary": "短期弱势下行，需求淡季、成本下移与宏观偏空限制反弹，预计螺纹钢震荡偏弱延续，跌势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "光大期货：10月地产基建制造业降幅扩大，螺纹弱势难改",
-      "summary": "10月房地产、基建、制造业同比降幅均扩大，钢材下游需求整体走弱；铁矿石跌至近三年多低点、焦炭第三轮提降落地、废钢连跌，成本支撑减弱，预计短期螺纹盘面弱势难改。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "中金财富期货：地产需求收缩未扭转，钢价震荡偏弱",
-      "summary": "二手房成交改善未能有效传导至新房销售及开发投资，地产需求收缩趋势未扭转；叠加钢材消费季节性淡季、原料成本支撑减弱，钢价维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "南华期货：成本支撑不稳固，双焦反弹非趋势依据",
-      "summary": "成本支撑并不稳固，双焦反弹更多带来波动而非钢价趋势上涨依据，螺纹维持偏空思路。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "大越期货：房地产偏弱需求季节性偏空，震荡偏空对待",
-      "summary": "房地产市场依旧偏弱，需求季节性偏空，对螺纹以震荡偏空思路对待。",
-      "url": "https://www.quheqihuo.com/news/202611184502522.html",
-      "source": "曲合网"
+      "title": "上海中期期货：早盘短评，钢材跌破3000短期偏空",
+      "summary": "螺纹主力2701增仓下行，期价跌破3000一线关口支撑，短期偏空运行；当前供需双双回落、基本面矛盾尚不明显，预计钢价维持偏弱震荡。",
+      "url": "https://m.10jqka.com.cn/20261118/c681931038.shtml",
+      "source": "同花顺财经"
     },
     {
       "institution": "东吴期货",
@@ -1844,564 +1151,6 @@
       "summary": "螺纹表需环比小幅下滑、产量回落、库存延续下降；铁水继续下滑、钢厂大面积亏损，后期高炉面临减产压力。负反馈格局下盘面依然承压，整体弱势难改，低位或仍有反复。",
       "url": "https://t.10jqka.com.cn/pid_726839289.shtml",
       "source": "同花顺/国投期货"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "冠通期货：黑色系多品种汇编，螺纹震荡偏弱",
-      "summary": "螺纹2701增仓放量下跌，下方支撑2930附近、上方压力2990附近。供需双弱、地产加速下行、成本破位、淡季去库转累库三重共振，短期震荡偏弱运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848301242364/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "冠通期货：黑色系多品种汇编，螺纹震荡偏弱",
-      "summary": "螺纹2701增仓放量下跌，下方支撑2930附近、上方压力2990附近。供需双弱、地产加速下行、成本破位、淡季去库转累库三重共振，短期震荡偏弱运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848301242364/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "中州期货：10月地产等宏观数据偏弱，钢矿震荡偏弱运行",
-      "summary": "10月份地产等宏观数据仍偏弱，钢矿震荡偏弱运行；螺纹主力增仓放量下跌，淡季需求走弱叠加成本下移压制价格。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "宝城期货：螺纹供应收缩但需求偏弱，钢价震荡寻底",
-      "summary": "螺纹钢供应虽收缩，但需求延续偏弱运行，基本面未见改善，且成本支撑趋弱，产业格局弱稳，预计钢价继续承压、震荡寻底。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "国新国证期货：11月供需两弱，原燃料承压短期偏弱震荡",
-      "summary": "随着淡季深入，11月份钢市供需两弱，原燃料价格承压下跌，考虑到低库存对底部尚有支撑，短期钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "国都期货：建议震荡偏弱对待，螺纹2950附近关注支撑",
-      "summary": "建议震荡偏弱对待，螺纹接近2950元/吨附近可关注支撑，淡季需求走弱下反弹空间有限。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "正信期货：供需双弱减产降库延续，黑色承压明显",
-      "summary": "本周供需格局维持双弱，减产降库延续、库存压力有所缓解，但淡季逐渐深入叠加政策预期不明朗，黑色承压明显。",
-      "url": "https://www.quheqihuo.com/news/202611174502264.html",
-      "source": "曲合网"
     },
     {
       "institution": "中州期货",
@@ -3131,114 +1880,6 @@
       "summary": "需求趋弱与潜在负反馈风险是钢材定价主要压力且随时间增强；本周螺纹、热卷观点已由震荡调整为谨慎看跌，下周延续谨慎看跌。",
       "url": "https://goodsfu.10jqka.com.cn/20261116/c681855165.shtml",
       "source": "同花顺/兴业期货"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "兴业期货：螺纹需求压力渐增，观点调整为谨慎看跌",
-      "summary": "需求季节性下滑方向明确，钢厂盈利偏弱叠加采暖季环保限产逐步减产；需求趋弱与潜在负反馈风险是主要压力，上周螺纹、热卷观点已由震荡调整为谨慎看跌，本周延续。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxcic1242630.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "兴业期货",
@@ -3322,60 +1963,6 @@
       "source": "国都期货"
     },
     {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期来看，钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "西南期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹钢基本面边际转弱 处于低位",
-      "summary": "螺纹钢基本面边际转弱；从估值看当前螺纹钢价格仍处于低位，3000元/吨处于近十年主力合约收盘价的11%分位。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国新国证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期来看，钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "短期钢价震荡偏弱 多螺纹空热卷延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹盘面反弹无力 维持偏弱运行",
-      "summary": "盘面反弹无力，蒙煤通关问题仍有扰动，但整体仍缺少持续性向上驱动，维持偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "螺纹供需格局放缓 库存继续去化",
-      "summary": "本周供需格局有所放缓，库存继续去化，表明需求仍有一定韧性，淡季情绪尚未加深，波动主要由原料煤焦贡献。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "兴业期货",
       "date": "2026-11-13",
       "stance": "bearish",
@@ -3385,51 +1972,6 @@
       "source": "东方财富"
     },
     {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "西南期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹钢基本面边际转弱 估值处于低位",
-      "summary": "基本面边际转弱；但当前价格处于近十年主力合约收盘价约11%分位，估值偏低，3000元/吨附近。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "短期钢价震荡偏弱 多螺纹空热卷延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹盘面反弹无力 维持偏弱运行",
-      "summary": "盘面反弹无力，蒙煤通关仍有扰动，但整体缺少持续性向上驱动，维持偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "螺纹供需格局放缓 库存继续去化",
-      "summary": "本周供需格局有所放缓，库存继续去化表明需求仍有韧性，淡季情绪尚未加深，波动主要由原料煤焦贡献。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "兴业期货",
       "date": "2026-11-13",
       "stance": "bearish",
@@ -3439,51 +1981,6 @@
       "source": "东方财富"
     },
     {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "西南期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹钢基本面边际转弱 估值处于低位",
-      "summary": "基本面边际转弱；但当前价格处于近十年主力合约收盘价约11%分位，估值偏低，3000元/吨附近。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "短期钢价震荡偏弱 多螺纹空热卷延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹盘面反弹无力 维持偏弱运行",
-      "summary": "盘面反弹无力，蒙煤通关仍有扰动，但整体缺少持续性向上驱动，维持偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "螺纹供需格局放缓 库存继续去化",
-      "summary": "本周供需格局有所放缓，库存继续去化表明需求仍有韧性，淡季情绪尚未加深，波动主要由原料煤焦贡献。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "兴业期货",
       "date": "2026-11-13",
       "stance": "bearish",
@@ -3491,186 +1988,6 @@
       "summary": "地产周期趋弱、传统淡季临近，终端需求预期偏弱，钢厂盈利弱、被动减产；成本支撑有限，观点由震荡调整为谨慎看跌。",
       "url": "https://futures.eastmoney.com/a/202611133930360967.html",
       "source": "东方财富"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "西南期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹钢基本面边际转弱 估值处于低位",
-      "summary": "基本面边际转弱；但当前价格处于近十年主力合约收盘价约11%分位，估值偏低，3000元/吨附近。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "短期钢价震荡偏弱 多螺纹空热卷延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹盘面反弹无力 维持偏弱运行",
-      "summary": "盘面反弹无力，蒙煤通关仍有扰动，但整体缺少持续性向上驱动，维持偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "西南期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹钢基本面边际转弱 估值处于低位",
-      "summary": "基本面边际转弱；但当前价格处于近十年主力合约收盘价约11%分位，估值偏低，3000元/吨附近。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "短期钢价震荡偏弱 多螺纹空热卷延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹盘面反弹无力 维持偏弱运行",
-      "summary": "盘面反弹无力，蒙煤通关仍有扰动，但整体缺少持续性向上驱动，维持偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "西南期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹钢基本面边际转弱 估值处于低位",
-      "summary": "基本面边际转弱；但当前价格处于近十年主力合约收盘价约11%分位，估值偏低，3000元/吨附近。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "短期钢价震荡偏弱 多螺纹空热卷延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹盘面反弹无力 维持偏弱运行",
-      "summary": "盘面反弹无力，蒙煤通关仍有扰动，但整体缺少持续性向上驱动，维持偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "钢市供需两弱 成本支撑下移 偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "西南期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹钢基本面边际转弱 估值处于低位",
-      "summary": "基本面边际转弱；但当前价格处于近十年主力合约收盘价约11%分位，估值偏低，3000元/吨附近。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "短期钢价震荡偏弱 多螺纹空热卷延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "螺纹盘面反弹无力 维持偏弱运行",
-      "summary": "盘面反弹无力，蒙煤通关仍有扰动，但整体缺少持续性向上驱动，维持偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "宁证期货：供需两弱成本支撑下移，钢价或偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "国都期货：短期钢价震荡偏弱，多螺纹空热卷逻辑延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "宁证期货：供需两弱成本支撑下移，钢价或偏弱震荡",
-      "summary": "短期钢市供需两弱，成本支撑下移，钢价或偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "国都期货：短期钢价震荡偏弱，多螺纹空热卷逻辑延续",
-      "summary": "短期钢价震荡偏弱，多螺纹空热卷逻辑延续，核心关注螺纹累库时点及热卷去库持续性。",
-      "url": "https://www.quheqihuo.com/news/202611134501758.html",
-      "source": "曲合网"
     },
     {
       "institution": "瑞达期货",
@@ -3772,15 +2089,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "东吴期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "供需双弱成本支撑不强 震荡偏弱",
-      "summary": "环保限产和需求下降背景下供需双弱，成本支撑不强、向上动力不足，预计震荡偏弱。",
-      "url": "https://www.quheqihuo.com/news/202611104501013.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "南华期货",
       "date": "2026-11-10",
       "stance": "neutral",
@@ -3788,15 +2096,6 @@
       "summary": "低库存限制短期跌幅，但复产和淡季决定反弹空间，尚不具备趋势性上涨条件，运行区间约3000-3200。",
       "url": "https://goodsfu.10jqka.com.cn/20261110/c681653356.shtml",
       "source": "同花顺"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "供需双弱成本支撑不强 震荡偏弱",
-      "summary": "环保限产和需求下降背景下供需双弱，成本支撑不强、向上动力不足，预计震荡偏弱。",
-      "url": "https://www.quheqihuo.com/news/202611104501013.html",
-      "source": "曲合网"
     },
     {
       "institution": "东海期货",
@@ -3943,96 +2242,6 @@
       "source": "华泰期货"
     },
     {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "低产量低库存支撑 钢价震荡为主",
-      "summary": "钢厂利润修复但亏损仍大、维持产量低位，与低库存共同支撑钢价；终端地产基建需求不佳、消费季节性减弱抑制上行，预计震荡为主。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "低产量低库存支撑 钢价震荡为主",
-      "summary": "钢厂利润修复但亏损仍大、维持产量低位，与低库存共同支撑钢价；终端地产基建需求不佳、消费季节性减弱抑制上行，预计震荡为主。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "铜冠金源期货：钢厂利润修复但亏损仍大，钢价震荡为主",
-      "summary": "钢厂利润修复但亏损仍大，维持产量低位与低库存支撑钢价；终端地产与基建需求不佳、消费季节性减弱抑制上行，预计钢价震荡为主。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "国信期货：供给增量有限，本轮走强更多来自成本抬升",
-      "summary": "供给端钢厂受亏损约束、采暖季限产检修预期仍存，供给增量有限；终端步入传统淡季、成交偏弱，本轮盘面走强更多来自煤焦反弹带来的成本抬升与黑色情绪带动。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "南华期货：成材减仓反弹高度有限",
-      "summary": "成材跌破成本后下方空间有限，铁矿低估值反弹带动成材；但下游消费并未好转，需求较弱下成材反弹高度有限。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "中金财富期货：需求淡季叠加成本支撑减弱，短期震荡偏弱",
-      "summary": "需求进入季节性淡季，叠加原料成本支撑减弱，钢价反弹空间受限，短期维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "铜冠金源期货：钢厂利润修复但亏损仍大，钢价震荡为主",
-      "summary": "钢厂利润修复但亏损仍大，维持产量低位与低库存支撑钢价；终端地产与基建需求不佳、消费季节性减弱抑制上行，预计钢价震荡为主。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "国信期货：供给增量有限，本轮走强更多来自成本抬升",
-      "summary": "供给端钢厂受亏损约束、采暖季限产检修预期仍存，供给增量有限；终端步入传统淡季、成交偏弱，本轮盘面走强更多来自煤焦反弹带来的成本抬升与黑色情绪带动。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "南华期货：成材减仓反弹高度有限",
-      "summary": "成材跌破成本后下方空间有限，铁矿低估值反弹带动成材；但下游消费并未好转，需求较弱下成材反弹高度有限。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中金财富期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "中金财富期货：需求淡季叠加成本支撑减弱，短期震荡偏弱",
-      "summary": "需求进入季节性淡季，叠加原料成本支撑减弱，钢价反弹空间受限，短期维持震荡偏弱判断。",
-      "url": "https://www.quheqihuo.com/news/202611064500486.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-11-06",
       "stance": "neutral",
@@ -4103,24 +2312,6 @@
       "summary": "产量回升、表需抬升、厂社库同步去化,但表需同比偏弱、需求持续性存疑,供应有弹性、终端偏弱,短期维持震荡格局。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixrytw8860050.shtml",
       "source": "冠通期货/新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-05",
-      "stance": "bearish",
-      "title": "螺纹中长期震荡偏弱 地产数据仍差",
-      "summary": "本期五大材周度产量和表需均增、总库存去化；高炉铁水下降、铁矿港口库存高位；地产销售、开工、施工和竣工数据仍较差，中长期震荡偏弱。",
-      "url": "https://www.quheqihuo.com/news/202611054500217.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "螺纹超跌修复 底部区间震荡",
-      "summary": "成材止跌翻红、螺纹重回3000上方，此前连日下跌后迎来超跌修复；反弹主要是市场情绪和流动性改善，需求转淡+产量回升限制反弹，短期底部区间震荡。",
-      "url": "https://www.quheqihuo.com/news/202611054500217.html",
-      "source": "曲合网"
     },
     {
       "institution": "国泰君安期货",
@@ -4243,37 +2434,37 @@
       "institution": "中信期货",
       "date": "2026-11-04",
       "stance": "bearish",
-      "title": "中信期货-黑色建材策略日报:反弹驱动不足,短期震荡偏弱-261104",
-      "summary": "钢材卷螺现货下行、螺纹主力跌破整数关口,刚需拿货、投机需求缺席,产量低位但去库放缓,终端需求仍有下行预期,钢价震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "中信期货-黑色建材策略日报:反弹驱动不足,短期震荡偏弱-261104",
-      "summary": "钢材卷螺现货下行、螺纹主力跌破整数关口,刚需拿货、投机需求缺席,产量低位但去库放缓,终端需求仍有下行预期,钢价震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "中信期货-黑色建材策略日报:反弹驱动不足,短期震荡偏弱-261104",
-      "summary": "钢材卷螺现货下行、螺纹主力跌破整数关口,刚需拿货、投机需求缺席,产量低位但去库放缓,终端需求仍有下行预期,钢价震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
       "title": "黑色建材策略日报:反弹驱动不足,短期震荡偏弱",
       "summary": "钢材卷螺现货下行、刚需拿货投机缺席,产量低位但去库放缓,淡旺季交替终端需求仍下行预期,钢价震荡偏弱。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
       "source": "中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "中信期货-黑色建材策略日报:反弹驱动不足,短期震荡偏弱-261104",
+      "summary": "钢材卷螺现货下行、螺纹主力跌破整数关口,刚需拿货、投机需求缺席,产量低位但去库放缓,终端需求仍有下行预期,钢价震荡偏弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "中信期货-黑色建材策略日报:反弹驱动不足,短期震荡偏弱-261104",
+      "summary": "钢材卷螺现货下行、螺纹主力跌破整数关口,刚需拿货、投机需求缺席,产量低位但去库放缓,终端需求仍有下行预期,钢价震荡偏弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-04",
+      "stance": "bearish",
+      "title": "中信期货-黑色建材策略日报:反弹驱动不足,短期震荡偏弱-261104",
+      "summary": "钢材卷螺现货下行、螺纹主力跌破整数关口,刚需拿货、投机需求缺席,产量低位但去库放缓,终端需求仍有下行预期,钢价震荡偏弱。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
+      "source": "慧博投研资讯"
     },
     {
       "institution": "中信期货",
@@ -4283,276 +2474,6 @@
       "summary": "钢材卷螺现货下行、螺纹主力跌破整数关口,刚需拿货、投机需求缺席,产量低位但去库放缓,终端需求仍有下行预期,钢价震荡偏弱。",
       "url": "http://m.microbell.cn/wap_detail.aspx?id=ce02f5353691b16c6a9f7cf7db7994b7",
       "source": "websearch全网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢供应回升需求弱稳 钢价震荡偏弱",
-      "summary": "供应回升、需求表现弱稳，基本面偏弱运行，成本端支撑持续趋弱，预计钢价继续承压、震荡偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢市供需双弱 螺纹钢窄幅震荡",
-      "summary": "预期钢市供需双弱，库存去化速度可能放缓；低库存继续支撑钢价，弱需求制约其反弹，短期钢价或窄幅震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢厂复产预期压制 螺纹钢震荡运行",
-      "summary": "短期钢厂复产预期压制上行空间，钢价以震荡运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢低产量低库存 期价低位宽幅波动",
-      "summary": "螺纹钢维持低产量、低库存状态，宏观因素与炉料变化对情绪构成较大影响，期价低位宽幅波动。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "负反馈格局 螺纹钢震荡下行",
-      "summary": "宏观氛围偏弱、市场情绪低迷，负反馈格局下盘面弱势难改，震荡下行格局或延续，节奏上仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "旺季尾声 螺纹钢延续低位震荡",
-      "summary": "钢铁供应将维持低位，但下游需求偏弱，旺季尾声消费季节性回落压力增加，预计钢价反弹承压、延续低位震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢供应回升需求弱稳 钢价震荡偏弱",
-      "summary": "供应回升、需求表现弱稳，基本面偏弱运行，成本端支撑持续趋弱，预计钢价继续承压、震荡偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢市供需双弱 螺纹钢窄幅震荡",
-      "summary": "预期钢市供需双弱，库存去化速度可能放缓；低库存继续支撑钢价，弱需求制约其反弹，短期钢价或窄幅震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢厂复产预期压制 螺纹钢震荡运行",
-      "summary": "短期钢厂复产预期压制上行空间，钢价以震荡运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢低产量低库存 期价低位宽幅波动",
-      "summary": "螺纹钢维持低产量、低库存状态，宏观因素与炉料变化对情绪构成较大影响，期价低位宽幅波动。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "负反馈格局 螺纹钢震荡下行",
-      "summary": "宏观氛围偏弱、市场情绪低迷，负反馈格局下盘面弱势难改，震荡下行格局或延续，节奏上仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "旺季尾声 螺纹钢延续低位震荡",
-      "summary": "钢铁供应将维持低位，但下游需求偏弱，旺季尾声消费季节性回落压力增加，预计钢价反弹承压、延续低位震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢供应回升需求弱稳 钢价震荡偏弱",
-      "summary": "供应回升、需求表现弱稳，基本面偏弱运行，成本端支撑持续趋弱，预计钢价继续承压、震荡偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢市供需双弱 螺纹钢窄幅震荡",
-      "summary": "预期钢市供需双弱，库存去化速度可能放缓；低库存继续支撑钢价，弱需求制约其反弹，短期钢价或窄幅震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢厂复产预期压制 螺纹钢震荡运行",
-      "summary": "短期钢厂复产预期压制上行空间，钢价以震荡运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢低产量低库存 期价低位宽幅波动",
-      "summary": "螺纹钢维持低产量、低库存状态，宏观因素与炉料变化对情绪构成较大影响，期价低位宽幅波动。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "负反馈格局 螺纹钢震荡下行",
-      "summary": "宏观氛围偏弱、市场情绪低迷，负反馈格局下盘面弱势难改，震荡下行格局或延续，节奏上仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "旺季尾声 螺纹钢延续低位震荡",
-      "summary": "钢铁供应将维持低位，但下游需求偏弱，旺季尾声消费季节性回落压力增加，预计钢价反弹承压、延续低位震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢供应回升需求弱稳 钢价震荡偏弱",
-      "summary": "供应回升、需求表现弱稳，基本面偏弱运行，成本端支撑持续趋弱，预计钢价继续承压、震荡偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢市供需双弱 螺纹钢窄幅震荡",
-      "summary": "预期钢市供需双弱，库存去化速度可能放缓；低库存继续支撑钢价，弱需求制约其反弹，短期钢价或窄幅震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢厂复产预期压制 螺纹钢震荡运行",
-      "summary": "短期钢厂复产预期压制上行空间，钢价以震荡运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢低产量低库存 期价低位宽幅波动",
-      "summary": "螺纹钢维持低产量、低库存状态，宏观因素与炉料变化对情绪构成较大影响，期价低位宽幅波动。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "负反馈格局 螺纹钢震荡下行",
-      "summary": "宏观氛围偏弱、市场情绪低迷，负反馈格局下盘面弱势难改，震荡下行格局或延续，节奏上仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "旺季尾声 螺纹钢延续低位震荡",
-      "summary": "钢铁供应将维持低位，但下游需求偏弱，旺季尾声消费季节性回落压力增加，预计钢价反弹承压、延续低位震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢供应回升需求弱稳 钢价震荡偏弱",
-      "summary": "供应回升、需求表现弱稳，基本面偏弱运行，成本端支撑持续趋弱，预计钢价继续承压、震荡偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宁证期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢市供需双弱 螺纹钢窄幅震荡",
-      "summary": "预期钢市供需双弱，库存去化速度可能放缓；低库存继续支撑钢价，弱需求制约其反弹，短期钢价或窄幅震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "钢厂复产预期压制 螺纹钢震荡运行",
-      "summary": "短期钢厂复产预期压制上行空间，钢价以震荡运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "螺纹钢低产量低库存 期价低位宽幅波动",
-      "summary": "螺纹钢维持低产量、低库存状态，宏观因素与炉料变化对情绪构成较大影响，期价低位宽幅波动。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "负反馈格局 螺纹钢震荡下行",
-      "summary": "宏观氛围偏弱、市场情绪低迷，负反馈格局下盘面弱势难改，震荡下行格局或延续，节奏上仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "旺季尾声 螺纹钢延续低位震荡",
-      "summary": "钢铁供应将维持低位，但下游需求偏弱，旺季尾声消费季节性回落压力增加，预计钢价反弹承压、延续低位震荡运行。",
-      "url": "https://www.quheqihuo.com/news/202611034499701.html",
-      "source": "曲合网"
     },
     {
       "institution": "瑞达期货",
@@ -4599,13 +2520,22 @@
       "url": "https://news.mysteel.com/a/26110210/44F436D52057F39F.html"
     },
     {
-      "institution": "信达期货",
+      "institution": "长江期货",
       "date": "2026-11-02",
       "stance": "neutral",
-      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
-      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研资讯"
+      "title": "螺纹十一月报：期价窄幅震荡 短线交易为主",
+      "summary": "螺纹供需双弱格局延续，自身驱动不足，重点关注成本端变化；主力处于电炉谷电成本附近、静态估值偏低，预计11月窄幅震荡，RB2701区间3000-3100。",
+      "url": "https://www.cjfco.com.cn/main/a/20261102/83452.shtml",
+      "source": "长江期货"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "期货早间评论：螺纹钢超跌反弹",
+      "summary": "北方环保限产令板材端供应小幅回落、库存压力略有缓解，但终端订单仍差、铁水下行趋势明朗，预计11月后钢厂检修压力增加。",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
+      "source": "东证期货"
     },
     {
       "institution": "长江期货",
@@ -4626,15 +2556,6 @@
       "source": "东证期货"
     },
     {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
-      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "长江期货",
       "date": "2026-11-02",
       "stance": "neutral",
@@ -4653,15 +2574,6 @@
       "source": "东证期货"
     },
     {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
-      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "长江期货",
       "date": "2026-11-02",
       "stance": "neutral",
@@ -4678,42 +2590,6 @@
       "summary": "北方环保限产令板材端供应小幅回落、库存压力略有缓解，但终端订单仍差、铁水下行趋势明朗，预计11月后钢厂检修压力增加。",
       "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
       "source": "东证期货"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
-      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "螺纹十一月报：期价窄幅震荡 短线交易为主",
-      "summary": "螺纹供需双弱格局延续，自身驱动不足，重点关注成本端变化；主力处于电炉谷电成本附近、静态估值偏低，预计11月窄幅震荡，RB2701区间3000-3100。",
-      "url": "https://www.cjfco.com.cn/main/a/20261102/83452.shtml",
-      "source": "长江期货"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "期货早间评论：螺纹钢超跌反弹",
-      "summary": "北方环保限产令板材端供应小幅回落、库存压力略有缓解，但终端订单仍差、铁水下行趋势明朗，预计11月后钢厂检修压力增加。",
-      "url": "http://mp.weixin.qq.com/s?__biz=MzI5MTQ1Njg2MQ==&mid=2247582375&idx=1&sn=fab2ea23db856a8d42416c6b5de2898c&chksm=ed3f478e7676b514f585ffbf8f74eaeaf1b5824512d782e7edefd7c4fbfeb957e2e353c1e56a#rd",
-      "source": "东证期货"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
-      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "长江期货",
@@ -4786,33 +2662,6 @@
       "summary": "11月黑色系中枢较10月继续小幅下移，大方向偏空；螺纹延续供给恢复、需求偏弱、去库放缓格局，震荡偏弱。",
       "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhwzk3083312.shtml.md",
       "source": "矿权资源网/新浪财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "中信建投期货:11月2日黑色系早报",
-      "summary": "螺纹低库存是核心利多,深跌空间被锁住;但需求无超预期放量,向上高度受限,区间震荡格局,参考3000-3120。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixicih2973342.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "中信建投期货:11月2日黑色系早报",
-      "summary": "螺纹低库存是核心利多,深跌空间被锁住;但需求无超预期放量,向上高度受限,区间震荡格局,参考3000-3120。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixicih2973342.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "中信建投期货:11月2日黑色系早报",
-      "summary": "螺纹低库存是核心利多,深跌空间被锁住;但需求无超预期放量,向上高度受限,区间震荡格局,参考3000-3120。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixicih2973342.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "长江期货",
@@ -4826,155 +2675,47 @@
     {
       "institution": "信达期货",
       "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "钢材周报:下游进入淡季 延续偏弱走势",
-      "summary": "11月螺纹进入淡季，房地产投资跌幅扩大，供需双弱格局延续，成本端中性偏空，预计走势震荡偏弱。",
+      "stance": "neutral",
+      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
+      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "钢材周报:下游进入淡季 延续偏弱走势",
-      "summary": "11月螺纹进入淡季，房地产投资跌幅扩大，供需双弱格局延续，成本端中性偏空，预计走势震荡偏弱。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "信达期货：钢材周报，下游进入淡季钢材大概率延续偏弱走势",
-      "summary": "11月螺纹钢进入淡季，料将延续供需双弱格局，成本端评估中性偏空，预计11月螺纹钢走势震荡偏弱，策略建议观望。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "信达期货：钢材周报，下游进入淡季钢材大概率延续偏弱走势",
-      "summary": "11月螺纹钢进入淡季，料将延续供需双弱格局，成本端评估中性偏空，预计11月螺纹钢走势震荡偏弱，策略建议观望。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
+      "source": "慧博投研资讯"
     },
     {
       "institution": "信达期货",
       "date": "2026-11-02",
       "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
+      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
+      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
+      "source": "慧博投研资讯"
     },
     {
       "institution": "信达期货",
       "date": "2026-11-02",
       "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
+      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
+      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
+      "source": "慧博投研资讯"
     },
     {
       "institution": "信达期货",
       "date": "2026-11-02",
       "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
+      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
+      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
+      "source": "慧博投研资讯"
     },
     {
       "institution": "信达期货",
       "date": "2026-11-02",
       "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
+      "title": "钢材周报：下游进入淡季 钢材大概率延续偏弱走势",
+      "summary": "房地产投资跌幅扩大，金九银十预期落空，螺纹库存延续去库但成本端中性偏空，11月螺纹进入淡季料延续供需双弱、震荡偏弱。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
-      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
-      "source": "慧博投研"
+      "source": "慧博投研资讯"
     },
     {
       "institution": "国泰君安期货",
@@ -5013,30 +2754,21 @@
       "source": "websearch全网"
     },
     {
+      "institution": "信达期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "信达期货钢材周报：下游进入淡季，钢材大概率延续偏弱走势",
+      "summary": "11月螺纹进入淡季，料将延续供需双弱格局，预计11月螺纹钢走势震荡偏弱；铁水日均产量降至232万吨，成本端中性偏空。螺纹、热卷评级均为震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=1ec2b2e97d0340e064b088b48d80653f",
+      "source": "慧博投研"
+    },
+    {
       "institution": "金联创",
       "date": "2026-11-01",
       "stance": "neutral",
       "title": "【金视点】螺纹钢低产低库托底,需求疲弱重心下移",
       "summary": "低产量与低库存构筑底部支撑,但需求缺乏增量驱动,价格重心较十月或进一步下移;成本支撑松动,深跌空间亦有限,预计低位区间反复震荡。",
       "url": "https://comment.10jqka.com.cn/futures/community/detail.html?pid=710515410&source=1"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-01",
-      "stance": "neutral",
-      "title": "黑色建材月报：建材供需改善，螺纹优于热卷，自身缺乏驱动",
-      "summary": "建材方面，目前建材供需同步改善，叠加库存低位去化，建材自身基本面向好，螺纹价格表现优于热卷；短期钢材价格依旧取决于原料涨跌，自身缺乏基本面驱动，后期消费成色将影响钢价上限，而原料成本将决定钢价下限。策略：单边震荡。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=95613d3a080dbde19971a53815fd8dc3",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-01",
-      "stance": "neutral",
-      "title": "钢材：承压态势不变，反复震荡",
-      "summary": "煤炭供给不断修复，遏制煤价上涨势头，松动钢材成本端支撑，叠加当前供给端钢厂亏损但仍维持抗亏生产，成本支撑走弱将进一步压缩钢价上方空间，中长期钢材价格大概率延续承压态势，而短期钢材市场或阶段性筑底概率较大。后续若亏损扩大触发大规模减产，或对钢价形成底部托底。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzc2387710.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中信期货",
@@ -5046,24 +2778,6 @@
       "summary": "预计四季度钢材表需中性偏弱，板材需求强于建材需求；螺纹钢四季度表需周均同比降幅9~10%；需求缺乏亮点及钢厂盈亏水平欠佳将抑制钢材产出增加。策略建议：热卷>螺纹>焦煤>焦炭>铁矿，关注钢材品种卖出套保机会。",
       "url": "https://www.ebuxiu.com/news/news?id=4785701",
       "source": "钢之家"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-01",
-      "stance": "neutral",
-      "title": "黑色建材月报：建材供需改善，螺纹优于热卷，自身缺乏驱动",
-      "summary": "建材方面，目前建材供需同步改善，叠加库存低位去化，建材自身基本面向好，螺纹价格表现优于热卷；短期钢材价格依旧取决于原料涨跌，自身缺乏基本面驱动，后期消费成色将影响钢价上限，而原料成本将决定钢价下限。策略：单边震荡。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=95613d3a080dbde19971a53815fd8dc3",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-01",
-      "stance": "neutral",
-      "title": "钢材：承压态势不变，反复震荡",
-      "summary": "煤炭供给不断修复，遏制煤价上涨势头，松动钢材成本端支撑，叠加当前供给端钢厂亏损但仍维持抗亏生产，成本支撑走弱将进一步压缩钢价上方空间，中长期钢材价格大概率延续承压态势，而短期钢材市场或阶段性筑底概率较大。后续若亏损扩大触发大规模减产，或对钢价形成底部托底。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-01/doc-inixhwzc2387710.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中信期货",
@@ -5138,6 +2852,24 @@
       "source": "华安期货/新浪财经"
     },
     {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：建材供需改善，螺纹优于热卷，自身缺乏驱动",
+      "summary": "建材方面，目前建材供需同步改善，叠加库存低位去化，建材自身基本面向好，螺纹价格表现优于热卷；短期钢材价格依旧取决于原料涨跌，自身缺乏基本面驱动，后期消费成色将影响钢价上限，而原料成本将决定钢价下限。策略：单边震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=95613d3a080dbde19971a53815fd8dc3",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "黑色建材月报：建材供需改善，螺纹优于热卷，自身缺乏驱动",
+      "summary": "建材方面，目前建材供需同步改善，叠加库存低位去化，建材自身基本面向好，螺纹价格表现优于热卷；短期钢材价格依旧取决于原料涨跌，自身缺乏基本面驱动，后期消费成色将影响钢价上限，而原料成本将决定钢价下限。策略：单边震荡。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=95613d3a080dbde19971a53815fd8dc3",
+      "source": "慧博投研资讯"
+    },
+    {
       "institution": "国泰君安期货",
       "date": "2026-11-01",
       "stance": "neutral",
@@ -5186,168 +2918,6 @@
       "title": "螺纹钢:弱平衡格局,短期偏强震荡(齐盛期货2026-10-30)",
       "summary": "供给偏低、库存持续去化、终端刚需托底但需求增量不足的弱平衡格局;钢企盈利偏弱、螺纹产量较低提供底部支撑,需求弱势使难以大幅上涨,短期或偏强震荡但上行空间有限。",
       "url": "https://t.10jqka.com.cn/pid_715310979.shtml"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、成本支撑趋弱",
-      "summary": "基本面偏弱运行，钢价低位震荡；成本端支撑趋弱、短期走势延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、反弹承压",
-      "summary": "钢厂利润亏损持续压制复产空间、供应维持偏低；需求端依旧偏弱、房地产投资增速下行、基建增速放缓，核心建筑用钢需求收缩，旺季尾声下游消费季节性回落，预计钢价反弹承压、延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：负反馈格局、反弹受限",
-      "summary": "市场情绪偏弱、负反馈格局下盘面反弹空间受限，成本端仍有一定支撑，短期仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、成本支撑趋弱",
-      "summary": "基本面偏弱运行，钢价低位震荡；成本端支撑趋弱、短期走势延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、反弹承压",
-      "summary": "钢厂利润亏损持续压制复产空间、供应维持偏低；需求端依旧偏弱、房地产投资增速下行、基建增速放缓，核心建筑用钢需求收缩，旺季尾声下游消费季节性回落，预计钢价反弹承压、延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：负反馈格局、反弹受限",
-      "summary": "市场情绪偏弱、负反馈格局下盘面反弹空间受限，成本端仍有一定支撑，短期仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、成本支撑趋弱",
-      "summary": "基本面偏弱运行，钢价低位震荡；成本端支撑趋弱、短期走势延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、反弹承压",
-      "summary": "钢厂利润亏损持续压制复产空间、供应维持偏低；需求端依旧偏弱、房地产投资增速下行、基建增速放缓，核心建筑用钢需求收缩，旺季尾声下游消费季节性回落，预计钢价反弹承压、延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：负反馈格局、反弹受限",
-      "summary": "市场情绪偏弱、负反馈格局下盘面反弹空间受限，成本端仍有一定支撑，短期仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、成本支撑趋弱",
-      "summary": "基本面偏弱运行，钢价低位震荡；成本端支撑趋弱、短期走势延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、反弹承压",
-      "summary": "钢厂利润亏损持续压制复产空间、供应维持偏低；需求端依旧偏弱、房地产投资增速下行、基建增速放缓，核心建筑用钢需求收缩，旺季尾声下游消费季节性回落，预计钢价反弹承压、延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：负反馈格局、反弹受限",
-      "summary": "市场情绪偏弱、负反馈格局下盘面反弹空间受限，成本端仍有一定支撑，短期仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、成本支撑趋弱",
-      "summary": "基本面偏弱运行，钢价低位震荡；成本端支撑趋弱、短期走势延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、反弹承压",
-      "summary": "钢厂利润亏损持续压制复产空间、供应维持偏低；需求端依旧偏弱、房地产投资增速下行、基建增速放缓，核心建筑用钢需求收缩，旺季尾声下游消费季节性回落，预计钢价反弹承压、延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：负反馈格局、反弹受限",
-      "summary": "市场情绪偏弱、负反馈格局下盘面反弹空间受限，成本端仍有一定支撑，短期仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、成本支撑趋弱",
-      "summary": "基本面偏弱运行，钢价低位震荡；成本端支撑趋弱、短期走势延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：低位震荡、反弹承压",
-      "summary": "钢厂利润亏损持续压制复产空间、供应维持偏低；需求端依旧偏弱、房地产投资增速下行、基建增速放缓，核心建筑用钢需求收缩，旺季尾声下游消费季节性回落，预计钢价反弹承压、延续低位震荡。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-10-30",
-      "stance": "neutral",
-      "title": "螺纹钢：负反馈格局、反弹受限",
-      "summary": "市场情绪偏弱、负反馈格局下盘面反弹空间受限，成本端仍有一定支撑，短期仍有反复。",
-      "url": "https://www.quheqihuo.com/news/202610304499180.html",
-      "source": "曲合网"
     },
     {
       "institution": "齐盛期货",
@@ -5472,168 +3042,6 @@
       "title": "光大期货:螺纹盘面窄幅震荡(2026-10-29日评)",
       "summary": "昨日螺纹盘面窄幅波动,RB2701收3043(+3);邯郸18+5限产方案、11月15日或升级20+9,环保限产加码提振情绪,预计短期螺纹盘面窄幅震荡运行。",
       "url": "https://t.10jqka.com.cn/pid_715310979.shtml"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-10-29",
-      "stance": "bearish",
-      "title": "螺纹钢：旺季收尾、反弹试空",
-      "summary": "旺季收尾、螺纹表需降至近四年低位、建材消费回落，供应小幅回升；双焦提降削弱成本支撑、流动性收缩预期增强，反弹可轻仓试空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：环保限产提振、窄幅震荡",
-      "summary": "河北环保限产加码对市场情绪有一定提振；终端需求逐步转弱、供需驱动不强，预计短期螺纹盘面仍将窄幅震荡运行为主。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "混沌天成期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：供需双弱、偏强震荡",
-      "summary": "供需双弱、库存继续去化但速度放缓，供应预计小幅收缩，水泥及混凝土需求环比回升；宏观氛围偏弱、原料价格波动，钢价短期偏强震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-10-29",
-      "stance": "bearish",
-      "title": "螺纹钢：旺季收尾、反弹试空",
-      "summary": "旺季收尾、螺纹表需降至近四年低位、建材消费回落，供应小幅回升；双焦提降削弱成本支撑、流动性收缩预期增强，反弹可轻仓试空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：环保限产提振、窄幅震荡",
-      "summary": "河北环保限产加码对市场情绪有一定提振；终端需求逐步转弱、供需驱动不强，预计短期螺纹盘面仍将窄幅震荡运行为主。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "混沌天成期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：供需双弱、偏强震荡",
-      "summary": "供需双弱、库存继续去化但速度放缓，供应预计小幅收缩，水泥及混凝土需求环比回升；宏观氛围偏弱、原料价格波动，钢价短期偏强震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-10-29",
-      "stance": "bearish",
-      "title": "螺纹钢：旺季收尾、反弹试空",
-      "summary": "旺季收尾、螺纹表需降至近四年低位、建材消费回落，供应小幅回升；双焦提降削弱成本支撑、流动性收缩预期增强，反弹可轻仓试空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：环保限产提振、窄幅震荡",
-      "summary": "河北环保限产加码对市场情绪有一定提振；终端需求逐步转弱、供需驱动不强，预计短期螺纹盘面仍将窄幅震荡运行为主。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "混沌天成期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：供需双弱、偏强震荡",
-      "summary": "供需双弱、库存继续去化但速度放缓，供应预计小幅收缩，水泥及混凝土需求环比回升；宏观氛围偏弱、原料价格波动，钢价短期偏强震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-10-29",
-      "stance": "bearish",
-      "title": "螺纹钢：旺季收尾、反弹试空",
-      "summary": "旺季收尾、螺纹表需降至近四年低位、建材消费回落，供应小幅回升；双焦提降削弱成本支撑、流动性收缩预期增强，反弹可轻仓试空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：环保限产提振、窄幅震荡",
-      "summary": "河北环保限产加码对市场情绪有一定提振；终端需求逐步转弱、供需驱动不强，预计短期螺纹盘面仍将窄幅震荡运行为主。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "混沌天成期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：供需双弱、偏强震荡",
-      "summary": "供需双弱、库存继续去化但速度放缓，供应预计小幅收缩，水泥及混凝土需求环比回升；宏观氛围偏弱、原料价格波动，钢价短期偏强震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-10-29",
-      "stance": "bearish",
-      "title": "螺纹钢：旺季收尾、反弹试空",
-      "summary": "旺季收尾、螺纹表需降至近四年低位、建材消费回落，供应小幅回升；双焦提降削弱成本支撑、流动性收缩预期增强，反弹可轻仓试空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：环保限产提振、窄幅震荡",
-      "summary": "河北环保限产加码对市场情绪有一定提振；终端需求逐步转弱、供需驱动不强，预计短期螺纹盘面仍将窄幅震荡运行为主。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "混沌天成期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：供需双弱、偏强震荡",
-      "summary": "供需双弱、库存继续去化但速度放缓，供应预计小幅收缩，水泥及混凝土需求环比回升；宏观氛围偏弱、原料价格波动，钢价短期偏强震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-10-29",
-      "stance": "bearish",
-      "title": "螺纹钢：旺季收尾、反弹试空",
-      "summary": "旺季收尾、螺纹表需降至近四年低位、建材消费回落，供应小幅回升；双焦提降削弱成本支撑、流动性收缩预期增强，反弹可轻仓试空。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：环保限产提振、窄幅震荡",
-      "summary": "河北环保限产加码对市场情绪有一定提振；终端需求逐步转弱、供需驱动不强，预计短期螺纹盘面仍将窄幅震荡运行为主。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "混沌天成期货",
-      "date": "2026-10-29",
-      "stance": "neutral",
-      "title": "螺纹钢：供需双弱、偏强震荡",
-      "summary": "供需双弱、库存继续去化但速度放缓，供应预计小幅收缩，水泥及混凝土需求环比回升；宏观氛围偏弱、原料价格波动，钢价短期偏强震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-29/doc-iniwwpnw2877248.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "光大期货",

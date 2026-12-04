@@ -1,7 +1,7 @@
 {
   "code": "SN",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中衍期货官网 / 发现报告/南华期货 / 叩富问财 / 同花顺期货通 / 同花顺财经 / 同花顺财经/中信期货 / 微信公众号/佛山金控期货 / 微信公众号/国投期货 / 慧博投研资讯/中信期货 / 慧博投研资讯/五矿期货 / 新浪财经 / 新浪财经/五矿期货 / 新浪财经/国泰君安期货 / 迈博汇金/大同证券 / 金十期货 / 金十期货/五矿期货 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中衍期货官网 / 交易可查 / 发现报告/南华期货 / 叩富问财 / 同花顺期货通 / 同花顺财经 / 同花顺财经/中信期货 / 微信公众号/佛山金控期货 / 微信公众号/国投期货 / 微信公众号（盘前Pro） / 慧博投研资讯 / 慧博投研资讯/中信期货 / 慧博投研资讯/五矿期货 / 新浪财经 / 新浪财经/五矿期货 / 新浪财经/国泰君安期货 / 曲合网 / 网易财经 / 迈博汇金/大同证券 / 金十期货 / 金十期货/五矿期货 + 多源保留",
   "views": [
     {
       "institution": "南华期货",
@@ -104,6 +104,69 @@
     },
     {
       "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "有色金属早报",
+      "summary": "12月3日沪锡主力收325240元/吨涨2.73%，现货升水均价6000元持平，上期所锡仓单1691吨增305吨，LME锡库存3485吨增10吨；沪锡盘中突破33万元后回落、反弹速度放缓，国内仓单连续三个交易日增加、现货升水持平、交割货源紧张未进一步加剧；海外LME库存小幅回升仍低于3500吨，印尼PT Timah已恢复发运、部分民企货物待放行。海外低库存使锡价对发运变化较为敏感，若滞港货物陆续放行供应担忧有望缓解，预计锡价维持宽幅震荡，沪锡主力参考31.0-34.0万元/吨。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849688980142/index.phtml",
+      "source": "新浪财经/五矿期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "锡:区间震荡。锡价维持区间震荡格局。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "观点精粹:避险情绪抬升金属价格",
+      "summary": "AI炒作情绪回暖+矿端偏紧格局持续+沪伦两地显性库存低支撑锡价，但美联储连续加息预期较强，短期内反弹有限，周度观点为震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
+      "source": "微信公众号/佛山金控期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "国投期货数智播报·晨间策略 12月4日",
+      "summary": "隔夜锡价基本延续反弹、震荡交投在MA20日均线，情绪上与半导体板块反弹持续性共振；技术上倾向锡价反弹受限在33-33.5万元/吨一线，两市显性库存虽接近低位区但续降空间有限；前期虚值卖出看跌期权平仓观望。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTcxNDUwMQ==&mid=2650264930&idx=1&sn=bf032a317e69567f7f1e81f2a6624d3d&chksm=bfcf244702db07dc10736e7a4722762e4360b51e3c522f7bb659979541af8ada6700b747a7b8#rd",
+      "source": "微信公众号/国投期货"
+    },
+    {
+      "institution": "申万期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "申万期货早间评论20261204",
+      "summary": "申万期货早间评论：锡——整体来看，市场风险偏好回升，费城半导体指数收盘大涨。基本面看，锡价自低位回升后下游采买意愿随之收敛，消化前期库存为主。供应端稳定，原料刚性约束仍在，国内锡锭库存保持低位，但仅起到托底作用，上行驱动仍需宏观及科技板块配合，预计短期锡价延续超跌后震荡修复。",
+      "url": "https://stock.10jqka.com.cn/20261204/c682529756.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪锡机构观点(交易可查)",
+      "summary": "冶炼地区开工分化限制供应释放；现货急涨后采购转淡，交割仓单增加，价格向上延伸面临接货约束；短期维持宽幅震荡，持续上涨需焊料订单与现货成交跟进。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪锡机构观点(交易可查)",
+      "summary": "10月精锡产量1.36万吨，环比减32.1%，同比减19.7%，国内锡矿供应偏紧，再生锡供应减少；10月锡精矿进口5660金属吨，环比减10.6%，同比增24%；印尼9月精炼锡出口3854吨，环比减17.5%；半导体中下游积极采购，10月国内集成电路产量同比增21.9%，库存较上周减少394吨；美联储加息、费城半导体指数调整，预计锡价延续震荡调整，建议区间交易。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
       "date": "2026-12-03",
       "stance": "bullish",
       "title": "12.3早盘收盘梳理:钯金、沪银领涨",
@@ -155,6 +218,51 @@
       "summary": "锡:宏观修复,主导行情。锡价短期主要受宏观情绪修复主导。",
       "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
       "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "12.3早盘收盘梳理:钯金、沪银领涨",
+      "summary": "印尼部分民营企业约3000吨锡锭因出口手续受阻滞港，国营企业PT Timah已获特别许可恢复发运，扰动主要影响出口节奏；国内锡社会库存环比减少354吨至4786吨、现货升水持稳，低库存仍将支撑锡价。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131680",
+      "source": "金十期货/五矿期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "夺冠热点:钯金飙涨超11%,沪银涨超7%",
+      "summary": "AI与半导体产业需求爆发式增长，AI服务器、数据中心建设直接带动高端PCB和先进封装用锡焊料需求扩容，中信期货认为AI与半导体需求扩张是锡价中长期上行的核心驱动；截至12月2日LME锡库存3475吨较均值减少41.86%、最近一周减330吨，沪锡期货库存持续去化，10月我国锡矿砂及精矿进口环比减16.24%、自缅甸进口环比减13.96%，矿端约束仍存，锡精矿加工费10月下旬起再次转跌、部分中小炼厂开工承压。",
+      "url": "https://m.10jqka.com.cn/20261203/c682508823.shtml",
+      "source": "同花顺财经/中信期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "锡:宏观修复,主导行情。锡价短期主要受宏观情绪修复主导。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "盘前Pro丨行情早知道",
+      "summary": "刘显杰（Z0024134）策略观点：沪锡延续反弹并站上32万元。印尼锡出口商协会称，部分民营企业约3000吨锡锭仍因出口手续受阻而滞港，国营企业PT Timah已获特别许可恢复发运。国内仓单连续两日回升，现货升水未随盘面上涨而抬升。预计低库存仍将支撑锡价，但发运消息易放大波动，沪锡参考运行区间30.5-34.0万元/吨。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578597&idx=2&sn=c0161c84e84a9bae77bf9ed9af69ddac",
+      "source": "微信公众号（盘前Pro）"
+    },
+    {
+      "institution": "新浪期货研报",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "有色金属日报",
+      "summary": "研报观点：沪锡延续反弹，开始测试MA20日均线阻力。进入交割月，沪锡2612合约明显转强，锡价波段跌幅达到30%的过程里，两市显性库存趋势性流出。建议执行价28万及以下的2701合约卖出看跌期权持有。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849580869796/index.phtml",
+      "source": "新浪财经"
     },
     {
       "institution": "东海期货",
@@ -202,6 +310,69 @@
       "source": "慧博投研资讯/中信期货"
     },
     {
+      "institution": "五矿期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "五矿期货-有色金属日报-261202",
+      "summary": "沪锡延续反弹，国内仓单低位小幅回升、LME库存继续下降；印尼锡出口商协会称经新加坡中转受限导致部分出口文件办理受阻、约3000吨锡滞留邦加岛港口，低库存背景下发运延迟对锡价形成短期支撑、但暂不能视为产量减少；现货升水维持6000元/吨，后续关注滞港货物何时发运以及下游焊料采购能否跟上，预计锡价震荡偏强，沪锡主力参考30.0-33.0万元/吨。",
+      "url": "http://wap.hibor.org/wap_detail.aspx?id=5fbfc4160a4931afbddf988679dcb614",
+      "source": "慧博投研资讯/五矿期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "有色每日报告:悲观情绪缓解,基本金属有望震荡回升-261202",
+      "summary": "锡观点:沪锡持仓上升,锡价震荡运行。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b9e6a2084f9c41d2b858ddfedecdb39f",
+      "source": "慧博投研资讯/中信期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "国泰君安期货商品研究晨报观点：锡——区间震荡。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849519420239/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "曲合网",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "12月2日商品期货早间看盘",
+      "summary": "曲合期货统计的国内商品期货研报观点汇总表显示：沪锡，期货公司操作建议为“谨慎偏多短差”，日K线趋势为“反弹”。",
+      "url": "https://www.quheqihuo.com/news/202612024505132.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "曲合网",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "中美经贸摩擦持续 美国制造业PMI超预期",
+      "summary": "品种观点：锡——上一交易日LME锡收报41070美元/吨上涨2.29%，沪锡主力合约收报314870元/吨上涨1.22%。供应端缅甸11月增量预计有限，印尼截至目前出口约3075吨、出口有所修复，云南大型炼厂复产；需求端市场成交一般，部分下游及终端企业订单逢低补库。",
+      "url": "https://www.quheqihuo.com/news/202612024505128.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "市场资讯（机构研报）",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "沪镍短期延续偏强震荡 沪锡震荡修复缺少驱动",
+      "summary": "机构研报：周二沪锡主力SN2701合约日内窄幅震荡。现货市场小牌对01月升水14000-14700元/吨，云锡对01月升水15400-16000元/吨。锡价自低位回升后下游采买意愿收敛，消化前期库存为主；供应端稳定、原料刚性约束仍在，国内锡锭库存保持低位仅起到托底作用，上行驱动仍需宏观及科技板块配合，预计短期锡价延续超跌后震荡修复。",
+      "url": "https://dy.163.com/article/LD5783SI05568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "沪锡机构观点(交易可查)",
+      "summary": "供应端矿端仍偏紧，近期加工费下降约1000元/吨，缅甸佤邦锡矿全面复产推迟至27年；10月锡锭进口同比增加512%，1-10月累计进口量同比增幅接近50%，近期锡锭进口窗口打开；云南大型冶炼企业复产，冶炼开工率快速回升至60%上方；需求端旺季高峰已过，锡焊料开工率环比大幅下降，传统消费偏弱；AI相关产业维持高增，但汽车、家电受以旧换新政策前置透支影响产销走弱，国内光伏总装机同比降幅超50%持续拖累传统需求；国内外库存继续下降，国内锡锭社库下降354吨至4786吨，多空因素交织下盘面或震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
+      "source": "交易可查"
+    },
+    {
       "institution": "南华期货",
       "date": "2026-12-01",
       "stance": "neutral",
@@ -236,6 +407,33 @@
       "summary": "锡等待云锡复产与AI需求验证，低库存下弹性双向。",
       "url": "http://m.microbell.com/wap_detail.aspx?id=5af9e8ca5146d7bd7f80e75ed179258f",
       "source": "迈博汇金/大同证券"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "南华期货丨期市早餐2026.12.01",
+      "summary": "锡价延续前期急跌后的修复，现货明显跟涨，但美元和利率上行压制了进一步反弹。",
+      "url": "https://www.fxbaogao.com/detail/5923657",
+      "source": "发现报告/南华期货"
+    },
+    {
+      "institution": "大同证券",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "有色金属行业周报:紧缩定价边际钝化,供给刚性与政策催化主导",
+      "summary": "锡等待云锡复产与AI需求验证，低库存下弹性双向。",
+      "url": "http://m.microbell.com/wap_detail.aspx?id=5af9e8ca5146d7bd7f80e75ed179258f",
+      "source": "迈博汇金/大同证券"
+    },
+    {
+      "institution": "同花顺财经",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "空头减仓止盈,多晶硅触底反弹",
+      "summary": "锡品种观点：上一交易日LME锡收报40150美元/吨，下跌2.48%；沪锡主力合约收报309530元/吨，下跌0.45%。供应端：缅甸11月增量预计有限；印尼截至目前出口约3075吨，出口有所修复；国内冶炼方面，云南大型炼厂复产。",
+      "url": "https://news.10jqka.com.cn/20261201/c682387336.shtml",
+      "source": "同花顺财经"
     },
     {
       "institution": "广发期货",
@@ -247,13 +445,13 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1"
     },
     {
-      "institution": "中衍期货",
-      "date": "2026-11-20",
+      "institution": "广发期货",
+      "date": "2026-11-24",
       "stance": "bearish",
-      "title": "多头踩踏离场 白银放量大跌",
-      "summary": "沪锡主力合约延续下跌；此前依托AI概念积累的溢价快速退潮，叠加宏观紧缩预期升温、美元走强对有色板块系统性压制，基本面供需双弱、传统消费旺季成色不足，技术面跌破关键支撑后空头主导，后市承压寻底。",
-      "url": "https://www.cdfco.com.cn/a/31664.html",
-      "source": "中衍期货官网"
+      "title": "沪锡机构观点(交易可查)",
+      "summary": "报告量化指标给出偏多分类，未展开详细逻辑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
+      "source": "交易可查"
     },
     {
       "institution": "中衍期货",
@@ -364,58 +562,22 @@
       "source": "中衍期货官网"
     },
     {
-      "institution": "国投期货",
-      "date": "2026-11-17",
+      "institution": "中衍期货",
+      "date": "2026-11-20",
       "stance": "bearish",
-      "title": "锡市延续空配思路",
-      "summary": "国投期货表示，沪锡日内阳线窄幅震荡，伦锡库存继续走低、第三个周三前现货升水抬升至680美元以上；锡价下跌后精矿加工费跟跌、中小上游企业降负压力增大，锡市延续空配思路。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
+      "title": "多头踩踏离场 白银放量大跌",
+      "summary": "沪锡主力合约延续下跌；此前依托AI概念积累的溢价快速退潮，叠加宏观紧缩预期升温、美元走强对有色板块系统性压制，基本面供需双弱、传统消费旺季成色不足，技术面跌破关键支撑后空头主导，后市承压寻底。",
+      "url": "https://www.cdfco.com.cn/a/31664.html",
+      "source": "中衍期货官网"
     },
     {
-      "institution": "国投期货",
-      "date": "2026-11-17",
+      "institution": "中衍期货",
+      "date": "2026-11-20",
       "stance": "bearish",
-      "title": "锡市延续空配思路",
-      "summary": "国投期货表示，沪锡日内阳线窄幅震荡，伦锡库存继续走低、第三个周三前现货升水抬升至680美元以上；锡价下跌后精矿加工费跟跌、中小上游企业降负压力增大，锡市延续空配思路。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "锡市延续空配思路",
-      "summary": "国投期货认为伦锡库存继续走低、现货升水抬升，但锡价下跌后精矿加工费跟跌、中小上游企业降负压力增大，锡市延续空配思路。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "锡市延续空配思路",
-      "summary": "国投期货认为伦锡库存继续走低、现货升水抬升，但锡价下跌后精矿加工费跟跌、中小上游企业降负压力增大，锡市延续空配思路。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "锡市延续空配思路",
-      "summary": "国投期货认为伦锡库存继续走低、现货升水抬升，但锡价下跌后精矿加工费跟跌、中小上游企业降负压力增大，锡市延续空配思路。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "锡市延续空配思路",
-      "summary": "国投期货认为伦锡库存继续走低、现货升水抬升，但锡价下跌后精矿加工费跟跌、中小上游企业降负压力增大，锡市延续空配思路。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
+      "title": "多头踩踏离场 白银放量大跌",
+      "summary": "沪锡主力合约延续下跌；此前依托AI概念积累的溢价快速退潮，叠加宏观紧缩预期升温、美元走强对有色板块系统性压制，基本面供需双弱、传统消费旺季成色不足，技术面跌破关键支撑后空头主导，后市承压寻底。",
+      "url": "https://www.cdfco.com.cn/a/31664.html",
+      "source": "中衍期货官网"
     },
     {
       "institution": "国投期货",
@@ -452,6 +614,42 @@
       "summary": "西南期货表示，美债收益率上行带来情绪压制，内外显性库存仍处历史低位对底部形成保护，缅甸佤邦复产不及预期、炼厂开工偏低供给偏紧逻辑仍在；但焊料淡季、追高意愿不足，观点为区间震荡、观望为主。",
       "url": "https://futures.cngold.org/c/2026-11-16/c10882522.html",
       "source": "金投期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪锡最新观点汇总",
+      "summary": "等待底部确立后可买入保值、短线参与；云锡检修完毕开工率大幅回升，9月进口锡精矿同比增长95.57%，需求旺季转淡、下游按需采购，库存回升。",
+      "url": "https://licai.cofool.com/user/guide_view_3534302.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "【研报观点】11月16日沪锡最新观点汇总",
+      "summary": "沪锡或将延续震荡，中长期AI的芯片和算力需求仍是驱动锡价上行的潜在力量；短期更多受宏观情绪影响，下方有矿端刚性和极低库存支撑，下游补货意愿低迷。",
+      "url": "https://licai.cofool.com/user/guide_view_3534302.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪锡最新观点汇总",
+      "summary": "锡空头信号，建议空单持有；波动率百分位84%、持仓量百分位58%，技术面空头，4周趋势信号强弱为空头。",
+      "url": "https://licai.cofool.com/user/guide_view_3534302.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "【研报观点】11月16日沪锡最新观点汇总",
+      "summary": "AI叙事动摇持续施压锡价，锡某种程度被当成AI金属标的、风偏跟随AI权益资产波动；锡矿加工费再度下行、紧张格局不改，但全球周度可见库存累库1373吨、焊料开工走弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3534302.html",
+      "source": "叩富问财"
     },
     {
       "institution": "方正中期期货",
@@ -930,1986 +1128,6 @@
       "url": "https://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf"
     },
     {
-      "institution": "混沌天成研究",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "锡晨报观点：矿端扰动叠加AI需求回暖，锡止跌上行",
-      "summary": "矿端扰动仍存，缅甸复产不及预期、刚果金埃博拉及秘鲁能源紧急状态，国内社库环比降、现货升水走扩、LME去库，AI需求叙事回暖，锡止跌上行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736539.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "锡晨报观点：矿端扰动叠加AI需求回暖，锡止跌上行",
-      "summary": "矿端扰动仍存，缅甸复产不及预期、刚果金埃博拉及秘鲁能源紧急状态，国内社库环比降、现货升水走扩、LME去库，AI需求叙事回暖，锡止跌上行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736539.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "锡晨报观点：矿端扰动叠加AI需求回暖，锡止跌上行",
-      "summary": "矿端扰动仍存，缅甸复产不及预期、刚果金埃博拉及秘鲁能源紧急状态，国内社库环比降、现货升水走扩、LME去库，AI需求叙事回暖，锡止跌上行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736539.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "锡晨报观点：矿端扰动叠加AI需求回暖，锡止跌上行",
-      "summary": "矿端扰动仍存，缅甸复产不及预期、刚果金埃博拉及秘鲁能源紧急状态，国内社库环比降、现货升水走扩、LME去库，AI需求叙事回暖，锡止跌上行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261112/c681736539.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "近期宏观及权益市场表现对锡价偏空,锡价短线预计继续承压,短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "基本面支撑较前期减弱限制盘面反弹高度;但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底,难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市,在两者担忧未能实质性改善前,预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "近期宏观及权益市场表现对锡价偏空,锡价短线预计继续承压,短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "基本面支撑较前期减弱限制盘面反弹高度;但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底,难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市,在两者担忧未能实质性改善前,预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "近期宏观及权益市场表现对锡价偏空,锡价短线预计继续承压,短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "基本面支撑较前期减弱限制盘面反弹高度;但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底,难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束,加息预期与AI回报率存疑扰动",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市,在两者担忧未能实质性改善前,预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "低库存及可流通货源偏紧形成底部支撑",
-      "summary": "五矿期货认为低库存及可流通货源偏紧对价格底部形成支撑，预计锡价维持宽幅震荡；但云南复产增加供应回补预期、下游焊料开工环比回落使需求偏弱。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "宏观及权益市场偏空，锡价短线继续承压",
-      "summary": "正信期货认为近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "基本面支撑减弱，限制反弹高度",
-      "summary": "广州期货认为基本面支撑较前期减弱限制盘面反弹高度，但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "加息预期与AI回报率担忧持续扰动锡市",
-      "summary": "铜冠金源期货认为短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未能实质性改善前预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡反弹高度受约束，加息预期与AI回报率存疑扰动（南华期货）",
-      "summary": "云南复产能否持续转成现货供应将影响价格重心，短期以宽幅震荡看待。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡反弹高度受约束（五矿期货）",
-      "summary": "低库存及可流通货源偏紧对价格底部形成支撑，预计锡价维持宽幅震荡。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束（正信期货）",
-      "summary": "近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡反弹高度受约束（广州期货）",
-      "summary": "基本面支撑较前期减弱限制反弹高度，但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍托底，难走持续单边。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡反弹高度受约束（铜冠金源期货）",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未实质改善前预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼12月起禁止锡矿石出口，推动伦锡短线上涨",
-      "summary": "印尼能源与矿产资源部表示2026年12月1日起禁止锡矿石出口以推动本国冶炼升级，消息推动伦锡短线上涨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "AI服务器与先进封装带动高端焊料，短期锡价略有反弹",
-      "summary": "AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑、国内社库与仓单处历史同期最低，短期锡价略有反弹但高度有限。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "紧平衡延续，低库存高升水限制深跌，短期震荡",
-      "summary": "银漫矿业复产、缅甸进口未显著提升，紧平衡格局延续，低库存与高升水限制深跌空间，短期价格延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "费城半导体下跌，锡价宽幅震荡、区间谨慎交易",
-      "summary": "美联储加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议宽幅震荡下区间谨慎交易。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡：区间震荡，空单离场",
-      "summary": "供给侧宽松开始兑现、库存总体下降，锡价区间震荡，建议空单离场。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡震荡偏弱，暂时观望或短线操作",
-      "summary": "供应端锡矿复产与进口回升限制上行，需求旺季转淡、按需采购压制价格，低库存与印尼禁令预期支撑，震荡偏弱、暂观望。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡（SN）短期看跌，建议构建熊市价差策略",
-      "summary": "低库存对底部有支撑，但供应回补预期、需求偏弱与宏观扰动压制，短期看跌，建议构建熊市价差策略。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期以宽幅震荡看待，云南复产能否转现货影响价格重心",
-      "summary": "短期宽幅震荡，云南复产能否持续转化为现货供应将影响价格重心；低库存缓冲下跌但难扭转悲观情绪。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "宏观及权益市场偏空，锡价短线继续承压",
-      "summary": "近期宏观及权益市场表现对锡价偏空，短线预计继续承压，关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "基本面支撑减弱限制反弹高度，难走持续单边行情",
-      "summary": "矿端及废料供应偏紧、显性库存低位及现货升水韧性仍对下方托底，但基本面支撑减弱，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "加息预期及AI回报率扰动持续，锡价承压运行",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼12月起禁止锡矿石出口，推动伦锡短线上涨",
-      "summary": "印尼能源与矿产资源部表示2026年12月1日起禁止锡矿石出口以推动本国冶炼升级，消息推动伦锡短线上涨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "AI服务器与先进封装带动高端焊料，短期锡价略有反弹",
-      "summary": "AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑、国内社库与仓单处历史同期最低，短期锡价略有反弹但高度有限。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "紧平衡延续，低库存高升水限制深跌，短期震荡",
-      "summary": "银漫矿业复产、缅甸进口未显著提升，紧平衡格局延续，低库存与高升水限制深跌空间，短期价格延续震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "费城半导体下跌，锡价宽幅震荡、区间谨慎交易",
-      "summary": "美联储加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议宽幅震荡下区间谨慎交易。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡：区间震荡，空单离场",
-      "summary": "供给侧宽松开始兑现、库存总体下降，锡价区间震荡，建议空单离场。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡震荡偏弱，暂时观望或短线操作",
-      "summary": "供应端锡矿复产与进口回升限制上行，需求旺季转淡、按需采购压制价格，低库存与印尼禁令预期支撑，震荡偏弱、暂观望。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡（SN）短期看跌，建议构建熊市价差策略",
-      "summary": "低库存对底部有支撑，但供应回补预期、需求偏弱与宏观扰动压制，短期看跌，建议构建熊市价差策略。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期以宽幅震荡看待，云南复产能否转现货影响价格重心",
-      "summary": "短期宽幅震荡，云南复产能否持续转化为现货供应将影响价格重心；低库存缓冲下跌但难扭转悲观情绪。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "宏观及权益市场偏空，锡价短线继续承压",
-      "summary": "近期宏观及权益市场表现对锡价偏空，短线预计继续承压，关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "基本面支撑减弱限制反弹高度，难走持续单边行情",
-      "summary": "矿端及废料供应偏紧、显性库存低位及现货升水韧性仍对下方托底，但基本面支撑减弱，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "加息预期及AI回报率扰动持续，锡价承压运行",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：印尼将从12月起禁止锡矿石出口",
-      "summary": "印尼能源和矿产资源部部长表示，印尼将从2026年12月1日起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：短期锡价将略有反弹，但高度有限",
-      "summary": "AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降至6382吨，仓单处于历史同期最低水平，短期略有反弹但高度有限。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：短期预期价格延续震荡走势",
-      "summary": "基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况；短期预期价格延续震荡走势。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：锡宽幅震荡，区间谨慎交易",
-      "summary": "美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整，建议区间交易。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：区间震荡，空单离场",
-      "summary": "锡区间震荡，空单离场。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：震荡偏弱，建议暂时观望",
-      "summary": "沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：短期看跌，构建熊市价差策略",
-      "summary": "锡短期看跌，建议构建熊市价差策略。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：短期以宽幅震荡看待",
-      "summary": "短期以宽幅震荡看待，云南复产能否持续转成现货供应将影响价格重心。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：短线预计继续承压",
-      "summary": "近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：难走持续单边行情",
-      "summary": "基本面支撑较前期减弱，限制盘面反弹高度；但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：担忧未改善前保持承压运行",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未能实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：印尼将从12月起禁止锡矿石出口",
-      "summary": "印尼能源和矿产资源部部长表示，印尼将从2026年12月1日起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：短期锡价将略有反弹，但高度有限",
-      "summary": "AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降至6382吨，仓单处于历史同期最低水平，短期略有反弹但高度有限。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：短期预期价格延续震荡走势",
-      "summary": "基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况；短期预期价格延续震荡走势。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：锡宽幅震荡，区间谨慎交易",
-      "summary": "美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整，建议区间交易。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：区间震荡，空单离场",
-      "summary": "锡区间震荡，空单离场。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：震荡偏弱，建议暂时观望",
-      "summary": "沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：短期看跌，构建熊市价差策略",
-      "summary": "锡短期看跌，建议构建熊市价差策略。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：短期以宽幅震荡看待",
-      "summary": "短期以宽幅震荡看待，云南复产能否持续转成现货供应将影响价格重心。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：短线预计继续承压",
-      "summary": "近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：难走持续单边行情",
-      "summary": "基本面支撑较前期减弱，限制盘面反弹高度；但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：担忧未改善前保持承压运行",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未能实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：印尼将从12月起禁止锡矿石出口",
-      "summary": "印尼能源和矿产资源部部长表示，印尼将从2026年12月1日起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：短期锡价将略有反弹，但高度有限",
-      "summary": "AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降至6382吨，仓单处于历史同期最低水平，短期略有反弹但高度有限。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：短期预期价格延续震荡走势",
-      "summary": "基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况；短期预期价格延续震荡走势。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：锡宽幅震荡，区间谨慎交易",
-      "summary": "美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整，建议区间交易。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：区间震荡，空单离场",
-      "summary": "锡区间震荡，空单离场。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：震荡偏弱，建议暂时观望",
-      "summary": "沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：短期看跌，构建熊市价差策略",
-      "summary": "锡短期看跌，建议构建熊市价差策略。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：短期以宽幅震荡看待",
-      "summary": "短期以宽幅震荡看待，云南复产能否持续转成现货供应将影响价格重心。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：短线预计继续承压",
-      "summary": "近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：难走持续单边行情",
-      "summary": "基本面支撑较前期减弱，限制盘面反弹高度；但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：担忧未改善前保持承压运行",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未能实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：印尼将从12月起禁止锡矿石出口",
-      "summary": "印尼能源和矿产资源部部长表示，印尼将从2026年12月1日起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "沪锡观点：短期锡价将略有反弹，但高度有限",
-      "summary": "AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降至6382吨，仓单处于历史同期最低水平，短期略有反弹但高度有限。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：短期预期价格延续震荡走势",
-      "summary": "基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况；短期预期价格延续震荡走势。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：锡宽幅震荡，区间谨慎交易",
-      "summary": "美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整，建议区间交易。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡观点：区间震荡，空单离场",
-      "summary": "锡区间震荡，空单离场。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：震荡偏弱，建议暂时观望",
-      "summary": "沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡观点：短期看跌，构建熊市价差策略",
-      "summary": "锡短期看跌，建议构建熊市价差策略。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：短期以宽幅震荡看待",
-      "summary": "短期以宽幅震荡看待，云南复产能否持续转成现货供应将影响价格重心。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：短线预计继续承压",
-      "summary": "近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "沪锡策略：难走持续单边行情",
-      "summary": "基本面支撑较前期减弱，限制盘面反弹高度；但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性仍对下方形成托底，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡策略：担忧未改善前保持承压运行",
-      "summary": "短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未能实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼将从12月起禁止锡矿石出口",
-      "summary": "宝城期货表示，印尼能源和矿产资源部部长称印尼将从2026年12月1日起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期锡价将略有反弹，但高度有限",
-      "summary": "东海期货表示，短期锡价将略有反弹但高度有限；亮点集中在AI赛道，AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑，国内锡锭社库降587吨至6382吨、仓单处历史同期最低。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期预期价格延续震荡走势",
-      "summary": "东证期货表示，基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况；国内银漫矿业采区8月30日复产、缅甸锡矿进口无显著提升，短期预期价格延续震荡。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡宽幅震荡，区间谨慎交易",
-      "summary": "长江期货表示，美联储开启加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议区间交易；国内锡矿供应偏紧、处于下游消费旺季，需关注海外原料供应扰动。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡：区间震荡，空单离场",
-      "summary": "信达期货表示锡区间震荡，建议空单离场。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡震荡偏弱，建议暂时观望或短线操作",
-      "summary": "方正中期期货表示沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡短期看跌，建议构建熊市价差策略",
-      "summary": "五矿期货表示锡(SN)短期看跌，建议构建熊市价差策略；另指出佤邦锡矿复产仍不充分，但云锡检修后恢复、云南江西冶炼开工回升，供应存边际增加预期，预计反弹高度受限。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期以宽幅震荡看待",
-      "summary": "南华期货表示，短期以宽幅震荡看待，云南复产能否持续转成现货供应将影响价格重心。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "宏观及权益市场偏空，锡价短线继续承压",
-      "summary": "正信期货表示，近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "基本面支撑减弱但难走持续单边行情",
-      "summary": "广州期货表示，基本面支撑较前期减弱、限制盘面反弹高度；但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性对下方形成托底，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "加息预期及AI投资回报率扰动，锡价保持承压",
-      "summary": "铜冠金源期货表示，短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡期权市场存在无风险套利机会",
-      "summary": "先锋期货表示，锡期权市场存在无风险套利机会，以结算价成交的最优套利组合持有到期最低年化收益率为0.72%，暂无明确方向性观点。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼将从12月起禁止锡矿石出口",
-      "summary": "宝城期货表示，印尼能源和矿产资源部部长称印尼将从2026年12月1日起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期锡价将略有反弹，但高度有限",
-      "summary": "东海期货表示，短期锡价将略有反弹但高度有限；亮点集中在AI赛道，AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑，国内锡锭社库降587吨至6382吨、仓单处历史同期最低。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期预期价格延续震荡走势",
-      "summary": "东证期货表示，基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况；国内银漫矿业采区8月30日复产、缅甸锡矿进口无显著提升，短期预期价格延续震荡。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡宽幅震荡，区间谨慎交易",
-      "summary": "长江期货表示，美联储开启加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议区间交易；国内锡矿供应偏紧、处于下游消费旺季，需关注海外原料供应扰动。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡：区间震荡，空单离场",
-      "summary": "信达期货表示锡区间震荡，建议空单离场。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡震荡偏弱，建议暂时观望或短线操作",
-      "summary": "方正中期期货表示沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡短期看跌，建议构建熊市价差策略",
-      "summary": "五矿期货表示锡(SN)短期看跌，建议构建熊市价差策略；另指出佤邦锡矿复产仍不充分，但云锡检修后恢复、云南江西冶炼开工回升，供应存边际增加预期，预计反弹高度受限。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期以宽幅震荡看待",
-      "summary": "南华期货表示，短期以宽幅震荡看待，云南复产能否持续转成现货供应将影响价格重心。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "宏观及权益市场偏空，锡价短线继续承压",
-      "summary": "正信期货表示，近期宏观及权益市场表现对锡价偏空，锡价短线预计继续承压，短期关注宽幅区间下沿支撑力度。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "基本面支撑减弱但难走持续单边行情",
-      "summary": "广州期货表示，基本面支撑较前期减弱、限制盘面反弹高度；但矿端及废料供应偏紧未改、全球显性库存低位及现货升水韧性对下方形成托底，难走持续单边行情。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "加息预期及AI投资回报率扰动，锡价保持承压",
-      "summary": "铜冠金源期货表示，短期加息预期及AI投资回报率持续扰动锡市，在两者担忧未实质性改善前，预计锡价保持承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611114501270.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡期权市场存在无风险套利机会",
-      "summary": "先锋期货表示，锡期权市场存在无风险套利机会，以结算价成交的最优套利组合持有到期最低年化收益率为0.72%，暂无明确方向性观点。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼12月起禁止锡矿石出口推动伦锡上涨",
-      "summary": "宝城期货指出印尼将从2026年12月1日起禁止锡矿石出口以推动本国冶炼升级，消息推动伦锡短线上涨0.59%至46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期锡价略有反弹但高度有限",
-      "summary": "东海期货认为AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑、国内社库降至6382吨、仓单处历史同期最低，短期锡价略有反弹但高度有限。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期价格延续震荡走势",
-      "summary": "东证期货认为锡基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况，短期预期价格延续震荡走势。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡宽幅震荡，区间谨慎交易",
-      "summary": "长江期货认为美联储开启加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议区间交易、谨慎操作。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "区间震荡，空单离场",
-      "summary": "信达期货对锡给出区间震荡判断，建议空单离场。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "期权市场存在无风险套利机会",
-      "summary": "先锋期货认为锡期权市场存在无风险套利机会，以结算价成交的最优套利组合持有到期最低年化收益率约0.72%。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡震荡偏弱，暂时观望",
-      "summary": "方正中期期货认为沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡短期看跌，构建熊市价差",
-      "summary": "五矿期货对锡（SN）给出短期看跌判断，建议构建熊市价差策略。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼12月起禁止锡矿石出口推动伦锡上涨",
-      "summary": "宝城期货指出印尼将从2026年12月1日起禁止锡矿石出口以推动本国冶炼升级，消息推动伦锡短线上涨0.59%至46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期锡价略有反弹但高度有限",
-      "summary": "东海期货认为AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑、国内社库降至6382吨、仓单处历史同期最低，短期锡价略有反弹但高度有限。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期价格延续震荡走势",
-      "summary": "东证期货认为锡基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况，短期预期价格延续震荡走势。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡宽幅震荡，区间谨慎交易",
-      "summary": "长江期货认为美联储开启加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议区间交易、谨慎操作。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "区间震荡，空单离场",
-      "summary": "信达期货对锡给出区间震荡判断，建议空单离场。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "期权市场存在无风险套利机会",
-      "summary": "先锋期货认为锡期权市场存在无风险套利机会，以结算价成交的最优套利组合持有到期最低年化收益率约0.72%。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡震荡偏弱，暂时观望",
-      "summary": "方正中期期货认为沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡短期看跌，构建熊市价差",
-      "summary": "五矿期货对锡（SN）给出短期看跌判断，建议构建熊市价差策略。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼12月起禁止锡矿石出口推动伦锡上涨",
-      "summary": "宝城期货指出印尼将从2026年12月1日起禁止锡矿石出口以推动本国冶炼升级，消息推动伦锡短线上涨0.59%至46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期锡价略有反弹但高度有限",
-      "summary": "东海期货认为AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑、国内社库降至6382吨、仓单处历史同期最低，短期锡价略有反弹但高度有限。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期价格延续震荡走势",
-      "summary": "东证期货认为锡基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况，短期预期价格延续震荡走势。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡宽幅震荡，区间谨慎交易",
-      "summary": "长江期货认为美联储开启加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议区间交易、谨慎操作。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "区间震荡，空单离场",
-      "summary": "信达期货对锡给出区间震荡判断，建议空单离场。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "期权市场存在无风险套利机会",
-      "summary": "先锋期货认为锡期权市场存在无风险套利机会，以结算价成交的最优套利组合持有到期最低年化收益率约0.72%。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡震荡偏弱，暂时观望",
-      "summary": "方正中期期货认为沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡短期看跌，构建熊市价差",
-      "summary": "五矿期货对锡（SN）给出短期看跌判断，建议构建熊市价差策略。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "印尼12月起禁止锡矿石出口推动伦锡上涨",
-      "summary": "宝城期货指出印尼将从2026年12月1日起禁止锡矿石出口以推动本国冶炼升级，消息推动伦锡短线上涨0.59%至46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期锡价略有反弹但高度有限",
-      "summary": "东海期货认为AI服务器、先进封装带动高端焊料需求高增，海内外库存继续下滑、国内社库降至6382吨、仓单处历史同期最低，短期锡价略有反弹但高度有限。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "短期价格延续震荡走势",
-      "summary": "东证期货认为锡基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况，短期预期价格延续震荡走势。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "锡宽幅震荡，区间谨慎交易",
-      "summary": "长江期货认为美联储开启加息周期、费城半导体指数持续下跌，预计锡价延续调整，建议区间交易、谨慎操作。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "区间震荡，空单离场",
-      "summary": "信达期货对锡给出区间震荡判断，建议空单离场。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "期权市场存在无风险套利机会",
-      "summary": "先锋期货认为锡期权市场存在无风险套利机会，以结算价成交的最优套利组合持有到期最低年化收益率约0.72%。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沪锡震荡偏弱，暂时观望",
-      "summary": "方正中期期货认为沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "锡短期看跌，构建熊市价差",
-      "summary": "五矿期货对锡（SN）给出短期看跌判断，建议构建熊市价差策略。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡区间震荡，空单离场；印尼10月出口同比大幅领先、云锡检修完成复产，供给侧宽松开始兑现，但仓单与社会库存总体下降。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【收评】沪锡日内上涨1.86% 机构称锡：美元指数大幅反弹继续压制锡价",
-      "summary": "美国10月CPI环比超预期，联储理事沃勒警告或需加息50基点、美元大幅反弹；云锡检修结束复产、11月产量回升使供应由紧转松，需求旺季收尾，SN2612主波动区间参考33-37万。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681699911.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡区间震荡，空单离场；印尼10月出口同比大幅领先、云锡检修完成复产，供给侧宽松开始兑现，但仓单与社会库存总体下降。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "沪锡震荡偏弱，建议暂时观望或短线操作为主。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【收评】沪锡日内上涨1.86% 机构称锡：美元指数大幅反弹继续压制锡价",
-      "summary": "美国10月CPI环比超预期，联储理事沃勒警告或需加息50基点、美元大幅反弹；云锡检修结束复产、11月产量回升使供应由紧转松，需求旺季收尾，SN2612主波动区间参考33-37万。",
-      "url": "https://goodsfu.10jqka.com.cn/20261111/c681699911.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "印尼将从12月起禁止锡矿石出口，以推动本国锡冶炼产业升级，消息推动伦锡短线上涨0.59%报46715美元/吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期锡价将略有反弹但高度有限；AI服务器、先进封装带动高端焊料需求持续高增，海内外库存均继续下滑，国内锡锭社库下降587吨至6382吨。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "短期预期价格延续震荡走势；基本面紧平衡格局延续，低库存与高升水限制价格深跌空间，关注供应回补情况。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡宽幅震荡、区间谨慎交易；美联储开启加息周期，费城半导体指数持续下跌，预计锡价延续调整。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "【研报观点】11月11日沪锡最新观点汇总",
-      "summary": "锡短期看跌，建议构建熊市价差策略；宏观不确定、AI忧虑及需求偏弱带来压力，进口增加和复产使供应趋宽。",
-      "url": "https://m.10jqka.com.cn/20261111/c681701431.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "南华期货",
       "date": "2026-11-11",
       "stance": "neutral",
@@ -3000,15 +1218,6 @@
       "source": "同花顺财经"
     },
     {
-      "institution": "银河期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "短期或超跌反弹，中期锡价仍承压",
-      "summary": "银河期货锡日报指出缅甸佤邦长期禁矿恢复缓慢形成供给刚性约束，上期所锡仓单继续去化；但AI基础设施扩张速度或放缓、传统旺季兑现不及预期，短期或超跌反弹、中期锡价仍承压运行。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=278c170278b4644bea99445e6dbbc9da",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "永安研究",
       "date": "2026-11-10",
       "stance": "bearish",
@@ -3018,112 +1227,13 @@
       "source": "金股讯"
     },
     {
-      "institution": "东吴期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沪锡：短期偏弱运行",
-      "summary": "宏观压制力度较大，美科技股大幅下跌拖累锡价，短期锡价偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "金瑞期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "沪锡：预计延续超跌修复走势",
-      "summary": "纳指涨1.09%、费城半导体指数反弹4.2%，带动AI硬件链情绪修复，预计今日沪锡延续超跌修复走势。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "银河期货",
-      "date": "2026-11-09",
+      "date": "2026-11-10",
       "stance": "bearish",
-      "title": "沪锡：整体承压运行",
-      "summary": "市场担忧AI基础设施扩张放缓，前期由AI驱动的行情大跃进阶段性告一段落，整体锡价承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沪锡：短期偏弱运行",
-      "summary": "宏观压制力度较大，美科技股大幅下跌拖累锡价，短期锡价偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "金瑞期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "沪锡：预计延续超跌修复走势",
-      "summary": "纳指涨1.09%、费城半导体指数反弹4.2%，带动AI硬件链情绪修复，预计今日沪锡延续超跌修复走势。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沪锡：整体承压运行",
-      "summary": "市场担忧AI基础设施扩张放缓，前期由AI驱动的行情大跃进阶段性告一段落，整体锡价承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沪锡：短期偏弱运行",
-      "summary": "宏观压制力度较大，美科技股大幅下跌拖累锡价，短期锡价偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "金瑞期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "沪锡：预计延续超跌修复走势",
-      "summary": "纳指涨1.09%、费城半导体指数反弹4.2%，带动AI硬件链情绪修复，预计今日沪锡延续超跌修复走势。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沪锡：整体承压运行",
-      "summary": "市场担忧AI基础设施扩张放缓，前期由AI驱动的行情大跃进阶段性告一段落，整体锡价承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沪锡：短期偏弱运行",
-      "summary": "宏观压制力度较大，美科技股大幅下跌拖累锡价，短期锡价偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "金瑞期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "沪锡：预计延续超跌修复走势",
-      "summary": "纳指涨1.09%、费城半导体指数反弹4.2%，带动AI硬件链情绪修复，预计今日沪锡延续超跌修复走势。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沪锡：整体承压运行",
-      "summary": "市场担忧AI基础设施扩张放缓，前期由AI驱动的行情大跃进阶段性告一段落，整体锡价承压运行。",
-      "url": "https://www.quheqihuo.com/news/202611094500758.html",
-      "source": "曲合网"
+      "title": "短期或超跌反弹，中期锡价仍承压",
+      "summary": "银河期货锡日报指出缅甸佤邦长期禁矿恢复缓慢形成供给刚性约束，上期所锡仓单继续去化；但AI基础设施扩张速度或放缓、传统旺季兑现不及预期，短期或超跌反弹、中期锡价仍承压运行。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=278c170278b4644bea99445e6dbbc9da",
+      "source": "慧博投研资讯"
     },
     {
       "institution": "南华期货",
@@ -3315,33 +1425,6 @@
       "source": "慧博投研资讯"
     },
     {
-      "institution": "首创期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "AI叙事转弱风险偏好下降 锡锌价格偏弱震荡（首创期货）",
-      "summary": "AI相关需求叙事转弱，算力金属估值溢价收敛，现货端下游转入消化库存，供应端缺乏新减量扰动，持空为主，下方支撑32万。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuuqw8748316.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "AI叙事转弱风险偏好下降，沪锡持空为主",
-      "summary": "首创期货表示，AI相关需求叙事转弱、算力金属估值溢价收敛，下游按需采购、需求跟进不及时；风险偏好大幅下降、技术面空头排列，持空为主，下方支撑32万。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuuqw8748316.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "AI叙事转弱风险偏好下降，沪锡持空为主",
-      "summary": "首创期货表示，AI相关需求叙事转弱、算力金属估值溢价收敛，下游按需采购、需求跟进不及时；风险偏好大幅下降、技术面空头排列，持空为主，下方支撑32万。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuuqw8748316.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "浙商期货",
       "date": "2026-11-06",
       "stance": "bearish",
@@ -3412,510 +1495,6 @@
       "summary": "五矿期货认为美国通胀偏强、政策转鹰叠加科技股调整使锡价集中释放估值溢价；供应最紧张阶段逐步过去但全球显性库存低位、缅甸复产缓慢约束下方，主力参考33—38万元宽幅震荡。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=a585ce73b43695c9ee3903f65a43c20a",
       "source": "慧博投研资讯"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡：11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美股科技股抛售、伦锡回落压制盘面，焊料开工下降、需求表现分化；低冶炼开工及库存减少提供支撑，短期偏弱宽幅震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "AI基础设施扩张放缓担忧升温，前期AI驱动行情阶段性告一段落；传统旺季需求兑现不及预期，锡价承压，尽管供应偏紧、库存去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "美伊冲突风险升温、美联储加息预期及AI需求叙事受挫压制宏观与终端需求；虽矿端扰动、库存下降支撑锡价，但需求冲击主导。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "【品种策略】锡:11月06日多家期货公司晨报观点汇总",
-      "summary": "半导体板块走弱拖累锡价、短期承压；但缅甸复产有限、再生锡开工低，供应偏紧且需求有韧性，限制下行空间。",
-      "url": "https://goodsfu.10jqka.com.cn/20261106/c681537323.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "混沌天成",
@@ -4518,42 +2097,6 @@
       "source": "首创期货/新浪网"
     },
     {
-      "institution": "银河期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "AI财报不及预期 锡价偏弱",
-      "summary": "AI财报不及预期引发担忧，锡价偏弱；科技股AI叙事降温、费城半导体指数重挫叠加Anthropic和OpenAI利空，市场情绪较弱，预计锡价延续偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "金瑞期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "美股科技股AI叙事降温 锡价偏弱震荡",
-      "summary": "美股科技股AI叙事降温、费城半导体指数重挫，叠加Anthropic和OpenAI再传利空，市场情绪较弱，预计锡价延续偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "宏观压制较大 锡价偏弱运行",
-      "summary": "宏观压制力度较大，谷歌三季报财务数据全面不及预期加剧市场对AI需求的担忧，美科技股大幅下跌拖累锡价，短期锡价偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "缅甸锡矿复产缓慢 低库存托底但难走单边",
-      "summary": "缅甸锡矿复产缓慢、全球显性库存低位形成支撑；但传统焊料旺季收尾、下游现货成交清淡，短期实体需求拉动不足，低库存托底但难走单边。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "首创期货",
       "date": "2026-11-02",
       "stance": "neutral",
@@ -4570,42 +2113,6 @@
       "summary": "AI融资成本担忧扰动、矿端加工费下降，锡价宽幅震荡；宏观与科技情绪主导下低库存托底但难走单边。",
       "url": "https://m.cngold.org/futures/xw10853988.html",
       "source": "金投网"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "AI财报不及预期 锡价偏弱",
-      "summary": "AI财报不及预期引发担忧，锡价偏弱；科技股AI叙事降温、费城半导体指数重挫叠加Anthropic和OpenAI利空，市场情绪较弱，预计锡价延续偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "金瑞期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "美股科技股AI叙事降温 锡价偏弱震荡",
-      "summary": "美股科技股AI叙事降温、费城半导体指数重挫，叠加Anthropic和OpenAI再传利空，市场情绪较弱，预计锡价延续偏弱震荡。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "东吴期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "宏观压制较大 锡价偏弱运行",
-      "summary": "宏观压制力度较大，谷歌三季报财务数据全面不及预期加剧市场对AI需求的担忧，美科技股大幅下跌拖累锡价，短期锡价偏弱运行。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "缅甸锡矿复产缓慢 低库存托底但难走单边",
-      "summary": "缅甸锡矿复产缓慢、全球显性库存低位形成支撑；但传统焊料旺季收尾、下游现货成交清淡，短期实体需求拉动不足，低库存托底但难走单边。",
-      "url": "https://www.quheqihuo.com/news/202611024499447.html",
-      "source": "曲合网"
     },
     {
       "institution": "首创期货",
@@ -4653,15 +2160,6 @@
       "source": "一德期货/网易财经"
     },
     {
-      "institution": "一德期货（张圣涵）",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温，沪锡行情走到哪一步了（一德期货）",
-      "summary": "真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感品种；短线不追多，观望或轻仓偏空，沪锡参考35-38万/吨区间。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "一德期货",
       "date": "2026-11-02",
       "stance": "bearish",
@@ -4680,42 +2178,6 @@
       "source": "新浪财经/网易"
     },
     {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温，不追多轻仓偏空",
-      "summary": "一德期货认为真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感品种，估值溢价率先削弱；短线不追多、以观望或轻仓偏空对待，主力参考35—38万/吨。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温，不追多轻仓偏空",
-      "summary": "一德期货认为真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感品种，估值溢价率先削弱；短线不追多、以观望或轻仓偏空对待，主力参考35—38万/吨。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温，不追多轻仓偏空",
-      "summary": "一德期货认为真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感品种，估值溢价率先削弱；短线不追多、以观望或轻仓偏空对待，主力参考35—38万/吨。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温，不追多轻仓偏空",
-      "summary": "一德期货认为真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感品种，估值溢价率先削弱；短线不追多、以观望或轻仓偏空对待，主力参考35—38万/吨。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "中邮证券",
       "date": "2026-11-02",
       "stance": "bullish",
@@ -4732,114 +2194,6 @@
       "summary": "锡价大跌至36万元/吨水平，市场对供需预期偏悲观；低库存及矿端趋紧提供基本面支撑，短期锡价将维持弱势，建议逢低布局。",
       "url": "https://field.10jqka.com.cn/20261102/c681350661.shtml",
       "source": "同花顺行业频道"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "一德期货",
-      "date": "2026-11-02",
-      "stance": "bearish",
-      "title": "算力叙事降温,沪锡行情走到哪一步了?",
-      "summary": "有色金属分析师张圣涵认为现货端未崩溃，真正被重新定价的是远期需求溢价，锡是AI叙事中波动最敏感的有色品种；短线不追多、以观望或轻仓偏空对待，沪锡主力参考35-38万元/吨，中线多单需等科技股企稳与AI资本开支指引不再下修。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-02/doc-inixiuev0417105.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "一德期货",
@@ -4895,15 +2249,6 @@
       "source": "华泰期货/慧博投研资讯"
     },
     {
-      "institution": "浙商期货",
-      "date": "2026-11-01",
-      "stance": "bearish",
-      "title": "科技财报不及预期 锡需求预期主导估值下修",
-      "summary": "美联储决议偏鹰加科技巨头财报集体不及预期，AI资本开支超标与回报存疑令电子焊料需求预期降温，沪锡与芯片股共振下跌；内外库存首次转增、back结构收敛弱化支撑，短期偏弱震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c33b2d67ad0c1d15b338606f2d0d1232",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-11-01",
       "stance": "bullish",
@@ -4911,15 +2256,6 @@
       "summary": "锡供应端约束仍存使底部支撑不断强化且中枢上移，佤邦矿洞抽水设备问题致产量提升延后、印尼RKAB审批调整使精炼锡供应预期趋紧；云锡逐步复产后精锡开工回升但库存去化暂缓限制上方高度，预计震荡偏强。",
       "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
       "source": "中信期货/同花顺"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-01",
-      "stance": "bearish",
-      "title": "科技财报不及预期 锡需求预期主导估值下修",
-      "summary": "美联储决议偏鹰加科技巨头财报集体不及预期，AI资本开支超标与回报存疑令电子焊料需求预期降温，沪锡与芯片股共振下跌；内外库存首次转增、back结构收敛弱化支撑，短期偏弱震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c33b2d67ad0c1d15b338606f2d0d1232",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "中信期货",
@@ -5037,6 +2373,24 @@
       "summary": "消费有季节性转弱预期但总体未明显转弱，低库存支撑，短期锡价或有反复，操作上建议待宏观改善后做反弹。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=48121ffe03ca1aa97b9bea1e4f2802a4",
       "source": "新湖期货/慧博"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "科技财报不及预期 锡需求预期主导估值下修",
+      "summary": "美联储决议偏鹰加科技巨头财报集体不及预期，AI资本开支超标与回报存疑令电子焊料需求预期降温，沪锡与芯片股共振下跌；内外库存首次转增、back结构收敛弱化支撑，短期偏弱震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c33b2d67ad0c1d15b338606f2d0d1232",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "浙商期货",
+      "date": "2026-11-01",
+      "stance": "bearish",
+      "title": "科技财报不及预期 锡需求预期主导估值下修",
+      "summary": "美联储决议偏鹰加科技巨头财报集体不及预期，AI资本开支超标与回报存疑令电子焊料需求预期降温，沪锡与芯片股共振下跌；内外库存首次转增、back结构收敛弱化支撑，短期偏弱震荡。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c33b2d67ad0c1d15b338606f2d0d1232",
+      "source": "慧博投研资讯"
     },
     {
       "institution": "华泰期货",
@@ -5306,51 +2660,6 @@
       "title": "锡周报：宽幅震荡，上方受基本面压制，暂观望",
       "summary": "本周沪锡宽幅震荡受有色板块共振带动，但美国PPI及核心CPI偏强令紧缩担忧升温；现货升水收窄、社会及期货库存明显累积、冶炼开工率仍居高位，基本面整体偏宽松，预计短期以宽幅震荡为主，上方空间受基本面压制，建议暂观望。",
       "url": "https://fxbaogao.com/detail/5693498"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-07-15",
-      "stance": "bullish",
-      "title": "锡季度报告：紧平衡底色不变 纷扰中等待方向（中信期货）",
-      "summary": "预计2026年国内精锡缺口0.33万吨、全球0.48万吨，紧平衡格局；四季度沪锡运行区间37-42万元/吨，建议波段区间操作。来源为季度报告，日期为推断。",
-      "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?reportid=844139187966&symbol=sh000001",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-06-15",
-      "stance": "neutral",
-      "title": "算力金属止跌回涨（长江期货）",
-      "summary": "锡矿供应偏紧，下游消费电子和光伏消费维持刚需，新能源汽车消费偏强；宏观鹰派升温，锡价具有支撑，关注供应复产与需求回暖。来源为6月观点，日期为推断。",
-      "url": "https://finance.sina.cn/2026-06-15/detail-inicpewp4875904.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-06-15",
-      "stance": "bullish",
-      "title": "算力金属止跌回涨（五矿期货）",
-      "summary": "锡供需整体维持平衡，需求端提供底部支撑，供给端边际扰动与宏观变化主导走势，近期供给扰动未缓解、锡价整体存在反弹动能。来源为6月观点，日期为推断。",
-      "url": "https://finance.sina.cn/2026-06-15/detail-inicpewp4875904.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-05-07",
-      "stance": "bullish",
-      "title": "地缘供给双扰动，锡价狂飙创近两月新高（新湖期货）",
-      "summary": "锡消费整体具韧性，AI与储能等新兴领域提供增量，矿端供应恢复缓慢、加工费低位、库存去化，基本面总体偏强，中长期中枢有望维持高位。来源为5月观点，日期为推断。",
-      "url": "https://finance.sina.cn/2026-05-07/detail-inhxatfc4954376.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货（刘雨萱）",
-      "date": "2026-05-07",
-      "stance": "bearish",
-      "title": "地缘供给双扰动，锡价狂飙（国泰君安期货）",
-      "summary": "需重点防范AI泡沫，当前半导体板块估值处历史高位、存在情绪溢价，一旦AI硬件订单兑现不及预期，锡需求增速预期将修正、面临回吐压力。来源为5月观点，日期为推断。",
-      "url": "https://finance.sina.cn/2026-05-07/detail-inhxatfc4954376.d.html",
-      "source": "新浪财经"
     },
     {
       "institution": "国泰君安期货",

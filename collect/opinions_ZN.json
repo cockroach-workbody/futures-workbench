@@ -1,7 +1,7 @@
 {
   "code": "ZN",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 三个皮匠报告 / 发现报告/南华期货 / 叩富问财 / 同花顺期货通 / 同花顺股票/申银万国期货 / 微信公众号/佛山金控期货 / 微信公众号/国投期货 / 慧博投研资讯 / 慧博投研资讯/中信期货 / 慧博投研资讯/国投期货 / 慧博投研资讯/方正中期期货 / 新浪财经 / 新浪财经/五矿期货 / 新浪财经/国泰君安期货 / 曲合网 / 迈博汇金/大同证券 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 三个皮匠报告 / 上海有色金属交易中心 / 东方财富期货 / 交易可查 / 发现报告/南华期货 / 叩富问财 / 同花顺 / 同花顺期货通 / 同花顺股票/申银万国期货 / 同花顺财经 / 微信公众号/佛山金控期货 / 微信公众号/国投期货 / 微信公众号（盘前Pro） / 慧博投研资讯 / 慧博投研资讯/中信期货 / 慧博投研资讯/国投期货 / 慧博投研资讯/方正中期期货 / 新浪财经 / 新浪财经/五矿期货 / 新浪财经/国泰君安期货 / 曲合网 / 迈博汇金/大同证券 + 多源保留",
   "views": [
     {
       "institution": "五矿期货",
@@ -139,6 +139,96 @@
       "source": "微信公众号/佛山金控期货"
     },
     {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "有色金属早报",
+      "summary": "锌精矿国产TC止跌企稳、进口TC延续下滑，锌冶炼厂利润承压减产，初端企业开工率维持弱势，锌锭出口窗口开启、国内锌锭社会库存延续去库；11月26日消息，Nyrstar宣布旗下荷兰Budel冶炼厂因持续亏损将自11月30日起停止锌生产。近期商品与权益市场情绪转暖，锌价跌至技术面支撑位附近，部分获利空头离场带来反弹，锌价或将迎来短线冲高。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849688980142/index.phtml",
+      "source": "新浪财经/五矿期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "国投期货数智播报·晨间策略 12月4日",
+      "summary": "权益市场继续修复、美元指数涨破105、宏观层面多空并存等待非农指引；周四SMM锌社会库存环比下滑0.8万吨至15.15万吨、年内炼厂锌锭实际产出同比下滑叠加锌锭出口带动、国内锌锭过剩幅度持续收窄；LME锌投资基金净多持仓大幅下滑、0-3个月现货升水明显下调。本轮沪锌高位回调17.5%跌势充分、短期不看进一步回落，矿端紧缺未见明显缓解、沪锌短线2.3万元一线存强支撑，暂看震荡、区间2.3-2.45万元/吨。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTcxNDUwMQ==&mid=2650264930&idx=1&sn=bf032a317e69567f7f1e81f2a6624d3d&chksm=bfcf244702db07dc10736e7a4722762e4360b51e3c522f7bb659979541af8ada6700b747a7b8#rd",
+      "source": "微信公众号/国投期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "锌:区间震荡。锌价维持区间震荡格局。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "申万期货早间评论-20261204",
+      "summary": "夜盘锌主力合约收低0.15%；锌精矿加工费持续低位、精矿供应阶段性紧张，国家统计局数据显示国内锌冶炼产量月度小幅下降，中钢协统计的镀锌板库存总体高位；基建投资累计增速负增长、汽车产销和地产负增长、家电排产微降。随着近期锌价快速回落、市场悲观情绪得到释放，锌价可能阶段性企稳，建议关注美元、冶炼产量和下游需求等变化。",
+      "url": "https://stock.10jqka.com.cn/20261204/c682529756.shtml",
+      "source": "同花顺股票/申银万国期货"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "观点精粹:避险情绪抬升金属价格",
+      "summary": "供应端紧缺仍对价格有支撑，美联储连续加息预期仍为市场主线，等待美国非农数据，短期内锌价反弹有限，周度观点为震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
+      "source": "微信公众号/佛山金控期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "盘前Pro丨行情早知道",
+      "summary": "张世骄（Z0023261）策略观点：锌精矿国产TC止跌企稳，锌精矿进口TC延续下滑，锌冶炼厂利润承压减产；初端企业开工率维持弱势，锌锭出口窗口开启，国内锌锭社会库存延续去库。 上期所锌锭期货库存录得4.05万吨，LME锌锭库存录得14.23万吨。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578747&idx=2&sn=1d6939a5b62efec873ed249b782e1779",
+      "source": "微信公众号（盘前Pro）"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "国内库存减少，短期锌价震荡反弹，可轻仓试多；天津地区下游陆续提出前期点价货物，地区库存继续下滑；广东到货有限库存微减；上海小幅累库；现货市场成交疲软，华东、宁波、广东、天津升水走差或成交一般，限制反弹空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "低加工费与海外冶炼停产构成供应约束，社库下降、下游开工回升提供承接；现货升水连续回落，价格上行缺少现货端配合；短期维持震荡整理，向上突破需现货接货与冶炼减量配合。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "锌矿偏紧，进口矿TC继续下降，国内锌锭产量连续6个月同比为负；下游补库、社会库存和LME库存去化，现货维持升水；宏观逆风限制估值，调整结束仍需右侧信号。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "锌精矿加工费持续低位，精矿供应阶段性紧张；国内锌冶炼产量月度小幅下降；镀锌板库存总体高位；基建投资累计增速负增长，汽车产销和地产负增长，家电排产微降；近期锌价快速回落，市场悲观情绪得到释放，锌价可能阶段性企稳。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
       "institution": "国泰君安期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -155,6 +245,33 @@
       "summary": "锌:等待驱动。锌价短期缺乏明确驱动，维持震荡整理。",
       "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
       "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "锌:等待驱动。锌价短期缺乏明确驱动，维持震荡整理。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "有色金属早报",
+      "summary": "五矿期货策略观点：锌精矿国产TC止跌企稳，锌精矿进口TC延续下滑，锌冶炼厂利润承压减产；初端企业开工率维持弱势，锌锭出口窗口开启，国内锌锭社会库存延续去库。11月26日Nyrstar宣布旗下荷兰Budel冶炼厂因持续亏损将自11月30日起停止锌生产。锌价跌至技术面支撑位附近，部分获利空头离场带来反弹，锌价或将迎来短线冲高。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849601128536/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "新浪期货研报",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "有色金属日报",
+      "summary": "研报观点：权益市场修复，市场空头氛围减弱，空头继续减仓。本轮沪锌高位回调幅度17.5%，跌势充分，短期不看沪锌进一步回落。矿端紧缺未见明显缓解，沪锌短线在2.3万一线存强支撑。12月联储会议临近，资金观望等待新驱动中，暂看震荡，价格区间暂看2.3-2.45万元/吨。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849580869796/index.phtml",
+      "source": "新浪财经"
     },
     {
       "institution": "中信期货",
@@ -193,6 +310,69 @@
       "source": "慧博投研资讯/国投期货"
     },
     {
+      "institution": "中信期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "有色每日报告:悲观情绪缓解,基本金属有望震荡回升-261202",
+      "summary": "锌观点:海外冶炼厂突发减产,锌价止跌反弹。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b9e6a2084f9c41d2b858ddfedecdb39f",
+      "source": "慧博投研资讯/中信期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "国投期货-有色金属日报-261202",
+      "summary": "权益市场修复、市场空头氛围减弱、空头继续减仓；本轮沪锌高位回调幅度17.5%，接近2024年12月-2025年4月矿冶矛盾缓解和结构性错配修复后的17.8%跌幅、跌势充分，短期不看沪锌进一步回落；矿端紧缺未见明显缓解，沪锌短线在2.3万元一线存强支撑；12月联储会议临近、资金观望等待新驱动中，暂看震荡，价格区间暂看2.3-2.45万元/吨。",
+      "url": "https://www.hibor.com.cn/data/8ae197fffac460b75df90da0ecaaaabc.html",
+      "source": "慧博投研资讯/国投期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "国泰君安期货商品研究晨报观点：锌——横盘震荡，等待催化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849519420239/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "新浪财经",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "沪铅订单偏弱采购清淡 沪锌短期震荡反弹为主",
+      "summary": "观点：截至本周一（11月30日），SMM七地锌锭库存总量为15.56万吨，较11月23日减少1万吨，较11月26日减少0.39万吨，国内库存减少。天津地区终端企业前期低价采买较多，周末不断提货带动库存明显减少。操作上，短期锌价震荡反弹，可轻仓试多。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-02/detail-inkatrpk9545887.d.html",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "曲合网",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "12月2日商品期货早间看盘",
+      "summary": "曲合期货统计的国内商品期货研报观点汇总表显示：沪锌，期货公司操作建议为“观望或短差操作”，日K线趋势为“低位震荡”。",
+      "url": "https://www.quheqihuo.com/news/202612024505132.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "曲合网",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "中美经贸摩擦持续 美国制造业PMI超预期",
+      "summary": "品种观点：锌——昨日伦锌震荡运行收报3580美元跌1%。目前冶炼厂综合回收已处于亏损状态，国内部分企业12月延长检修及加大降负荷，叠加欧洲炼厂停运，供应削减幅度较大；近期美国就业及通胀数据令市场对12月美联储加息概率推升。投资策略：下游可考虑逢低补库。",
+      "url": "https://www.quheqihuo.com/news/202612024505128.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "有色/贵金属 | 多晶硅:双硅区间震荡 关注12月多晶硅排产情况",
+      "summary": "研报观点：锌精矿加工费持续低位，精矿供应阶段性紧张；随着近期锌价快速回落，市场悲观情绪得到释放，锌价可能阶段性企稳。关注美元、冶炼产量和下游需求等变化。",
+      "url": "https://futures.eastmoney.com/a/202612023944920812.html",
+      "source": "东方财富期货"
+    },
+    {
       "institution": "南华期货",
       "date": "2026-12-01",
       "stance": "bullish",
@@ -227,6 +407,60 @@
       "summary": "锌受益海外冶炼减产，但国内淡季与远期矿增预期限制高度，观望。",
       "url": "http://m.microbell.com/wap_detail.aspx?id=5af9e8ca5146d7bd7f80e75ed179258f",
       "source": "迈博汇金/大同证券"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "南华期货丨期市早餐2026.12.01",
+      "summary": "锌价受海外供应扰动延续、现货升水抬升，短期震荡偏强。",
+      "url": "https://www.fxbaogao.com/detail/5923657",
+      "source": "发现报告/南华期货"
+    },
+    {
+      "institution": "大同证券",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "有色金属行业周报:紧缩定价边际钝化,供给刚性与政策催化主导",
+      "summary": "锌受益海外冶炼减产，但国内淡季与远期矿增预期限制高度，观望。",
+      "url": "http://m.microbell.com/wap_detail.aspx?id=5af9e8ca5146d7bd7f80e75ed179258f",
+      "source": "迈博汇金/大同证券"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "申银万国期货早评20261201",
+      "summary": "申银万国期货早评：夜盘锌主力合约收低1.14%。锌精矿加工费持续低位，精矿供应阶段性紧张；国家统计局国内锌冶炼产量月度小幅下降，中钢协统计的镀锌板库存总体高位。随着近期锌价快速回落，市场悲观情绪得到释放，锌价可能阶段性企稳。建议关注美元、冶炼产量和下游需求等变化。",
+      "url": "https://info.smechina.com.cn/n/129016.html",
+      "source": "上海有色金属交易中心"
+    },
+    {
+      "institution": "同花顺财经",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "空头减仓止盈,多晶硅触底反弹",
+      "summary": "锌品种观点：昨日伦锌震荡走高，收报3617美元，涨幅1.5%，LME back维持120美元高位。目前冶炼厂综合回收已处于亏损状态，欧洲炼厂宣布关闭，令锌价受到提振。由于品种现实与远期平衡存在分歧，短期看由欧洲炼厂停运所带来的锌价反弹或将持续，下游可考虑适当补库。",
+      "url": "https://news.10jqka.com.cn/20261201/c682387336.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "新浪期货研报",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "晨会观点",
+      "summary": "研报观点：消息面上，荷兰布德尔锌冶炼厂将停产，西方锌供应面临新压力，消息本身利多。供应端TC价格负值再度加大，欧洲Nyrstar宣布停产，供应端紧张向冶炼端转移；需求端镀锌周度产量维持近五年同比最低位，叠加库存累增，需求偏弱。潜在利多押注点在于现货TC不断创新低，12月谈判长单TC偏低可能导致冶炼大幅减产。建议在12月初建立少量多单。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849629056218/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-30",
+      "stance": "neutral",
+      "title": "方正中期期货-锌铅日度策略报告-261130",
+      "summary": "美元延续强势格局，欧洲炼厂关闭提振有所消化，有色反弹修复后普现减仓整理、谨慎观望；近期价格下跌锌逢低采购增加、国内现货到货与采购并存、窄降库延续，LME锌库存降575至142475吨、注销仓单占比3.76%、现货升水偏强运行；锌价整理，下方关注支撑23000-23200元、上方暂关注24400-24600元压力，宏观压力因素继续脉冲影响。",
+      "url": "https://www.hibor.com.cn/data/9b4048ac20299448e6a21a27d4f02526.html",
+      "source": "慧博投研资讯/方正中期期货"
     },
     {
       "institution": "方正中期期货",
@@ -256,6 +490,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E6%B2%AA%E9%94%8C"
     },
     {
+      "institution": "紫金天风",
+      "date": "2026-11-27",
+      "stance": "bullish",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "宏观利空边际衰减，前期累积的宏观担忧集中兑现后，市场或进入情绪与预期修复窗口，超跌反弹弹性值得重视；锌价下行倒逼炼厂调整生产曲线，炼厂亏损扩大，供应端柔性收缩是核心看点；加工费低位企稳且处于长单谈判窗口，短期矿企让利、TC松动概率偏低；10月锌锭出口超预期，11月国内超预期去库，表需环比修复、同比降幅收窄；短期具备反弹空间，建议关注03/04合约逢多机会；中长期倾向锌价或于明年2-3月寻底。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
       "institution": "长江期货",
       "date": "2026-11-23",
       "stance": "neutral",
@@ -265,13 +508,13 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C"
     },
     {
-      "institution": "国投期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "有色金属日报：沪锌向下寻找新的支撑",
-      "summary": "国投期货表示，盘面宏观定价、通胀粘性支撑强美元使锌价走弱，沪锌均线死叉下方仍有空间；炼厂复产但产出不及预期、旺季临近尾声需求转弱，高成本与弱需求博弈下向下寻找新支撑。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
+      "institution": "长江期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "矿端紧缺延续，国产和进口锌精矿加工费深度倒挂，冶炼亏损加大，部分炼厂检修控产；传统淡季特征显现，华北环保扰动，镀锌开工边际承压，压铸与氧化锌拖累，终端刚需采购；国内锌锭库存延续去化，低价点价和出口分流，但终端主动补库有限；宏观风险扰动加剧，预计锌价偏弱震荡，建议区间交易。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
     },
     {
       "institution": "迈科期货",
@@ -283,15 +526,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "国投期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "有色金属日报：沪锌向下寻找新的支撑",
-      "summary": "国投期货表示，盘面宏观定价、通胀粘性支撑强美元使锌价走弱，沪锌均线死叉下方仍有空间；炼厂复产但产出不及预期、旺季临近尾声需求转弱，高成本与弱需求博弈下向下寻找新支撑。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848262688448/index.phtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "迈科期货",
       "date": "2026-11-17",
       "stance": "neutral",
@@ -301,24 +535,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报：美国10月通胀超预期，金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报：美国10月通胀超预期，金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
       "institution": "广发期货",
       "date": "2026-11-17",
       "stance": "neutral",
@@ -334,258 +550,6 @@
       "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
       "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
       "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "锌:两地库存去化 现货维持升水结构",
-      "summary": "当前锌估值下行、库存去化后整体供需基本面有所好转，但美联储货币紧缩预期仍限制金属估值，调整行情结束或仍需等待右侧积极信号；待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611174502240.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "百川盈孚",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "行业研究周报:美国10月通胀超预期,金属价格承压",
-      "summary": "宏观压力叠加下游补库不足，锌价震荡偏弱；美国就业韧性超预期、美联储鹰派发声重估通胀粘性与加息预期，美元与美债收益率走强抬升持有成本，关注25000关口支撑。",
-      "url": "https://finance.sina.cn/2026-11-17/detail-iniyzhhm2291934.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有色金属日报：沪锌降波调整看待",
-      "summary": "沪锌均线死叉、跌破2.5万，趋势走弱，炼厂复产不及预期、旺季临近尾声需求转弱，高成本和弱需求博弈，降波调整看待，关注多近空远套期机会。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848143050060/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有色金属日报：沪锌降波调整看待",
-      "summary": "沪锌均线死叉、跌破2.5万，趋势走弱，炼厂复产不及预期、旺季临近尾声需求转弱，高成本和弱需求博弈，降波调整看待，关注多近空远套期机会。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848143050060/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有色金属日报：沪锌降波调整看待",
-      "summary": "沪锌均线死叉、跌破2.5万，趋势走弱，炼厂复产不及预期、旺季临近尾声需求转弱，高成本和弱需求博弈，降波调整看待，关注多近空远套期机会。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848143050060/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "有色金属日报：沪锌降波调整看待",
-      "summary": "沪锌均线死叉、跌破2.5万，趋势走弱，炼厂复产不及预期、旺季临近尾声需求转弱，高成本和弱需求博弈，降波调整看待，关注多近空远套期机会。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848143050060/index.phtml",
       "source": "新浪财经"
     },
     {
@@ -605,42 +569,6 @@
       "summary": "正信期货表示，宏观压力下锌价震荡偏弱运行；美国CPI超预期后加息25bp完全定价、美元站稳103上方，对锌金融属性压制未见松动。",
       "url": "https://www.smm.cn/report/detail/6648",
       "source": "上海有色网"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "基本面好转，待企稳后轻仓试多",
-      "summary": "广发期货周敏波认为锌矿偏紧传导至锌锭端、10月产量同比降12.27%，库存去化后供需基本面好转；但紧缩预期限制估值，建议待调整企稳后轻仓试多，主力参考24500—26500。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848142315066/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "基本面好转，待企稳后轻仓试多",
-      "summary": "广发期货周敏波认为锌矿偏紧传导至锌锭端、10月产量同比降12.27%，库存去化后供需基本面好转；但紧缩预期限制估值，建议待调整企稳后轻仓试多，主力参考24500—26500。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848142315066/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "基本面好转，待企稳后轻仓试多",
-      "summary": "广发期货周敏波认为锌矿偏紧传导至锌锭端、10月产量同比降12.27%，库存去化后供需基本面好转；但紧缩预期限制估值，建议待调整企稳后轻仓试多，主力参考24500—26500。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848142315066/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "基本面好转，待企稳后轻仓试多",
-      "summary": "广发期货周敏波认为锌矿偏紧传导至锌锭端、10月产量同比降12.27%，库存去化后供需基本面好转；但紧缩预期限制估值，建议待调整企稳后轻仓试多，主力参考24500—26500。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848142315066/index.phtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中信期货",
@@ -669,15 +597,6 @@
       "source": "发现报告"
     },
     {
-      "institution": "招商期货",
-      "date": "2026-11-15",
-      "stance": "bearish",
-      "title": "基本金属铅锌周报：矿紧费低锌价偏弱",
-      "summary": "招商期货表示，加工费低位对价格底部支撑较强，但11月冶炼厂产量环比改善、社库有累库预期，北方采暖季环保限产使镀锌压铸开工走弱，叠加美联储鹰派信号强化加息预期，预计锌价短期弱势运行，操作建议观望。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7db528175522369de890180a345cb524",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "华西证券",
       "date": "2026-11-15",
       "stance": "neutral",
@@ -685,15 +604,6 @@
       "summary": "华西证券表示，矿端加工费继续走低显示冶炼原料采购条件仍紧，但精矿约束没有推动锌价独立走强；美国CPI超预期及美元上行构成金融端压力，内外去库延续，库存下降对现货形成支撑。",
       "url": "https://t.10jqka.com.cn/pid_725535675.shtml",
       "source": "同花顺投顾平台"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-15",
-      "stance": "bearish",
-      "title": "基本金属铅锌周报：矿紧费低锌价偏弱",
-      "summary": "招商期货表示，加工费低位对价格底部支撑较强，但11月冶炼厂产量环比改善、社库有累库预期，北方采暖季环保限产使镀锌压铸开工走弱，叠加美联储鹰派信号强化加息预期，预计锌价短期弱势运行，操作建议观望。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=7db528175522369de890180a345cb524",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "华西证券",
@@ -712,132 +622,6 @@
       "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
       "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-15",
-      "stance": "bullish",
-      "title": "信达期货-沪锌周报:基差走强沪锌偏多对待-261115",
-      "summary": "加工费全面负值、产量同比降一成二、三地连续去库、基差走扩四条同时成立，维持偏多但性质从涨得动变为跌不深；操作上回调买入、不追反弹，24600-24800元分批布局多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=35e416f256fdb2b367a1b1ad42fee189",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "消费向传统淡季转变，向上驱动缺乏支撑",
-      "summary": "华泰期货认为美国CPI高于预期令12月加息概率提升至100%，宏观压力依旧；矿端供应紧张矛盾短期难缓和、冶炼亏损扩大使减产概率增加，但消费端向传统淡季转变、下游开工率环比回落，难以给予锌价向上驱动。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-13/doc-iniypzqm3762421.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "消费端向传统淡季转变 沪锌期货向上驱动缺乏支撑（华泰期货）",
-      "summary": "矿端供应紧张矛盾短期难缓和，冶炼亏损扩大使减产概率增加，但消费转向传统淡季、下游开工回落，难给锌价向上驱动，基本面底部有支撑。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-13/doc-iniypzqm3762421.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "华泰期货",
@@ -874,132 +658,6 @@
       "summary": "银河期货袁正表示，冶炼成本对锌价有一定支撑但消费走弱拖累上行，预计锌价围绕24800-26000元/吨宽幅震荡；中长期基本面或转为过剩，建议逢高26000-27000一线布局远月空单。",
       "url": "http://mp.weixin.qq.com/s?__biz=MzkzNDcyMDA0OQ==&mid=2247521118&idx=7&sn=756ba362638d4690d76be9abf838061d",
       "source": "微信公众平台（银河期货）"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续，主力参考24500—26000元/吨",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续，主力参考24500—26000元/吨",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "【收评】沪锌日内下跌1.44% 机构称锌价偏弱震荡延续",
-      "summary": "矿紧、亏损与补库托底，宏观强美元、海外升水回落制约反弹，整体未改偏弱基调，短线考验区间下沿，主力参考24500-26000元/吨。",
-      "url": "https://goodsfu.10jqka.com.cn/20261113/c681796105.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "广州期货",
@@ -1020,6 +678,42 @@
       "source": "东方财富"
     },
     {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高成本与弱需求博弈，BACK或逐步走强",
+      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
+      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
+      "source": "恒讯通网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高成本与弱需求博弈，BACK或逐步走强",
+      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
+      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
+      "source": "恒讯通网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高成本与弱需求博弈，BACK或逐步走强",
+      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
+      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
+      "source": "恒讯通网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-12",
+      "stance": "neutral",
+      "title": "高成本与弱需求博弈，BACK或逐步走强",
+      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
+      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
+      "source": "恒讯通网"
+    },
+    {
       "institution": "瑞达期货",
       "date": "2026-11-12",
       "stance": "neutral",
@@ -1038,42 +732,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "国投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "高成本与弱需求博弈，BACK或逐步走强",
-      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
-      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
-      "source": "恒讯通网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "高成本与弱需求博弈，BACK或逐步走强",
-      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
-      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
-      "source": "恒讯通网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "高成本与弱需求博弈，BACK或逐步走强",
-      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
-      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
-      "source": "恒讯通网"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "高成本与弱需求博弈，BACK或逐步走强",
-      "summary": "国投期货认为炼厂复产但产出不及预期、需求转弱、海外需求边际下滑，高成本与弱需求博弈下沪锌降波调整；持续出口交仓后上期所库存已低于LME，后市BACK或逐步走强。",
-      "url": "http://m.fshxt.com/?id=220457&m=article&s=view",
-      "source": "恒讯通网"
-    },
-    {
       "institution": "广州期货",
       "date": "2026-11-11",
       "stance": "bearish",
@@ -1543,57 +1201,21 @@
     },
     {
       "institution": "银河期货",
-      "date": "2026-11-10",
+      "date": "2026-11-11",
       "stance": "neutral",
-      "title": "宽幅震荡，区间高抛低吸",
-      "summary": "银河期货锌日报认为国内冶炼厂成本对锌价仍有支撑，但消费转弱拖累上行；受海外宏观因素影响锌价宽幅震荡，区间内可尝试高抛低吸，参考24800-26000元/吨，中长期逢高可布局远月空单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a2afe269643408bf9b71d13857e13db6",
-      "source": "慧博投研资讯"
+      "title": "【品种策略】锌:11月11日多家期货公司晨报观点汇总",
+      "summary": "国内冶炼成本有支撑，但消费转弱、库存增加及海外宏观扰动使锌价宽幅震荡，参考24800-26000高抛低吸；中长期基本面转弱下逢高布局远月空单。",
+      "url": "https://licai.cofool.com/user/guide_view_3529680.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-11-10",
+      "institution": "混沌天成研究",
+      "date": "2026-11-11",
       "stance": "neutral",
-      "title": "锌：下游逢低补库 两地库存去化（广发期货）",
-      "summary": "全球锌锭库存分布错配缓和后供需好转，但宏观高利率限制估值，待调整企稳后轻仓试多，主力参考24500-26500。",
-      "url": "https://www.quheqihuo.com/news/202611104500988.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "锌:多重宏观利空压制锌价,宏观面和基本面共振偏弱-261109",
-      "summary": "加工费低位、矿紧难解;国内炼厂11月或环比增产3万吨;下游开工走低、消费疲软;宏观利空继续压制,短期震荡偏弱,沪锌参考24500-26000元/吨。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a7fea3dfb50bd6c6a21d37f76b82a190",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "锌:多重宏观利空压制锌价,宏观面和基本面共振偏弱-261109",
-      "summary": "加工费低位、矿紧难解;国内炼厂11月或环比增产3万吨;下游开工走低、消费疲软;宏观利空继续压制,短期震荡偏弱,沪锌参考24500-26000元/吨。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a7fea3dfb50bd6c6a21d37f76b82a190",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "锌:多重宏观利空压制锌价,宏观面和基本面共振偏弱-261109",
-      "summary": "加工费低位、矿紧难解;国内炼厂11月或环比增产3万吨;下游开工走低、消费疲软;宏观利空继续压制,短期震荡偏弱,沪锌参考24500-26000元/吨。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a7fea3dfb50bd6c6a21d37f76b82a190",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "锌：宏观主导下锌价或宽幅震荡（银河期货）",
-      "summary": "国内冶炼厂成本对锌价仍有支撑，但消费转弱拖累上行；受海外宏观影响宽幅震荡，区间高抛低吸参考24800-26000元/吨。",
-      "url": "https://m.hibor.net/wap_detail.aspx?id=6c1a1e3a5776b0b2aaae6ffec980dc7e",
-      "source": "慧博投研资讯"
+      "title": "【品种策略】锌:11月11日多家期货公司晨报观点汇总",
+      "summary": "美CPI超预期、美联储年内加息预期压制宏观；8-9月精锌出口放量，国内库存降至16万吨，LME库存中性但再去库，挤仓风险仍存，短期偏弱震荡。",
+      "url": "https://licai.cofool.com/user/guide_view_3529680.html",
+      "source": "叩富问财"
     },
     {
       "institution": "信达期货",
@@ -1677,15 +1299,6 @@
       "source": "叩富问财"
     },
     {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "宏观主导下锌价或宽幅震荡",
-      "summary": "冶炼成本有支撑但消费转弱拖累上行，受海外宏观影响锌价宽幅震荡，区间24800-26000高抛低吸，中长期逢高布局远月空单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6c1a1e3a5776b0b2aaae6ffec980dc7e",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "信达期货",
       "date": "2026-11-09",
       "stance": "bullish",
@@ -1767,15 +1380,6 @@
       "source": "叩富问财"
     },
     {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "宏观主导下锌价或宽幅震荡",
-      "summary": "冶炼成本有支撑但消费转弱拖累上行，受海外宏观影响锌价宽幅震荡，区间24800-26000高抛低吸，中长期逢高布局远月空单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6c1a1e3a5776b0b2aaae6ffec980dc7e",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "信达期货",
       "date": "2026-11-09",
       "stance": "bullish",
@@ -2386,924 +1990,6 @@
       "summary": "申银万国期货认为由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
       "url": "https://licai.cofool.com/user/guide_view_3527640.html",
       "source": "叩富问财"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "沪锌短期震荡偏多，建议单边做多；冶炼减产加速、进口归零而出口放量，供应收缩方向明确斜率变陡，仍是主要支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "沪锌整体供需基本面有所好转，但宏观高利率限制估值且缺乏价格驱动，短期建议区间操作（24500-26500）。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "沪锌短期震荡偏多，建议单边做多；冶炼减产加速、进口归零而出口放量，供应收缩方向明确斜率变陡，仍是主要支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "沪锌整体供需基本面有所好转，但宏观高利率限制估值且缺乏价格驱动，短期建议区间操作（24500-26500）。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌市呈现矿紧低库与弱需求的拉锯，宏观共振引发调整，短期震荡偏多看待（逢低偏多）；矿端TC深度负值、海外库存低位有支撑。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "宏观干扰下锌价波动增加，基本面底部存有支撑，反弹驱动力的冶炼端减产短期尚未发生，单边策略中性。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "矿端紧缺延续、冶炼利润承压，但11月产量回升使供应端支撑边际转弱；低库存托底、终端消费平淡，多空并存，预计短期区间运行为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌下游消费支撑不足，但企业逢低采购意愿较强，库存下降。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "短线观望为主，关注中线反弹沽空机会。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "锌价仍有回落风险。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "【研报观点】11月9日沪锌最新观点汇总",
-      "summary": "由于美联储加息和下游需求疲弱，锌价短期可能偏弱波动。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606711.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "国投期货",
@@ -3378,15 +2064,6 @@
       "source": "同花顺期货通"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-11-08",
-      "stance": "neutral",
-      "title": "复产预期压制价格，冶炼端亏损托底",
-      "summary": "南华期货锌产业周报指出伦锌回落对沪锌形成拖累，检修结束有望带动国内精炼锌产量从10月低位恢复；进口亏损仍深、出口交仓窗口关闭，低价采购和负加工费对价格有支撑，预计下周沪锌震荡偏弱。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/847476780142/index.phtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "国泰君安期货",
       "date": "2026-11-08",
       "stance": "neutral",
@@ -3448,24 +2125,6 @@
       "summary": "供需延续偏紧、基本金属震荡止跌;锌市场情绪反复、锌价震荡运行,原料端偏紧、供应端支撑较强,但中期消费走弱风险仍存。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=cec65d4ac7f70e4fd3554e7bce0f8417",
       "source": "中信期货/慧博投研资讯"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "AI叙事转弱，沪锌维持震荡观望",
-      "summary": "首创期货表示，矿紧局面未改、硫酸价格下滑使冶炼利润受挤压、生产积极性不强，但消费端备货一般，基本面多空博弈，沪锌维持震荡运行；LME库存累积、升水回落、逼仓风险下降，驱动不足、观望。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuuqw8748316.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "首创期货",
-      "date": "2026-11-06",
-      "stance": "neutral",
-      "title": "AI叙事转弱，沪锌维持震荡观望",
-      "summary": "首创期货表示，矿紧局面未改、硫酸价格下滑使冶炼利润受挤压、生产积极性不强，但消费端备货一般，基本面多空博弈，沪锌维持震荡运行；LME库存累积、升水回落、逼仓风险下降，驱动不足、观望。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-06/doc-inixuuqw8748316.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中信期货",
@@ -3558,22 +2217,22 @@
       "source": "国投期货/SMM"
     },
     {
-      "institution": "五矿期货",
+      "institution": "新湖期货",
       "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "沪锌下游需求预期承压（五矿期货）",
-      "summary": "矿端紧张未变但初端开工偏弱，中期美国基建电网对镀锌需求拉动降温，民主党主导下对华贸易趋严，锌下游出口预期转弱，锌价仍有回落风险。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsezu8882094.shtml",
-      "source": "新浪财经"
+      "stance": "bearish",
+      "title": "铅锌价格短期会涨吗",
+      "summary": "新湖期货给出震荡偏弱、沪锌参考24500至26500的判断，核心逻辑是高利率压制融资与消费需求、地缘推升能源通胀的宏观双重利空，叠加旺季落空和复产压力。",
+      "url": "https://www.sgpjbg.com.cn/searchtag/27486205.html",
+      "source": "三个皮匠报告"
     },
     {
-      "institution": "银河期货",
+      "institution": "紫金天风",
       "date": "2026-11-05",
-      "stance": "bullish",
-      "title": "锌日报：逢低布局多单（银河期货）",
-      "summary": "矿端偏紧格局下冶炼成本仍有较强支撑，临近矿冶加工费谈判预计宽幅震荡，建议逢低布局多单，参考25000-26200元/吨。",
-      "url": "https://m.hibor.net/wap_detail.aspx?id=1655436fa9860ad33ef7e24a480e6e8d",
-      "source": "慧博投研资讯"
+      "stance": "bearish",
+      "title": "铅锌价格短期会涨吗",
+      "summary": "紫金天风观点鲜明，认为11月锌价或迎来年内幅度最大的一轮回调，驱动来自宏观风险释放，且需要一轮价格下行倒逼炼厂完成最后一轮集中减产，供给曲线重构后锌价才具备像样反弹基础。",
+      "url": "https://www.sgpjbg.com.cn/searchtag/27486205.html",
+      "source": "三个皮匠报告"
     },
     {
       "institution": "新湖期货",
@@ -3835,24 +2494,6 @@
       "summary": "锌市场多空博弈，上行驱动不足；矿端整体偏紧，全球锌矿恢复缓慢，国产矿增量难持续，北方矿山秋冬存减产预期，加工费承压；冶炼端虽亏损但一体化企业缓冲，供应未明显收缩；需求端步入传统淡季，镀锌出口走弱，地产持续拖累，基建改善有限；后期锌价大概率维持偏弱震荡格局。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ca4b4a48b771f9f9cdbd6c951f08ba41",
       "source": "弘业期货/慧博投研资讯"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "锌月报：沪锌偏弱震荡 矿端有支撑",
-      "summary": "锌市场多空博弈上行驱动不足，矿端整体偏紧、全球锌矿恢复缓慢、北方矿山秋冬存减产预期；但冶炼端虽亏损一体化企业缓冲使供应未明显收缩，需求步入淡季、库存易维持高位，后期大概率偏弱震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ca4b4a48b771f9f9cdbd6c951f08ba41",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "锌月报：沪锌偏弱震荡 矿端有支撑",
-      "summary": "锌市场多空博弈上行驱动不足，矿端整体偏紧、全球锌矿恢复缓慢、北方矿山秋冬存减产预期；但冶炼端虽亏损一体化企业缓冲使供应未明显收缩，需求步入淡季、库存易维持高位，后期大概率偏弱震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ca4b4a48b771f9f9cdbd6c951f08ba41",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "富宝有色",
@@ -4323,123 +2964,6 @@
       "source": "大越期货/慧博投研资讯"
     },
     {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "沪锌年报：供应收缩托底 需求季节性走弱",
-      "summary": "11月沪锌延续供应收缩托底、需求季节性走弱格局，整体区间震荡、重心小幅抬升；冶炼端深度亏损推动实质性减产、矿端负加工费难修复、国内低库存延续托底，但北方基建转淡与加息预期限制反弹高度。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "沪锌年报：供应收缩托底 需求季节性走弱",
-      "summary": "11月沪锌延续供应收缩托底、需求季节性走弱格局，整体区间震荡、重心小幅抬升；冶炼端深度亏损推动实质性减产、矿端负加工费难修复、国内低库存延续托底，但北方基建转淡与加息预期限制反弹高度。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "沪锌期货年度报告:供应收缩托底、需求季节性走弱-261103",
-      "summary": "11月沪锌延续\"供应收缩托底、需求季节性走弱\"格局,整体区间震荡、重心小幅抬升;冶炼端深度亏损推动减产、低库存延续托底,但北方基建转淡、加息预期限制反弹;ZN2701核心25200-26800元/吨。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "沪锌期货年度报告:供应收缩托底、需求季节性走弱-261103",
-      "summary": "11月沪锌延续\"供应收缩托底、需求季节性走弱\"格局,整体区间震荡、重心小幅抬升;冶炼端深度亏损推动减产、低库存延续托底,但北方基建转淡、加息预期限制反弹;ZN2701核心25200-26800元/吨。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "沪锌期货年度报告:供应收缩托底、需求季节性走弱-261103",
-      "summary": "11月沪锌延续\"供应收缩托底、需求季节性走弱\"格局,整体区间震荡、重心小幅抬升;冶炼端深度亏损推动减产、低库存延续托底,但北方基建转淡、加息预期限制反弹;ZN2701核心25200-26800元/吨。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "沪锌年度报告：供应收缩托底、需求季节性走弱",
-      "summary": "冶炼深度亏损推动减产、矿端负加工费难修复、低库存延续托底，但基建转淡、加息预期限制反弹；核心区间25200-26800、重心小幅抬升。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "沪锌年度报告：供应收缩托底、需求季节性走弱",
-      "summary": "冶炼深度亏损推动减产、矿端负加工费难修复、低库存延续托底，但基建转淡、加息预期限制反弹；核心区间25200-26800、重心小幅抬升。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "供应收缩托底、需求季节性走弱",
-      "summary": "大越期货认为冶炼深度亏损推动实质性减产、矿端负加工费难修复、低库存延续托底锌价；但北方基建转淡、美联储加息预期压制反弹，主力参考25200—26800元区间震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "供应收缩托底、需求季节性走弱",
-      "summary": "大越期货认为冶炼深度亏损推动实质性减产、矿端负加工费难修复、低库存延续托底锌价；但北方基建转淡、美联储加息预期压制反弹，主力参考25200—26800元区间震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "供应收缩托底、需求季节性走弱",
-      "summary": "大越期货认为冶炼深度亏损推动实质性减产、矿端负加工费难修复、低库存延续托底锌价；但北方基建转淡、美联储加息预期压制反弹，主力参考25200—26800元区间震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "供应收缩托底、需求季节性走弱",
-      "summary": "大越期货认为冶炼深度亏损推动实质性减产、矿端负加工费难修复、低库存延续托底锌价；但北方基建转淡、美联储加息预期压制反弹，主力参考25200—26800元区间震荡。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=54dced9b01951fba49983848c0ee2485",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "【观点】南华期货：外盘带动锌价修复，国内需求约束下短期震荡修复",
-      "summary": "锌夜盘回升与伦锌上涨相伴，海外库存继续下降为外盘提供支撑；国内矿端低加工费和冶炼亏损约束供应弹性，但需求回落，预计短期震荡修复。",
-      "url": "https://m.10jqka.com.cn/20261103/c681387879.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "【观点】南华期货：外盘带动锌价修复，国内需求约束下短期震荡修复",
-      "summary": "锌夜盘回升与伦锌上涨相伴，海外库存继续下降为外盘提供支撑；国内矿端低加工费和冶炼亏损约束供应弹性，但需求回落，预计短期震荡修复。",
-      "url": "https://m.10jqka.com.cn/20261103/c681387879.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "宏源期货",
       "date": "2026-11-02",
       "stance": "bearish",
@@ -4454,15 +2978,6 @@
       "title": "沪锌：矿端紧张提供支撑，短期维持震荡",
       "summary": "国内矿端紧张延续、北方锌矿冬季检修增加，海外锌库存延续去库、LME Back维持；国内消费修复有限，预计短期沪锌维持震荡。",
       "url": "https://m.10jqka.com.cn/20261102/c681334345.shtml"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "矿紧需求弱形成博弈 沪锌价格震荡偏弱运行（五矿期货）",
-      "summary": "低加工费和进口亏损维持供应约束，但镀锌开工下降、现货仍有贴水，需求承接限制价格修复，短期震荡偏弱。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-02/doc-inixipwy7215406.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "广州期货",
@@ -4661,15 +3176,6 @@
       "source": "新湖期货/慧博投研资讯"
     },
     {
-      "institution": "新湖期货",
-      "date": "2026-11-01",
-      "stance": "bearish",
-      "title": "海外逼仓风险再起 宏观利空同步施压 震荡偏弱",
-      "summary": "宏观上高利率压制融资与消费需求、地缘推升能源通胀双重利空；矿端TC难反弹、国内旺季落空终端疲软；虽受矿供应扰动与成本支撑底部有支撑，但短期锌价震荡偏弱、沪锌参考区间24500-26500。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=e34eb9e97fcd7c4b3fa29d3a3a5b3271",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-11-01",
       "stance": "neutral",
@@ -4677,15 +3183,6 @@
       "summary": "海外锌矿供应恢复提速但国内高海拔锌矿将进入冬季停产、冶炼厂冬储需求使加工费快速下滑；国内锌锭出口窗口打开缓解供应高增压力，下游消费旺季渐过，伦锌挤仓未结束提振锌价，预计震荡运行。",
       "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
       "source": "中信期货/同花顺"
-    },
-    {
-      "institution": "新湖期货",
-      "date": "2026-11-01",
-      "stance": "bearish",
-      "title": "海外逼仓风险再起 宏观利空同步施压 震荡偏弱",
-      "summary": "宏观上高利率压制融资与消费需求、地缘推升能源通胀双重利空；矿端TC难反弹、国内旺季落空终端疲软；虽受矿供应扰动与成本支撑底部有支撑，但短期锌价震荡偏弱、沪锌参考区间24500-26500。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=e34eb9e97fcd7c4b3fa29d3a3a5b3271",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "中信期货",
@@ -4778,13 +3275,22 @@
       "source": "东吴证券/慧博"
     },
     {
-      "institution": "中信期货",
+      "institution": "发现报告(11月报)",
       "date": "2026-11-01",
       "stance": "neutral",
-      "title": "中信期货研究有色与新材料会议纪要(11月锌观点)",
-      "summary": "短期内宏观利多相继落地;海外锌矿恢复提速但国内高海拔锌矿冬季停产、加工费快速下滑,冶炼利润回落;伦锌挤仓未结束提振锌价,预计锌价维持震荡,运行2.15-2.28W元/吨。",
-      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
-      "source": "同花顺"
+      "title": "沪锌期货2026年11月报:供应收缩托底、需求季节性走弱",
+      "summary": "供给收缩和需求季节性走弱格局,锌精矿加工费大幅下滑至-2350元/吨,10月精炼锌产量环比减2万吨至54.2万吨;25000元/吨关口获强支撑,预计整体区间震荡、重心小幅抬升。",
+      "url": "https://www.fxbaogao.com/detail/5847367",
+      "source": "发现报告"
+    },
+    {
+      "institution": "发现报告(11月报)",
+      "date": "2026-11-01",
+      "stance": "neutral",
+      "title": "沪锌期货2026年11月报:供应收缩托底、需求季节性走弱",
+      "summary": "供给收缩和需求季节性走弱格局,锌精矿加工费大幅下滑至-2350元/吨,10月精炼锌产量环比减2万吨至54.2万吨;25000元/吨关口获强支撑,预计整体区间震荡、重心小幅抬升。",
+      "url": "https://www.fxbaogao.com/detail/5847367",
+      "source": "发现报告"
     },
     {
       "institution": "发现报告(11月报)",
@@ -4805,15 +3311,6 @@
       "source": "同花顺"
     },
     {
-      "institution": "发现报告(11月报)",
-      "date": "2026-11-01",
-      "stance": "neutral",
-      "title": "沪锌期货2026年11月报:供应收缩托底、需求季节性走弱",
-      "summary": "供给收缩和需求季节性走弱格局,锌精矿加工费大幅下滑至-2350元/吨,10月精炼锌产量环比减2万吨至54.2万吨;25000元/吨关口获强支撑,预计整体区间震荡、重心小幅抬升。",
-      "url": "https://www.fxbaogao.com/detail/5847367",
-      "source": "发现报告"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-11-01",
       "stance": "neutral",
@@ -4823,13 +3320,13 @@
       "source": "同花顺"
     },
     {
-      "institution": "发现报告(11月报)",
+      "institution": "中信期货",
       "date": "2026-11-01",
       "stance": "neutral",
-      "title": "沪锌期货2026年11月报:供应收缩托底、需求季节性走弱",
-      "summary": "供给收缩和需求季节性走弱格局,锌精矿加工费大幅下滑至-2350元/吨,10月精炼锌产量环比减2万吨至54.2万吨;25000元/吨关口获强支撑,预计整体区间震荡、重心小幅抬升。",
-      "url": "https://www.fxbaogao.com/detail/5847367",
-      "source": "发现报告"
+      "title": "中信期货研究有色与新材料会议纪要(11月锌观点)",
+      "summary": "短期内宏观利多相继落地;海外锌矿恢复提速但国内高海拔锌矿冬季停产、加工费快速下滑,冶炼利润回落;伦锌挤仓未结束提振锌价,预计锌价维持震荡,运行2.15-2.28W元/吨。",
+      "url": "http://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
+      "source": "同花顺"
     },
     {
       "institution": "中信期货",
@@ -4839,24 +3336,6 @@
       "summary": "中信期货锌月报认为矿端偏紧格局与成本支撑下建议逢低布局多单，价格区间参考25000-27200元/吨；但海外能源价格与LME库存变化带来结构风险，需警惕宏观因素及资金面对锌价影响。",
       "url": "https://notice.10jqka.com.cn/api/original/8fd1e22faf32531d.pdf",
       "source": "同花顺"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-01",
-      "stance": "bullish",
-      "title": "锌月报：矿端偏紧成本支撑，建议逢低布局多单",
-      "summary": "矿端短缺、加工费难反弹，冶炼成本较强支撑；LME注销仓单提升、结构性风险加大，外强内弱或加剧，建议逢低布局多单。",
-      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpt0955621.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-01",
-      "stance": "bullish",
-      "title": "锌月报：矿端偏紧成本支撑，建议逢低布局多单",
-      "summary": "矿端短缺、加工费难反弹，冶炼成本较强支撑；LME注销仓单提升、结构性风险加大，外强内弱或加剧，建议逢低布局多单。",
-      "url": "https://finance.sina.com.cn/wm/2026-11-01/doc-inixfvpt0955621.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "宏源期货",

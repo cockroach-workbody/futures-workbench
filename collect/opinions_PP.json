@@ -1,7 +1,7 @@
 {
   "code": "PP",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 先锋期货 / 叩富问财/光大期货 / 叩富问财/华泰期货 / 叩富问财/国信期货 / 叩富问财/广发期货 / 叩富问财/招商期货 / 叩富问财/方正中期期货 / 叩富问财/申银万国期货 / 叩富问财/长江期货 / 同花顺财经/上海中期期货 / 同花顺财经/广州期货 / 微信公众号/佛山金控期货 / 慧博投研资讯/信达期货 / 新浪财经/中信建投期货 / 新浪财经/光大期货 / 新浪财经/国泰君安期货 / 新浪财经/安粮期货 / 新浪财经/市场资讯 / 瑞达期货 / 网易/中信建投期货 / 迈博汇金/大越期货 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 交易可查 / 先锋期货 / 叩富问财/光大期货 / 叩富问财/华泰期货 / 叩富问财/国信期货 / 叩富问财/广发期货 / 叩富问财/招商期货 / 叩富问财/方正中期期货 / 叩富问财/申银万国期货 / 叩富问财/长江期货 / 同花顺期货通 / 同花顺财经 / 同花顺财经/上海中期期货 / 同花顺财经/广州期货 / 微信公众号/佛山金控期货 / 慧博投研资讯 / 慧博投研资讯/信达期货 / 新浪财经 / 新浪财经/中信建投期货 / 新浪财经/光大期货 / 新浪财经/国泰君安期货 / 新浪财经/安粮期货 / 新浪财经/市场资讯 / 曲合网 / 瑞达期货 / 网易/中信建投期货 / 迈博汇金 / 迈博汇金/大越期货 + 多源保留",
   "views": [
     {
       "institution": "浙商期货",
@@ -174,6 +174,141 @@
       "source": "新浪财经/中信建投期货"
     },
     {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "商品研究晨报观点与策略:PP-C3成本偏强,PDH检修仍多",
+      "summary": "国泰君安期货12月4日晨报指出PP的C3成本偏强、PDH检修仍多，供应端收缩与成本支撑对盘面形成支撑。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "广州期货12月4日早间策略-PP供应阶段性缩量",
+      "summary": "存量装置检修仍多，进口丙烷到岸成本抬升、PDH利润亏损加深使PDH制PP开工走弱，油头临时检修亦偏多，PP供应维持阶段性缩量。上游仍有累库反映需求承接偏弱，但高基差、供应缩量预期及成本高位支撑盘面，需求偏弱压制上涨空间。",
+      "url": "https://m.10jqka.com.cn/20261204/c682530442.shtml",
+      "source": "同花顺财经/广州期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "上海中期期货早盘短评20261204-聚丙烯随原油波动",
+      "summary": "本周PP检修损失量环比略下滑，下游塑编、普通注塑、BOPP膜开工率处低位；12月3日华北10200-10450元/吨、华东10300-10600元/吨，PP2701贴水现货。检修产能占比偏高、供应压力不大、基差偏高，今日或随原油波动。",
+      "url": "https://m.10jqka.com.cn/20261204/c682530037.shtml",
+      "source": "同花顺财经/上海中期期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-聚烯烃供应回升需求淡季",
+      "summary": "华东拉丝主流10429元/吨，油制PP毛利749.77元/吨、PDH制亏损1226.18元/吨。12月部分检修装置复产使产量小幅回升，多数下游进入淡季、订单持续性弱，补库偏弱、炼厂去库压力增加，基差和月差逐步修复。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "聚烯烃月报:成本支撑不稳,库存分化,12月或先扬后抑-PP",
+      "summary": "11月PP产量303.17万吨、月末开工64.26%，12月检修企业陆续回归、新增产能延迟使供应存增量预期；塑编、BOPP小幅回落，双十一后订单转淡。商业库存68.81万吨较10月末增22.37%，全环节累库，价格低位企稳探涨后仍面临回调压力。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=3&sn=3454ffba0b99cf065ab82f57d193b72e&chksm=bda0e2a65229c85337a02e5169d1678a1b180822e12c3d4692d67510b948dd3ac528c6c207de#rd",
+      "source": "微信公众号/佛山金控期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "中信建投期货12月04日能化早报-PP2701震荡偏多",
+      "summary": "PP拉丝华东基差走强72元/吨至1001元/吨。油价维持90-100美元/桶震荡中枢，现货紧缺现实仍存；01合约临近交割，现货坚挺下盘面存在向上修复基差动能。观点震荡偏多，PP2701参考8800-9800元/吨。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxtci1852243.d.html",
+      "source": "新浪财经/中信建投期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "广州期货12月4日早间期货品种策略：PP供应端维持阶段性缩量",
+      "summary": "存量装置检修仍多，进口丙烷到岸成本抬升、PDH利润亏损加深，PDH制PP开工走弱预期叠加油头临时检修偏多；高基差、供应缩量预期及成本高位支撑盘面反弹修复基差，需求偏弱压制上涨空间。",
+      "url": "https://m.10jqka.com.cn/20261204/c682530442.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺财经",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "【交易参考】12.4：聚烯烃成本下降价格承压",
+      "summary": "原油下跌令油制烯烃成本下降，四季度新增产能集中投放；下游开工偏低、需求偏弱，库存有累库压力，中期供强需弱但低产量高基差有支撑，区间操作。",
+      "url": "https://m.10jqka.com.cn/20261204/c682529587.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "20261204商品期货多数收涨：聚烯烃高位承压",
+      "summary": "聚乙烯与聚丙烯检修装置增多、产量及开工负荷回落，供给压力暂不突出；社会库存小幅累积、库存结构分化；成本端支撑持续性待观察，聚烯烃高位承压。",
+      "url": "https://goodsfu.10jqka.com.cn/20261204/c682532870.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "交易指引：聚烯烃地缘加剧波动，现货近强远弱",
+      "summary": "长江期货12月4日交易指引认为聚烯烃地缘加剧波动、现货近强远弱。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "PP机构观点(交易可查)",
+      "summary": "现货普遍大涨，基差走阔至939元/吨，短期或对盘面形成支撑；油制毛利回落，CTO维持盈利，MTO、PDH及外采丙烯制亏损收窄；供应扰动增加，但社会、港口及贸易商库存小幅累积，高价下下游承接待观察。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "PP机构观点(交易可查)",
+      "summary": "聚烯烃期货收阳，短期仍处于反弹过程；拉丝PP现货报价上调，原油暂时止跌反弹带动聚烯烃多头人气；市场关注实际需求兑现及基差、估值双重修复，但修复程度受多因素制约。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "上游检修增多带动供应边际收缩，生产企业库存去化；下游开工处年内低位，累库压力仍存，现货结构偏弱；成本端原油、丙烷偏强，PDH利润差仍有停车预期；远期供应增量预期仍重。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "PP多装置停车、供应缩量；需求分化但膜厂订单不足，现货弱、库存或升，边际转弱；绝对价格有支撑，限制下行空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "PP机构观点(交易可查)",
+      "summary": "2026年四季度产能投放计划较多，供应端压力凸显；下游开工率处于季节性淡季，需求端无亮点；长期矛盾从成本端主导行情转向投产错配。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -201,6 +336,24 @@
       "source": "新浪财经/国泰君安期货"
     },
     {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "商品研究晨报:能源化工观点与策略-PPC3成本偏强PDH检修仍多",
+      "summary": "国泰君安期货12月3日能化晨报同样指出PP的C3成本偏强、PDH检修仍多，短期供应端仍维持阶段性缩量预期。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "12月检修装置不会大幅度变动，部分检修装置复产，预计产量有小幅回升；12月多数下游进入淡季，订单持续性较弱，美伊局势不明朗及制品利润同比较差导致观望情绪较强，补库需求偏弱；12月供应有继续回升预期，需求进入淡季，炼厂去库压力增加，基差和月差维持逐步修复。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
       "institution": "中信建投期货",
       "date": "2026-12-02",
       "stance": "bullish",
@@ -253,6 +406,114 @@
       "summary": "上周聚丙烯平均产能利用率环比降0.89%至64.26%，产量68.03万吨、同比减少15.68%；下游平均开工降0.12个百分点至42.78%，生产企业库存51.41万吨环比增4.81%。12月2日期价回升，PP期价或震荡运行。",
       "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849684812367/index.phtml",
       "source": "新浪财经/安粮期货"
+    },
+    {
+      "institution": "中信建投期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "中信建投期货12月02日能化早报-聚烯烃震荡偏多",
+      "summary": "PP主力日度上涨至9049元/吨，拉丝华东基差854元/吨。油价震荡、现货紧缺仍存、PP上游偏向累库导致PE与PP强弱分化；01合约临近交割，盘面存向上修复基差动能，观点震荡偏多，PP2701参考8500-9600元/吨。",
+      "url": "https://www.163.com/dy/article/LD5TL1CG05568W0A.html",
+      "source": "网易/中信建投期货"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "大越期货聚烯烃早报261202-PP供应偏紧区间震荡",
+      "summary": "中东地缘升级使油价自低位反弹、成本支撑回升。PP供应偏紧延续：检修损失量高位、中沙天津等停车、PDH深度亏损使部分装置推迟重启，行业开工处近五年低位、标品排产偏低；下游开工处历年同期低位。PP01基差645偏多，预计区间震荡。",
+      "url": "https://wap.microbell.com/data/ea3ffbff415a309c6fdcf0919c77824d.html",
+      "source": "迈博汇金/大越期货"
+    },
+    {
+      "institution": "安粮期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "安粮观市-PP期价或震荡运行",
+      "summary": "上周聚丙烯平均产能利用率环比降0.89%至64.26%，产量68.03万吨、同比减少15.68%；下游平均开工降0.12个百分点至42.78%，生产企业库存51.41万吨环比增4.81%。12月2日期价回升，PP期价或震荡运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849684812367/index.phtml",
+      "source": "新浪财经/安粮期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "商品研究晨报：PP C3成本偏强，PDH检修仍多",
+      "summary": "国泰君安期货12月2日晨报指出PP的C3成本偏强、PDH检修仍多。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849519420239/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "信达期货聚丙烯早报：地缘脉冲推升成本，多空僵持优先观望",
+      "summary": "霍尔木兹海峡油轮触雷推升油价，WTI涨4.63%；PP2701收9305元涨2.83%。供应中性、需求淡季低位、商业库存68.81万吨环比升4.14%连续多周累积，多空僵持优先观望。",
+      "url": "http://m.microbell.com/wap_detail.aspx?id=e0006d9425ac715d48705d01b1688bcd",
+      "source": "迈博汇金"
+    },
+    {
+      "institution": "弘业期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "12月2日期市收评：聚丙烯偏强震荡",
+      "summary": "弘业期货12月2日行情观点汇总中将聚丙烯列为偏强震荡。",
+      "url": "https://www.quheqihuo.com/news/202612024505343.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "12月2日商品期货早间看盘：聚丙烯区间操作偏多",
+      "summary": "长安期货12月2日研报观点汇总中聚丙烯为区间操作、日K线趋势偏多。",
+      "url": "https://www.quheqihuo.com/news/202612024505132.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-01",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.1：聚烯烃供应回升需求淡季",
+      "summary": "油制PP毛利600元/吨、PDH制PP亏损1836元/吨；12月检修装置变动不大、部分复产，产量小幅回升，下游进入淡季、补库需求偏弱，炼厂去库压力增加。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-01/doc-inkaqvsp2975091.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-12-01",
+      "stance": "bearish",
+      "title": "信达期货聚丙烯早报：双累库制约PP反弹高度",
+      "summary": "国内PP双库存持续累积、下游淡季需求疲软，基本面弱势格局稳固，成本小幅利好难改趋势，盘面弱反弹后承压概率偏大，维持震荡偏弱；反弹承压后轻仓试空。",
+      "url": "http://m.microbell.com/wap_detail.aspx?id=600df9ebd6d04b55f28126cc234c9fa8",
+      "source": "迈博汇金"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "华泰期货聚烯烃日报：PP盘面偏强震荡为主",
+      "summary": "PP检修损失量仍处高位、PDH深度亏损、新增中景二期二线检修，供应阶段性缩量；12月CP丙烷730美元/吨高出预期近100美元，成本提振；高基差与供应缩量支撑盘面偏强震荡，单边观望。",
+      "url": "http://m.microbell.com/wap_detail.aspx?id=9e8ef15f14c3c6590f389838f43ca462",
+      "source": "迈博汇金"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "中信期货能源化工策略日报：PP基差收敛，反弹后震荡看待",
+      "summary": "PP基差收敛、下游需求淡季，PP反弹后震荡看待。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=77d49b6b6fa833b11cab67220421c9d2",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "12月1日商品期货行情观点汇总：聚丙烯反弹",
+      "summary": "中辉期货12月1日观点汇总中聚丙烯为反弹。",
+      "url": "https://www.quheqihuo.com/news/202612014504878.html",
+      "source": "曲合网"
     },
     {
       "institution": "中泰期货",
@@ -264,6 +525,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=PP"
     },
     {
+      "institution": "中泰期货",
+      "date": "2026-11-29",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "市场情绪较前期缓和，继续看空预期有所消退；期货价格深度贴水现货，继续看空风险较大；原油供应问题仍无有效且低成本解决方案，国内现货供应紧张虽略有松动但未根本扭转；价格下跌后能刺激下游需求走强，部分下游备货意愿提升，后期大概率转入震荡并可能小幅反弹；上游部分装置结束检修复产，但部分MTO装置停车，开工率和产量环比回升并不顺畅；部分企业利润不佳，开工提升偏慢；本周库存累积，但报告预计下周可能转为去库，供需矛盾未明显恶化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
       "institution": "银河期货",
       "date": "2026-11-23",
       "stance": "neutral",
@@ -271,6 +541,33 @@
       "title": "PP机构观点(奇货可查)",
       "summary": "报告在套利策略中建议逢低布局PP-PL价差。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=PP"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "报告在套利策略中建议逢低布局PP-PL价差。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%93%B6%E6%B2%B3%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "聚丙烯早报:油价横盘震荡,累库压制PP偏弱运行-261120",
+      "summary": "全国PP商业库存66.077万吨环比+4.39%，下游塑编开工40.97%、BOPP 42.00%、注塑44.76%仍处低位；现货拉丝货源充足，成本震荡、需求无向上拉动，维持偏弱偏空思路，反弹承压轻仓试空、不追空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2153d29281616ab1dc50d7354fe05935",
+      "source": "慧博投研资讯/信达期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "11月20日聚丙烯最新观点汇总——长江期货:聚烯烃地缘加剧波动,现货近强远弱",
+      "summary": "近端受益于集中检修与低开工率，叠加产业库存中性偏低，供应收缩现实支撑较强；远端受制于四季度新增产能确定性投放，压制整体估值天花板。",
+      "url": "https://licai.cofool.com/user/guide_view_3539594.html",
+      "source": "叩富问财/长江期货"
     },
     {
       "institution": "信达期货",
@@ -593,6 +890,15 @@
       "stance": "bearish",
       "title": "聚丙烯早报:油价大幅回落,成本拖累PP偏弱运行-261117",
       "summary": "布伦特01收91.75美元/桶跌4.71%,油价大幅回落；美联储鹰派表态叠加PP大幅累库、下游需求低迷,基本面偏弱。整体维持偏弱偏空思路,反弹承压轻仓试空、不追空。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=244659513f47c4e51c0c2367de829da4",
+      "source": "慧博投研资讯/信达期货"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-17",
+      "stance": "bearish",
+      "title": "聚丙烯早报:油价大幅回落,成本拖累PP偏弱运行-261117",
+      "summary": "布伦特01收91.75美元/桶跌4.71%，油价大幅回落；美联储鹰派表态叠加PP大幅累库、下游需求低迷，基本面偏弱。整体维持偏弱偏空思路，反弹承压轻仓试空、不追空。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=244659513f47c4e51c0c2367de829da4",
       "source": "慧博投研资讯/信达期货"
     },
@@ -800,6 +1106,24 @@
       "stance": "neutral",
       "title": "先锋期货2026-11-16策略会议纪要——PP:主连大幅回落,建议观望",
       "summary": "PP主连大幅回落,建议观望,下方关键支撑8600。利多为供应同比大降15%、PDH/MTO深度亏损停产；利空为下游利润处历史极低分位、产业链利润严重向上游倾斜。",
+      "url": "https://www.xfqh.cn/dt/317.59586.html",
+      "source": "先锋期货"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要——聚丙烯:商业库存环比上涨15.4%",
+      "summary": "PP周产量67.23万吨延续下降、产能利用率64.10%；下游开工降至43.07%，商业库存63.3万吨环比+15.4%，供应端重启预期叠加需求走弱，短期偏弱震荡。",
+      "url": "https://www.rdqh.com/content/show/61/206507",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "先锋期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "先锋期货2026-11-16策略会议纪要——PP:主连大幅回落,建议观望",
+      "summary": "PP主连大幅回落，建议观望，下方关键支撑8600。利多为供应同比大降15%、PDH/MTO深度亏损停产；利空为下游利润处历史极低分位、产业链利润严重向上游倾斜。",
       "url": "https://www.xfqh.cn/dt/317.59586.html",
       "source": "先锋期货"
     },
@@ -1182,15 +1506,6 @@
       "source": "叩富问财"
     },
     {
-      "institution": "中信建投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "中信建投期货：11月12日能化系早报",
-      "summary": "油价消化地缘缓和后止跌企稳，需求旺季向淡季切换、开工走弱、基差高位，短期转入震荡；PP2701参考8600-9800元/吨。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniymsim1868157.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "宁证期货",
       "date": "2026-11-12",
       "stance": "bullish",
@@ -1198,15 +1513,6 @@
       "summary": "聚烯烃库存低位、基差大、需求偏弱，成本端油价反弹，预计短期震荡偏多。",
       "url": "https://licai.cofool.com/user/guide_view_3532465.html",
       "source": "叩富问财"
-    },
-    {
-      "institution": "中信建投期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "中信建投期货：11月12日能化系早报",
-      "summary": "油价消化地缘缓和后止跌企稳，需求旺季向淡季切换、开工走弱、基差高位，短期转入震荡；PP2701参考8600-9800元/吨。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniymsim1868157.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "信达期货",
@@ -1263,13 +1569,13 @@
       "source": "慧博投研资讯（国投期货）"
     },
     {
-      "institution": "信达期货",
+      "institution": "广发期货",
       "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "聚丙烯早报：CPI推升加息预期，地缘反复扰动PP成本-261111",
-      "summary": "通胀粘性抬升加息预期压制商品估值，原油重心偏弱带动成本支撑松动，库存去化仅微弱托底、终端补库缺失，盘面维持偏弱震荡，反弹逢高轻仓试空。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d58bfb51df47f6f0810d3720e3e73d40",
-      "source": "慧博投研资讯"
+      "stance": "neutral",
+      "title": "PP：市场交易地缘缓和，价格大幅下跌",
+      "summary": "战争溢价回吐带动成本中枢下移、利润走阔。短期是“成本下移+检修托底”的拉锯，近端低库存撑住近月，远月受复产投产压制，近强远弱结构未破；策略观望。",
+      "url": "https://www.163.com/dy/article/LBEQ7JAH05568W0A.html",
+      "source": "网易财经"
     },
     {
       "institution": "广发期货",
@@ -1281,24 +1587,6 @@
       "source": "网易财经"
     },
     {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价承压走弱、成本支撑不足，聚烯烃短期或弱势整理。美伊谈判暂无实质成果，建议双买虚值期权管理风险；PP01支撑8300-8350、压力9500-9550元/吨。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "聚丙烯早报：CPI推升加息预期，地缘反复扰动PP成本-261111",
-      "summary": "通胀粘性抬升加息预期压制商品估值，原油重心偏弱带动成本支撑松动，库存去化仅微弱托底、终端补库缺失，盘面维持偏弱震荡，反弹逢高轻仓试空。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d58bfb51df47f6f0810d3720e3e73d40",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "广发期货",
       "date": "2026-11-11",
       "stance": "neutral",
@@ -1308,24 +1596,6 @@
       "source": "网易财经"
     },
     {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价承压走弱、成本支撑不足，聚烯烃短期或弱势整理。美伊谈判暂无实质成果，建议双买虚值期权管理风险；PP01支撑8300-8350、压力9500-9550元/吨。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "聚丙烯早报：CPI推升加息预期，地缘反复扰动PP成本-261111",
-      "summary": "通胀粘性抬升加息预期压制商品估值，原油重心偏弱带动成本支撑松动，库存去化仅微弱托底、终端补库缺失，盘面维持偏弱震荡，反弹逢高轻仓试空。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d58bfb51df47f6f0810d3720e3e73d40",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "广发期货",
       "date": "2026-11-11",
       "stance": "neutral",
@@ -1333,114 +1603,6 @@
       "summary": "战争溢价回吐带动成本中枢下移、利润走阔。短期是“成本下移+检修托底”的拉锯，近端低库存撑住近月，远月受复产投产压制，近强远弱结构未破；策略观望。",
       "url": "https://www.163.com/dy/article/LBEQ7JAH05568W0A.html",
       "source": "网易财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价承压走弱、成本支撑不足，聚烯烃短期或弱势整理。美伊谈判暂无实质成果，建议双买虚值期权管理风险；PP01支撑8300-8350、压力9500-9550元/吨。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "聚丙烯早报：CPI推升加息预期，地缘反复扰动PP成本-261111",
-      "summary": "通胀粘性抬升加息预期压制商品估值，原油重心偏弱带动成本支撑松动，库存去化仅微弱托底、终端补库缺失，盘面维持偏弱震荡，反弹逢高轻仓试空。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d58bfb51df47f6f0810d3720e3e73d40",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "PP：市场交易地缘缓和，价格大幅下跌",
-      "summary": "战争溢价回吐带动成本中枢下移、利润走阔。短期是“成本下移+检修托底”的拉锯，近端低库存撑住近月，远月受复产投产压制，近强远弱结构未破；策略观望。",
-      "url": "https://www.163.com/dy/article/LBEQ7JAH05568W0A.html",
-      "source": "网易财经"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "聚烯烃日度策略报告-261111",
-      "summary": "油价承压走弱、成本支撑不足，聚烯烃短期或弱势整理。美伊谈判暂无实质成果，建议双买虚值期权管理风险；PP01支撑8300-8350、压力9500-9550元/吨。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b3802278b7ca1bed251e70c5e8415d9d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "聚丙烯早报：CPI推升加息预期，地缘反复扰动PP成本",
-      "summary": "宏观收紧预期、成本走弱、需求低迷共振，盘面偏弱震荡；操作延续偏空波段，反弹逢高轻仓试空、严格止损、不追空。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d58bfb51df47f6f0810d3720e3e73d40",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "聚丙烯早报：CPI推升加息预期，地缘反复扰动PP成本",
-      "summary": "宏观收紧预期、成本走弱、需求低迷共振，盘面偏弱震荡；操作延续偏空波段，反弹逢高轻仓试空、严格止损、不追空。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=d58bfb51df47f6f0810d3720e3e73d40",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "PP主力收8912元/吨、跌5.80%。油价持续走弱成本支撑不足，聚烯烃短期或跟随弱势调整，建议双买虚值期权管理风险。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "PP主力收8912元/吨、跌5.80%。油价持续走弱成本支撑不足，聚烯烃短期或跟随弱势调整，建议双买虚值期权管理风险。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "PP主力收8912元/吨、跌5.80%。油价持续走弱成本支撑不足，聚烯烃短期或跟随弱势调整，建议双买虚值期权管理风险。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "聚烯烃日度策略报告-261110",
-      "summary": "PP主力收8912元/吨、跌5.80%。油价持续走弱成本支撑不足，聚烯烃短期或跟随弱势调整，建议双买虚值期权管理风险。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=9710c934aebd9d2442b0dc32906087f7",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "信达期货",
@@ -1468,366 +1630,6 @@
       "summary": "地缘溢价集中出清、原油大幅回落、成本支撑弱化；下游终端开工低迷、订单疲软、补库不足，基本面偏弱，延续偏空波段、反弹逢高轻仓试空。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazcy6381647.shtml",
       "source": "新浪财经（信达期货）"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "地缘溢价持续回落 聚丙烯弱需求主导震荡偏弱",
-      "summary": "地缘溢价出清、成本支撑弱化，虽库存小幅去化托底，但下游开工低迷、订单疲软、补库不足，成本利空叠加弱需求主导，盘面大跌后震荡消化，操作延续偏空波段。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazcy6381647.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "PP主力合约盘面高位震荡，基差偏多、库存偏多，预计PP01当日走势震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP原料供应受限致开工同比偏低，下游开工同比下滑且受高价原料压制，总库存供应压力不高，未来库存低位震荡，基差呈现强现实弱预期。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，中性策略为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP短期地缘因素主导、盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。下游需求预期转弱、负反馈矛盾积累。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "地缘溢价持续回落 聚丙烯弱需求主导震荡偏弱",
-      "summary": "地缘溢价出清、成本支撑弱化，虽库存小幅去化托底，但下游开工低迷、订单疲软、补库不足，成本利空叠加弱需求主导，盘面大跌后震荡消化，操作延续偏空波段。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazcy6381647.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "PP主力合约盘面高位震荡，基差偏多、库存偏多，预计PP01当日走势震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP原料供应受限致开工同比偏低，下游开工同比下滑且受高价原料压制，总库存供应压力不高，未来库存低位震荡，基差呈现强现实弱预期。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，中性策略为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP短期地缘因素主导、盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。下游需求预期转弱、负反馈矛盾积累。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "地缘溢价持续回落 聚丙烯弱需求主导震荡偏弱",
-      "summary": "地缘溢价出清、成本支撑弱化，虽库存小幅去化托底，但下游开工低迷、订单疲软、补库不足，成本利空叠加弱需求主导，盘面大跌后震荡消化，操作延续偏空波段。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazcy6381647.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "PP主力合约盘面高位震荡，基差偏多、库存偏多，预计PP01当日走势震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP原料供应受限致开工同比偏低，下游开工同比下滑且受高价原料压制，总库存供应压力不高，未来库存低位震荡，基差呈现强现实弱预期。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，中性策略为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP短期地缘因素主导、盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。下游需求预期转弱、负反馈矛盾积累。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "地缘溢价持续回落 聚丙烯弱需求主导震荡偏弱",
-      "summary": "地缘溢价出清、成本支撑弱化，虽库存小幅去化托底，但下游开工低迷、订单疲软、补库不足，成本利空叠加弱需求主导，盘面大跌后震荡消化，操作延续偏空波段。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazcy6381647.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总",
-      "summary": "PP主力合约盘面高位震荡，基差偏多、库存偏多，预计PP01当日走势震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP原料供应受限致开工同比偏低，下游开工同比下滑且受高价原料压制，总库存供应压力不高，未来库存低位震荡，基差呈现强现实弱预期。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，中性策略为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "11月9日聚丙烯最新观点汇总（研报观点）",
-      "summary": "PP短期地缘因素主导、盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。下游需求预期转弱、负反馈矛盾积累。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "短期产业链库存小幅去化，库存偏低、基差走强且偏大，供需偏紧，美伊局势预期缓和，临近交割月，短期盘面震荡为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "PP主力合约盘面高位震荡，基差偏多、库存偏多，预计PP01今日走势震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "原料供应受限致开工同比偏低，但下游开工同比下滑受高价原料压制，总库存压力不高，未来低位震荡，基差强现实弱预期。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "PP受意外检修托底短期抗跌，但成本与需求双弱终将压制上方空间，核心变量在原油走向与装置复产节奏。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "成本支撑不足，但地缘仍存不确定性，短期聚烯烃或波动加剧。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，中性策略为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "PP短期地缘因素主导，盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "期股联动：聚丙烯盘中大跌超4%，成本塌陷叠加需求疲软",
-      "summary": "PP下游整体开工率43.22%受高价抑制恢复缓慢，管材塑编进入传统需求淡季，双十一备货收尾后开工或继续承压，基本面偏弱。",
-      "url": "https://m.10jqka.com.cn/20261110/c681635644.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "短期产业链库存小幅去化，库存偏低、基差走强且偏大，供需偏紧，美伊局势预期缓和，临近交割月，短期盘面震荡为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "PP主力合约盘面高位震荡，基差偏多、库存偏多，预计PP01今日走势震荡。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "原料供应受限致开工同比偏低，但下游开工同比下滑受高价原料压制，总库存压力不高，未来低位震荡，基差强现实弱预期。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "PP受意外检修托底短期抗跌，但成本与需求双弱终将压制上方空间，核心变量在原油走向与装置复产节奏。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "成本支撑不足，但地缘仍存不确定性，短期聚烯烃或波动加剧。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，中性策略为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "研报观点：11月9日聚丙烯最新观点汇总",
-      "summary": "PP短期地缘因素主导，盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。",
-      "url": "https://goodsfu.10jqka.com.cn/20261109/c681606712.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "期股联动：聚丙烯盘中大跌超4%，成本塌陷叠加需求疲软",
-      "summary": "PP下游整体开工率43.22%受高价抑制恢复缓慢，管材塑编进入传统需求淡季，双十一备货收尾后开工或继续承压，基本面偏弱。",
-      "url": "https://m.10jqka.com.cn/20261110/c681635644.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "华泰期货",
@@ -1970,6 +1772,69 @@
       "stance": "bearish",
       "title": "PP短期地缘因素主导,盘面快速回调释放风险",
       "summary": "PP短期地缘因素主导,盘面快速回调释放风险,建议暂时观望,高位卖出套保根据基差适当减仓。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/国信期货"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "华泰商品多因子模型:本周建议多配聚丙烯",
+      "summary": "根据华泰商品多因子模型，本周建议多配聚丙烯，给予偏多配置观点。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/华泰期货"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "短期产业链库存小幅去化,库存偏低、基差走强且偏大",
+      "summary": "短期产业链库存小幅去化、库存偏低，基差走强且偏大，供需偏紧，美伊局势预期缓和，临近交割月，短期盘面震荡为主。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/招商期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "PP总库存供应压力不高,基差呈现强现实弱预期",
+      "summary": "PP原料供应受限导致企业开工同比偏低，但下游开工同比下滑且受高价原料压制；总库存供应压力不高，未来库存低位震荡，基差呈现强现实弱预期。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/光大期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "PP受意外检修托底短期抗跌,但成本与需求双弱终将压制上方空间",
+      "summary": "PP受意外检修托底短期抗跌，但成本与需求双弱终将压制上方空间，整体以震荡看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/广发期货"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "成本支撑不足,但地缘仍存不确定性,短期聚烯烃或波动加剧",
+      "summary": "成本支撑不足，但地缘仍存不确定性，短期聚烯烃或波动加剧，建议谨慎对待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/方正中期期货"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "聚烯烃期货偏弱运行,成本支撑弱化驱动开始",
+      "summary": "聚烯烃期货偏弱运行，成本支撑弱化驱动开始，建议中性策略为主，偏空看待。",
+      "url": "https://licai.cofool.com/user/guide_view_3527641.html",
+      "source": "叩富问财/申银万国期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "PP短期地缘因素主导,盘面快速回调释放风险",
+      "summary": "PP短期地缘因素主导，盘面快速回调释放风险，建议暂时观望，高位卖出套保根据基差适当减仓。",
       "url": "https://licai.cofool.com/user/guide_view_3527641.html",
       "source": "叩富问财/国信期货"
     },
@@ -2946,15 +2811,6 @@
       "source": "光大期货"
     },
     {
-      "institution": "中信期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "PP：地缘消息扰动 开工回归缓慢 PP震荡",
-      "summary": "地缘预期摇摆使油价波动率高位，PP开工短期同比低位、基差偏强支撑，下游需求逐步转淡，上中游库存短期去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261105/c681500405.shtml",
-      "source": "同花顺期货通"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-11-05",
       "stance": "neutral",
@@ -2962,15 +2818,6 @@
       "summary": "11月检修装置不会大幅变动、产量小幅回升但整体压力不大；下游备库需求分化，整体观望情绪强，基差月差维持高位震荡。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-05/doc-inixsmiu5653813.shtml",
       "source": "光大期货"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "PP：地缘消息扰动 开工回归缓慢 PP震荡",
-      "summary": "地缘预期摇摆使油价波动率高位，PP开工短期同比低位、基差偏强支撑，下游需求逐步转淡，上中游库存短期去化。",
-      "url": "https://goodsfu.10jqka.com.cn/20261105/c681500405.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "方正中期期货",
@@ -3684,22 +3531,13 @@
       "source": "新浪财经（五矿期货）"
     },
     {
-      "institution": "中财期货",
+      "institution": "中粮期货",
       "date": "2026-11-03",
       "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "中期现货紧、复产慢、投产慢格局难改，后期矛盾点在需求端。若需求进一步走弱、累库斜率增加，中期右侧考虑逢高空；月间正套驱动仍在。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行（机构观点汇总）",
-      "summary": "供应端2026年下半年产能投放计划较多、压力凸显；需求端下游开工率在旺季表现大不如往年。长期矛盾从成本端主导转移至投产错配。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
+      "title": "【市场聚焦】聚丙烯油价下行牵引成本下移",
+      "summary": "油价回落带动石脑油、丙烷走弱，成本支撑快速松动，形成原油—原料—期货—现货联动下跌闭环。检修利多仅近端静态约束，托底效力减弱；中期博弈重心切换至成本中枢、复产节奏与需求兑现。",
+      "url": "https://jinguxun.com/article/news/11030089",
+      "source": "金股讯"
     },
     {
       "institution": "中粮期货",
@@ -3711,24 +3549,6 @@
       "source": "金股讯"
     },
     {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "中期现货紧、复产慢、投产慢格局难改，后期矛盾点在需求端。若需求进一步走弱、累库斜率增加，中期右侧考虑逢高空；月间正套驱动仍在。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行（机构观点汇总）",
-      "summary": "供应端2026年下半年产能投放计划较多、压力凸显；需求端下游开工率在旺季表现大不如往年。长期矛盾从成本端主导转移至投产错配。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "中粮期货",
       "date": "2026-11-03",
       "stance": "bearish",
@@ -3738,24 +3558,6 @@
       "source": "金股讯"
     },
     {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "中期现货紧、复产慢、投产慢格局难改，后期矛盾点在需求端。若需求进一步走弱、累库斜率增加，中期右侧考虑逢高空；月间正套驱动仍在。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行（机构观点汇总）",
-      "summary": "供应端2026年下半年产能投放计划较多、压力凸显；需求端下游开工率在旺季表现大不如往年。长期矛盾从成本端主导转移至投产错配。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "中粮期货",
       "date": "2026-11-03",
       "stance": "bearish",
@@ -3763,69 +3565,6 @@
       "summary": "油价回落带动石脑油、丙烷走弱，成本支撑快速松动，形成原油—原料—期货—现货联动下跌闭环。检修利多仅近端静态约束，托底效力减弱；中期博弈重心切换至成本中枢、复产节奏与需求兑现。",
       "url": "https://jinguxun.com/article/news/11030089",
       "source": "金股讯"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "中期现货紧、复产慢、投产慢格局难改，后期矛盾点在需求端。若需求进一步走弱、累库斜率增加，中期右侧考虑逢高空；月间正套驱动仍在。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行（机构观点汇总）",
-      "summary": "供应端2026年下半年产能投放计划较多、压力凸显；需求端下游开工率在旺季表现大不如往年。长期矛盾从成本端主导转移至投产错配。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "【市场聚焦】聚丙烯油价下行牵引成本下移",
-      "summary": "油价回落带动石脑油、丙烷走弱，成本支撑快速松动，形成原油—原料—期货—现货联动下跌闭环。检修利多仅近端静态约束，托底效力减弱；中期博弈重心切换至成本中枢、复产节奏与需求兑现。",
-      "url": "https://jinguxun.com/article/news/11030089",
-      "source": "金股讯"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "投产大幅不及预期，中期现货紧、复产慢、投产慢格局难改，矛盾点在需求端；若需求进一步走弱、累库斜率增加，中期右侧考虑逢高空。套利月间正套驱动仍在。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "成本端EIA月报指四季度温和增产、过剩幅度缓解；供应端下半年产能投放计划较多、压力凸显；需求端下游开工旺季表现不如往年。长期矛盾从成本主导转移至投产错配。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "投产大幅不及预期，中期现货紧、复产慢、投产慢格局难改，矛盾点在需求端；若需求进一步走弱、累库斜率增加，中期右侧考虑逢高空。套利月间正套驱动仍在。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行",
-      "summary": "成本端EIA月报指四季度温和增产、过剩幅度缓解；供应端下半年产能投放计划较多、压力凸显；需求端下游开工旺季表现不如往年。长期矛盾从成本主导转移至投产错配。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "中财期货",
@@ -3932,6 +3671,24 @@
       "stance": "bearish",
       "title": "2026年下半年产能投放计划较多,压力凸显",
       "summary": "EIA月报称四季度温和增产、过剩幅度或缓解；但下半年产能投放计划较多压力凸显,下游开工在季节性旺季表现大不如往年,长期矛盾从成本端主导转移至投产错配。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "中财期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "下半年产能投放计划较多 聚丙烯低位震荡运行——中期右侧考虑逢高空",
+      "summary": "塔里木二期、利华益已投产，原预计10-11月装置推迟至11月底-12月，投产不及预期；中期现货紧、复产慢格局难改，矛盾落在需求端，若需求走弱累库斜率增加，中期右侧考虑逢高空。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
+      "source": "新浪财经/市场资讯"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-03",
+      "stance": "bearish",
+      "title": "2026年下半年产能投放计划较多,压力凸显",
+      "summary": "EIA月报称四季度温和增产、过剩幅度或缓解；但下半年产能投放计划较多压力凸显，下游开工在季节性旺季表现大不如往年，长期矛盾从成本端主导转移至投产错配。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmswc8797351.shtml",
       "source": "新浪财经/市场资讯"
     },
@@ -4500,33 +4257,6 @@
       "source": "方正中期期货"
     },
     {
-      "institution": "中辉期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "PP震荡偏强 短期盘面跟随成本震荡偏强",
-      "summary": "丙烷、甲醇价格坚挺，国内开工降至65%低位，基本面供需双弱、库存压力不大，短期震荡偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "PP：产业链库存低位 短期震荡偏强为主",
-      "summary": "短期产业链库存处于历史低位、持续小幅去化，基差仍偏大、供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "聚丙烯：等待回调后轻仓试短多",
-      "summary": "11月以原油为核心跟踪主线，供应边际增量释放、需求转入淡季，成本驱动逻辑未消退下等待回调轻仓试短多。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺期货通"
-    },
-    {
       "institution": "方正中期期货",
       "date": "2026-11-02",
       "stance": "bullish",
@@ -4534,33 +4264,6 @@
       "summary": "成本端有支撑叠加供需偏紧，聚烯烃短期走势偏强，谨慎偏多对待，但地缘扰动下高位波动加剧。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=2d770b1c91a2ae337a693400bb9113f5",
       "source": "方正中期期货"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "PP震荡偏强 短期盘面跟随成本震荡偏强",
-      "summary": "丙烷、甲醇价格坚挺，国内开工降至65%低位，基本面供需双弱、库存压力不大，短期震荡偏强。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "招商期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "PP：产业链库存低位 短期震荡偏强为主",
-      "summary": "短期产业链库存处于历史低位、持续小幅去化，基差仍偏大、供需偏紧，美伊局势加剧，短期震荡偏强为主。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺期货通"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "聚丙烯：等待回调后轻仓试短多",
-      "summary": "11月以原油为核心跟踪主线，供应边际增量释放、需求转入淡季，成本驱动逻辑未消退下等待回调轻仓试短多。",
-      "url": "https://goodsfu.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺期货通"
     },
     {
       "institution": "信达期货",
@@ -4840,78 +4543,6 @@
       "summary": "短期聚烯烃价格震荡偏强；开工负荷低、现货供应偏紧、终端刚需支撑、基差高位，地缘紧张使原油与丙烷高位震荡形成强支撑。",
       "url": "https://m.10jqka.com.cn/20261102/c681352467.shtml",
       "source": "同花顺（新湖期货）"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "聚烯烃：供应回归偏缓 成本端高位支撑",
-      "summary": "供应端检修高位、新投产延后，偏紧格局未缓解；01合约深贴水、基差高位、强成本叠加低库存，盘面仍有上涨修复基差动能，谨慎逢低买入做多套保。",
-      "url": "https://www.quheqihuo.com/news/202611024499426.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "聚烯烃：供应回归偏缓 成本端高位支撑",
-      "summary": "供应端检修高位、新投产延后，偏紧格局未缓解；01合约深贴水、基差高位、强成本叠加低库存，盘面仍有上涨修复基差动能，谨慎逢低买入做多套保。",
-      "url": "https://www.quheqihuo.com/news/202611024499426.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "聚烯烃：供应回归偏缓 成本端高位支撑",
-      "summary": "供应端检修高位、新投产延后，偏紧格局未缓解；01合约深贴水、基差高位、强成本叠加低库存，盘面仍有上涨修复基差动能，谨慎逢低买入做多套保。",
-      "url": "https://www.quheqihuo.com/news/202611024499426.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "聚烯烃：供应回归偏缓 成本端高位支撑",
-      "summary": "供应端检修高位、新投产延后，偏紧格局未缓解；01合约深贴水、基差高位、强成本叠加低库存，盘面仍有上涨修复基差动能，谨慎逢低买入做多套保。",
-      "url": "https://www.quheqihuo.com/news/202611024499426.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日聚丙烯最新观点汇总",
-      "summary": "PP震荡偏强，短期盘面跟随成本震荡偏强。丙烷、甲醇坚挺，国内开工降至65%低位，刚需采购仍存，供需双弱短期库存压力不大。",
-      "url": "https://m.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日聚丙烯最新观点汇总",
-      "summary": "11月以原油为核心主线、波段思路，成本驱动逻辑未消退下等待回调后轻仓试短多，严格止损，不追涨杀跌。",
-      "url": "https://m.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "中辉期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日聚丙烯最新观点汇总",
-      "summary": "PP震荡偏强，短期盘面跟随成本震荡偏强。丙烷、甲醇坚挺，国内开工降至65%低位，刚需采购仍存，供需双弱短期库存压力不大。",
-      "url": "https://m.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "信达期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "研报观点：11月2日聚丙烯最新观点汇总",
-      "summary": "11月以原油为核心主线、波段思路，成本驱动逻辑未消退下等待回调后轻仓试短多，严格止损，不追涨杀跌。",
-      "url": "https://m.10jqka.com.cn/20261102/c681352467.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "中辉期货",

@@ -1,7 +1,7 @@
 {
   "code": "M",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国饲料工业信息网 / 叩富问财 / 同花顺财经 / 微信公众号 / 慧博投研资讯 / 新浪财经 / 瑞达期货 / 迈博汇金 / 金十期货 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富 / 中国饲料工业信息网 / 交易可查 / 叩富问财 / 同花顺财经 / 微信公众号 / 慧博投研 / 慧博投研资讯 / 新浪财经 / 曲合网 / 瑞达期货 / 迈博汇金 / 迈科期货 / 金十数据 / 金十期货 + 多源保留",
   "views": [
     {
       "institution": "中信期货",
@@ -66,31 +66,13 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95"
     },
     {
-      "institution": "安粮期货",
+      "institution": "华安期货",
       "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "安粮观市：豆粕关注区间上沿压力，谨慎操作",
-      "summary": "豆粕现货上涨，张家港3180元/吨、大连3290元/吨、日照3190元/吨、东莞3150元/吨。CBOT豆粕受欧盟EUDR政策影响、对美豆粕需求增加带动美豆上行，通过进口成本传导至国内；巴西天气开始进入交易视野但未构成实质减产确认。国内大豆到港高位、原料供应充足、油厂开机高位，豆粕供应压力持续；饲料企业现金流亏损下采购极致防御、随用随采、不建库存。豆粕库存仍高位，供给过剩底色未发生方向性扭转，库存边际去化更多来自供给节奏收缩而非需求扩张。参考观点：关注区间上沿压力，谨慎操作。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849684812367/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-12-04",
-      "stance": "bullish",
-      "title": "农业策略日报：蛋白粕关注区间上沿压力，豆粕05低多",
-      "summary": "中信期货农业策略日报指出，蛋白粕关注区间上沿压力位表现、多单注意止盈；本周板块策略建议关注豆粕05低多。板块层面豆系基本面数据近期有所好转、为相关品种提供边际支撑；饲料养殖供应压力仍大、总体偏空配置。风险：宏观大幅变动、气候异常、供需超预期变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692088173/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "上海中期期货",
-      "date": "2026-12-04",
-      "stance": "bullish",
-      "title": "上海中期期货早盘短评：豆粕短期或震荡偏强运行",
-      "summary": "隔夜豆粕依托3200元/吨震荡。欧盟零毁林法或削弱巴西豆粕竞争力、利好美豆粕出口，美豆对华出口兑现节奏平稳；巴西播种进度82.9%快于五年均值，未来两周降水良好、短期天气有利对大豆形成压力。国内截至11月27日当周压榨210.83万吨（上周180.26万吨），豆粕库存112.18万吨、环比减4.28%、同比减3.45%，油厂库存持续去化；但养殖端持续亏损、下游饲料需求拉动有限。综合看豆粕受进口成本走强及巴西潜在天气风险支撑，短期或震荡偏强运行，南美天气进入关键验证期。",
-      "url": "https://m.10jqka.com.cn/20261204/c682530037.shtml",
-      "source": "同花顺财经"
+      "stance": "bearish",
+      "title": "华安早盘速览：豆粕短期或回调",
+      "summary": "美元走强抑制出口，隔夜CBOT大豆价格回落。钢联数据显示豆粕库存虽有回落但供应端整体宽松、基差承压运行；后续进口大豆到港充足、油厂开机率预计维持高位，供应宽松格局难改。终端养殖亏损抑制采购意愿，以随采随用为主，供强需弱格局限制上方空间。市场展望：短期或回调。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNzU5MjA0NA==&mid=2247507637&idx=1&sn=e17eac9b53067e693ed288cf9485341f&chksm=c3e59ef1d711117e4820429a5a3252ea5ac04a228819142f0b5bd650420be54760904dd49c6a#rd",
+      "source": "微信公众号"
     },
     {
       "institution": "华安期货",
@@ -136,6 +118,69 @@
       "summary": "美元走强抑制出口，隔夜CBOT大豆价格回落。钢联数据显示豆粕库存虽有回落但供应端整体宽松、基差承压运行；后续进口大豆到港充足、油厂开机率预计维持高位，供应宽松格局难改。终端养殖亏损抑制采购意愿，以随采随用为主，供强需弱格局限制上方空间。市场展望：短期或回调。",
       "url": "https://mp.weixin.qq.com/s?__biz=MzkzNzU5MjA0NA==&mid=2247507637&idx=1&sn=e17eac9b53067e693ed288cf9485341f&chksm=c3e59ef1d711117e4820429a5a3252ea5ac04a228819142f0b5bd650420be54760904dd49c6a#rd",
       "source": "微信公众号"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "交易指引",
+      "summary": "豆粕：M2701关注3230-3250附近压力表现。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "20261204商品期货多数收涨,贵金属领涨",
+      "summary": "国内豆粕成本端跟随美豆运行但供应压力仍存；受通关延迟及压榨亏损影响周度压榨量降至200万吨以下，现货基差走强，豆粕库存连续四周去库，深度负榨利下进口成本地板坚实。短线连粕预计偏强震荡为主。",
+      "url": "https://goodsfu.10jqka.com.cn/20261204/c682532870.shtml",
+      "source": "同花顺财经"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "USDA出口销售、欧盟零毁林法规可能推动欧洲采购转向美国，叠加美豆压榨数据亮眼，美豆期价有支撑。；国内豆粕供需边际好转，库存连续下降，油厂开机率同步回落，供应压力适度缓解。；南美丰产预期压制反弹高度，短期预计区间震荡。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "雷亚尔大幅升值，带动大豆价格反弹；美国和巴西大豆延续增产，多空因素交织；短线蛋白粕延续观望。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "隔夜美豆由涨转跌形成成本传导，豆粕夜盘小幅收跌；中方采购目标接近完成，难有增量；欧盟对美豆粕需求向好支撑外盘；豆粕周度库存下降、成交增加，但成本端转弱限制反弹。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "美豆供需预期偏紧且巴西局部天气风险抬升，进口大豆到岸成本预期抬升，支撑国内豆系；油厂大豆供应充足、库存高，压榨节奏难显著放缓，豆粕产出端压力持续；饲料企业按需随采、刚需为主，终端追高动力不足，限制上涨空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "近两周国内豆粕去库、双粕反弹，但油厂利润窗口扩大后开工或边际增加；一季度面临延期通关大豆集中释放及国储拍卖双重压力，豆粕反弹空间有限；当前海关政策对大豆原料供应总量削减有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
     },
     {
       "institution": "光大期货",
@@ -147,33 +192,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95"
     },
     {
-      "institution": "恒银期货",
-      "date": "2026-12-03",
-      "stance": "bullish",
-      "title": "恒银期货：成本及去库支撑，豆粕维持偏多思路",
-      "summary": "国际成本端支撑强劲，中国持续大单采购美豆，巴西雷亚尔升值及欧洲需求转向共同推升美豆及进口大豆成本。南美天气升水开始发酵，巴西中西部墒情偏紧、部分机构已下调巴西大豆产量预估，天气敏感期易引发盘面炒作。国内供需边际改善，油厂榨利低迷导致挺价意愿强，豆粕库存去库态势良好；下游低库存下刚需补库启动、成交回暖有望带动进一步去库。综合看短期受成本及去库支撑偏强，维持偏多思路。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-03/doc-inkavunm0374898.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国都期货",
-      "date": "2026-12-03",
-      "stance": "bullish",
-      "title": "国都期货：豆粕短期盘面或偏强震荡，跟踪南美天气",
-      "summary": "巴西大豆已种植超九成，阿根廷播种36%慢于五年均值；南美大豆进入生长关键期，受厄尔尼诺影响巴西北旱南涝、阿根廷持续偏干；美国10月大豆压榨量有望刷新历史高位，叠加种植成本支撑，外盘美豆表现坚挺。综合看短期盘面或偏强震荡，继续跟踪南美产区天气变化。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-03/doc-inkavunm0374898.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略：美豆涨幅收窄，连粕或跟随调整",
-      "summary": "国泰君安期货12月3日商品研究晨报给出豆粕“美豆涨幅收窄，连粕或跟随调整”；同篇报告豆一“情绪略微好转”、玉米“震荡偏弱”、白糖“窄幅整理”、棉花“期价反弹，外盘更强”。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "中州期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -183,13 +201,31 @@
       "source": "微信公众号"
     },
     {
-      "institution": "中金财富期货",
+      "institution": "广州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "广州期货早间策略：蛋白粕维持中性观点",
+      "summary": "外盘美豆期价继续小幅收涨，主力1月合约涨2.25美分/蒲，因原油带动美豆油且出口商报告美豆对未知目的地大宗出口。美豆产量大致确定后，市场转向需求和南美天气：美豆压榨需求连续两个月下滑、9月降至一年来低点，出口关注中国采购持续性，巴西已进入播种阶段、厄尔尼诺背景下需留意产区天气。国内进口大豆陆续到港，油厂与港口大豆库存处历史同期高位，下游受生猪养殖亏损影响补库意愿不强，蛋白粕有望继续累库、供需总体宽松。内盘缺乏利多，更多期待外盘/进口成本端拉动，我们维持中性观点。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTgxNzQwNA==&mid=2649290579&idx=2&sn=2ded588cd08b99c7390c681732732b2f&chksm=beb6a960ba8ff901569be4e8e14e0a9c676f0fb8e3f8066118206b5ef74c6a359e17479bf450#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
       "date": "2026-12-03",
       "stance": "bullish",
-      "title": "早盘视点（12-3日）：中国需求提振美豆，粕类看涨情绪强化",
-      "summary": "强劲出口需求继续为市场带来提振，周三CBOT大豆盘中触及七周高位、随后获利盘减持涨幅收窄；USDA确认向中国出口销售73.8万吨大豆、向未知目的地48.6万吨，来自中国的强劲需求是本轮美豆上涨主要推力。StoneX预计巴西大豆产量1.8461亿吨、低于11月预测的1.8495亿吨。周三国内豆粕现货报价整体上涨10-20元/吨、沿海多运行在3150-3230元/吨；中国需求提振美豆升至逾两个月高点，市场看涨情绪得到强化。",
-      "url": "https://m.10jqka.com.cn/20261203/c682482446.shtml",
-      "source": "同花顺财经"
+      "title": "瑞达期货晨会纪要：连粕短期受进口成本支撑维持震荡偏强",
+      "summary": "美豆上行推高进口大豆到港成本、油厂榨利仍处低位、挺价意愿较强。预计本周油厂压榨开机率进一步回升；当前豆粕库存虽持续去化，但主要源于前期压榨量偏低叠加油厂主动催提，下游饲料企业依旧刚需小单采购、心态偏谨慎。整体而言，连粕短期受进口成本支撑维持震荡偏强格局，但随着压榨恢复，库存去化速度将显著放缓，盘面进一步上行需要现货成交回暖或南美天气新的边际利多信号。",
+      "url": "https://www.rdqh.com/content/show/61/206566",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "中州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "中州期货期市早报：美豆反弹至近期高点，连粕跟随走强",
+      "summary": "隔夜美豆01收1274美分、涨3美分、触及七周高位，USDA确认向中国出售73.8万吨大豆、向未知目的地出售48.6万吨，油价上涨提振CBOT大豆。国内豆粕现货天津3230元/吨、山东/江苏/广东3190元/吨，主要油厂成交7.87万吨（现货5.17万吨、远月基差2.7万吨），全国动态全样本油厂开机率55.23%、较前一日升0.47%。核心观点：美豆反弹至近期高点、连粕跟随走强；策略推荐关注M01在3200-3250区间表现。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjgzODMzNQ==&mid=2247507281&idx=1&sn=1e19d548e252f7c51e09bf191be9f8f9&chksm=e9870825d8e01e2f02504a0676374aed15d483a6d188799dbca2e9e76d913bbabaafa08e0f39#rd",
+      "source": "微信公众号"
     },
     {
       "institution": "广州期货",
@@ -271,6 +307,42 @@
       "summary": "美豆上行推高进口大豆到港成本、油厂榨利仍处低位、挺价意愿较强。预计本周油厂压榨开机率进一步回升；当前豆粕库存虽持续去化，但主要源于前期压榨量偏低叠加油厂主动催提，下游饲料企业依旧刚需小单采购、心态偏谨慎。整体而言，连粕短期受进口成本支撑维持震荡偏强格局，但随着压榨恢复，库存去化速度将显著放缓，盘面进一步上行需要现货成交回暖或南美天气新的边际利多信号。",
       "url": "https://www.rdqh.com/content/show/61/206566",
       "source": "瑞达期货"
+    },
+    {
+      "institution": "东方财富",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "农产品｜油脂:减产与政策预期推动反弹 但库存拐点仍需验证",
+      "summary": "粕类：豆粕M2701收3240元涨1.09%；南华期货口径豆粕周度库存103.24万吨、周降6.89万吨，压榨回升同时提货改善；美豆反弹、美豆粕出口销售改善，成本支撑与南美丰产预期并存，短期偏强但不宜追高。",
+      "url": "https://finance.eastmoney.com/a/202612033946307744.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "霍尔木兹海峡航运遭袭推升12月初原油价格（金十期货）",
+      "summary": "光大期货研报：库存压力没有消失，只是从显性砸盘变成隐性压制；豆粕库存虽连续去化三周但绝对水平仍在历史同期高位，去库主要靠榨利亏损下的被动减产而非需求扩张；油厂开机一旦回升，去库随时可能转成累库，反弹延续性大概率有限，需等南美天气给答案。",
+      "url": "https://qihuo.jin10.com/articleDetail.html?id=1131666&comments=all",
+      "source": "金十数据"
+    },
+    {
+      "institution": "国新国证期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "国新国证期货早报",
+      "summary": "豆粕：M2701收3240元涨1.06%；油厂大豆库存仍处历史同期水平，豆粕库存连续三周下降但核心驱动是油厂开机收缩而非需求扩张；港口大豆库存偏高，供应宽松格局尚未扭转。建议跟踪到港节奏、库存变动及南美天气。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849604382603/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "美豆出口销售数据利多，原油价格走高也提振美豆价格；国内蛋白粕延续反弹，但资金追涨意愿谨慎；油厂压榨量高企，豆粕累库风险增加；市场衡量进口成本上涨和国内需求弱；后市关注南美天气、进口成本和库存去库持续性。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
     },
     {
       "institution": "格林大华",
@@ -291,31 +363,58 @@
       "source": "同花顺财经"
     },
     {
-      "institution": "大有期货",
+      "institution": "迈科期货",
       "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "大有期货：豆粕关注3150-3260区间变化",
-      "summary": "美豆下跌主要受美元指数大幅走强影响，美元升至20个月新高削弱美农产品竞争力；出口检验报告显示截至11月26日当周美豆出口检验112.4万吨、环比减31%但同比增20%、低于预期。AgResource将巴西2026/27年度大豆产量预估下调250万吨至1.79亿吨，AgRural称截至11月26日播种进度91%。连粕低开震荡走高、小幅上涨，受外部市场强势提振，但国内库存端压制价格，反弹走势维持。策略：豆粕关注3150-3260区间变化。",
-      "url": "https://m.10jqka.com.cn/20261202/c682450711.shtml",
-      "source": "同花顺财经"
+      "stance": "bullish",
+      "title": "2026.12.2早评精要",
+      "summary": "豆粕：出口与压榨两条需求主线均在兑现，盘面进一步上行仍需超预期驱动；国内大豆及豆粕库存同比偏高但豆粕库存连续第三周去化，油厂压榨回升至年内中高位，连粕单边锚定进口成本，跟随成本端震荡运行。震荡偏强运行。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38676",
+      "source": "迈科期货"
     },
     {
-      "institution": "弘业期货",
-      "date": "2026-12-01",
-      "stance": "bullish",
-      "title": "弘业期货：豆粕企稳反弹，需求偏强",
-      "summary": "美豆持续上量，出口、压榨需求支撑价格，关注美农12月报告指引；南美大豆种植尾声、雨水充沛。国内大豆进口回落、油厂大豆库存仍高，榨利走高、油厂开机率回升，豆粕库存回落。豆粕震荡反弹，需求偏强。",
-      "url": "http://m.microbell.com/wap_detail.aspx?id=5994d8fe878f2cd5f93935ae4c65209c",
+      "institution": "中信期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "中信期货-农业策略日报:品种分化波动-261202",
+      "summary": "蛋白粕：短期面临均线压力；本周板块策略建议豆粕05低多。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=0953802244eae6005df2afbd0be0176e",
       "source": "迈博汇金"
     },
     {
-      "institution": "上海中期期货",
-      "date": "2026-12-01",
+      "institution": "弘业期货",
+      "date": "2026-12-02",
       "stance": "bullish",
-      "title": "上海中期期货早盘短评：豆粕受成本与天气支撑或震荡偏强",
-      "summary": "12月巴西大豆即将进入关键生长期，未来两周产区降水良好、短期有利天气形成压力。国内11月进口大豆到港减轻、油厂开机率回落，截至11月20日当周压榨180.26万吨、豆粕库存117.2万吨、环比减6.41%、同比减2.59%；养殖端持续亏损、下游饲料需求拉动有限。综合看豆粕受进口成本走强及巴西潜在天气风险支撑，短期或震荡偏强运行，关注南美天气验证。",
-      "url": "https://m.10jqka.com.cn/20261201/c682385801.shtml",
-      "source": "同花顺财经"
+      "title": "12月2日期市收评",
+      "summary": "弘业期货观点：豆粕震荡反弹。",
+      "url": "https://www.quheqihuo.com/news/202612024505343.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "长安期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "12月2日商品期货早间看盘",
+      "summary": "长安期货观点：豆粕谨慎追涨，日K线趋势偏多。",
+      "url": "https://www.quheqihuo.com/news/202612024505132.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "农产品｜隔夜美豆上涨 受到中国采购需求提振以及基金净多持仓环比增加",
+      "summary": "【大豆&豆粕】美元强势、原油上涨、美豆偏强；巴西播种率89.5%高于五年均值但异常天气增多；国内进口豆供给充足但较前期收紧，大豆/豆粕库存偏高。后续交易逻辑回到南美天气，重点关注巴西北部干旱，若天气出问题价格或将重回涨势。",
+      "url": "https://futures.eastmoney.com/a/202612023945081652.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "中方采购和美豆低库存，美豆期价延续反弹，但反弹至技术压力位承压；压榨亏损限制油厂开机率，油厂正在去库存，现货基差较前期稍显走强，内盘能跟随美豆上涨；国内豆粕库存下降，豆粕盘面价格振荡偏强，前低留存位多单继续持有；库存仍处在历史高位，养殖深亏，饲厂维持刚需采购，需求端疲软限制豆粕上行空间；豆粕01合约正在向05合约换月。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
     },
     {
       "institution": "申银万国期货",
@@ -372,13 +471,31 @@
       "source": "同花顺财经"
     },
     {
-      "institution": "国贸期货",
-      "date": "2026-11-30",
+      "institution": "招商期货",
+      "date": "2026-12-01",
       "stance": "bullish",
-      "title": "国贸期货豆粕专题：成本抬升叠加去库预期，短期偏强运行",
-      "summary": "美豆收割收官，欧盟零毁林法案落地前买家集中备库带动美豆粕对欧盟出口放量、CBOT美豆粕强势上行；美豆在期末库存3亿蒲、库消比6.5%预估下维持中性偏紧。巴西雷亚尔由贬转升、升贴水止跌反弹支撑进口成本。厄尔尼诺12月达峰值、南美延续“南涝北旱”，关注巴拉那州落荚风险与东北部偏干。货权集中下油厂停机预期增多、下游库存偏低、春节前补库弹性，豆粕预期逐步转入去库阶段。投资建议：短期豆粕维持偏多思路。风险：南美天气、雷亚尔汇率、中美贸易政策、国内通关与采购节奏。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a6e1208bca62e17dba808fcc33ebfb85",
+      "title": "招商期货-商品期货早班车-261201",
+      "summary": "豆粕交易策略：震荡略偏多。短期欧盟买美豆粕预期走强，中期核心在南美产量兑现度；国内现实宽松，单边跟国际市场，关注产区天气等外生变量。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=461a533d4a2a3db295b776f33062c4d4",
       "source": "慧博投研资讯"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "南华期货-油料产业周报:美豆粕带涨美豆,豆菜粕低位反弹-261201",
+      "summary": "豆粕01：外盘上涨与成本抬升构成支撑，盘面震荡偏强，但12月960万吨到港与开机回升压制上方空间，反弹延续性预计有限；震荡区间3100-3300附近，基差快速收敛至平水、向上驱动不足。",
+      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=ed15fd8e6e09dfad7c1738f926a26cb8",
+      "source": "慧博投研资讯"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-01",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略",
+      "summary": "豆粕：或跟随美豆回落。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849433644377/index.phtml",
+      "source": "新浪财经"
     },
     {
       "institution": "国贸期货",
@@ -399,6 +516,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95"
     },
     {
+      "institution": "中泰期货",
+      "date": "2026-11-29",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "美豆需求较好支撑价格，NOPA数据显示美豆10月压榨量创历史新高，美豆粕出口需求强劲；美豆出口检验累计同比大幅增加，巴西雷亚尔走强及欧盟森林砍伐法规提高美豆竞争力；国内豆粕供应充足，外盘推高进口成本，油厂榨利偏薄，远月买船谨慎，连粕反弹弱于外盘；南美天气仍是关注点，但巴西播种顺利快于常年，美豆丰产兑现、中国采购节奏放缓、原油走弱等压制上方空间；国内现货端好转，油厂主动降产，豆粕库存连续四周去库，饲料企业逢低补库，现货小涨对近月合约支撑增强；套利观点关注多近空远正套格局。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
       "institution": "紫金天风",
       "date": "2026-11-27",
       "stance": "neutral",
@@ -408,6 +534,24 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E8%B1%86%E7%B2%95"
     },
     {
+      "institution": "紫金天风",
+      "date": "2026-11-27",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "美豆出口良好且CFTC净多持仓增加，特朗普关于大豆采购的贸易协议表态带来支撑；南美丰产预期强化，巴西播种进度快、产量预估上修，但厄尔尼诺导致天气结构性分化，12月灌浆期仍有天气风险；进口大豆榨利倒挂未见明显改善，买船进度同比更快，四季度至明年上半年国内供应整体宽松；油厂压榨低于预期，豆粕连续三周去库，但到港和港口库存回升限制上方空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中金财富期货",
+      "date": "2026-11-23",
+      "stance": "bullish",
+      "title": "豆粕周报：中金财富期货短期偏多",
+      "summary": "周五现货普涨10-20元，油厂开机增加、下游采购量增加，粕价抗跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
       "institution": "中金财富期货",
       "date": "2026-11-23",
       "stance": "bullish",
@@ -777,76 +921,22 @@
       "source": "中国饲料工业信息网"
     },
     {
-      "institution": "大地期货研究院",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "豆粕：修复已至，空间未开",
-      "summary": "核心观点震荡，美盘反弹受限、巴西播种顺利天气正常，国内到港充足、库存高消费差，现货承压。短期估值已修复但反弹受限，下方有成本支撑，关注巴西天气变数。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-17/doc-iniyzsvz1762253.shtml",
-      "source": "新浪财经"
+      "institution": "华泰期货",
+      "date": "2026-11-20",
+      "stance": "bullish",
+      "title": "豆粕周报：华泰期货谨慎偏多",
+      "summary": "本周库存小幅去化但绝对水平偏高、现货宽松；策略谨慎偏多，风险在南美天气。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
     },
     {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "农业策略日报：南美豆播种顺利，豆粕增仓下跌",
-      "summary": "美豆从丰产不旺切换为南美天气验证，预计在1200-1250美分震荡；国内高库存弱需求使反弹缺乏弹性，成本端限制下方。连粕M2701在3100-3200区间震荡，期权双卖、1-5反套止盈。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848222146430/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大地期货研究院",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "豆粕：修复已至，空间未开",
-      "summary": "核心观点震荡，美盘反弹受限、巴西播种顺利天气正常，国内到港充足、库存高消费差，现货承压。短期估值已修复但反弹受限，下方有成本支撑，关注巴西天气变数。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-17/doc-iniyzsvz1762253.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "农业策略日报：南美豆播种顺利，豆粕增仓下跌",
-      "summary": "美豆从丰产不旺切换为南美天气验证，预计在1200-1250美分震荡；国内高库存弱需求使反弹缺乏弹性，成本端限制下方。连粕M2701在3100-3200区间震荡，期权双卖、1-5反套止盈。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848222146430/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大地期货研究院",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "豆粕：修复已至，空间未开",
-      "summary": "核心观点震荡，美盘反弹受限、巴西播种顺利天气正常，国内到港充足、库存高消费差，现货承压。短期估值已修复但反弹受限，下方有成本支撑，关注巴西天气变数。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-17/doc-iniyzsvz1762253.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "农业策略日报：南美豆播种顺利，豆粕增仓下跌",
-      "summary": "美豆从丰产不旺切换为南美天气验证，预计在1200-1250美分震荡；国内高库存弱需求使反弹缺乏弹性，成本端限制下方。连粕M2701在3100-3200区间震荡，期权双卖、1-5反套止盈。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848222146430/index.phtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大地期货研究院",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "豆粕：修复已至，空间未开",
-      "summary": "核心观点震荡，美盘反弹受限、巴西播种顺利天气正常，国内到港充足、库存高消费差，现货承压。短期估值已修复但反弹受限，下方有成本支撑，关注巴西天气变数。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-17/doc-iniyzsvz1762253.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "农业策略日报：南美豆播种顺利，豆粕增仓下跌",
-      "summary": "美豆从丰产不旺切换为南美天气验证，预计在1200-1250美分震荡；国内高库存弱需求使反弹缺乏弹性，成本端限制下方。连粕M2701在3100-3200区间震荡，期权双卖、1-5反套止盈。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848222146430/index.phtml",
-      "source": "新浪财经"
+      "institution": "正信期货",
+      "date": "2026-11-20",
+      "stance": "bearish",
+      "title": "豆粕周报：正信期货中性偏空",
+      "summary": "外盘续跌、库存偏高、反弹空间有限；关注美豆装船、南美天气、油厂压榨与提货。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
     },
     {
       "institution": "国投安信期货",
@@ -1044,6 +1134,24 @@
       "title": "豆粕周报：广发期货仍维持看空",
       "summary": "四季度累库未结束、基差与期货均承压，在机构普遍转中性偏多时仍维持看空。",
       "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121969.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "中银国际期货",
+      "date": "2026-11-16",
+      "stance": "bullish",
+      "title": "豆粕周报：中银国际偏强震荡",
+      "summary": "外盘大阳线形成筑底信号，连粕重回3150-3200修复通道，但高库存压制上方空间。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "国海良时期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "豆粕周报：国海良时中性震荡",
+      "summary": "连粕3080-3180震荡、3150需反复消化；美豆关注1220-1230，压力1250-1280。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
       "source": "中国饲料工业信息网"
     },
     {
@@ -1289,24 +1397,6 @@
       "url": "https://www.fxbaogao.com/detail/5798330"
     },
     {
-      "institution": "华安期货",
-      "date": "2026-11-15",
-      "stance": "neutral",
-      "title": "豆粕油厂库存高企，上方空间有限",
-      "summary": "USDA报告期末库存下调给予成本支撑，但11月到港950万吨、12月960万吨高位，库存压力持续、上方空间有限。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-15/doc-iniyuyiy9688695.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "华安期货",
-      "date": "2026-11-15",
-      "stance": "neutral",
-      "title": "豆粕油厂库存高企，上方空间有限",
-      "summary": "USDA报告期末库存下调给予成本支撑，但11月到港950万吨、12月960万吨高位，库存压力持续、上方空间有限。",
-      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-15/doc-iniyuyiy9688695.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "国信期货",
       "date": "2026-11-15",
       "stance": "bullish",
@@ -1343,15 +1433,6 @@
       "source": "生意社"
     },
     {
-      "institution": "兴业期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "高库存压制，豆粕反弹乏力",
-      "summary": "豆粕反季节累库至138.94万吨刷新8月来高位，油厂开机60%以上，累库至少延续到11月底，反弹空间有限。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784590.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "瑞达期货",
       "date": "2026-11-13",
       "stance": "neutral",
@@ -1397,15 +1478,6 @@
       "source": "生意社"
     },
     {
-      "institution": "兴业期货",
-      "date": "2026-11-13",
-      "stance": "bearish",
-      "title": "高库存压制，豆粕反弹乏力",
-      "summary": "豆粕反季节累库至138.94万吨刷新8月来高位，油厂开机60%以上，累库至少延续到11月底，反弹空间有限。",
-      "url": "https://m.10jqka.com.cn/20261113/c681784590.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "瑞达期货",
       "date": "2026-11-13",
       "stance": "neutral",
@@ -1496,13 +1568,112 @@
       "source": "中国饲料工业信息网"
     },
     {
-      "institution": "浙商期货",
+      "institution": "银河期货",
       "date": "2026-11-13",
       "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "豆粕周报：银河期货偏多",
+      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
+      "source": "中国饲料工业信息网"
     },
     {
       "institution": "银河期货",
@@ -1530,231 +1701,6 @@
       "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
       "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
       "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "浙商期货豆粕：USDA报告超预期偏多，豆粕底部反弹震荡",
-      "summary": "11月USDA报告四项核心全面低于一致预估、报告明确利多，CBOT美豆自1187反弹至1232美分（+3.8%），豆粕M2701自3053反弹至3147（+3.1%）。定性为预期差修复+成本抬升+连续两周去库的底部抬高行情、非趋势反转；短期3100-3190区间整固、回踩不破3080仍有二次上攻，中期运行区间3050-3280。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cb74e7df7b95ab8dd00d68a442bf7739",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-13",
-      "stance": "bullish",
-      "title": "豆粕周报：银河期货偏多",
-      "summary": "利空反应充分、缺乏深跌条件；单边偏多但空间有限；套利MRM05价差扩大；期权卖出看跌。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121977.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "农业策略日报:橡胶,短期多头氛围占主导-261112",
-      "summary": "美豆低位震荡，成本驱动豆粕上涨、基差窄幅波动，盘面延续震荡；供应增长与豆粕震荡，关注油厂开机与库存拐点。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=2aa5b805972d12198155f47f8b76c76d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "迈科期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "豆粕反季节累库，高库存带来现实压力",
-      "summary": "油厂豆粕反季节累库同比历史高位，盘面定价跟随进口成本，现货及基差缺乏上行动力。",
-      "url": "https://m.10jqka.com.cn/20261112/c681730844.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "迈科期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "豆粕反季节累库，高库存带来现实压力",
-      "summary": "油厂豆粕反季节累库同比历史高位，盘面定价跟随进口成本，现货及基差缺乏上行动力。",
-      "url": "https://m.10jqka.com.cn/20261112/c681730844.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "南华期货",
@@ -1989,96 +1935,6 @@
       "summary": "USDA美豆期末库存下调至3亿蒲式耳，国内油厂豆粕周度去库，现货涨70元每吨、基差走强；但成交提货下降、高库存未消化。",
       "url": "https://licai.cofool.com/user/guide_view_3530806.html",
       "source": "叩富问财"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：南华期货偏多",
-      "summary": "中方采购持续支撑盘面，豆粕现货报价及成交均价上调，成本抬升带动买盘，周度库存降4.9万吨。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "财达期货",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：财达期货偏多",
-      "summary": "美农报告上调出口致期末库存收紧，豆粕下游收紧明显，宏观冲击阶段性释放后供需主导，美豆延续反弹修复。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：兴业期货震荡",
-      "summary": "USDA利多部分消化，美豆收割及南美播种顺利限制反弹；国内豆粕库存同比高34.9%，大豆到港充裕、开机高位，需求淡季成交清淡，累库压力仍在。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：混沌天成研究偏多",
-      "summary": "USDA美豆期末库存下调至3亿蒲式耳，国内油厂豆粕周度去库，现货涨70元/吨、基差走强支撑反弹；但成交提货下降、高库存未消化，持续性待需求验证。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：正信期货研究院震荡",
-      "summary": "USDA月报偏多、美豆低位反弹及国内消费走暖提供成本支撑，但大豆豆粕供应旺盛、油厂库存偏高压制上方空间。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：南华期货偏多",
-      "summary": "中方采购持续支撑盘面，豆粕现货报价及成交均价上调，成本抬升带动买盘，周度库存降4.9万吨。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "财达期货",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：财达期货偏多",
-      "summary": "美农报告上调出口致期末库存收紧，豆粕下游收紧明显，宏观冲击阶段性释放后供需主导，美豆延续反弹修复。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：兴业期货震荡",
-      "summary": "USDA利多部分消化，美豆收割及南美播种顺利限制反弹；国内豆粕库存同比高34.9%，大豆到港充裕、开机高位，需求淡季成交清淡，累库压力仍在。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-12",
-      "stance": "bullish",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：混沌天成研究偏多",
-      "summary": "USDA美豆期末库存下调至3亿蒲式耳，国内油厂豆粕周度去库，现货涨70元/吨、基差走强支撑反弹；但成交提货下降、高库存未消化，持续性待需求验证。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "正信期货研究院",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "豆粕11月12日多家期货公司晨报观点汇总：正信期货研究院震荡",
-      "summary": "USDA月报偏多、美豆低位反弹及国内消费走暖提供成本支撑，但大豆豆粕供应旺盛、油厂库存偏高压制上方空间。",
-      "url": "https://m.10jqka.com.cn/20261112/c681736558.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "华泰期货",
@@ -2102,217 +1958,10 @@
       "institution": "国投期货",
       "date": "2026-11-11",
       "stance": "bullish",
-      "title": "农产品日报（豆粕部分）",
-      "summary": "11月USDA报告单产/产量上调幅度不及预期、期末库存因出口增加而意外下降，超预期利多带动国内豆粕上涨；但国内高库存、开机高位、刚需偏弱，产业套保压制。",
-      "url": "https://m.microbell.cn/wap_detail.aspx?id=9624e673406602318febd8820017052d",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "丰产预期压制,豆粕延续震荡",
-      "summary": "豆粕定价以美豆成本端为主导，下游养殖亏损压制采购；南美天气扰动潜在改变产量预期、具备反弹驱动，策略谨慎偏多。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyipkf1975852.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期豆粕期价受成本推动或跟盘反弹",
-      "summary": "美豆超预期下调期末库存、需求盖过丰产压力，成本端情绪偏强；国内购销偏慢、油厂及豆粕供应充足、库存高位制约反弹空间。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "豆粕短期跟随美豆维持震荡格局，M2701在3070至3130区间震荡",
-      "summary": "美豆震荡回升等待收割落地和中美贸易指引；国内进口大豆到港高位回落但库存仍处历史同期高位，供需淡季回归区间震荡。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "四季度豆粕库存大概率仍处累库状态",
-      "summary": "基差与期货均将承压，但底部区间已暂时受美豆偏紧平衡表夯实；美农11月报告对美豆单产上调较为保守。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "短期期价仍将弱势运行",
-      "summary": "高库存与弱需求压制，期价维持弱势运行。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "美豆承压偏弱，连粕面临较大压力",
-      "summary": "美豆丰产供应压力主导，连粕价格跟随承压偏弱。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期豆粕期价受成本推动或跟盘反弹",
-      "summary": "美豆超预期下调期末库存、需求盖过丰产压力，成本端情绪偏强；国内购销偏慢、油厂及豆粕供应充足、库存高位制约反弹空间。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "豆粕短期跟随美豆维持震荡格局，M2701在3070至3130区间震荡",
-      "summary": "美豆震荡回升等待收割落地和中美贸易指引；国内进口大豆到港高位回落但库存仍处历史同期高位，供需淡季回归区间震荡。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "四季度豆粕库存大概率仍处累库状态",
-      "summary": "基差与期货均将承压，但底部区间已暂时受美豆偏紧平衡表夯实；美农11月报告对美豆单产上调较为保守。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "短期期价仍将弱势运行",
-      "summary": "高库存与弱需求压制，期价维持弱势运行。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "美豆承压偏弱，连粕面临较大压力",
-      "summary": "美豆丰产供应压力主导，连粕价格跟随承压偏弱。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期豆粕期价受成本推动或跟盘反弹",
-      "summary": "美豆超预期下调期末库存、需求盖过丰产压力，成本端情绪偏强；国内购销偏慢、油厂及豆粕供应充足、库存高位制约反弹空间。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "豆粕短期跟随美豆维持震荡格局，M2701在3070至3130区间震荡",
-      "summary": "美豆震荡回升等待收割落地和中美贸易指引；国内进口大豆到港高位回落但库存仍处历史同期高位，供需淡季回归区间震荡。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "四季度豆粕库存大概率仍处累库状态",
-      "summary": "基差与期货均将承压，但底部区间已暂时受美豆偏紧平衡表夯实；美农11月报告对美豆单产上调较为保守。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "短期期价仍将弱势运行",
-      "summary": "高库存与弱需求压制，期价维持弱势运行。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "美豆承压偏弱，连粕面临较大压力",
-      "summary": "美豆丰产供应压力主导，连粕价格跟随承压偏弱。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期豆粕期价受成本推动或跟盘反弹",
-      "summary": "美豆超预期下调期末库存、需求盖过丰产压力，成本端情绪偏强；国内购销偏慢、油厂及豆粕供应充足、库存高位制约反弹空间。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "豆粕短期跟随美豆维持震荡格局，M2701在3070至3130区间震荡",
-      "summary": "美豆震荡回升等待收割落地和中美贸易指引；国内进口大豆到港高位回落但库存仍处历史同期高位，供需淡季回归区间震荡。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "四季度豆粕库存大概率仍处累库状态",
-      "summary": "基差与期货均将承压，但底部区间已暂时受美豆偏紧平衡表夯实；美农11月报告对美豆单产上调较为保守。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "短期期价仍将弱势运行",
-      "summary": "高库存与弱需求压制，期价维持弱势运行。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "美豆承压偏弱，连粕面临较大压力",
-      "summary": "美豆丰产供应压力主导，连粕价格跟随承压偏弱。",
-      "url": "https://news.10jqka.com.cn/20261111/c681701402.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
       "title": "报告超预期利多，关注巴西北部干旱",
       "summary": "报告超预期利多，但缺乏明显利多驱动；关注巴西北部干旱，若旱情持续或回上涨趋势。",
       "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121969.html",
       "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "关注美农报告调整，豆粕价格宽幅震荡短期谨慎偏强",
-      "summary": "美豆收割临近尾声、丰产预期持续兑现，南美新季播种快于历史同期，但南美天气暂未形成实质性扰动，后期天气行情启动仍具备反弹驱动。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "宝城期货",
@@ -2378,15 +2027,6 @@
       "source": "中国饲料工业信息网"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "关注美农报告调整，豆粕价格宽幅震荡短期谨慎偏强",
-      "summary": "美豆收割临近尾声、丰产预期持续兑现，南美新季播种快于历史同期，但南美天气暂未形成实质性扰动，后期天气行情启动仍具备反弹驱动。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "宝城期货",
       "date": "2026-11-11",
       "stance": "bullish",
@@ -2450,13 +2090,58 @@
       "source": "中国饲料工业信息网"
     },
     {
-      "institution": "华泰期货",
+      "institution": "宝城期货",
       "date": "2026-11-11",
       "stance": "bullish",
-      "title": "关注美农报告调整，豆粕价格宽幅震荡短期谨慎偏强",
-      "summary": "美豆收割临近尾声、丰产预期持续兑现，南美新季播种快于历史同期，但南美天气暂未形成实质性扰动，后期天气行情启动仍具备反弹驱动。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
+      "title": "短期豆粕期价受成本推动或跟盘反弹",
+      "summary": "美豆超预期下调期末库存、需求盖过丰产压力，成本端情绪偏强；国内购销偏慢、油厂及豆粕供应充足、库存高位制约反弹空间。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "USDA报告转多，豆粕外强内弱",
+      "summary": "USDA报告将美豆期末库存下调至3亿蒲、低于预期3.31亿蒲，单产上调不及预期，出口与内需强劲库存趋紧，美豆创四个月最大单日涨幅；外盘转多带动连粕反弹。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "豆粕短期跟随美豆维持震荡格局，M2701在3070至3130区间震荡",
+      "summary": "美豆震荡回升，美农报上调美豆出口数据超预期；国内豆粕探底回升，需求进入短期淡季和技术性震荡整理。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "豆粕盘面有望跟随外盘偏强运行，但国内高库存压力未扭转",
+      "summary": "豆粕盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "四季度豆粕库存大概率仍处累库状态",
+      "summary": "四季度豆粕库存大概率仍处累库状态，基差与期货均将承压，但底部区间已暂时受美豆偏紧的平衡表夯实。",
+      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "报告超预期利多，关注巴西北部干旱",
+      "summary": "报告超预期利多，但缺乏明显利多驱动；关注巴西北部干旱，若旱情持续或回上涨趋势。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121969.html",
+      "source": "中国饲料工业信息网"
     },
     {
       "institution": "宝城期货",
@@ -2513,15 +2198,6 @@
       "source": "中国饲料工业信息网"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "关注美农报告调整，豆粕价格宽幅震荡短期谨慎偏强",
-      "summary": "美豆收割临近尾声、丰产预期持续兑现，南美新季播种快于历史同期，但南美天气暂未形成实质性扰动，后期天气行情启动仍具备反弹驱动。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "宝城期货",
       "date": "2026-11-11",
       "stance": "bullish",
@@ -2574,78 +2250,6 @@
       "summary": "报告超预期利多，但缺乏明显利多驱动；关注巴西北部干旱，若旱情持续或回上涨趋势。",
       "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121969.html",
       "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "关注美农报告调整，豆粕价格宽幅震荡短期谨慎偏强",
-      "summary": "美豆收割临近尾声、丰产预期持续兑现，南美新季播种快于历史同期，但南美天气暂未形成实质性扰动，后期天气行情启动仍具备反弹驱动。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "宝城期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "短期豆粕期价受成本推动或跟盘反弹",
-      "summary": "美豆超预期下调期末库存、需求盖过丰产压力，成本端情绪偏强；国内购销偏慢、油厂及豆粕供应充足、库存高位制约反弹空间。",
-      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "USDA报告转多，豆粕外强内弱",
-      "summary": "USDA报告将美豆期末库存下调至3亿蒲、低于预期3.31亿蒲，单产上调不及预期，出口与内需强劲库存趋紧，美豆创四个月最大单日涨幅；外盘转多带动连粕反弹。",
-      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "豆粕短期跟随美豆维持震荡格局，M2701在3070至3130区间震荡",
-      "summary": "美豆震荡回升，美农报上调美豆出口数据超预期；国内豆粕探底回升，需求进入短期淡季和技术性震荡整理。",
-      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "豆粕盘面有望跟随外盘偏强运行，但国内高库存压力未扭转",
-      "summary": "豆粕盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡。",
-      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "四季度豆粕库存大概率仍处累库状态",
-      "summary": "四季度豆粕库存大概率仍处累库状态，基差与期货均将承压，但底部区间已暂时受美豆偏紧的平衡表夯实。",
-      "url": "https://licai.jiantou8.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "报告超预期利多，关注巴西北部干旱",
-      "summary": "报告超预期利多，但缺乏明显利多驱动；关注巴西北部干旱，若旱情持续或回上涨趋势。",
-      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121969.html",
-      "source": "中国饲料工业信息网"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "关注美农报告调整，豆粕价格宽幅震荡短期谨慎偏强",
-      "summary": "美豆收割临近尾声、丰产预期持续兑现，南美新季播种快于历史同期，但南美天气暂未形成实质性扰动，后期天气行情启动仍具备反弹驱动。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "宝城期货",
@@ -2801,22 +2405,58 @@
       "source": "叩富问财"
     },
     {
-      "institution": "铜冠金源期货",
+      "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
+      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "国投安信期货",
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：广发期货看空",
+      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
+      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
       "date": "2026-11-11",
       "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
+      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
+      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
+      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
       "institution": "光大期货",
@@ -2873,22 +2513,58 @@
       "source": "叩富问财"
     },
     {
-      "institution": "铜冠金源期货",
+      "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
+      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "国投安信期货",
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：广发期货看空",
+      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
+      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
       "date": "2026-11-11",
       "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
+      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
+      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
+      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
       "institution": "光大期货",
@@ -2945,22 +2621,58 @@
       "source": "叩富问财"
     },
     {
-      "institution": "铜冠金源期货",
+      "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
+      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "国投安信期货",
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：广发期货看空",
+      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
+      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
       "date": "2026-11-11",
       "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
+      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
+      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
+      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
       "institution": "光大期货",
@@ -3017,22 +2729,58 @@
       "source": "叩富问财"
     },
     {
-      "institution": "铜冠金源期货",
+      "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
+      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "国投安信期货",
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：广发期货看空",
+      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
+      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
       "date": "2026-11-11",
       "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
+      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
+      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
+      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
       "institution": "光大期货",
@@ -3089,22 +2837,58 @@
       "source": "叩富问财"
     },
     {
-      "institution": "铜冠金源期货",
+      "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
+      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
-      "institution": "国投安信期货",
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：广发期货看空",
+      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "申银万国期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
+      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "兴业期货",
       "date": "2026-11-11",
       "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
+      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
+      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
+      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
+      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
+      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
+      "source": "叩富问财"
     },
     {
       "institution": "光大期货",
@@ -3161,24 +2945,6 @@
       "source": "叩富问财"
     },
     {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
@@ -3233,24 +2999,6 @@
       "source": "叩富问财"
     },
     {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-11-11",
       "stance": "neutral",
@@ -3303,312 +3051,6 @@
       "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
       "url": "https://licai.cofool.com/user/guide_view_3530024.html",
       "source": "叩富问财"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
-      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：广发期货看空",
-      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
-      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
-      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
-      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
-      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
-      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：广发期货看空",
-      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
-      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
-      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
-      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
-      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
-      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：广发期货看空",
-      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
-      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
-      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
-      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
-      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "11月11日豆粕最新观点汇总：光大期货称整体震荡",
-      "summary": "盘面有望跟随外盘偏强运行，但国内高库存压力未扭转，整体维持震荡；大豆压榨量降至200万吨以下，但没有扭转豆粕高库存压力、基差偏弱运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：广发期货看空",
-      "summary": "四季度豆粕库存大概率仍处累库状态、基差与期货均承压，但底部区间已暂时受美豆偏紧的平衡表夯实；中国10月进口大豆734万吨，主流机构预测年末仍有大量买船到港。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：申银万国期货看空",
-      "summary": "美豆承压偏弱为主，连粕价格仍面临较大压力；美豆持续收割上市、丰产压力逐渐兑现，同时原油回落使美豆油生柴需求预期走弱。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "兴业期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "11月11日豆粕最新观点汇总：兴业期货称USDA报告转多",
-      "summary": "USDA 11月报告将美豆期末库存下调至3亿蒲、低于市场预期的3.31亿蒲，单产上调幅度不及预期，在出口与内需强劲背景下库存趋紧，CBOT大豆与豆粕同步走高、美豆创四个月最大单日涨幅；外盘转多带动连粕反弹，但高库存压制高度。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：东证期货称短期弱势运行",
-      "summary": "美豆收割完成92%、周度出口检验报告位于市场预估区间下沿；巴西天气总体理想、播种完成66.8%；国内油厂开机率下滑、豆粕库存略有下降但仍为历史同期最高，短期期价仍将弱势运行。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "11月11日豆粕最新观点汇总：五矿期货称蛋白粕持续承压",
-      "summary": "中国采购美豆的利多已基本兑现，且预计今年四季度国内大豆到港或同比明显增加；蛋白粕价格或持续承压。",
-      "url": "https://licai.cofool.com/user/guide_view_3530024.html",
-      "source": "叩富问财"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-11",
-      "stance": "neutral",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：铜冠金源称低位震荡",
-      "summary": "11月USDA报告美豆单产上调至53.3蒲/英亩、上调幅度低于预期，出口上调2500万蒲至17.2亿蒲，期末库存3亿蒲、供需结构较上个月收紧，美豆低位反弹。巴西播种进度7成左右、整体顺利，现货刚需成交为主、豆粕去库缓慢，预计短期连粕反弹后低位震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "国投安信期货",
-      "date": "2026-11-11",
-      "stance": "bullish",
-      "title": "供需面结构较上个月收紧 豆粕期货回到上涨趋势：国投安信称或回上涨趋势",
-      "summary": "11月USDA供需报告数据显示，虽然美豆单产/产量有所上升，但由于美豆出口调升导致期末库存超预期下降、报告利多，美豆期货价格大幅上涨；后期继续关注巴西北部干旱情况，若旱情持续，美豆/连粕或回到上涨趋势。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyixxz1837575.shtml",
-      "source": "新浪财经"
     },
     {
       "institution": "光大期货",
@@ -3692,15 +3134,6 @@
       "source": "网易新闻"
     },
     {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "基本面依旧偏空，暂不建议做多",
-      "summary": "考虑USDA报告不确定性，豆粕01合约空单考虑减仓或离场避险，01支撑2900-2950、压力3140-3160。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=f5c44cfaef86c6b1ae94c5bdbd21749f",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "我的钢铁网",
       "date": "2026-11-10",
       "stance": "bearish",
@@ -3719,15 +3152,6 @@
       "source": "网易新闻"
     },
     {
-      "institution": "方正中期期货",
-      "date": "2026-11-10",
-      "stance": "bearish",
-      "title": "基本面依旧偏空，暂不建议做多",
-      "summary": "考虑USDA报告不确定性，豆粕01合约空单考虑减仓或离场避险，01支撑2900-2950、压力3140-3160。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=f5c44cfaef86c6b1ae94c5bdbd21749f",
-      "source": "慧博投研资讯"
-    },
-    {
       "institution": "我的钢铁网",
       "date": "2026-11-10",
       "stance": "bearish",
@@ -3789,60 +3213,6 @@
       "summary": "豆粕库存138.94万吨创近十年新高、油厂胀库风险未解除；下游养殖价格低迷、饲料企业主动降库存，豆粕需求被动减少，豆类宽松预期不变。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazeh3414235.shtml",
       "source": "光大期货"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "国贸期货-【粕类周报】利空集中，关注南美天气演变-261109",
-      "summary": "短期偏弱，美豆丰产收割压力凸显、巴西播种顺利暂无不利天气、国内豆粕库存高企多重利空压制，短期震荡磨底；中长期估值较低，择机逢低布局远月多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=764a2a440d5caff1bbca7eb6cbdf09d6",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "银河期货-粕类日报-261109",
-      "summary": "国内现货供应端近期好转但供需宽松，大豆到港压力、压榨高位运行，大豆及豆粕库存高位；盘面价格整体震荡运行，月间价差下行压力大。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=cf08db276c26e39be8973ea09cd6b602",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "国贸期货-【粕类周报】利空集中，关注南美天气演变-261109",
-      "summary": "短期偏弱，美豆丰产收割压力凸显、巴西播种顺利暂无不利天气、国内豆粕库存高企多重利空压制，短期震荡磨底；中长期估值较低，择机逢低布局远月多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=764a2a440d5caff1bbca7eb6cbdf09d6",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "银河期货-粕类日报-261109",
-      "summary": "国内现货供应端近期好转但供需宽松，大豆到港压力、压榨高位运行，大豆及豆粕库存高位；盘面价格整体震荡运行，月间价差下行压力大。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=cf08db276c26e39be8973ea09cd6b602",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "国贸期货-【粕类周报】利空集中，关注南美天气演变-261109",
-      "summary": "短期偏弱，美豆丰产收割压力凸显、巴西播种顺利暂无不利天气、国内豆粕库存高企多重利空压制，短期震荡磨底；中长期估值较低，择机逢低布局远月多单。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=764a2a440d5caff1bbca7eb6cbdf09d6",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-09",
-      "stance": "neutral",
-      "title": "银河期货-粕类日报-261109",
-      "summary": "国内现货供应端近期好转但供需宽松，大豆到港压力、压榨高位运行，大豆及豆粕库存高位；盘面价格整体震荡运行，月间价差下行压力大。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=cf08db276c26e39be8973ea09cd6b602",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "华泰期货",
@@ -3852,15 +3222,6 @@
       "summary": "华泰期货认为美豆价格偏弱运行,收割临近尾声、丰产预期持续兑现,南美新季大豆播种进度快于历史同期;尽管厄尔尼诺为市场预留天气炒作空间但短期未形成实质性扰动,原油价格下行压制生柴需求、油脂走弱带动美豆跟跌。国内油厂豆粕库存持续累积、供应宽松;后续观测点仍在南美产区,天气扰动带来反弹驱动,策略谨慎偏强。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazee6645023.shtml",
       "source": "新浪财经/华泰期货"
-    },
-    {
-      "institution": "铜冠金源期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "豆粕月报:美豆供应压力,连粕弱势震荡-261109",
-      "summary": "北美丰产压制、南美天气暂无风险前提下，预计11月豆粕弱势震荡运行。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c34a957791b274647a0e25498424a737",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "长江期货",
@@ -3899,13 +3260,31 @@
       "source": "先锋期货"
     },
     {
-      "institution": "国贸期货",
+      "institution": "长江期货",
       "date": "2026-11-09",
-      "stance": "bullish",
-      "title": "粕类周报：短期偏弱，逢低做多豆粕",
-      "summary": "当前利空集中（美豆丰产收割、巴西播种顺利、国内库存高企）短期震荡磨底；中长期豆粕估值较低具安全边际，择机逢低布局远月多单。",
-      "url": "http://m.microbell.cn/wap_detail.aspx?id=764a2a440d5caff1bbca7eb6cbdf09d6",
-      "source": "慧博投研"
+      "stance": "bearish",
+      "title": "粕类油脂周报：季节性供应压力仍存，期价偏弱运行",
+      "summary": "豆粕利空兑现等待盘面触底验证，美豆收割进入尾声供应压力增加，M2701关注3080附近支撑。",
+      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
+      "source": "长江期货官网"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "粕类油脂周报：季节性供应压力仍存，期价偏弱运行",
+      "summary": "豆粕利空兑现等待盘面触底验证，美豆收割进入尾声供应压力增加，M2701关注3080附近支撑。",
+      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
+      "source": "长江期货官网"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "粕类油脂周报：季节性供应压力仍存，期价偏弱运行",
+      "summary": "豆粕利空兑现等待盘面触底验证，美豆收割进入尾声供应压力增加，M2701关注3080附近支撑。",
+      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
+      "source": "长江期货官网"
     },
     {
       "institution": "长江期货",
@@ -3926,13 +3305,13 @@
       "source": "慧博投研"
     },
     {
-      "institution": "长江期货",
+      "institution": "国贸期货",
       "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "粕类油脂周报：季节性供应压力仍存，期价偏弱运行",
-      "summary": "豆粕利空兑现等待盘面触底验证，美豆收割进入尾声供应压力增加，M2701关注3080附近支撑。",
-      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
-      "source": "长江期货官网"
+      "stance": "bullish",
+      "title": "粕类周报：短期偏弱，逢低做多豆粕",
+      "summary": "当前利空集中（美豆丰产收割、巴西播种顺利、国内库存高企）短期震荡磨底；中长期豆粕估值较低具安全边际，择机逢低布局远月多单。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=764a2a440d5caff1bbca7eb6cbdf09d6",
+      "source": "慧博投研"
     },
     {
       "institution": "国贸期货",
@@ -3944,15 +3323,6 @@
       "source": "慧博投研"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "粕类油脂周报：季节性供应压力仍存，期价偏弱运行",
-      "summary": "豆粕利空兑现等待盘面触底验证，美豆收割进入尾声供应压力增加，M2701关注3080附近支撑。",
-      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
-      "source": "长江期货官网"
-    },
-    {
       "institution": "国贸期货",
       "date": "2026-11-09",
       "stance": "bullish",
@@ -3960,69 +3330,6 @@
       "summary": "当前利空集中（美豆丰产收割、巴西播种顺利、国内库存高企）短期震荡磨底；中长期豆粕估值较低具安全边际，择机逢低布局远月多单。",
       "url": "http://m.microbell.cn/wap_detail.aspx?id=764a2a440d5caff1bbca7eb6cbdf09d6",
       "source": "慧博投研"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "粕类油脂周报：季节性供应压力仍存，期价偏弱运行",
-      "summary": "豆粕利空兑现等待盘面触底验证，美豆收割进入尾声供应压力增加，M2701关注3080附近支撑。",
-      "url": "https://www.cjfco.com.cn/main/a/20261109/83494.shtml",
-      "source": "长江期货官网"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "短期期价仍可能偏弱运行",
-      "summary": "短期期价仍可能偏弱运行；进口大豆供应充足、油厂豆粕库存处历史同期高位，养殖端深度亏损、饲料需求乏力。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "短期期价仍可能偏弱运行",
-      "summary": "短期期价仍可能偏弱运行；进口大豆供应充足、油厂豆粕库存处历史同期高位，养殖端深度亏损、饲料需求乏力。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "短期期价仍可能偏弱运行",
-      "summary": "短期期价仍可能偏弱运行；进口大豆供应充足、油厂豆粕库存处历史同期高位，养殖端深度亏损、饲料需求乏力。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "短期期价仍可能偏弱运行",
-      "summary": "短期期价仍可能偏弱运行；进口大豆供应充足、油厂豆粕库存处历史同期高位，养殖端深度亏损、饲料需求乏力。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "短期期价仍可能偏弱运行",
-      "summary": "短期期价仍可能偏弱运行；进口大豆供应充足、油厂豆粕库存处历史同期高位，养殖端深度亏损、饲料需求乏力。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "东证期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "短期期价仍可能偏弱运行",
-      "summary": "短期期价仍可能偏弱运行；进口大豆供应充足、油厂豆粕库存处历史同期高位，养殖端深度亏损、饲料需求乏力。",
-      "url": "https://news.10jqka.com.cn/20261109/c681606720.shtml",
-      "source": "同花顺财经"
     },
     {
       "institution": "中信期货",
@@ -4055,24 +3362,6 @@
       "institution": "方正中期期货",
       "date": "2026-11-07",
       "stance": "bearish",
-      "title": "豆粕预计继续筑底寻底，短线轻仓偏空",
-      "summary": "美豆连续下跌、11月供需报告或再上调单产，国内豆粕库存充足、进口大豆拍卖利空，01合约支撑2980-3000。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=83abdb2a7d5f395e54125b286ab2af05",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-07",
-      "stance": "bearish",
-      "title": "豆粕预计继续筑底寻底，短线轻仓偏空",
-      "summary": "美豆连续下跌、11月供需报告或再上调单产，国内豆粕库存充足、进口大豆拍卖利空，01合约支撑2980-3000。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=83abdb2a7d5f395e54125b286ab2af05",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-07",
-      "stance": "bearish",
       "title": "豆类周度策略：豆粕继续筑底寻底",
       "summary": "美豆连续下跌，11月供需报告或继续上调单产，成本端偏空；国内豆粕库存充足、储备大豆拍卖，短线轻仓偏空，关注2980至3000支撑。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=83abdb2a7d5f395e54125b286ab2af05",
@@ -4158,15 +3447,6 @@
       "summary": "国内豆粕库存高企、去库缓慢;生猪养殖亏损压制饲料消费;短期豆粕大概率延续偏弱运行,需等待美豆成本线止跌、油厂开机实质性回落、下游即期补库等企稳条件。",
       "url": "https://xnews.jin10.com/details/234419",
       "source": "金十数据(国投期货)"
-    },
-    {
-      "institution": "浙商期货",
-      "date": "2026-11-06",
-      "stance": "bearish",
-      "title": "豆粕:USDA报告预期利空叠加南美播种正常,豆粕价格延续弱势-261106",
-      "summary": "USDA11月报前瞻利空发酵，M2701跌破3100整数关口下行寻底，短期弱势寻底、关注3050-3080支撑。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=c02674da261840ba6c514e89839d0b79",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "宝城期货",
@@ -4241,60 +3521,6 @@
       "source": "中国经济信息网"
     },
     {
-      "institution": "同花顺财经",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "2026年11月4日饲料原料豆粕玉米鱼粉市场日报",
-      "summary": "豆粕现货续跌,华东已跌破3100元/吨,安徽/上海深跌区;CBOT大豆跌至11周低点、基金持续抛售。生猪深度亏损抑制刚需采购,短期3100–3250区间偏弱,警惕下破。",
-      "url": "https://news.10jqka.com.cn/field/20261104/681471565.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺财经",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "2026年11月4日饲料原料豆粕玉米鱼粉市场日报",
-      "summary": "豆粕现货续跌,华东已跌破3100元/吨,安徽/上海深跌区;CBOT大豆跌至11周低点、基金持续抛售。生猪深度亏损抑制刚需采购,短期3100–3250区间偏弱,警惕下破。",
-      "url": "https://news.10jqka.com.cn/field/20261104/681471565.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺财经",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "2026年11月4日饲料原料豆粕玉米鱼粉市场日报",
-      "summary": "豆粕现货续跌,华东已跌破3100元/吨,安徽/上海深跌区;CBOT大豆跌至11周低点、基金持续抛售。生猪深度亏损抑制刚需采购,短期3100–3250区间偏弱,警惕下破。",
-      "url": "https://news.10jqka.com.cn/field/20261104/681471565.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺财经",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "2026年11月4日饲料原料豆粕玉米鱼粉市场日报",
-      "summary": "豆粕现货续跌,华东已跌破3100元/吨,安徽/上海深跌区;CBOT大豆跌至11周低点、基金持续抛售。生猪深度亏损抑制刚需采购,短期3100–3250区间偏弱,警惕下破。",
-      "url": "https://news.10jqka.com.cn/field/20261104/681471565.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺财经",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "2026年11月4日饲料原料豆粕玉米鱼粉市场日报",
-      "summary": "豆粕现货续跌,华东已跌破3100元/吨,安徽/上海深跌区;CBOT大豆跌至11周低点、基金持续抛售。生猪深度亏损抑制刚需采购,短期3100–3250区间偏弱,警惕下破。",
-      "url": "https://news.10jqka.com.cn/field/20261104/681471565.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "同花顺财经",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "2026年11月4日饲料原料豆粕玉米鱼粉市场日报",
-      "summary": "豆粕现货续跌,华东已跌破3100元/吨,安徽/上海深跌区;CBOT大豆跌至11周低点、基金持续抛售。生猪深度亏损抑制刚需采购,短期3100–3250区间偏弱,警惕下破。",
-      "url": "https://news.10jqka.com.cn/field/20261104/681471565.shtml",
-      "source": "同花顺财经"
-    },
-    {
       "institution": "新世纪期货",
       "date": "2026-11-04",
       "stance": "bearish",
@@ -4347,114 +3573,6 @@
       "summary": "美豆、豆粕收低,美豆丰产上市压力及雷亚尔贬值带来成本下移;国内油厂开机回升,大豆及豆粕库存偏高,下游消费有走暖趋势但整体成交清淡;连粕震荡偏弱。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=95da63fbd2776f26794cc65fc374e634",
       "source": "慧博投研(华泰期货)"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "豆粕震荡偏弱 关注南美天气",
-      "summary": "美豆丰产卖压集中释放缺上行驱动，但库消比中性偏紧叠加巴西厄尔尼诺北旱南涝隐患限制深跌；国内11月大豆到港850—870万吨、豆粕库存冲至129万吨高位去库拐点未至，预计震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "连粕偏弱震荡 关注支撑区间",
-      "summary": "M2701短期受国内库存累积、油厂开工率回升、美豆盘面价格走弱三重压制，大概率维持偏弱震荡，可关注3150-3180元/吨支撑区间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "豆系供应旺盛 期价上方承压",
-      "summary": "美豆收割进度加快承压震荡，巴西新作产量预期上调压制豆系价格；国内大豆及豆粕供应旺盛，油厂大豆库存偏高、豆粕库存虽降仍处高位，期价上方存在压力。",
-      "url": "https://news.10jqka.com.cn/20261104/c681452141.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "豆粕震荡偏弱 关注南美天气",
-      "summary": "美豆丰产卖压集中释放缺上行驱动，但库消比中性偏紧叠加巴西厄尔尼诺北旱南涝隐患限制深跌；国内11月大豆到港850—870万吨、豆粕库存冲至129万吨高位去库拐点未至，预计震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "连粕偏弱震荡 关注支撑区间",
-      "summary": "M2701短期受国内库存累积、油厂开工率回升、美豆盘面价格走弱三重压制，大概率维持偏弱震荡，可关注3150-3180元/吨支撑区间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "正信期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "豆系供应旺盛 期价上方承压",
-      "summary": "美豆收割进度加快承压震荡，巴西新作产量预期上调压制豆系价格；国内大豆及豆粕供应旺盛，油厂大豆库存偏高、豆粕库存虽降仍处高位，期价上方存在压力。",
-      "url": "https://news.10jqka.com.cn/20261104/c681452141.shtml",
-      "source": "同花顺财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "美豆丰产卖压释放，豆粕震荡偏弱",
-      "summary": "外盘美豆收割近八成、丰产卖压集中释放，CBOT短期缺乏上行驱动；但出口买盘回补、库消比中性偏紧，叠加巴西生长季厄尔尼诺隐患限制深跌空间。国内11月大豆到港预估850至870万吨，豆粕库存冲至129万吨高位，去库拐点未至；生猪亏损、水产淡季，预计豆粕震荡偏弱，反弹依赖南美天气脉冲。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "库存累积与开工回升三重压制，连粕偏弱震荡",
-      "summary": "连粕M2701短期受国内库存累积、油厂开工率回升、美豆盘面价格走弱三重压制，大概率维持偏弱震荡，可关注3150至3180元/吨支撑区间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "美豆丰产卖压释放，豆粕震荡偏弱",
-      "summary": "外盘美豆收割近八成、丰产卖压集中释放，CBOT短期缺乏上行驱动；但出口买盘回补、库消比中性偏紧，叠加巴西生长季厄尔尼诺隐患限制深跌空间。国内11月大豆到港预估850至870万吨，豆粕库存冲至129万吨高位，去库拐点未至；生猪亏损、水产淡季，预计豆粕震荡偏弱，反弹依赖南美天气脉冲。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "库存累积与开工回升三重压制，连粕偏弱震荡",
-      "summary": "连粕M2701短期受国内库存累积、油厂开工率回升、美豆盘面价格走弱三重压制，大概率维持偏弱震荡，可关注3150至3180元/吨支撑区间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "美豆丰产卖压释放，豆粕震荡偏弱",
-      "summary": "外盘美豆收割近八成、丰产卖压集中释放，CBOT短期缺乏上行驱动；但出口买盘回补、库消比中性偏紧，叠加巴西生长季厄尔尼诺隐患限制深跌空间。国内11月大豆到港预估850至870万吨，豆粕库存冲至129万吨高位，去库拐点未至；生猪亏损、水产淡季，预计豆粕震荡偏弱，反弹依赖南美天气脉冲。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "库存累积与开工回升三重压制，连粕偏弱震荡",
-      "summary": "连粕M2701短期受国内库存累积、油厂开工率回升、美豆盘面价格走弱三重压制，大概率维持偏弱震荡，可关注3150至3180元/吨支撑区间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
     },
     {
       "institution": "新世纪期货",
@@ -4581,78 +3699,6 @@
       "summary": "中州期货认为连粕M2701短期受国内库存累积、油厂开工率回升、美豆盘面价格走弱三重压制,大概率维持偏弱震荡,可关注3150-3180元/吨支撑区间。",
       "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
       "source": "新浪财经/中州期货"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "预计豆粕震荡偏弱，反弹依赖南美天气脉冲",
-      "summary": "外盘美豆收割率近八成、丰产卖压集中释放，CBOT缺乏上行驱动；国内11月大豆到港预估850-870万吨，豆粕库存冲至129万吨高位，去库拐点未至，震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "M2701大概率维持偏弱震荡，关注3150-3180支撑",
-      "summary": "连粕M2701短期受国内库存累积、油厂开工率回升、美豆盘面走弱三重压制，大概率维持偏弱震荡，关注3150-3180元/吨支撑区间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "预计豆粕震荡偏弱，反弹依赖南美天气脉冲",
-      "summary": "外盘美豆收割率近八成、丰产卖压集中释放，CBOT缺乏上行驱动；国内11月大豆到港预估850-870万吨，豆粕库存冲至129万吨高位，去库拐点未至，震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "中州期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "M2701大概率维持偏弱震荡，关注3150-3180支撑",
-      "summary": "连粕M2701短期受国内库存累积、油厂开工率回升、美豆盘面走弱三重压制，大概率维持偏弱震荡，关注3150-3180元/吨支撑区间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "预计豆粕震荡偏弱，反弹依赖南美天气脉冲",
-      "summary": "外盘美豆收割率近八成、丰产卖压集中释放，CBOT缺乏上行驱动；国内11月大豆到港预估850-870万吨，豆粕库存冲至129万吨高位，去库拐点未至，震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "预计豆粕震荡偏弱，反弹依赖南美天气脉冲",
-      "summary": "外盘美豆收割率近八成、丰产卖压集中释放，CBOT缺乏上行驱动；国内11月大豆到港预估850-870万吨，豆粕库存冲至129万吨高位，去库拐点未至，震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "预计豆粕震荡偏弱，反弹依赖南美天气脉冲",
-      "summary": "外盘美豆收割率近八成、丰产卖压集中释放，CBOT缺乏上行驱动；国内11月大豆到港预估850-870万吨，豆粕库存冲至129万吨高位，去库拐点未至，震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "新世纪期货",
-      "date": "2026-11-04",
-      "stance": "bearish",
-      "title": "预计豆粕震荡偏弱，反弹依赖南美天气脉冲",
-      "summary": "外盘美豆收割率近八成、丰产卖压集中释放，CBOT缺乏上行驱动；国内11月大豆到港预估850-870万吨，豆粕库存冲至129万吨高位，去库拐点未至，震荡偏弱。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-04/detail-inixqhkx8032212.d.html",
-      "source": "新浪财经"
     },
     {
       "institution": "国泰君安期货",
@@ -4797,42 +3843,6 @@
       "summary": "国内豆粕供给端偏宽松、库存维持高位，但后续核心观察点集中于美豆出口节奏与南美产区天气，若美豆出口韧性叠加南美天气扰动，则仍存在上行机会，策略谨慎偏多。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-03/doc-inixmnqa6760854.shtml",
       "source": "华泰期货"
-    },
-    {
-      "institution": "大地期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "豆粕：缺乏驱动，内外双弱延续",
-      "summary": "美豆收割即将完成、基金净多继续减仓；巴西播种整体顺利、雷亚尔贬值增加出口竞争力；国内到港充足、供应宽松但消费能力不足，短期料下方空间有限、偏弱震荡为主。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-03/doc-inixncmx8647916.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大地期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "豆粕：缺乏驱动，内外双弱延续",
-      "summary": "美豆收割即将完成、基金净多继续减仓；巴西播种整体顺利、雷亚尔贬值增加出口竞争力；国内到港充足、供应宽松但消费能力不足，短期料下方空间有限、偏弱震荡为主。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-03/doc-inixncmx8647916.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "大地期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "豆粕：缺乏驱动，内外双弱延续",
-      "summary": "美豆收割即将完成、基金净多继续减仓；巴西播种整体顺利、雷亚尔贬值增加出口竞争力；国内到港充足、供应宽松但消费能力不足，短期料下方空间有限、偏弱震荡为主。",
-      "url": "https://finance.sina.com.cn/money/future/2026-11-03/doc-inixncmx8647916.shtml.md",
-      "source": "新浪财经"
-    },
-    {
-      "institution": "弘业期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "豆一承压回落,豆粕延续弱势-261103",
-      "summary": "美豆持续回落拖累国内豆系，美豆丰产上量；国内大豆到港回落但油厂开机回落、豆粕库存续增，豆粕震荡回落。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=bae985b2d8c4c5e859669c9e7f8a2dd0",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "国元期货",
@@ -5172,51 +4182,6 @@
       "summary": "11月国内豆粕供给充裕,但通关趋严或致部分地区供给不均衡;需求稳中趋降,库存稳中趋降或提振基差;随着美豆丰产压力释放,美豆或止跌反弹,连粕主力或在3200-3350元/吨波动,建议低位企稳后尝试多单。",
       "url": "https://www.fxbaogao.com/detail/5798163",
       "source": "发现报告(国信期货)"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "粕类周报:短期利空集中 逢低做多",
-      "summary": "短期豆粕利空集中、天气驱动未明表现弱势震荡；但美豆库消比中性偏紧、国内逼近成本线低估值区域，策略建议以进口成本为锚逢低做多，等待南美天气行情驱动。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=f3a4e61c36100a18578e9c8fa3683699",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "粕类周报:短期利空集中 逢低做多",
-      "summary": "短期豆粕利空集中、天气驱动未明表现弱势震荡；但美豆库消比中性偏紧、国内逼近成本线低估值区域，策略建议以进口成本为锚逢低做多，等待南美天气行情驱动。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=f3a4e61c36100a18578e9c8fa3683699",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "粕类周报：短期利空集中，关注南美天气驱动",
-      "summary": "短期豆粕利空集中、天气驱动尚不明确，表现弱势震荡：美豆丰产收割压力、巴西播种顺利、雷亚尔贬值带来进口成本下移，叠加国内库存高企共同压制。中长期美豆库消比中性偏紧支撑，国内豆粕逼近成本线低估值区，建议以进口成本为锚逢低做多，等待南美天气行情驱动。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=f3a4e61c36100a18578e9c8fa3683699",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "粕类周报：短期利空集中，关注南美天气驱动",
-      "summary": "短期豆粕利空集中、天气驱动尚不明确，表现弱势震荡：美豆丰产收割压力、巴西播种顺利、雷亚尔贬值带来进口成本下移，叠加国内库存高企共同压制。中长期美豆库消比中性偏紧支撑，国内豆粕逼近成本线低估值区，建议以进口成本为锚逢低做多，等待南美天气行情驱动。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=f3a4e61c36100a18578e9c8fa3683699",
-      "source": "慧博投研资讯"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-02",
-      "stance": "bullish",
-      "title": "粕类周报：短期利空集中，关注南美天气驱动",
-      "summary": "短期豆粕利空集中、天气驱动尚不明确，表现弱势震荡：美豆丰产收割压力、巴西播种顺利、雷亚尔贬值带来进口成本下移，叠加国内库存高企共同压制。中长期美豆库消比中性偏紧支撑，国内豆粕逼近成本线低估值区，建议以进口成本为锚逢低做多，等待南美天气行情驱动。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=f3a4e61c36100a18578e9c8fa3683699",
-      "source": "慧博投研资讯"
     },
     {
       "institution": "国信期货",
