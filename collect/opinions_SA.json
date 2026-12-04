@@ -1,7 +1,7 @@
 {
   "code": "SA",
   "as_of": "2026-12-04",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 新浪财经 / 曲合网 / 网易财经 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 同花顺期货通 / 同花顺财经 / 微信公众号 / 慧博投研 / 新浪财经 / 曲合网 / 网易财经 / 迈博汇金 + 多源保留",
   "views": [
     {
       "institution": "弘业期货",
@@ -83,6 +83,69 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1"
     },
     {
+      "institution": "中信建投期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "中信建投期货:12月04日能化早报",
+      "summary": "纯碱下游需求疲软、中下游采购积极性一般，碱厂库存环比增4.0万吨至149.1万吨；需求弱势、估值偏低、供应小幅下降，供需驱动有限，期价仍处震荡。逢高可沽空，SA2701日内参考990-1030区间。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1852243.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "光大期货能源化工类日报12.4",
+      "summary": "青海两家大厂预计减量20%-30%、发运受影响支撑情绪，本周产量68.30万吨周环比降4.34%，但后续装置提负、供应仍有回升预期；厂家库存149.10万吨周增1.22%、需求偏弱、成交难放量。供应减量带来阶段性支撑但库存累积，预计底部宽幅震荡、上涨动能不足。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "黑色建材早报",
+      "summary": "前期检修装置集中复产、供应再度转向宽松，浮法与光伏玻璃日熔处周期底部使重碱刚需承压，碱厂库存由去库放缓转累库；原盐价格下降及氯化铵修复利润使开工进一步上升，后续过剩格局较为明确、价格仍将承压下行。策略上逢高试空。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849677303484/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略",
+      "summary": "纯碱：不宜追高，暂时仍是震荡市。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "交易指引",
+      "summary": "能源化工：纯碱 震荡磨底，暂时观望。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "【交易早参】贵金属板块偏强运行,有色品种震荡分化-20261204",
+      "summary": "产能过剩使纯碱潜在供应弹性较高、产业一致性预期悲观、逢脉冲式反弹卖保意愿强；但行业长时间大范围亏损使市场对产能出清政策预期增强。纯碱处于下有政策预期支撑、上有产业套保压力状态，观点调整为震荡。",
+      "url": "https://m.10jqka.com.cn/20261204/c682530160.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "同花顺财经",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "【交易参考】12.4:贵金属继续强势,原油回落",
+      "summary": "玻碱窄幅震荡。纯碱企业检修较少、联碱企业利润边际修复、供应稳中有增，下游维持刚需采购、厂家库存继续小幅累库；供增需弱格局下纯碱价格反弹承压，纯碱参考1000-1030区间附近压力。",
+      "url": "https://m.10jqka.com.cn/20261204/c682529587.shtml",
+      "source": "同花顺财经"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -90,6 +153,42 @@
       "title": "纯碱机构观点(奇货可查)",
       "summary": "青海地区两家大厂预计减量20%~30%，发运略受影响，供应水平及市场流通量下降，支撑市场情绪；行业产能利用率下降，短期供应端减量带来阶段性支撑；后续博源、中源化学等企业装置预期提升负荷，供应仍有回升预期；需求端表现依旧偏弱，下游产能低位稳定，采购需求未有超预期表现；库存压力尚未实质缓解，产业链正反馈尚未发生，持续上涨动能不足。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "title": "中信期货-黑色建材策略日报:成本推动预期减弱,价格反弹有顶-261202",
+      "summary": "纯碱供需过剩格局仍未改变，近期玻璃产出持续下降利空纯碱需求，纯碱价格仍有下行压力，产业可关注逢高套保机会。",
+      "url": "http://m.microbell.cn/wap_detail.aspx?id=fd8e0ded414fd13aea8b1146197aeb60",
+      "source": "迈博汇金"
+    },
+    {
+      "institution": "同花顺期货通",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "【交易早参】有色板块震荡整理,部分农产品表现偏强-20261202",
+      "summary": "纯碱日产降至9.87万吨、基本面变化有限，但价格跌至低位，且国务院明确中央企业坚决合并精简产能过剩、低价竞争板块，市场对政策推动产能出清的预期升温。纯碱观点由震荡调整为谨慎看涨。",
+      "url": "https://goodsfu.10jqka.com.cn/20261202/c682446312.shtml",
+      "source": "同花顺期货通"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-30",
+      "stance": "bearish",
+      "title": "华联期货-玻璃纯碱月报:纯碱累库压力增加,关注玻璃冷修兑现-261130",
+      "summary": "大厂检修结束后陆续复产、产能利用率提高，12月计划内检修较少、产量将继续提高并回归70万吨水平；重碱需求低迷、玻璃日熔降至同期低位形成拖累，12月需求难有改善、库存重新进入过剩累库格局。预计价格低位震荡偏弱，2705参考950-1050，或反弹后卖出看涨期权。",
+      "url": "http://wap.hibor.org/wap_detail.aspx?id=72d4b0a9b6e554292cbc1a9c4814a74f",
+      "source": "慧博投研"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-30",
+      "stance": "bearish",
+      "title": "【银河期货】玻璃纯碱:趋势行情告一段落,产业博弈成为重点(2026年12月月报)",
+      "summary": "11月边际变化在于检修兑现后的供应回归与库存由去转累，月度产量回升至302.7万吨；联碱双吨利润修复至-8.47元/吨逼近盈亏平衡、氨碱仍亏损159元/吨。纯碱底部需等待供给端实质性退出与需求企稳共振，中期逢高做空格局不变，近月震荡为主，移仓05合约后价格有一定向上修复动力。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDEwMTY0NA==&mid=2651995047&idx=6&sn=d2966c4f96702a69e98e959f38ea16ef",
+      "source": "微信公众号"
     },
     {
       "institution": "国联期货",
@@ -893,6 +992,78 @@
       "source": "新浪财经"
     },
     {
+      "institution": "海证期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "海证期货：弱现实拖累，纯碱短期延续弱势调整",
+      "summary": "弱现实拖累下，纯碱市场短期恐较难摆脱困局，延续弱势调整概率较大。",
+      "url": "https://www.quheqihuo.com/news/202611234503345.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "南华期货：纯碱偏弱运行",
+      "summary": "纯碱供需宽松格局未实质扭转，盘面偏弱震荡运行、上方承压明显，供应端检修减量与复产提负并存、行业小幅累库。",
+      "url": "https://www.quheqihuo.com/news/202611234503345.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "华泰期货：供需矛盾仍存，纯碱震荡回落",
+      "summary": "纯碱产量70.83万吨、环比增加0.84%，厂家库存144.01万吨、环比增加1.87%；供大于求局面进一步加深，中长期格局难改，操作上以反弹卖出套保为主，策略震荡偏弱。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848734777659/index.phtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "title": "山金期货：供需过剩叠加能化偏空，低位震荡",
+      "summary": "供需过剩格局难有明显改善，叠加能化板块整体氛围偏空，短期盘面以低位震荡为主。",
+      "url": "https://www.quheqihuo.com/news/202611234503345.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "国信期货：纯碱基本面偏弱，逢高做空为主",
+      "summary": "纯碱基本面偏弱，交易上逢高做空为主，供应回升与需求疲弱使价格承压。",
+      "url": "https://www.quheqihuo.com/news/202611234503345.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "东吴期货",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "东吴期货：重碱累库需求缩量，短期震荡偏空",
+      "summary": "供应偏宽松、重碱累库、需求缩量格局未改，反弹逻辑偏弱，短期震荡偏空、上方承压。",
+      "url": "https://www.quheqihuo.com/news/202611234503345.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "title": "国投期货：装置减量与复产并存，纯碱窄幅震荡",
+      "summary": "纯碱窄幅震荡、行业小幅累库；装置减量与复产并存、供应窄幅上涨，联碱装置得益于氯化铵走好、利润修复明显。",
+      "url": "https://www.quheqihuo.com/news/202611234503345.html",
+      "source": "曲合网"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-11-23",
+      "stance": "neutral",
+      "title": "华安期货：重回供应过剩，纯碱价格承压区间震荡",
+      "summary": "产线大幅恢复、开工周产回升到检修前水平，供应回升且累库预期仍在、价格承压；上行驱动以政策和事件情绪为主，成本支撑下移，短期区间震荡观点。",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizsqqk2298459.shtml",
+      "source": "新浪财经"
+    },
+    {
       "institution": "国投期货",
       "date": "2026-11-18",
       "stance": "neutral",
@@ -909,6 +1080,24 @@
       "summary": "纯碱窄幅震荡，行业再度累库；金山设备减量，预计供应窄幅下行。",
       "url": "https://www.quheqihuo.com/news/202611184502518.html",
       "source": "曲合网"
+    },
+    {
+      "institution": "正信期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "正信期货：估值不高，纯碱短期低位震荡",
+      "summary": "短期装置变动不大、产量相对高位、需求难有增量，后续或仍有小幅累库、供需过剩格局难改善；但整体估值不高，短期盘面以低位震荡为主，可关注1-5反套。",
+      "url": "https://www.163.com/dy/article/LC1GN4V905568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-11-18",
+      "stance": "neutral",
+      "title": "混沌天成期货：价格跌破成本，建议区间操作",
+      "summary": "本周部分大厂检修致产量略降、库存变动不大，但产能过剩明显、上下游库存高位；价格跌破成本向下空间有限、向上弹性不足，建议区间操作，关注产能出清持续性。",
+      "url": "https://www.163.com/dy/article/LC1GN4V905568W0A.html",
+      "source": "网易财经"
     },
     {
       "institution": "正信期货",
@@ -2601,6 +2790,24 @@
       "summary": "纯碱企业开工率回升，基本面偏弱，关注中线逢高做空的机会。",
       "url": "https://www.quheqihuo.com/news/202611104501009.html",
       "source": "曲合网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "五矿期货：检修装置集中复产，供应再度转向宽松",
+      "summary": "远兴阿拉善、博源银根二期等大厂前期检修，博源一期检修结束、山东海天停车、徐州丰成检修，11月初检修装置将集中复产，供应再度转向宽松。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-10/doc-iniyfuyy2653467.shtml",
+      "source": "新浪财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "瑞达期货：厂库转为累库，去库基础并不扎实",
+      "summary": "厂库141.28万吨、环比增加4.63万吨（+3.39%）、同比下降17.58%，顺畅去库节奏中断转为累库，且库存集中性偏高、去库基础不扎实。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-10/doc-iniyfuyy2653467.shtml",
+      "source": "新浪财经"
     },
     {
       "institution": "五矿期货",
