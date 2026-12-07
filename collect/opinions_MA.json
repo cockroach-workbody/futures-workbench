@@ -118,6 +118,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87"
     },
     {
+      "institution": "广发期货",
+      "date": "2026-12-07",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "甲醇机构观点(奇货可查)",
+      "summary": "能源设施与航运风险持续扰动，盘面带来风险溢价，但现货跟涨乏力，基差显著走弱；国内煤制甲醇盈利修复，行业开工维持高位；海外伊朗装置面临冬季限气约束，外盘供给偏紧预期仍在；华东MTO开工有边际抬升，但传统下游受加工利润压制，对高价货源承接能力偏弱；港口总库存、流通货源同步累积，暂未出现需求驱动去库，12月至跨年紧平衡依赖MTO提负和进口到港回落。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-07",
       "stance": "neutral",
@@ -152,15 +161,6 @@
       "title": "甲醇机构观点(奇货可查)",
       "summary": "市场情绪略微转差，盘面价格小幅回调；美伊局势反复，供应恢复节奏不确定性大；现货价格震荡走弱；建议谨慎对待，谨防回调风险。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "甲醇机构观点(奇货可查)",
-      "summary": "单周到港减少但四周均值仍在回升，进口卸货尚未形成持续减量；12月港口库存预计小幅累积，上方空间受库存回升约束；近端升水仍有支撑，刚需采购为主。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87"
     },
     {
       "institution": "格林大华",
@@ -233,6 +233,42 @@
       "summary": "太仓现货3765元/吨、内蒙北线3260元/吨。12月国内产量维持高位但到港仍极低；沿海MTO开工降至极低使利润恢复，12月多套MTO计划重启、需求小幅回升。港口供应极低、库存或重新下降，基差月差维持高位，建议控制风险。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
       "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "商品研究晨报观点与策略:甲醇区间运行",
+      "summary": "国泰君安期货12月4日晨报对甲醇给出区间运行判断，关注地缘局势、进口到港与MTO装置复产节奏。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "上海中期期货早盘短评20261204-甲醇MA2701偏强运行",
+      "summary": "国内甲醇开工率87.85%，重庆卡贝乐12月1日停车检修一个月，内蒙广聚30万吨装置计划重启；本周库存继续累库，传统下游加权开工降至45.19%，但煤制烯烃开工66.47%环比增5%，MTO需求略改善，MA2701偏强运行。",
+      "url": "https://m.10jqka.com.cn/20261204/c682530037.shtml",
+      "source": "同花顺财经/上海中期期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "光大期货能源化工类日报12.4-甲醇港口低库存需求回升",
+      "summary": "太仓现货3765元/吨、内蒙北线3260元/吨。12月国内产量维持高位但到港仍极低；沿海MTO开工降至极低使利润恢复，12月多套MTO计划重启、需求小幅回升。港口供应极低、库存或重新下降，基差月差维持高位，建议控制风险。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "山金早参：甲醇累库抑制上行，高位震荡",
+      "summary": "国内装置开工79.14%环比提升2.75%，11月进口预估52.43万吨环比增14.81万吨，港口库存累至33.19万吨；MTO利润修复带来消费增量但传统下游偏弱，预计上行空间有限，策略逢高空为主。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTAxMzE2Mw==&mid=2659236336&idx=4&sn=a072a150655ffbfb28ec31a39adf724e&chksm=85d78865fdc0a16dfecb30f9cb5b28366caf57cffad812a83daa9014c25e3947d80b0deca854#rd",
+      "source": "微信公众号"
     },
     {
       "institution": "国泰君安期货",
@@ -604,6 +640,60 @@
       "source": "曲合网/山金期货"
     },
     {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "商品研究晨报:能源化工观点与策略-甲醇区间运行",
+      "summary": "国泰君安期货12月3日能化晨报维持甲醇区间运行观点，尿素短期利多逐步兑现、上方空间收窄。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "能化:短期看甲醇跟随能化氛围震荡运行",
+      "summary": "12月国内存气头检修计划、伊朗负荷下降、印尼KMI重启中、11月进口环比增加，本周沿海及内地均累库。基本面多空交织：战争风险下降、进口小幅回升、需求仍弱、上游新投产，但美伊僵持、伊朗出口受限、下游开工回升、气头检修，短期跟随能化氛围震荡运行。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "地缘溢价再度支撑甲醇 但库存累积市场偏谨慎",
+      "summary": "地缘溢价再度对甲醇价格形成支撑，但库存仍在累积，市场态度偏谨慎，盘面弹性加大、波动风险较高。",
+      "url": "https://www.quheqihuo.com/news/202612034505391.html",
+      "source": "曲合网/兴业期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "甲醇最新操作建议:偏强走势",
+      "summary": "曲合网汇总机构观点显示银河期货对甲醇给出偏强走势判断，地缘溢价、低进口与MTO复产预期共同托底。",
+      "url": "https://www.quheqihuo.com/news/202612034505391.html",
+      "source": "曲合网/银河期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "冬季沿海可流通现货偏紧 甲醇延续高位区间运行",
+      "summary": "短期进口量仍旧偏低，冬季我国沿海地区甲醇可流通现货或持续偏紧，行情预计延续高位区间运行，关注海峡航运变化与MTO复产节奏。",
+      "url": "https://www.quheqihuo.com/news/202612034505391.html",
+      "source": "曲合网/国投期货"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-12-03",
+      "stance": "bullish",
+      "title": "需求不佳港口累库 但化工情绪转好甲醇偏强震荡",
+      "summary": "需求不佳、港口累库，但化工整体情绪转好，甲醇盘面放量，预计短期偏强震荡。",
+      "url": "https://www.quheqihuo.com/news/202612034505391.html",
+      "source": "曲合网/山金期货"
+    },
+    {
       "institution": "南华期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -667,6 +757,15 @@
       "source": "新浪财经/安粮期货"
     },
     {
+      "institution": "安粮期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "安粮观市-甲醇短期宽幅震荡",
+      "summary": "甲醇港口库存52.6万吨、累库2.13万吨但幅度收敛、绝对水平仍低；国内产能利用率91.97%高位、周产量212万吨，伊朗开工低叠加冬季限气使12月到港下修，部分MTO复产但主力大装置仍停车。低库存与进口收缩支撑估值修复，高开工与连续累库限制上方空间。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849684812367/index.phtml",
+      "source": "新浪财经/安粮期货"
+    },
+    {
       "institution": "弘业期货",
       "date": "2026-12-02",
       "stance": "bullish",
@@ -674,6 +773,60 @@
       "summary": "弘业期货12月2日行情观点汇总中将甲醇列为偏强震荡。",
       "url": "https://www.quheqihuo.com/news/202612024505343.html",
       "source": "曲合网"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "12月供需边际改善 甲醇偏强但上方承压-机构观点",
+      "summary": "12月国内甲醇产量预计稳定、进口环比同比或继续下降，MTO与醋酸开工预计回升、传统下游稳中偏弱，供需格局略有改善。下方存支撑，但上行空间受宏观情绪与地缘缓和预期约束。",
+      "url": "https://cj.sina.com.cn/articles/view/7203217742/1ad58614e00102ekly?finpagefr=p_103",
+      "source": "新浪财经/上海中期期货"
+    },
+    {
+      "institution": "紫金天风期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "甲醇期货午后大涨 机构大幅增持多单-紫金天风汤剑林",
+      "summary": "本轮上涨主因地缘局势紧张、伊朗甲醇无法运出使进口回归预期破灭，以及国内MTO重启预期升温。若地缘缓解、伊朗顺利出口则价格大幅下跌；若进口有限、MTO重启加快去库，则易涨难跌。",
+      "url": "https://m.cnfin.com/dz-lb/zixun/20261201/4502832_1.html",
+      "source": "中国金融信息网/紫金天风期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-01",
+      "stance": "bullish",
+      "title": "甲醇进口回归预期破灭 港口低库存支撑-国投期货王雪忆",
+      "summary": "霍尔木兹海峡附近连续发生货轮遇袭，中东船货到港不确定性增加；12月进口约47万吨略增，但川渝气头限气停车减少西南货源、西北工厂下调合约执行比例。港口库存绝对水平偏低，太仓现货对2701维持高升水，留有基差修复空间。",
+      "url": "https://m.cnfin.com/dz-lb/zixun/20261201/4502832_1.html",
+      "source": "中国金融信息网/国投期货"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "供应偏紧叠加外围支撑 甲醇盘面表现偏强-国信期货",
+      "summary": "下游提负、需求预期增多，可售货源集中、现货市场重心抬升，关注后期到港船货数量，操作建议为震荡思路。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-01/detail-inkarhhk9713978.d.html",
+      "source": "新浪财经/国信期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "甲醇累库现实与需求恢复博弈 宽幅震荡反弹承压",
+      "summary": "当前甲醇处于累库现实与需求恢复、地缘扰动之间的博弈。国内供应增长较快、港口与内地库存增加约束反弹高度，但下游复产及备货需求兑现、可流通货源偏紧支撑现货基差。整体维持宽幅震荡、反弹承压判断。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-01/detail-inkarhhk9713978.d.html",
+      "source": "新浪财经/南华期货"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "甲醇2701合约3000-3600元/吨区间运行",
+      "summary": "美伊协议仍在洽谈未落地，甲醇进口持续受限；内地检修增多、开工偏低，港口现货偏紧、烯烃厂外采难度上升。MTO需求一般、传统下游压价采购，预计甲醇2701在3000-3600元/吨区间运行。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-01/detail-inkarhhk9713978.d.html",
+      "source": "新浪财经/长江期货"
     },
     {
       "institution": "上海中期期货",
@@ -1378,6 +1531,33 @@
       "source": "慧博投研资讯/招商期货"
     },
     {
+      "institution": "大越期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "大越期货-交易内参——11月20日:甲醇2701维持高位震荡",
+      "summary": "内地企业库存不多、逢低补空意愿较强，烯烃利润修复、刚需预期托底；港口海峡通行前景不明、库存偏低、高基差现货抗跌，但下游需求偏弱、港口库存阶段性回升形成压制。MA2701参考3020-3160震荡运行。",
+      "url": "https://www.dyqh.info/yjbg/233726.jhtml",
+      "source": "大越期货"
+    },
+    {
+      "institution": "华联期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "港口小幅累库、美伊谈判多变 甲醇或宽幅震荡",
+      "summary": "进口量处于极低水平、国内开工高位维持，供应整体仍偏紧；下游利润较差、需求负反馈显现，沿海主要终端工厂均已停车。港口绝对值偏低但小幅累库，美伊谈判多变，甲醇或宽幅震荡。",
+      "url": "https://www.18qh.com/zixun/c-2026-11-20-4503180.html",
+      "source": "18期货网/华联期货"
+    },
+    {
+      "institution": "招商期货",
+      "date": "2026-11-20",
+      "stance": "neutral",
+      "title": "招商期货-商品期货早班车-261120:甲醇交易策略——区间震荡",
+      "summary": "甲醇基本面料进口维持低位与国内开工高位并存，下游MTO亏损、传统下游需求偏弱，港口库存绝对低位对价格形成支撑；事件驱动集中在美伊通航进展，策略上以区间震荡对待。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=48909ab7d0462f7af52128371c21776b",
+      "source": "慧博投研资讯/招商期货"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-11-19",
       "stance": "neutral",
@@ -1914,6 +2094,69 @@
       "stance": "neutral",
       "title": "国内需求疲软限制甲醇高度,港口低库存下方亦有支撑",
       "summary": "美伊和谈进展缓慢,美国中期选举落地,原油震荡,国内需求疲软限制甲醇高度；港口低库存对下方形成支撑。",
+      "url": "https://www.quheqihuo.com/news/202611164502005.html",
+      "source": "曲合网/银河期货"
+    },
+    {
+      "institution": "兴业期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "低库存与高基差对价格仍有支撑,但高估值及局势扰动下波动风险仍存",
+      "summary": "甲醇区域分化明显，内地货源偏紧、沿海港口进入累库阶段，盘面多空博弈激烈，整体高位宽幅震荡，地缘消息是最大扰动因子。",
+      "url": "https://www.quheqihuo.com/news/202611164502005.html",
+      "source": "曲合网/兴业期货"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "甲醇基本面多空因素交织",
+      "summary": "战争风险下降、进口小幅回升、需求负反馈延续，基本面多空因素交织；后期需看供需再平衡及中东局势、海峡通航、伊朗开工、沿海库存变化。",
+      "url": "https://www.quheqihuo.com/news/202611164502005.html",
+      "source": "曲合网/一德期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "港口库存处于同期绝对低位,短期受地缘局势变化扰动较大",
+      "summary": "港口库存处于同期绝对低位，短期甲醇市场受地缘局势变化扰动较大；中长期需持续跟踪海峡实际通行情况及华东MTO装置动态。",
+      "url": "https://www.quheqihuo.com/news/202611164502005.html",
+      "source": "曲合网/国投期货"
+    },
+    {
+      "institution": "上海中期期货",
+      "date": "2026-11-16",
+      "stance": "bearish",
+      "title": "若地缘影响缓和叠加下游需求偏弱,MA2701合约可能仍面临压力",
+      "summary": "甲醇期货主要受地缘因素影响，若地缘影响缓和叠加下游需求维持偏弱，甲醇期货MA2701合约可能仍面临压力。",
+      "url": "https://www.quheqihuo.com/news/202611164502005.html",
+      "source": "曲合网/上海中期期货"
+    },
+    {
+      "institution": "山金期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "内地偏紧、沿海累库分化,油价止跌,预计短期甲醇高位宽幅运行",
+      "summary": "内地偏紧、沿海累库格局分化，油价止跌，预计短期甲醇高位宽幅运行，波动风险偏高。",
+      "url": "https://www.quheqihuo.com/news/202611164502005.html",
+      "source": "曲合网/山金期货"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "预计维持宽幅震荡,反弹持续性仍需需求和去库验证",
+      "summary": "预计维持宽幅震荡，反弹持续性仍需需求和去库验证；重点关注地缘变化、进口兑现、港口提货及MTO复产进度。",
+      "url": "https://www.quheqihuo.com/news/202611164502005.html",
+      "source": "曲合网/南华期货"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-16",
+      "stance": "neutral",
+      "title": "国内需求疲软限制甲醇高度,港口低库存下方亦有支撑",
+      "summary": "美伊和谈进展缓慢，美国中期选举落地，原油震荡，国内需求疲软限制甲醇高度；港口低库存对下方形成支撑。",
       "url": "https://www.quheqihuo.com/news/202611164502005.html",
       "source": "曲合网/银河期货"
     },
@@ -2895,6 +3138,15 @@
       "stance": "bullish",
       "title": "每日期货短评20261113——甲醇:震荡偏强",
       "summary": "太仓现货3762元/吨、内蒙北线3187.5元/吨,上游库存不高叠加中下游刚需支撑,抗跌性较强；港口库存44.28万吨环比+3.01万吨。预计甲醇震荡偏强,留意油价及消息面扰动。",
+      "url": "https://finance.sina.com.cn/money/future/roll/2026-11-13/doc-iniyqwtt0968794.shtml",
+      "source": "新浪财经/财信期货"
+    },
+    {
+      "institution": "财信期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "每日期货短评20261113——甲醇:震荡偏强",
+      "summary": "太仓现货3762元/吨、内蒙北线3187.5元/吨，上游库存不高叠加中下游刚需支撑，抗跌性较强；港口库存44.28万吨环比+3.01万吨。预计甲醇震荡偏强，留意油价及消息面扰动。",
       "url": "https://finance.sina.com.cn/money/future/roll/2026-11-13/doc-iniyqwtt0968794.shtml",
       "source": "新浪财经/财信期货"
     },
@@ -3979,6 +4231,33 @@
       "source": "同花顺/广发期货"
     },
     {
+      "institution": "华泰期货",
+      "date": "2026-11-11",
+      "stance": "bullish",
+      "title": "逢低谨慎做多套保,进口结构性偏紧格局尚未根本扭转",
+      "summary": "甲醇进口结构性偏紧尚未根本扭转，港口库存虽小幅累积但仍处历史低位，基差与Back结构坚挺托底，煤价成本有支撑、烯烃开工回升，短期震荡偏强格局未改。",
+      "url": "https://t.10jqka.com.cn/m/zhibo/pid_726837299.shtml",
+      "source": "同花顺/华泰期货"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-11",
+      "stance": "bearish",
+      "title": "MTO利润已计价较多,建议逢高止盈、反弹后逢高空配",
+      "summary": "MTO深度亏损导致开工显著走弱，需求端负反馈正在兑现，叠加进口回升与国内开工高位，供需边际转宽松，价格反弹空间有限，建议逢高止盈、逢高空配。",
+      "url": "https://t.10jqka.com.cn/m/zhibo/pid_726837299.shtml",
+      "source": "同花顺/五矿期货"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-11-11",
+      "stance": "neutral",
+      "title": "甲醇维持近强远弱格局,近月宽幅震荡、远月承压更明显",
+      "summary": "当前甲醇维持近强远弱格局，近月行情主要由进口减量主导，预计维持宽幅震荡；远期海外装置复产后供应压力渐显，远月合约承压更明显，单边追高需谨慎。",
+      "url": "https://t.10jqka.com.cn/m/zhibo/pid_726837299.shtml",
+      "source": "同花顺/广发期货"
+    },
+    {
       "institution": "山金期货",
       "date": "2026-11-10",
       "stance": "bearish",
@@ -4139,6 +4418,15 @@
       "summary": "预计盘面维持高位宽幅震荡,最大风险点在于地缘缓解、海峡恢复时伊朗浮仓大量释放引发价格暴跌,或地缘升级诱发脉冲式上涨。",
       "url": "https://flash.jin10.com/detail/20261110132825426800",
       "source": "金十数据/东吴期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "甲醇的答案不在盘面情绪里,在复产与到港里",
+      "summary": "地缘溢价回吐、油价大跌拖累，远期供应恢复与累库预期升温；港口库存41.27万吨仍处历史低位、back结构尚存，但MTO停车是最大拖累。整体震荡偏弱，急跌后反复概率不宜忽视。",
+      "url": "https://www.citicf.com/e-futures/content/000508/826754",
+      "source": "中信期货/财联社"
     },
     {
       "institution": "中信期货",
