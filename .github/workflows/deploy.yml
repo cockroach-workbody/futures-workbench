@@ -19,8 +19,9 @@ name: 期货工作台早晚刷新 (GitHub Pages)
 # 数据接口：新浪主连与分月合约日线、新浪三榜持仓排名、奇货可查机构观点、东方财富前20。
 # 历史累积：collect/raw_hist/ 与 collect/raw_capflow/ 缓存已纳入 git，每次跑完回写仓库。
 # 周末 / 刷新失败：refresh_daily.py 按设计跳过或抓取失败时本次不产出 dist，
-#   此时「准备 Pages 产物」自动改用仓库内 pages/index.html（本地最新离线快照）兜底，
-#   Pages 不会失败、也不会回退到旧版本。需要周末强制主跑可手动触发并勾选 allow_weekend。
+#   此时 build 输出 has_dist=false，deploy 步骤整体跳过，线上保留上一次成功版本。
+#   ⚠ 旧逻辑拿仓库 pages/index.html 兜底会把线上打回旧日期（12-05/06 曾回退到 11-13），已移除。
+#   需要周末强制主跑可手动触发并勾选 allow_weekend。
 #
 # 注意：本工作流只更新 GitHub 仓库与 GitHub Pages。
 #       WorkBuddy 分享链接（...app.workbuddy.host）是另一套发布通道，其 web/data/
@@ -71,6 +72,11 @@ jobs:
     # 25 分钟太紧（12-03 险过 24.9 分、12-04 连续两次超时被取消），放宽到 45 分钟；
     # 各采集子进程内部仍有各自 timeout（最长 1800s），不会真挂到 1.5 小时。
     timeout-minutes: 45
+    outputs:
+      # 只有本次真正产出 dist 才允许部署。周末跳过 / 刷新失败时不得部署，
+      # 否则会把仓库内陈旧 pages/index.html 覆盖到线上（12-05/12-06 曾把线上
+      # 打回 11-13）。跳过部署时线上保留上一次成功版本，不会倒退。
+      has_dist: ${{ steps.prep.outputs.has_dist }}
     steps:
       - name: 检出仓库（含历史曲线与缓存）
         uses: actions/checkout@v4
@@ -124,28 +130,22 @@ jobs:
           git push || (git pull --rebase origin main && git push)
 
       - name: 准备 Pages 产物
+        id: prep
         run: |
           mkdir -p public
-          # 选定本次部署使用的单文件离线页（本次构建 > 仓库快照 > 当前线上）
           shopt -s nullglob
-          SRC=""
           files=(dist/*.html)
-          if [ ${#files[@]} -gt 0 ]; then
-            SRC="${files[0]}"
-            echo "本次构建: $SRC"
-          elif [ -s pages/index.html ]; then
-            SRC="pages/index.html"
-            echo "::warning::本次未生成 dist，改用仓库内 Pages 快照"
-          else
-            curl -fsSL "https://cockroach-workbody.github.io/futures-workbench/" -o /tmp/pages_fallback.html \
-              || { echo "::error::dist 与仓库快照均不可用，Pages 无法产出"; exit 1; }
-            # 线上轻量版也含 window.__WB__（仅概览），不能靠字符串判断；
-            # 单文件完整版必定 > 5MB，用体积区分。
-            [ "$(stat -c%s /tmp/pages_fallback.html)" -gt 5000000 ] \
-              || { echo "::error::线上 Pages 为轻量版且仓库快照缺失，无法产出"; exit 1; }
-            SRC="/tmp/pages_fallback.html"
-            echo "::warning::改用当前线上 Pages 作为产物"
+          if [ ${#files[@]} -eq 0 ]; then
+            # 本次没有新数据（周末自动跳过 / 采集失败）——不部署。
+            # 旧逻辑会拿仓库里停留在 11-13 的 pages/index.html 重新发布，
+            # 把线上已经更新的数据打回旧日期。正确做法是保留线上现状。
+            echo "has_dist=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::本次未生成 dist，跳过部署，线上 Pages 保留上次成功版本"
+            exit 0
           fi
+          echo "has_dist=true" >> "$GITHUB_OUTPUT"
+          SRC="${files[0]}"
+          echo "本次构建: $SRC"
           # 拆成「轻量首屏 + ECharts 独立脚本 + 按需 gzip 品种分片」。
           # 13MB 单文件（或 11MB 同步数据脚本）在手机上要整包下载并解析成 JS 对象，
           # 常卡在「加载中…」；v3 首屏仅 0.6MB，默认品种内联，其余点开才加载约 70KB。
@@ -160,6 +160,7 @@ jobs:
           ls -lh public/
 
       - name: 上传 Pages 产物
+        if: steps.prep.outputs.has_dist == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -178,6 +179,7 @@ jobs:
 
   deploy:
     needs: build
+    if: needs.build.outputs.has_dist == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
