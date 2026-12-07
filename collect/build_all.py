@@ -130,9 +130,28 @@ def all_months_summary(am, sec):
 
 def apply_all_months(cf, am, kline):
     """把资金分析框架的数据源整体切到「品种全部月份合约」口径。
-    字段名保持不变，前端占比 / 分层 / 速读卡无需改计算逻辑。"""
-    d = _norm8(am.get("as_of"))
-    sec = (am.get("data") or {}).get(d)
+    字段名保持不变，前端占比 / 分层 / 速读卡无需改计算逻辑。
+
+    当日截面缺失时的回退（重要）：采集器 assemble 无条件把 as_of 写成快照日，
+    但「快照日」由行情/观点推进（每天更新），「会员持仓排名」由交易所发布
+    （当日收盘后才出，且偶有滞后）。二者不同步时，am.as_of=快照日 而
+    am.data 只到上一交易日 —— 旧逻辑在此直接 return cf，随后被
+    _cf_diagnose_gap 判 data_stale、前端整块隐藏第⑦，出现「越认真跑主跑、
+    快照日越新，第⑦反而越容易消失」的反常。这里改为：回退到 data 里最近的
+    交易日截面继续渲染，并显式标注数据实际截止日与 stale 状态，由前端提示
+    「数据截至 X」而非隐藏整块。只有 data 完全空才真正判无数据。"""
+    data = am.get("data") or {}
+    want = _norm8(am.get("as_of"))
+    sec = data.get(want)
+    stale = False
+    used = want
+    if not sec and data:
+        # 回退到最近一个有榜单截面的交易日（data 的 key 为 YYYYMMDD）
+        cands = sorted(k for k in data.keys() if _norm8(k) and (data.get(k) or {}).get("tiers"))
+        if cands:
+            used = cands[-1]
+            sec = data.get(used)
+            stale = (used != want)
     if not sec:
         return cf
     tp = am.get("totals") or {}
@@ -140,8 +159,16 @@ def apply_all_months(cf, am, kline):
     cf["available"] = True
     cf["scope"] = "all_months"
     cf["source"] = am.get("source")
-    cf["as_of"] = am.get("as_of")
-    cf["all_months_note"] = am.get("note")
+    # as_of 用实际截面日，保证「数据日」与截面内容一致；快照日另存字段供前端对照
+    cf["as_of"] = "%s-%s-%s" % (used[:4], used[4:6], used[6:8])
+    cf["data_as_of"] = cf["as_of"]
+    cf["stale"] = stale
+    if stale:
+        cf["unavailable_reason"] = ""  # 已回退可用，不再是 data_stale
+        lag_note = ("数据交易日 %s（会员持仓排名尚未发布当日数据，展示最近交易日截面）。" % cf["as_of"])
+    else:
+        lag_note = ""
+    cf["all_months_note"] = (am.get("note") or "") + (" " + lag_note if lag_note else "")
     cf["months"] = am.get("months") or []
     cf["month_stats"] = am.get("stats") or {}
     cf["rollover_daily"] = am.get("daily") or []

@@ -1578,7 +1578,10 @@
       <div class="note" style="margin-top:8px">数据来源：${cf.source}。${PROXY_NOTE} ${isAllMonths ? `数据源为<b>品种全部挂牌月份合约</b>：共 ${(cf.months || []).length} 个月份，其中 ${(cf.month_stats || {}).rank_month_count || 0} 个月份有会员排名；持仓 / 成交按全部月份合计，价格仍取主力 / 主连收盘价（不同月份价格不可加总），已消除主力换月造成的持仓跳变。` : `主力合约 ${cf.main_contract || cf.contract}；总持仓为主连口径，合约换月时或有跳变。`} 数据交易日 ${cf.as_of}。${seatNote}</div>`;
 
     const tone = inst.net_chg > 0 ? "前5席位净多增仓" : (inst.net_chg < 0 ? "前5席位净空增仓" : "中性");
-    return card("⑦ 资金动向", isAllMonths ? "全月份持仓结构 · 席位追踪" : "AKShare·持仓结构·主力追踪", "span12", body, tone);
+    // 快照日已推进、排名尚未发布当日截面时：正常展示第⑦，副标题显式标注真实数据日
+    const cfSub = (isAllMonths ? "全月份持仓结构 · 席位追踪" : "AKShare·持仓结构·主力追踪")
+      + (cf.stale ? ` · 数据截至 ${fmtDate(cf.data_as_of || cf.as_of)}` : "");
+    return card("⑦ 资金动向", cfSub, "span12", body, tone);
   }
 
   // ⑦ 前20会员多空对比（重点突出：净持仓 + 当日净持仓变化量）
