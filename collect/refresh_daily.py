@@ -360,11 +360,17 @@ def main():
     #       必须在 4.5 之后（读 main_contract）、4.55/4.56 之前（它们从 allmonths 产物读截面）。
     #       日常只增量抓当日（41 品种 × 1 天），历史 22 天由 amrank 缓存复用。
     if not args.no_capflow and cf_ok:
-        log("品种全部月份数据源采集（41 品种 · 每日增量） ...")
+        # 2026-12-08 解耦：逐月日线联网采集只在盘后 data 主跑执行。
+        # opinion 轻量链路（CI 干净检出升级来的 mode_data / 本地开机 opinion）设
+        # WB_CAPFLOW_OFFLINE=1，此处只读缓存重建，不在早盘抓当日尚未发布的日线。
+        _cf_offline = os.environ.get("WB_CAPFLOW_OFFLINE") == "1"
+        _am_args = ["--days", "22", "--workers", "8"]
+        if _cf_offline:
+            _am_args.append("--offline")
+        log("品种全部月份数据源采集（41 品种 · 每日增量" + (" · 只读缓存/离线" if _cf_offline else "") + "） ...")
         try:
             r_am = subprocess.run(
-                [sys.executable, os.path.join(COLLECT_DIR, "capflow_all_months.py"),
-                 "--days", "22", "--workers", "8"],
+                [sys.executable, os.path.join(COLLECT_DIR, "capflow_all_months.py"), *_am_args],
                 cwd=BASE, capture_output=True, text=True,
                 env=dict(os.environ, WB_SNAP_DATE=sd), timeout=1800)
             tail = (r_am.stdout or "")[-1200:]
