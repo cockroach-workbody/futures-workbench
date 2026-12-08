@@ -2,8 +2,8 @@
   "available": true,
   "source": "东方财富期货会员持仓排名（大商所数据，东方财富官方接口）",
   "code": "I",
-  "contract": "i2705",
-  "main_contract": "I2705.DCE",
+  "contract": "i2701",
+  "main_contract": "I2701.DCE",
   "as_of": "2026-12-08",
   "note_proxy": "前5席位 = 按 |净持仓| 排名前 5 的会员席位；其余席位 = 多单 / 空单 / 成交量三榜合并去重后第 6 名及以后的全部席位。交易所仅公布期货公司席位、不披露终端客户属性，因此这是席位规模口径，不是真实的机构 / 散户账户分类。",
   "total_position": {
@@ -316,294 +316,294 @@
     ],
     "as_of": "2026-12-08"
   },
-  "member_count": 33,
+  "member_count": 31,
   "tiers": [
     {
       "tier": "超大户/机构",
       "count": 5,
-      "net": 21417,
-      "net_chg": -6788,
-      "long": 125175,
-      "short": 103758,
-      "long_chg": 336,
-      "short_chg": 7124
+      "net": -7134,
+      "net_chg": 4893,
+      "long": 32991,
+      "short": 40125,
+      "long_chg": -4103,
+      "short_chg": -8996
     },
     {
       "tier": "大户",
       "count": 5,
-      "net": -12244,
-      "net_chg": 6247,
-      "long": 68450,
-      "short": 80694,
-      "long_chg": 8923,
-      "short_chg": 2676
+      "net": 12733,
+      "net_chg": -3313,
+      "long": 30139,
+      "short": 17406,
+      "long_chg": -4911,
+      "short_chg": -1598
     },
     {
       "tier": "中户",
       "count": 5,
-      "net": -29605,
-      "net_chg": -1322,
-      "long": 15749,
-      "short": 45354,
-      "long_chg": 2,
-      "short_chg": 1324
+      "net": -11263,
+      "net_chg": -1526,
+      "long": 9447,
+      "short": 20710,
+      "long_chg": -2826,
+      "short_chg": -1300
     },
     {
       "tier": "散户/中小",
       "count": 5,
-      "net": -8929,
-      "net_chg": -318,
-      "long": 16697,
-      "short": 25626,
-      "long_chg": 239,
-      "short_chg": 557
+      "net": -2414,
+      "net_chg": -3804,
+      "long": 23455,
+      "short": 25869,
+      "long_chg": -5813,
+      "short_chg": -2009
     }
   ],
   "institutional_vs_retail": {
     "institutional": {
       "count": 5,
-      "net": 21417,
-      "net_chg": -6788,
-      "long": 125175,
-      "short": 103758
+      "net": -7134,
+      "net_chg": 4893,
+      "long": 32991,
+      "short": 40125
     },
     "retail": {
-      "count": 28,
-      "net": -28942,
-      "net_chg": 8826,
-      "long": 196211,
-      "short": 225153
+      "count": 26,
+      "net": 2997,
+      "net_chg": -7230,
+      "long": 92281,
+      "short": 89284
     }
   },
   "large_orders": {
     "top_net_increase": [
       {
-        "name": "东证期货（代客）",
-        "net_chg": 6959,
-        "net": 11797
+        "name": "国泰君安（代客）",
+        "net_chg": 2820,
+        "net": -7360
       },
       {
-        "name": "华泰期货（代客）",
-        "net_chg": 2868,
-        "net": 684
+        "name": "光大期货（代客）",
+        "net_chg": 2108,
+        "net": 5448
       },
       {
-        "name": "中信建投（代客）",
-        "net_chg": 1712,
-        "net": 3714
+        "name": "高盛期货（代客）",
+        "net_chg": 1000,
+        "net": -6961
+      },
+      {
+        "name": "五矿期货（代客）",
+        "net_chg": 963,
+        "net": -6772
       },
       {
         "name": "物产中大（代客）",
-        "net_chg": 1488,
-        "net": 18063
-      },
-      {
-        "name": "海证期货（代客）",
-        "net_chg": 1036,
-        "net": 8414
+        "net_chg": 766,
+        "net": -1871
       }
     ],
     "top_net_decrease": [
       {
+        "name": "宏源期货（代客）",
+        "net_chg": -4403,
+        "net": 4341
+      },
+      {
+        "name": "东证期货（代客）",
+        "net_chg": -3305,
+        "net": 3018
+      },
+      {
+        "name": "华泰期货（代客）",
+        "net_chg": -2090,
+        "net": -3676
+      },
+      {
+        "name": "永安期货（代客）",
+        "net_chg": -485,
+        "net": -5732
+      },
+      {
         "name": "中信期货（代客）",
-        "net_chg": -3294,
-        "net": 14354
-      },
-      {
-        "name": "银河期货（代客）",
-        "net_chg": -2433,
-        "net": 26983
-      },
-      {
-        "name": "摩根大通（代客）",
-        "net_chg": -1455,
-        "net": -9724
-      },
-      {
-        "name": "国投期货（代客）",
-        "net_chg": -1397,
-        "net": -12536
-      },
-      {
-        "name": "国泰君安（代客）",
-        "net_chg": -1332,
-        "net": -20738
+        "net_chg": -436,
+        "net": -2943
       }
     ],
     "volume_leaders": [
       {
         "name": "东证期货（代客）",
-        "volume": 65777,
-        "vol_chg": -2285,
-        "net": 11797
-      },
-      {
-        "name": "中信期货（代客）",
-        "volume": 56550,
-        "vol_chg": -132,
-        "net": 14354
+        "volume": 34445,
+        "vol_chg": -12757,
+        "net": 3018
       },
       {
         "name": "国泰君安（代客）",
-        "volume": 51510,
-        "vol_chg": -7038,
-        "net": -20738
+        "volume": 33992,
+        "vol_chg": -10221,
+        "net": -7360
       },
       {
-        "name": "广发期货（代客）",
-        "volume": 33164,
-        "vol_chg": -2025,
-        "net": -719
+        "name": "中信期货（代客）",
+        "volume": 20006,
+        "vol_chg": -7552,
+        "net": -2943
       },
       {
         "name": "华泰期货（代客）",
-        "volume": 30234,
-        "vol_chg": 713,
-        "net": 684
+        "volume": 8034,
+        "vol_chg": 440,
+        "net": -3676
+      },
+      {
+        "name": "光大期货（代客）",
+        "volume": 7457,
+        "vol_chg": -3643,
+        "net": 5448
       }
     ]
   },
   "top_members": [
     {
-      "name": "银河期货（代客）",
-      "long": 26983,
-      "long_chg": -2433,
+      "name": "海通期货（代客）",
+      "long": 7523,
+      "long_chg": 81,
       "short": 0,
       "short_chg": 0,
-      "net": 26983,
-      "net_chg": -2433
+      "net": 7523,
+      "net_chg": 81
     },
     {
       "name": "国泰君安（代客）",
-      "long": 37109,
-      "long_chg": 1114,
-      "short": 57847,
-      "short_chg": 2446,
-      "net": -20738,
-      "net_chg": -1332
+      "long": 12967,
+      "long_chg": -4062,
+      "short": 20327,
+      "short_chg": -6882,
+      "net": -7360,
+      "net_chg": 2820
     },
     {
-      "name": "物产中大（代客）",
-      "long": 18063,
-      "long_chg": 1488,
-      "short": 0,
-      "short_chg": 0,
-      "net": 18063,
-      "net_chg": 1488
-    },
-    {
-      "name": "一德期货（代客）",
+      "name": "高盛期货（代客）",
       "long": 0,
       "long_chg": 0,
-      "short": 17245,
-      "short_chg": 1217,
-      "net": -17245,
-      "net_chg": -1217
-    },
-    {
-      "name": "中信期货（代客）",
-      "long": 43020,
-      "long_chg": 167,
-      "short": 28666,
-      "short_chg": 3461,
-      "net": 14354,
-      "net_chg": -3294
-    },
-    {
-      "name": "南华期货（代客）",
-      "long": 13788,
-      "long_chg": 219,
-      "short": 0,
-      "short_chg": 0,
-      "net": 13788,
-      "net_chg": 219
+      "short": 6961,
+      "short_chg": -1000,
+      "net": -6961,
+      "net_chg": 1000
     },
     {
       "name": "五矿期货（代客）",
       "long": 0,
       "long_chg": 0,
-      "short": 13048,
-      "short_chg": 238,
-      "net": -13048,
-      "net_chg": -238
+      "short": 6772,
+      "short_chg": -963,
+      "net": -6772,
+      "net_chg": 963
     },
     {
-      "name": "国投期货（代客）",
-      "long": 0,
-      "long_chg": 0,
-      "short": 12536,
-      "short_chg": 1397,
-      "net": -12536,
-      "net_chg": -1397
+      "name": "中信建投（代客）",
+      "long": 12501,
+      "long_chg": -122,
+      "short": 6065,
+      "short_chg": -151,
+      "net": 6436,
+      "net_chg": 29
     },
     {
       "name": "永安期货（代客）",
-      "long": 18776,
-      "long_chg": 1256,
-      "short": 31021,
-      "short_chg": 552,
-      "net": -12245,
-      "net_chg": 704
+      "long": 7671,
+      "long_chg": -1647,
+      "short": 13403,
+      "short_chg": -1162,
+      "net": -5732,
+      "net_chg": -485
     },
     {
-      "name": "东证期货（代客）",
-      "long": 35886,
-      "long_chg": 7448,
-      "short": 24089,
-      "short_chg": 489,
-      "net": 11797,
-      "net_chg": 6959
+      "name": "光大期货（代客）",
+      "long": 5448,
+      "long_chg": 2108,
+      "short": 0,
+      "short_chg": 0,
+      "net": 5448,
+      "net_chg": 2108
     },
     {
-      "name": "东吴期货（代客）",
+      "name": "中泰期货（代客）",
+      "long": 4440,
+      "long_chg": -106,
+      "short": 0,
+      "short_chg": 0,
+      "net": 4440,
+      "net_chg": -106
+    },
+    {
+      "name": "宏源期货（代客）",
+      "long": 4341,
+      "long_chg": -4403,
+      "short": 0,
+      "short_chg": 0,
+      "net": 4341,
+      "net_chg": -4403
+    },
+    {
+      "name": "方正中期（代客）",
+      "long": 8239,
+      "long_chg": -863,
+      "short": 4003,
+      "short_chg": -436,
+      "net": 4236,
+      "net_chg": -427
+    },
+    {
+      "name": "建信期货（代客）",
       "long": 0,
       "long_chg": 0,
-      "short": 11027,
-      "short_chg": 212,
-      "net": -11027,
-      "net_chg": -212
+      "short": 4225,
+      "short_chg": 159,
+      "net": -4225,
+      "net_chg": -159
     },
     {
-      "name": "摩根大通（代客）",
-      "long": 6405,
-      "long_chg": -498,
-      "short": 16129,
-      "short_chg": 957,
-      "net": -9724,
-      "net_chg": -1455
+      "name": "华宝期货（代客）",
+      "long": 3785,
+      "long_chg": -226,
+      "short": 0,
+      "short_chg": 0,
+      "net": 3785,
+      "net_chg": -226
     }
   ],
   "tier_net_history": [
     {
       "date": "2026-12-08",
-      "超大户/机构": 21417,
-      "大户": -12244,
-      "中户": -29605,
-      "散户/中小": -8929
+      "超大户/机构": -7134,
+      "大户": 12733,
+      "中户": -11263,
+      "散户/中小": -2414
     },
     {
       "date": "2026-12-01",
-      "超大户/机构": -18296,
-      "大户": -9358,
-      "中户": -7737,
-      "散户/中小": 4119
+      "超大户/机构": 1045,
+      "大户": -7930,
+      "中户": -6522,
+      "散户/中小": 4667
     },
     {
       "date": "2026-11-20",
-      "超大户/机构": -19116,
-      "大户": -25021,
-      "中户": 5657,
-      "散户/中小": 5471
+      "超大户/机构": -19219,
+      "大户": 9320,
+      "中户": 12598,
+      "散户/中小": 11623
     },
     {
       "date": "2026-11-09",
-      "超大户/机构": -10372,
-      "大户": -7211,
-      "中户": -12202,
-      "散户/中小": 13890
+      "超大户/机构": 12546,
+      "大户": -63476,
+      "中户": 8355,
+      "散户/中小": 18219
     }
   ],
-  "summary": "截至2026-12-08，前5席位合计净持仓 21,417 手（净多），当日净持仓变化 -6,788 手；其余 28 个席位合计净持仓 -28,942 手（净空），当日净持仓变化 +8,826 手。净持仓变化 = 多头增仓 − 空头增仓；两组席位方向相反，分歧加大。",
+  "summary": "截至2026-12-08，前5席位合计净持仓 -7,134 手（净空），当日净持仓变化 +4,893 手；其余 26 个席位合计净持仓 2,997 手（净多），当日净持仓变化 -7,230 手。净持仓变化 = 多头增仓 − 空头增仓；两组席位方向相反，分歧加大。",
   "net_history": [
     {
       "date": "20261109",
@@ -614,7 +614,7 @@
       "short_chg": -8826,
       "net_chg": 3181,
       "seat_count": 54,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2612",
         "I2701",
@@ -638,7 +638,7 @@
       "short_chg": -470,
       "net_chg": 8984,
       "seat_count": 60,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2612",
         "I2701",
@@ -662,7 +662,7 @@
       "short_chg": 7054,
       "net_chg": -8157,
       "seat_count": 57,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2612",
         "I2701",
@@ -686,7 +686,7 @@
       "short_chg": 19620,
       "net_chg": 358,
       "seat_count": 54,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2612",
         "I2701",
@@ -710,7 +710,7 @@
       "short_chg": 4128,
       "net_chg": -4275,
       "seat_count": 60,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2612",
         "I2701",
@@ -734,7 +734,7 @@
       "short_chg": 36887,
       "net_chg": 16499,
       "seat_count": 46,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2612",
         "I2701",
@@ -758,7 +758,7 @@
       "short_chg": 13933,
       "net_chg": -927,
       "seat_count": 40,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -781,7 +781,7 @@
       "short_chg": -1418,
       "net_chg": 7347,
       "seat_count": 46,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -805,7 +805,7 @@
       "short_chg": 8439,
       "net_chg": 8003,
       "seat_count": 44,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -829,7 +829,7 @@
       "short_chg": -937,
       "net_chg": -13295,
       "seat_count": 46,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -853,7 +853,7 @@
       "short_chg": 5509,
       "net_chg": 1179,
       "seat_count": 49,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -877,7 +877,7 @@
       "short_chg": -2867,
       "net_chg": 1568,
       "seat_count": 48,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -901,7 +901,7 @@
       "short_chg": 34710,
       "net_chg": -16229,
       "seat_count": 46,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -925,7 +925,7 @@
       "short_chg": -176,
       "net_chg": -7203,
       "seat_count": 42,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -949,7 +949,7 @@
       "short_chg": 16041,
       "net_chg": -5300,
       "seat_count": 45,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -973,7 +973,7 @@
       "short_chg": -12406,
       "net_chg": -2602,
       "seat_count": 43,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -997,7 +997,7 @@
       "short_chg": 3911,
       "net_chg": 4224,
       "seat_count": 39,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -1021,7 +1021,7 @@
       "short_chg": -5765,
       "net_chg": -8814,
       "seat_count": 42,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -1045,7 +1045,7 @@
       "short_chg": -6007,
       "net_chg": 6659,
       "seat_count": 67,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -1069,7 +1069,7 @@
       "short_chg": 142,
       "net_chg": 16346,
       "seat_count": 66,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -1093,7 +1093,7 @@
       "short_chg": -17368,
       "net_chg": 5171,
       "seat_count": 54,
-      "contract": "I2705",
+      "contract": "I2701",
       "months_with_rank": [
         "I2701",
         "I2702",
@@ -1108,6 +1108,30 @@
       "total_oi": 1160706,
       "seat_share": 60.5919,
       "net_share": 2.9518
+    },
+    {
+      "date": "20261208",
+      "net": -22067,
+      "long_total": 852212,
+      "short_total": 874279,
+      "long_chg": -2263,
+      "short_chg": -1442,
+      "net_chg": -821,
+      "seat_count": 62,
+      "contract": "I2701",
+      "months_with_rank": [
+        "I2701",
+        "I2702",
+        "I2703",
+        "I2704",
+        "I2705",
+        "I2706",
+        "I2707",
+        "I2709"
+      ],
+      "total_oi": 1156919,
+      "seat_share": 74.6159,
+      "net_share": -1.9074
     }
   ],
   "net_history_note": "数据源为品种全部挂牌月份合约：合计净持仓 = 全部有榜单月份的多单榜持买合计 − 空单榜持卖合计，会员席位按三榜跨月同名累加合并后去重。占总持仓占比 = (持买+持卖)/(2×当日全月份合计持仓)，净持仓占比 = 合计净持仓/当日全月份合计持仓；两条占比分子分母严格同日。分母已覆盖全部月份，故不再有主力换月造成的持仓跳变；交易所仅对部分活跃合约公布会员排名，占比为相对全品种总持仓的下限。价格不可加总，价格对照曲线仍取主力/主连收盘价。",
@@ -1154,7 +1178,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 70,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 687.5,
       "chg_pct": 0.0
     },
@@ -1200,7 +1224,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 76,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 684.0,
       "chg_pct": -0.5091
     },
@@ -1246,7 +1270,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 24,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 683.5,
       "chg_pct": -0.0731
     },
@@ -1292,7 +1316,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 15,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 671.0,
       "chg_pct": -1.8288
     },
@@ -1338,7 +1362,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 30,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 669.5,
       "chg_pct": -0.2235
     },
@@ -1384,7 +1408,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 45,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 648.0,
       "chg_pct": -3.2114
     },
@@ -1430,7 +1454,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 33,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 640.5,
       "chg_pct": -1.1574
     },
@@ -1476,7 +1500,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 44,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 646.0,
       "chg_pct": 0.8587
     },
@@ -1522,7 +1546,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 45,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 648.0,
       "chg_pct": 0.3096
     },
@@ -1568,7 +1592,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 24,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 652.5,
       "chg_pct": 0.6944
     },
@@ -1614,7 +1638,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 65,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 654.0,
       "chg_pct": 0.2299
     },
@@ -1660,7 +1684,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 76,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 658.5,
       "chg_pct": 0.6881
     },
@@ -1706,7 +1730,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 32,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 657.0,
       "chg_pct": -0.2278
     },
@@ -1752,7 +1776,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 49,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 663.0,
       "chg_pct": 0.9132
     },
@@ -1798,7 +1822,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 52,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 659.5,
       "chg_pct": -0.5279
     },
@@ -1844,7 +1868,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 54,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 665.5,
       "chg_pct": 0.9098
     },
@@ -1890,7 +1914,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 62,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 664.5,
       "chg_pct": -0.1503
     },
@@ -1934,9 +1958,18 @@
       },
       "volTag": "量能平稳 · 常规确认",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 38,
-      "contract": "I2705",
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.15,
+        "days": 44,
+        "oi5": -5.46,
+        "decDays": 3,
+        "dual": true,
+        "contract": "I2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 40,
+      "contract": "I2701",
       "close": 653.5,
       "chg_pct": -1.6554
     },
@@ -1980,9 +2013,18 @@
       },
       "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 46,
-      "contract": "I2705",
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.14,
+        "days": 43,
+        "oi5": -3.9,
+        "decDays": 3,
+        "dual": true,
+        "contract": "I2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 47,
+      "contract": "I2701",
       "close": 655.0,
       "chg_pct": 0.2295
     },
@@ -2026,9 +2068,18 @@
       },
       "volTag": "量能平稳 · 常规确认",
       "horizon": 5,
-      "rollover": null,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.02,
+        "days": 42,
+        "oi5": -4.34,
+        "decDays": 3,
+        "dual": false,
+        "contract": "I2701",
+        "delivery": "2027-01"
+      },
       "score_adj": 57,
-      "contract": "I2705",
+      "contract": "I2701",
       "close": 654.5,
       "chg_pct": -0.0763
     },
@@ -2072,11 +2123,75 @@
       },
       "volTag": "量能平稳 · 常规确认",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 60,
-      "contract": "I2705",
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.13,
+        "days": 39,
+        "oi5": -3.12,
+        "decDays": 3,
+        "dual": true,
+        "contract": "I2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 59,
+      "contract": "I2701",
       "close": 649.0,
       "chg_pct": -0.8403
+    },
+    {
+      "code": "I",
+      "date": "20261208",
+      "score": 36,
+      "label": "偏空",
+      "tone": "down",
+      "confirm": 3,
+      "parts": [
+        {
+          "k": "价·量·仓配合",
+          "v": -0.47025,
+          "w": 0.35,
+          "contrib": -0.1645875
+        },
+        {
+          "k": "前5席位净变化",
+          "v": -0.39445182445936405,
+          "w": 0.25,
+          "contrib": -0.09861295611484101
+        },
+        {
+          "k": "分层一致性",
+          "v": 0,
+          "w": 0.2,
+          "contrib": 0
+        },
+        {
+          "k": "大单动向",
+          "v": -0.120500711986668,
+          "w": 0.2,
+          "contrib": -0.0241001423973336
+        }
+      ],
+      "quad": "价跌仓减 · 多头离场",
+      "band": {
+        "px": 0.2941662522321635,
+        "oi": 0.5643560836561449
+      },
+      "volTag": "量能平稳 · 常规确认",
+      "horizon": 5,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.03,
+        "days": 38,
+        "oi5": -3.9,
+        "decDays": 4,
+        "dual": false,
+        "contract": "I2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 36,
+      "contract": "I2701",
+      "close": 643.0,
+      "chg_pct": -0.9245
     }
   ],
   "score_history_note": "近1月 L4「四维共振读数」逐日回溯：数据源为品种全部挂牌月份合约，每个交易日把全部有榜单月份的多单/空单/成交量三榜按会员跨月累加合并，复原当日四档 tiers / 前5席位 / 大单动向；并取截止该交易日的合成行情（价格为主力/主连收盘价，量仓为全月份合计）计算价量仓、量能与自适应噪音带；分数由页面同一份 capFlowAnalytics 公式计算（Node 桥接），与当日读数口径完全一致，不使用未来数据。权重：价·量·仓配合 35% / 前5席位净变化 25% / 分层一致性 20% / 大单动向 20%；50 中性，≥58 偏多、≤42 偏空。每个点同时附上同一交易日主连收盘价与当日涨跌幅，仅作价格对照（右轴、独立刻度），不参与打分。临近交割移仓窗口按「距交割月 ≤45 天 + 近5日总持仓连续下降 ≥3 天且降幅 ≥3% + 多空席位双边同步减仓」识别，落盘 rollover（距交割月天数 / 近5日持仓变化 / 连续下降天数 / 双边减仓）与 score_adj 校正参考读数；校正仅按 fade 向中性 50 收敛，不改原四维打分公式，历史读数口径保持稳定。分母已覆盖全部月份，读数不再受主力换月跳变影响；交易所仅对部分活跃月份公布会员排名，榜单覆盖月份数因品种而异；不同月份价格不可加总，价格对照曲线仍取主力/主连收盘价。读数仅供横向比较，非交易信号。"
