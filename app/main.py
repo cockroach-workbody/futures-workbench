@@ -54,11 +54,8 @@ def find_snapshot(category, product, date=None):
         return json.load(f), target
 
 
-_SENT_CACHE = {"sig": None, "data": None}
-
-
 def _data_signature():
-    """数据目录最新修改时间，用于缓存失效判断。"""
+    """数据目录最新修改时间，用于 market_divergence 缓存失效判断。"""
     latest = 0.0
     for root, _dirs, files in os.walk(DATA_ROOT):
         for f in files:
@@ -90,14 +87,13 @@ def read_refresh_status():
 
 
 def build_sentiment_summary():
-    """聚合全部品种的机构研报观点多空立场，生成全市场情绪总览（带缓存）。"""
-    sig = _data_signature()
-    if _SENT_CACHE["sig"] == sig and _SENT_CACHE["data"] is not None:
-        return _SENT_CACHE["data"]
-    data = _compute_sentiment_summary()
-    _SENT_CACHE["sig"] = sig
-    _SENT_CACHE["data"] = data
-    return data
+    """聚合全部品种的机构研报观点多空立场，生成全市场情绪总览。
+
+    实时计算：仅 41 个快照、毫秒级，去掉旧缓存。旧缓存用文件 mtime 做签名，
+    部署后若服务在数据就位前算过一次，会一直返回那份日期错误（如 11-03）的
+    结果，且 mtime 不变永不失效。情绪条数与日期必须跟观点同步，故不再缓存。
+    """
+    return _compute_sentiment_summary()
 
 
 def _compute_sentiment_summary():
@@ -116,9 +112,11 @@ def _compute_sentiment_summary():
             snap, _fn = find_snapshot(cname, code)
             b = be = n = opc = 0
             if snap:
-                if snap.get("as_of"):
-                    as_of_set.add(snap["as_of"])
                 op = snap.get("opinion") or {}
+                # 观点入库日写在快照 opinion.web_opinions_as_of（build_all 注入），
+                # 比 snap.as_of（K线快照日）新，情绪应跟观点走。
+                if op.get("web_opinions_as_of"):
+                    as_of_set.add(op["web_opinions_as_of"])
                 ss = op.get("stance_summary") or {}
                 b = int(ss.get("bullish", 0) or 0)
                 be = int(ss.get("bearish", 0) or 0)
@@ -140,6 +138,9 @@ def _compute_sentiment_summary():
     ranking.sort(key=lambda x: (x["net"], x["bullish"]), reverse=True)
     top_bullish = [r for r in ranking if r["net"] > 0][:12]
     top_bearish = sorted([r for r in ranking if r["net"] < 0], key=lambda x: x["net"])[:12]
+    # 情绪日期只从快照 opinion.web_opinions_as_of 取：快照随 web/ 一起部署，
+    # 日期与本次观点刷新一致。不再读 collect/ 观点库——线上 /workspace/collect
+    # 可能存在与本次部署不同步的旧副本（曾导致情绪日期卡在 11-03）。
     as_of = sorted(as_of_set)[-1] if as_of_set else ""
     return {"as_of": as_of, "total_products": len(ranking), "totals": totals,
             "by_category": by_category, "ranking": ranking,
