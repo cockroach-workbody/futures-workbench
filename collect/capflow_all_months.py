@@ -475,9 +475,16 @@ def assemble(code, as_of, days, months_daily, rank_by_date, main_contract):
             data[d] = sec
 
     last = daily[-1] if daily else {}
+    # 快照日（as_of）由行情/观点推进，逐月合约日线由交易所盘后发布，二者可能不同步：
+    # 若硬取 as_of 当日截面，日线尚未发布时会得到空 months_view → build_all 判 data_stale
+    # → 第⑦整块隐藏。这里回退到 months_daily 里 <= as_of 的最近交易日，保证 months 非空。
+    _want = _norm(as_of)
+    _all_md_days = sorted({d for rec in (months_daily or {}).values() for d in rec if d <= _want})
+    months_day = _want if any((rec.get(_want) or {}) for rec in (months_daily or {}).values()) else (
+        _all_md_days[-1] if _all_md_days else _want)
     months_view = []
     for sym, rec in sorted((months_daily or {}).items()):
-        v = rec.get(_norm(as_of))
+        v = rec.get(months_day)
         if not v:
             continue
         has = sym.upper() in (data.get(dates[-1], {}).get("months_with_rank") or []) if dates else False
