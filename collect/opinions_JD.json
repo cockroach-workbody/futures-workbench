@@ -13,6 +13,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
+      "institution": "光大期货",
+      "date": "2026-12-08",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "鸡蛋机构观点(奇货可查)",
+      "summary": "鸡蛋期货下跌，主力2701合约偏弱震荡，午后向下；现货全国鸡蛋价格持平，销区多数稳定、个别下跌；贸易商多数按需采购，短期需求偏弱，现货价格延续偏弱拖累期货；关注2702合约前低能否有效支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
+    },
+    {
       "institution": "格林大华",
       "date": "2026-12-08",
       "stance": "neutral",
@@ -20,6 +29,15 @@
       "title": "鸡蛋机构观点(奇货可查)",
       "summary": "昨日蛋价震荡偏弱，流通环节和生产环节库存均增加；今年二季度结构性上涨行情驱动养殖端积极补栏，对应四季度供给有望持续恢复；12月上半月供强需弱蛋价或震荡偏弱，下半月双节备货或提振下游消费；近月合约交易基差修复逻辑，远月合约关注淘鸡节奏和力度。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E9%B8%A1%E8%9B%8B"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-08",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "鸡蛋机构观点(奇货可查)",
+      "summary": "鸡蛋当前供需尚偏宽松，12月蛋鸡开产和老鸡均偏多，淘鸡日龄偏高，在产存栏阶段性变化不大；春节前现货价格重心或逐步下移，市场预期偏弱压制近月合约；蛋鸡存栏整体增加、新鸡开产维持偏高水平，替代品猪肉和蔬菜价格偏低拖累消费，春节后供应过剩预期偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
       "institution": "南华期货",
@@ -49,24 +67,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-12-07",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "鸡蛋机构观点(奇货可查)",
-      "summary": "终端消化不一，贸易商按需采购，销区价格多数稳定、个别下跌；元旦节前备货对现货需求有提振，中长期期价震荡偏强；短期受现货价格影响，大概率震荡；主力资金由1月向2月移仓。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-07",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "鸡蛋机构观点(奇货可查)",
-      "summary": "消费偏弱，供需尚偏宽松；12月蛋鸡开产和老鸡均偏多；春节前现货价格重心逐步下移，市场预期偏悲观；替代品猪肉和蔬菜价格偏低拖累鸡蛋消费。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-12-04",
       "stance": "bearish",
@@ -101,6 +101,33 @@
       "summary": "10月末在产蛋鸡存栏12.45亿只环比减少0.64%，但淘汰日龄497天偏高、养殖盈利-0.56元/斤，成本支撑有限，供应宽松格局下蛋价偏强受限。",
       "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
       "source": "网易财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "淡季磨底，鸡蛋：躺平也是一种态度",
+      "summary": "低库存更多是贸易商不敢囤、不愿囤的谨慎结果而非走货加快，生产端小幅累库说明货源由紧转松，一旦备货证伪库存或继续往2天靠，淡季磨底。",
+      "url": "https://www.citicsf.com/e-futures/content/000508/827261",
+      "source": "中信期货"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "华安早盘速览：供应宽松格局，蛋价偏强受限",
+      "summary": "10月末在产蛋鸡存栏12.45亿只环比减少0.64%，但淘汰日龄497天偏高、养殖盈利-0.56元/斤，成本支撑有限，供应宽松格局下蛋价偏强受限。",
+      "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要观点20261204：鸡蛋震荡略偏弱",
+      "summary": "10月在产蛋鸡存栏量虽降至年内最低，仍处五年同期偏高水平；老母鸡出栏减少、气温下降产蛋率提高使产能保持高位，替代品价格低、终端需求一般。双十二与元旦备货预期或限制跌幅，预计震荡略偏弱。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
     },
     {
       "institution": "中信期货",
@@ -371,6 +398,15 @@
       "summary": "鸡蛋货源供应稳定，市场走货速度一般；现货价格整体稳定，局部下跌；元旦节前备货需求将对现货价格形成提振；中长期期价持震荡偏强预期，短期受现货价格影响大概率震荡。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
       "source": "交易可查"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "title": "华安期货早盘策略分析2026-12-02（鸡蛋）",
+      "summary": "10月末在产蛋鸡存栏约12.45亿只环比减少0.64%，高位有所缓解；但养殖成本3.42元/斤处历年低位、支撑有限，淘汰日龄偏高加大供应压力。市场展望：供应宽松格局，蛋价偏强受限。",
+      "url": "https://www.haqh.com/col11/18646.html",
+      "source": "华安期货"
     },
     {
       "institution": "华安期货",
