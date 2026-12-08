@@ -365,10 +365,35 @@ def compute_divergence(cats, slim_map):
 
 
 # ---------------------------------------------------------------- 情绪汇总
+def opinion_as_of():
+    """全市场观点库的最新入库日（collect/opinions_<CODE>.json 顶层 as_of）。
+
+    情绪汇总的数据全部来自机构观点，与 K 线快照无关。旧实现把情绪 as_of
+    写成 SNAP_DATE（最新已收盘交易日），于是每天 08:17 观点刷新到当日、
+    但情绪日期仍停在前一交易日（K线当日尚未收盘），页面显示「数据截至」
+    比观点旧一天。这里改取观点库真实入库日，与观点保持同步。
+    """
+    best = None
+    for c in load_categories()["categories"]:
+        for p in c["products"]:
+            fp = os.path.join(BASE, "collect", f"opinions_{p['code']}.json")
+            if not os.path.exists(fp):
+                continue
+            try:
+                d = json.load(open(fp, encoding="utf-8"))
+            except Exception:
+                continue
+            a = d.get("as_of")
+            if a and (best is None or a > best):
+                best = a
+    return best
+
+
 def compute_sentiment(cats, slim_map):
     totals = {"bullish": 0, "bearish": 0, "neutral": 0, "opinions": 0}
     by_category = {}
     ranking = []
+    sent_as_of = opinion_as_of() or SNAP_DATE
     for c in cats["categories"]:
         cb = {"bullish": 0, "bearish": 0, "neutral": 0, "opinions": 0, "count": 0}
         for p in c["products"]:
@@ -390,7 +415,7 @@ def compute_sentiment(cats, slim_map):
                             "net": b - be, "opinions": opc})
         by_category[c["name"]] = cb
     ranking.sort(key=lambda x: (x["net"], x["bullish"]), reverse=True)
-    return {"as_of": SNAP_DATE, "total_products": len(ranking), "totals": totals,
+    return {"as_of": sent_as_of, "total_products": len(ranking), "totals": totals,
             "by_category": by_category, "ranking": ranking,
             "top_bullish": [r for r in ranking if r["net"] > 0][:12],
             "top_bearish": sorted([r for r in ranking if r["net"] < 0], key=lambda x: x["net"])[:12]}
