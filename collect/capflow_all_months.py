@@ -154,12 +154,52 @@ def main_contract_of(code, as_of):
 
 # ---------------------------------------------------------------- 月份日线
 
-def fetch_daily_cache(code, as_of, force=False):
-    """逐月合约日线 → {SYM: {YYYYMMDD: {hold, volume, close, ...}}}"""
+def _cache_covers_latest(cache, as_of):
+    """缓存健全性校验：主力（历史持仓峰值最大的合约）是否覆盖了 as_of 当日。
+
+    2026-12-08 断崖事故：新浪逐月日线发布晚于采集时点（早盘抓当日、源站尚未发布），
+    主力合约缓存停在 T-1，仅远月小合约有当日数据，全月份合计从 269 万手塌到 7.5 万手。
+    旧缓存只看 as_of 签名就复用，把断档固化。这里改为：主力合约必须覆盖 as_of 当日
+    才算缓存有效；否则视为断档缓存，触发重抓。宁可多抓一次，也不让断崖进快照。
+    """
+    months = cache.get("months") or {}
+    if not months:
+        return False
+    as_of8 = _norm(as_of)
+    # 不能用「历史持仓峰值最大的合约」判主力：已到期合约（如 RB2610）的旧峰值会
+    # 永远主导。改用断崖特征判定：as_of 当日全月份合计 vs 前一交易日合计，腰斩即断档。
+    # 正常移仓换月单日不会腰斩，此法不依赖主力识别。
+    def total_on(day):
+        return sum(int((rec.get(day) or {}).get("hold") or 0) for rec in months.values())
+
+    cur = total_on(as_of8)
+    if cur <= 0:
+        return False
+    days = sorted({d for rec in months.values() for d in rec if d <= as_of8})
+    prev_days = [d for d in days if d < as_of8]
+    if not prev_days:
+        return True
+    prev = total_on(prev_days[-1])
+    if prev <= 0:
+        return True
+    return cur >= prev * 0.5   # 腰斩以上视为断档，缓存无效
+
+
+def fetch_daily_cache(code, as_of, force=False, offline=False):
+    """逐月合约日线 → {SYM: {YYYYMMDD: {hold, volume, close, ...}}}
+
+    offline=True 时只读缓存（opinion 轻量重建不联网抓日线，与盘后采集解耦）；
+    断档缓存仍返回，由调用方决定是否接受，且不会写回污染磁盘。
+    """
     p = daily_path(code)
     cache = load_json(p)
     if cache and cache.get("as_of") == as_of and cache.get("months") and not force:
-        return cache["months"]
+        if offline or _cache_covers_latest(cache, as_of):
+            return cache["months"]
+        # 缓存签名匹配但主力断档 → 落到这里触发联网重抓
+    if offline:
+        # 解耦模式：绝不联网，返回已有缓存（可能是断档的，但 data 主跑会在盘后修正）
+        return (cache or {}).get("months") or {}
     as_of8 = _norm(as_of)
     months = {}
     for sym in candidate_symbols(code, as_of):
@@ -490,6 +530,8 @@ def main():
     ap.add_argument("--force-daily", action="store_true")
     ap.add_argument("--force-rank", action="store_true")
     ap.add_argument("--snap-date", default=None)
+    ap.add_argument("--offline", action="store_true",
+                    help="只读日线缓存、不联网抓逐月日线（opinion 轻量模式用；真正采集在盘后 data 主跑）")
     args = ap.parse_args()
 
     as_of = args.snap_date or os.environ.get("WB_SNAP_DATE") or SNAP_DATE
@@ -501,7 +543,7 @@ def main():
     print("[1/3] 抓取各品种全部月份合约日线 ...", flush=True)
     months_all = {}
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futs = {ex.submit(fetch_daily_cache, c, as_of, args.force_daily): c for c in codes}
+        futs = {ex.submit(fetch_daily_cache, c, as_of, args.force_daily, args.offline): c for c in codes}
         for i, fu in enumerate(as_completed(futs), 1):
             c = futs[fu]
             try:
