@@ -521,6 +521,21 @@ def opinion_series_for_history(views, hist):
     return out
 
 
+def opinion_as_of_of(code):
+    """读取 collect/opinions_<CODE>.json 顶层 as_of（观点入库日）。
+
+    情绪/观点汇总的日期应跟观点库走，而不是 K 线快照日：观点每日 08:17 刷新，
+    K线要收盘才出。该值写入快照 opinion.web_opinions_as_of，供线上版（web/
+    不含 collect/）的前端与后端 API 取用。
+    """
+    p = os.path.join(BASE, "collect", f"opinions_{code}.json")
+    try:
+        with open(p, encoding="utf-8") as f:
+            return (json.load(f) or {}).get("as_of")
+    except Exception:
+        return None
+
+
 def load_opinions(code):
     """读取 collect/opinions_<CODE>.json（由 WebSearch 抓取机构研报观点落盘）。
     返回规范化后的观点列表，每条含 source/institution/date/stance/title/summary/url。"""
@@ -915,7 +930,7 @@ def build_product(cfg):
                "public_opinions": (cfg.get("public_opinions") or []) + web_views,
                "web_opinions_count": len(web_views),
                "stance_summary": stance_summary,
-               "web_opinions_as_of": (web_views[0].get("as_of") if web_views and web_views[0].get("as_of") else None)}
+               "web_opinions_as_of": opinion_as_of_of(cfg["code"])}
 
 
     capital_flow = load_capflow(cfg["code"], kline, main_meta=main_meta)
