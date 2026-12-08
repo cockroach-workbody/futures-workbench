@@ -182,7 +182,18 @@ def mode_opinion():
     """
     if not _has_snapshot():
         log("[opinion] 未发现本地快照（云端干净检出），自动升级为完整数据主跑")
-        ok = bool(mode_data())
+        # 2026-12-08 解耦：08:17 的 opinion 走完整主跑只是为了重建 data/ 快照，
+        # 此时源站逐月日线尚未发布，绝不能联网抓当日日线（会把全月份合计抓成断崖）。
+        # 逐月日线采集只在盘后 data 主跑（18:13）做；这里只读入库缓存重建。
+        _prev_offline = os.environ.get("WB_CAPFLOW_OFFLINE")
+        os.environ["WB_CAPFLOW_OFFLINE"] = "1"
+        try:
+            ok = bool(mode_data())
+        finally:
+            if _prev_offline is None:
+                os.environ.pop("WB_CAPFLOW_OFFLINE", None)
+            else:
+                os.environ["WB_CAPFLOW_OFFLINE"] = _prev_offline
         if ok and not _has_dist():
             # 周末主跑会按设计跳过（refresh_daily.py 返回 0），此时没有新产物。
             # 明确记一句，避免日志看起来「刷新成功」却让 Pages 步骤扑空。
