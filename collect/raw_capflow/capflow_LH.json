@@ -2,8 +2,8 @@
   "available": true,
   "source": "东方财富期货会员持仓排名（大商所数据，东方财富官方接口）",
   "code": "LH",
-  "contract": "lh2701",
-  "main_contract": "LH2701.DCE",
+  "contract": "lh2703",
+  "main_contract": "LH2703.DCE",
   "as_of": "2026-12-08",
   "note_proxy": "前5席位 = 按 |净持仓| 排名前 5 的会员席位；其余席位 = 多单 / 空单 / 成交量三榜合并去重后第 6 名及以后的全部席位。交易所仅公布期货公司席位、不披露终端客户属性，因此这是席位规模口径，不是真实的机构 / 散户账户分类。",
   "total_position": {
@@ -321,289 +321,289 @@
     {
       "tier": "超大户/机构",
       "count": 5,
-      "net": -5919,
-      "net_chg": -1483,
-      "long": 9873,
-      "short": 15792,
-      "long_chg": -842,
-      "short_chg": 641
+      "net": 1372,
+      "net_chg": -540,
+      "long": 42254,
+      "short": 40882,
+      "long_chg": 1936,
+      "short_chg": 2476
     },
     {
       "tier": "大户",
       "count": 5,
-      "net": -4904,
-      "net_chg": 537,
-      "long": 2978,
-      "short": 7882,
-      "long_chg": -265,
-      "short_chg": -802
+      "net": -13988,
+      "net_chg": -1063,
+      "long": 13487,
+      "short": 27475,
+      "long_chg": 286,
+      "short_chg": 1349
     },
     {
       "tier": "中户",
       "count": 5,
-      "net": 4441,
-      "net_chg": -363,
-      "long": 10111,
-      "short": 5670,
-      "long_chg": -313,
-      "short_chg": 50
+      "net": -4674,
+      "net_chg": -483,
+      "long": 22919,
+      "short": 27593,
+      "long_chg": 1368,
+      "short_chg": 1851
     },
     {
       "tier": "散户/中小",
       "count": 5,
-      "net": 660,
-      "net_chg": 596,
-      "long": 8569,
-      "short": 7909,
-      "long_chg": -133,
-      "short_chg": -729
+      "net": 4083,
+      "net_chg": 438,
+      "long": 52334,
+      "short": 48251,
+      "long_chg": 2935,
+      "short_chg": 2497
     }
   ],
   "institutional_vs_retail": {
     "institutional": {
       "count": 5,
-      "net": -5919,
-      "net_chg": -1483,
-      "long": 9873,
-      "short": 15792
+      "net": 1372,
+      "net_chg": -540,
+      "long": 42254,
+      "short": 40882
     },
     "retail": {
       "count": 25,
-      "net": 748,
-      "net_chg": 308,
-      "long": 27573,
-      "short": 26825
+      "net": -14797,
+      "net_chg": -390,
+      "long": 130206,
+      "short": 145003
     }
   },
   "large_orders": {
     "top_net_increase": [
       {
-        "name": "东吴期货（代客）",
-        "net_chg": 469,
-        "net": -464
+        "name": "永安期货（代客）",
+        "net_chg": 1063,
+        "net": -1087
       },
       {
-        "name": "南华期货（代客）",
-        "net_chg": 391,
-        "net": -1672
+        "name": "东证期货（代客）",
+        "net_chg": 475,
+        "net": -4376
+      },
+      {
+        "name": "东吴期货（代客）",
+        "net_chg": 395,
+        "net": -4737
+      },
+      {
+        "name": "徽商期货（代客）",
+        "net_chg": 358,
+        "net": 6315
       },
       {
         "name": "国投期货（代客）",
-        "net_chg": 148,
-        "net": 563
-      },
-      {
-        "name": "永安期货（代客）",
-        "net_chg": 108,
-        "net": -1347
-      },
-      {
-        "name": "创元期货（代客）",
-        "net_chg": 106,
-        "net": 303
+        "net_chg": 318,
+        "net": -3210
       }
     ],
     "top_net_decrease": [
       {
+        "name": "中财期货（代客）",
+        "net_chg": -1032,
+        "net": -6011
+      },
+      {
+        "name": "国泰君安（代客）",
+        "net_chg": -841,
+        "net": -13571
+      },
+      {
         "name": "中泰期货（代客）",
-        "net_chg": -646,
-        "net": -2715
+        "net_chg": -698,
+        "net": -4677
       },
       {
-        "name": "华泰期货（代客）",
-        "net_chg": -434,
-        "net": 137
+        "name": "宝城期货（代客）",
+        "net_chg": -638,
+        "net": -4129
       },
       {
-        "name": "方正中期（代客）",
-        "net_chg": -297,
-        "net": 836
-      },
-      {
-        "name": "东方财富（代客）",
-        "net_chg": -292,
-        "net": 2219
-      },
-      {
-        "name": "中粮期货（代客）",
-        "net_chg": -283,
-        "net": -1895
+        "name": "银河期货（代客）",
+        "net_chg": -446,
+        "net": 1663
       }
     ],
     "volume_leaders": [
       {
         "name": "国泰君安（代客）",
-        "volume": 12300,
-        "vol_chg": 1794,
-        "net": -1719
+        "volume": 43991,
+        "vol_chg": 2582,
+        "net": -13571
       },
       {
         "name": "中信期货（代客）",
-        "volume": 8565,
-        "vol_chg": 907,
-        "net": 798
+        "volume": 36159,
+        "vol_chg": 8878,
+        "net": -2005
       },
       {
         "name": "东证期货（代客）",
-        "volume": 5850,
-        "vol_chg": 16,
-        "net": 105
+        "volume": 20163,
+        "vol_chg": 3911,
+        "net": -4376
+      },
+      {
+        "name": "中信建投（代客）",
+        "volume": 14106,
+        "vol_chg": 4658,
+        "net": 2077
       },
       {
         "name": "中泰期货（代客）",
-        "volume": 4996,
-        "vol_chg": -238,
-        "net": -2715
-      },
-      {
-        "name": "华泰期货（代客）",
-        "volume": 4451,
-        "vol_chg": 647,
-        "net": 137
+        "volume": 12380,
+        "vol_chg": 3471,
+        "net": -4677
       }
     ]
   },
   "top_members": [
     {
-      "name": "中泰期货（代客）",
-      "long": 2161,
-      "long_chg": -320,
-      "short": 4876,
-      "short_chg": 326,
-      "net": -2715,
-      "net_chg": -646
+      "name": "国泰君安（代客）",
+      "long": 20475,
+      "long_chg": 1258,
+      "short": 34046,
+      "short_chg": 2099,
+      "net": -13571,
+      "net_chg": -841
     },
     {
       "name": "东方财富（代客）",
-      "long": 2219,
-      "long_chg": -292,
+      "long": 9021,
+      "long_chg": 147,
       "short": 0,
       "short_chg": 0,
-      "net": 2219,
-      "net_chg": -292
+      "net": 9021,
+      "net_chg": 147
     },
     {
       "name": "中粮期货（代客）",
-      "long": 1318,
-      "long_chg": -108,
-      "short": 3213,
-      "short_chg": 175,
-      "net": -1895,
-      "net_chg": -283
-    },
-    {
-      "name": "首创京都（代客）",
       "long": 0,
       "long_chg": 0,
-      "short": 1809,
-      "short_chg": 212,
-      "net": -1809,
-      "net_chg": -212
-    },
-    {
-      "name": "国泰君安（代客）",
-      "long": 4175,
-      "long_chg": -122,
-      "short": 5894,
-      "short_chg": -72,
-      "net": -1719,
-      "net_chg": -50
-    },
-    {
-      "name": "南华期货（代客）",
-      "long": 0,
-      "long_chg": 0,
-      "short": 1672,
-      "short_chg": -391,
-      "net": -1672,
-      "net_chg": 391
-    },
-    {
-      "name": "五矿期货（代客）",
-      "long": 0,
-      "long_chg": 0,
-      "short": 1626,
-      "short_chg": -57,
-      "net": -1626,
-      "net_chg": 57
-    },
-    {
-      "name": "东海期货（代客）",
-      "long": 0,
-      "long_chg": 0,
-      "short": 1568,
-      "short_chg": -47,
-      "net": -1568,
-      "net_chg": 47
-    },
-    {
-      "name": "永安期货（代客）",
-      "long": 1669,
-      "long_chg": -199,
-      "short": 3016,
-      "short_chg": -307,
-      "net": -1347,
-      "net_chg": 108
+      "short": 6836,
+      "short_chg": 377,
+      "net": -6836,
+      "net_chg": -377
     },
     {
       "name": "平安期货（代客）",
-      "long": 1309,
-      "long_chg": -66,
+      "long": 6443,
+      "long_chg": 173,
       "short": 0,
       "short_chg": 0,
-      "net": 1309,
-      "net_chg": -66
-    },
-    {
-      "name": "招商期货（代客）",
-      "long": 1828,
-      "long_chg": -24,
-      "short": 834,
-      "short_chg": -4,
-      "net": 994,
-      "net_chg": -20
+      "net": 6443,
+      "net_chg": 173
     },
     {
       "name": "徽商期货（代客）",
-      "long": 977,
-      "long_chg": 41,
+      "long": 6315,
+      "long_chg": 358,
       "short": 0,
       "short_chg": 0,
-      "net": 977,
-      "net_chg": 41
+      "net": 6315,
+      "net_chg": 358
+    },
+    {
+      "name": "国联期货（代客）",
+      "long": 6017,
+      "long_chg": 186,
+      "short": 0,
+      "short_chg": 0,
+      "net": 6017,
+      "net_chg": 186
+    },
+    {
+      "name": "中财期货（代客）",
+      "long": 0,
+      "long_chg": 0,
+      "short": 6011,
+      "short_chg": 1032,
+      "net": -6011,
+      "net_chg": -1032
+    },
+    {
+      "name": "东吴期货（代客）",
+      "long": 0,
+      "long_chg": 0,
+      "short": 4737,
+      "short_chg": -395,
+      "net": -4737,
+      "net_chg": 395
+    },
+    {
+      "name": "中泰期货（代客）",
+      "long": 7470,
+      "long_chg": 100,
+      "short": 12147,
+      "short_chg": 798,
+      "net": -4677,
+      "net_chg": -698
+    },
+    {
+      "name": "兴证期货（代客）",
+      "long": 0,
+      "long_chg": 0,
+      "short": 4580,
+      "short_chg": -86,
+      "net": -4580,
+      "net_chg": 86
+    },
+    {
+      "name": "创元期货（代客）",
+      "long": 0,
+      "long_chg": 0,
+      "short": 4437,
+      "short_chg": 142,
+      "net": -4437,
+      "net_chg": -142
+    },
+    {
+      "name": "东证期货（代客）",
+      "long": 10218,
+      "long_chg": 1431,
+      "short": 14594,
+      "short_chg": 956,
+      "net": -4376,
+      "net_chg": 475
     }
   ],
   "tier_net_history": [
     {
       "date": "2026-12-08",
-      "超大户/机构": -5919,
-      "大户": -4904,
-      "中户": 4441,
-      "散户/中小": 660
+      "超大户/机构": 1372,
+      "大户": -13988,
+      "中户": -4674,
+      "散户/中小": 4083
     },
     {
       "date": "2026-12-01",
-      "超大户/机构": -3324,
-      "大户": -4462,
-      "中户": -778,
-      "散户/中小": -747
+      "超大户/机构": -281,
+      "大户": -2913,
+      "中户": -9571,
+      "散户/中小": -7300
     },
     {
       "date": "2026-11-20",
-      "超大户/机构": -3290,
-      "大户": -2090,
-      "中户": -1423,
-      "散户/中小": 2229
+      "超大户/机构": -8190,
+      "大户": 11115,
+      "中户": -8968,
+      "散户/中小": -6443
     },
     {
       "date": "2026-11-09",
-      "超大户/机构": -5553,
-      "大户": -2714,
-      "中户": -2544,
-      "散户/中小": 40
+      "超大户/机构": -9107,
+      "大户": 8857,
+      "中户": -10895,
+      "散户/中小": -4167
     }
   ],
-  "summary": "截至2026-12-08，前5席位合计净持仓 -5,919 手（净空），当日净持仓变化 -1,483 手；其余 25 个席位合计净持仓 748 手（净多），当日净持仓变化 +308 手。净持仓变化 = 多头增仓 − 空头增仓；两组席位方向相反，分歧加大。",
+  "summary": "截至2026-12-08，前5席位合计净持仓 1,372 手（净多），当日净持仓变化 -540 手；其余 25 个席位合计净持仓 -14,797 手（净空），当日净持仓变化 -390 手。净持仓变化 = 多头增仓 − 空头增仓；两组席位同向减仓，资金离场迹象。",
   "net_history": [
     {
       "date": "20261109",
@@ -614,7 +614,7 @@
       "short_chg": -2935,
       "net_chg": -3526,
       "seat_count": 37,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -635,7 +635,7 @@
       "short_chg": 6342,
       "net_chg": -4860,
       "seat_count": 43,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -656,7 +656,7 @@
       "short_chg": -1473,
       "net_chg": -299,
       "seat_count": 42,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -677,7 +677,7 @@
       "short_chg": -151,
       "net_chg": 654,
       "seat_count": 47,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -698,7 +698,7 @@
       "short_chg": -838,
       "net_chg": -1868,
       "seat_count": 42,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -719,7 +719,7 @@
       "short_chg": 1149,
       "net_chg": 1333,
       "seat_count": 37,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -740,7 +740,7 @@
       "short_chg": 3556,
       "net_chg": 3019,
       "seat_count": 37,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -761,7 +761,7 @@
       "short_chg": -512,
       "net_chg": 993,
       "seat_count": 36,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -782,7 +782,7 @@
       "short_chg": 174,
       "net_chg": -1002,
       "seat_count": 38,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -803,7 +803,7 @@
       "short_chg": -6442,
       "net_chg": 222,
       "seat_count": 38,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -824,7 +824,7 @@
       "short_chg": 20890,
       "net_chg": -12218,
       "seat_count": 33,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -845,7 +845,7 @@
       "short_chg": 4357,
       "net_chg": -726,
       "seat_count": 36,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -866,7 +866,7 @@
       "short_chg": 537,
       "net_chg": 2628,
       "seat_count": 51,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -887,7 +887,7 @@
       "short_chg": -681,
       "net_chg": -1601,
       "seat_count": 80,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -908,7 +908,7 @@
       "short_chg": 1665,
       "net_chg": -1685,
       "seat_count": 54,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -929,7 +929,7 @@
       "short_chg": -6934,
       "net_chg": 4096,
       "seat_count": 54,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -950,7 +950,7 @@
       "short_chg": 9037,
       "net_chg": 2082,
       "seat_count": 52,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -971,7 +971,7 @@
       "short_chg": 1699,
       "net_chg": 3170,
       "seat_count": 49,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -992,7 +992,7 @@
       "short_chg": 1062,
       "net_chg": 1923,
       "seat_count": 55,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -1013,7 +1013,7 @@
       "short_chg": 10771,
       "net_chg": 3771,
       "seat_count": 53,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -1034,7 +1034,7 @@
       "short_chg": 12186,
       "net_chg": 2045,
       "seat_count": 49,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -1055,7 +1055,7 @@
       "short_chg": 9851,
       "net_chg": -2705,
       "seat_count": 53,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "months_with_rank": [
         "LH2701",
         "LH2703",
@@ -1112,7 +1112,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 17,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9350.0,
       "chg_pct": 1.6857
     },
@@ -1158,7 +1158,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 33,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9400.0,
       "chg_pct": 0.5348
     },
@@ -1204,7 +1204,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 60,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9580.0,
       "chg_pct": 1.9149
     },
@@ -1250,7 +1250,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 58,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9495.0,
       "chg_pct": -0.8873
     },
@@ -1296,7 +1296,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 50,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9645.0,
       "chg_pct": 1.5798
     },
@@ -1342,7 +1342,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 64,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9575.0,
       "chg_pct": -0.7258
     },
@@ -1388,7 +1388,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 62,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9280.0,
       "chg_pct": -3.0809
     },
@@ -1434,7 +1434,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 47,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9160.0,
       "chg_pct": -1.2931
     },
@@ -1480,7 +1480,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 38,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9170.0,
       "chg_pct": 0.1092
     },
@@ -1526,7 +1526,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 53,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9215.0,
       "chg_pct": 0.4907
     },
@@ -1572,7 +1572,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 46,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9700.0,
       "chg_pct": 5.2632
     },
@@ -1618,7 +1618,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 44,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9620.0,
       "chg_pct": -0.8247
     },
@@ -1664,7 +1664,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 79,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9440.0,
       "chg_pct": -1.8711
     },
@@ -1710,7 +1710,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 68,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9495.0,
       "chg_pct": 0.5826
     },
@@ -1756,7 +1756,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 59,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9560.0,
       "chg_pct": 0.6846
     },
@@ -1802,7 +1802,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 60,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9550.0,
       "chg_pct": -0.1046
     },
@@ -1848,7 +1848,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 37,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9435.0,
       "chg_pct": -1.2042
     },
@@ -1894,7 +1894,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 65,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9465.0,
       "chg_pct": 0.318
     },
@@ -1940,7 +1940,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 40,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9335.0,
       "chg_pct": -1.3735
     },
@@ -1986,7 +1986,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 42,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9220.0,
       "chg_pct": -1.2319
     },
@@ -2032,7 +2032,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 50,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9035.0,
       "chg_pct": -2.0065
     },
@@ -2078,7 +2078,7 @@
       "horizon": 5,
       "rollover": null,
       "score_adj": 19,
-      "contract": "LH2701",
+      "contract": "LH2703",
       "close": 9055.0,
       "chg_pct": 0.2214
     }
