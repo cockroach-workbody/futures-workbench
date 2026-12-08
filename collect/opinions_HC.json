@@ -68,31 +68,49 @@
       "url": "https://fxbaogao.com/detail/5741691"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-07",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "热卷机构观点(奇货可查)",
-      "summary": "热卷周度产量增加、表需回升、库存去化，对价格形成支撑；板材需求相对平稳，但传统淡季及北方工地停工限制需求；钢厂盈利分化，热卷小幅盈利，生产意愿相对更强；钢价整体上行空间受限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
-    },
-    {
       "institution": "东海期货",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "stance": "neutral",
       "intensity": "中等",
       "title": "热卷机构观点(奇货可查)",
-      "summary": "钢材现货持平，盘面冲高回落，市场成交继续低位运行；库存去化加快，五大品种表观消费量环比回升约10万吨；五大品种成材产量环比回落5万吨，成本端相对坚挺；弱需求仍对价格形成压制，短期盘面预计区间震荡。",
+      "summary": "中央政治局会议对地产表述较为积极，市场情绪有所回暖；五大品种表观消费环比回升约10万吨，成材产量环比回落5万吨，基本面有边际改善；成本端相对坚挺，但弱需求仍对价格形成压制；前期盘面已交易政策利好逻辑，政策落地后冲高回落，短期预计区间震荡。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-07",
+      "institution": "南华期货",
+      "date": "2026-12-08",
       "stance": "neutral",
       "intensity": "中等",
       "title": "热卷机构观点(奇货可查)",
-      "summary": "热卷随钢材整体反弹，但基差未同步走强，月差结构转弱；12月需求季节性转淡，库存面临累库拐点；上下游低库存和下游恐涨拿货带来阶段性表需回升；反弹更多受超跌和焦煤上涨推动，现货偏弱，供需双弱下谨慎追多。",
+      "summary": "热卷表需回升、库存去化，对钢价形成支撑；但传统消费淡季需求回升持续性不足，板材需求相对平稳，上方仍有压力；铁水下降、钢厂盈利率低位，原料强于成材提供成本支撑但也制约利润修复；热卷钢厂小幅盈利，生产意愿相对更强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-08",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "热卷机构观点(奇货可查)",
+      "summary": "供需双弱，价格反弹更多是超跌后双焦上涨推动；热卷表需回升但持续性待观察；进入12月需求季节性转淡，库存面临累库拐点；操作暂观望，谨慎追多。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-08",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "热卷机构观点(奇货可查)",
+      "summary": "产量、表观需求双增，库存去化加快，但库存和库销比仍处近五年同期高位，供需格局偏弱；期货静态估值处于中性偏低水平；低估值、弱驱动背景下，价格涨跌空间有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-08",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "热卷机构观点(奇货可查)",
+      "summary": "前期热卷出口接单回暖带动需求阶段性回暖，但持续性仍需验证；淡季需求进入北方施工季节性转淡后回落压力较大；产量逐步回升说明钢厂并未形成一致性减产，一旦需求转弱去库斜率将放缓甚至累库；成本端原料驱动为主，短期跟随原料价格波动；钢材整体策略维持逢高试空思路。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
     },
     {
       "institution": "光大期货",
@@ -111,24 +129,6 @@
       "title": "热卷机构观点(奇货可查)",
       "summary": "钢厂亏损面超九成，环保限产下供应端有收缩预期；热卷表需环比回落，需求端驱动有限；五大品种总库存周环比下降，成本端受双焦和铁矿支撑；方向驱动不足，价格多随成本波动。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%83%AD%E5%8D%B7"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-07",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "热卷机构观点(奇货可查)",
-      "summary": "产量、表观需求双增，库存去化加快；库存、库销比均处近五年同期高位，供需格局偏弱；期货静态估值中性偏低，低估值弱驱动；价格涨跌空间有限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-07",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "热卷机构观点(奇货可查)",
-      "summary": "地产下行加深，终端需求持续走弱；热卷出口接单回暖但持续性仍需验证，淡季需求回落压力较大；产量逐步回升，钢厂未形成一致性减产，去库斜率可能放缓甚至累库；策略维持逢高试空思路。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7"
     },
     {
       "institution": "中泰期货",
@@ -183,6 +183,33 @@
       "summary": "热卷周度产量小幅上调、产能利用率75.38%(+0.51%)、表观需求310.94万吨(+10.12万吨)、库存继续下滑。热卷需求回升提振市场信心，短期成本端支撑及冬储预期对钢价仍有支撑作用。",
       "url": "https://news.mysteel.com/a/26120409/795CFADE44E1A8D8.html",
       "source": "我的钢铁网"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "【月报 黑色金属】反弹不是反转,上方空间或有限(2026年12月)",
+      "summary": "热卷社库持续去库、利润不及建材端，供给端铁水压力下调；但钢材现货成交仍弱、冬储无想象空间，盘面以成本支撑逻辑为主，预计钢价上方空间有限，考虑逢高试空。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=5&sn=4cd42a713149dea535da76a971d7873e",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "bullish",
+      "title": "瑞达期货:热卷需求回升提振市场信心",
+      "summary": "热卷周度产量小幅上调、产能利用率75.38%(+0.51%)、表观需求310.94万吨(+10.12万吨)、库存继续下滑。热卷需求回升提振市场信心，短期成本端支撑及冬储预期对钢价仍有支撑作用。",
+      "url": "https://news.mysteel.com/a/26120409/795CFADE44E1A8D8.html",
+      "source": "我的钢铁网"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "热卷高库存压力仍约束上行空间，短期偏强观望为主",
+      "summary": "热卷产量延续修复，高库存压力尚未缓解，产量与表需同比偏低，库存绝对值处历年同期高位；短期钢材或阶段性筑底，市场展望短期偏强运行、观望为主。",
+      "url": "https://www.haqh.com/col11/18649.html",
+      "source": "华安期货"
     },
     {
       "institution": "佛山金控期货",
@@ -473,6 +500,15 @@
       "source": "我的钢铁网"
     },
     {
+      "institution": "广发期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "广发期货:钢材建议单边观望,关注5月卷螺价差走扩机会",
+      "summary": "钢材产量持稳、表需回升、去库加速，价格持续上涨引发下游拿货；但淡季来临表需或难持续改善，1-5月价差走弱、5月补涨，卷螺差止跌回升。建议单边观望，关注5月卷螺价差走扩机会。",
+      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
+      "source": "我的钢铁网"
+    },
+    {
       "institution": "格林大华期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -525,6 +561,24 @@
       "title": "热卷机构观点(奇货可查)",
       "summary": "热卷产量下降、库存下行，但表观消费走弱，需求端明显弱于历史同期；钢材核心观点偏弱，钢厂盈利低位，成材端整体承压；原料价格上行压缩长流程钢企利润。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%B4%AB%E9%87%91%E5%A4%A9%E9%A3%8E&variety=%E7%83%AD%E5%8D%B7"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "基本面整体偏弱，预计热卷涨跌空间有限",
+      "summary": "热卷产量、表需微降，库存继续去化，但库存与库销比均处近五年同期高位，估值偏低、弱驱动背景下价格涨跌空间有限，震荡运行为主。",
+      "url": "https://futures.cngold.org/c/2026-12-02/c10917662.html",
+      "source": "金投期货"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "title": "热卷供需双弱，反弹高度有限",
+      "summary": "热卷供需双弱，库存绝对水平处于近年来偏高位，铁水产量继续减量，基本面整体偏弱，在供需压力下维持偏弱，反弹高度有限。",
+      "url": "https://futures.cngold.org/c/2026-12-02/c10917662.html",
+      "source": "金投期货"
     },
     {
       "institution": "长江期货",
@@ -698,6 +752,15 @@
       "source": "发现报告"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "期市早餐：螺纹热卷超跌反弹和情绪修复，基本面驱动有限",
+      "summary": "黑色系方面，螺纹和热卷超跌反弹和情绪修复，基本面驱动有限，短期价格或维持低位震荡。",
+      "url": "https://www.fxbaogao.com/detail/5923657",
+      "source": "发现报告"
+    },
+    {
       "institution": "东吴期货",
       "date": "2026-12-01",
       "stance": "neutral",
@@ -741,6 +804,15 @@
       "summary": "国内宏观总体基调偏暖，房地产政策陆续出台；26年产能置换新政和双碳评价等供给面存在压减预期；出口整体好于预期；现货利润低、铁水下降、盈利率低、绝对价格低，估值偏低；秋冬季大气因素可能带来减产；国际形势多变，美联储加息、缩表仍可能有负面影响；国内宏观政策未有超预期，房地产基建时代已过；中钢协将严格实施出口许可证制度，反倾销压力不减，钢坯出口也可能受限，出口可能回落；整体需求不旺，冬季来临，矿石整体供过于求；冷热价差小，热卷带钢价差大。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7",
       "source": "交易可查"
+    },
+    {
+      "institution": "我的钢铁网（Mysteel）",
+      "date": "2026-11-23",
+      "stance": "bearish",
+      "title": "每日钢市：成交让价换量，热卷短期延续震荡偏弱",
+      "summary": "热卷成交以刚需小单为主，商家让价10—20元换量；市场情绪指数回落至38.15，看跌占31.96%；供需双增但成本下移、钢厂复产供应恢复，预计短期热卷震荡偏弱。",
+      "url": "https://m.mysteel.com/a/26112318/D3624224D8FC4F60_abc.html",
+      "source": "我的钢铁网"
     },
     {
       "institution": "我的钢铁网（Mysteel）",
@@ -3394,6 +3466,24 @@
       "summary": "10月制造业PMI为49.3%、比上月下降0.8个百分点；热卷周度产量延续小幅上调、产能利用率73.59%、表需295.56万吨、库存下滑；现货情绪谨慎，下游按需补库，热卷期价或低位区间整理。",
       "url": "https://licai.cofool.com/user/guide_view_3521233.html",
       "source": "叩富网/瑞达期货"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-02",
+      "stance": "neutral",
+      "title": "瑞达期货：热卷期价或低位区间整理",
+      "summary": "10月制造业PMI降至49.3%，宏观政策持续发力但现货情绪谨慎；周度产量小幅上调、表需增加、库存下滑，热卷期价或低位区间整理。",
+      "url": "https://m.cngold.org/stock/xw10852928.html",
+      "source": "金投网"
+    },
+    {
+      "institution": "中辉期货",
+      "date": "2026-11-02",
+      "stance": "bearish",
+      "title": "中辉期货：热卷供需双弱，库存绝对水平偏高",
+      "summary": "热卷供需双弱，库存绝对水平处近年偏高位，铁水产量或继续减量，基本面整体偏弱；短期受原料扰动反弹持续性不强，中期注意供需偏弱下重新回落风险。",
+      "url": "https://m.cngold.org/stock/xw10852928.html",
+      "source": "金投网"
     },
     {
       "institution": "瑞达期货",

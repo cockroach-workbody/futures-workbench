@@ -53,12 +53,48 @@
     },
     {
       "institution": "广发期货",
-      "date": "2026-12-07",
-      "stance": "bullish",
+      "date": "2026-12-08",
+      "stance": "neutral",
       "intensity": "中等",
       "title": "玻璃机构观点(奇货可查)",
-      "summary": "智能指标趋势信号看涨，趋势星级3；持仓量减少、成交量活跃。。",
+      "summary": "产线变动消息扰动盘面，但市场对冷修等利好态度谨慎，反弹高度有限；至年底日熔预计维持在14万吨/天上下，供需难有大幅变动；旺季尾端有刚需托底，但北方入冬室外施工逐渐停滞；厂家库存虽去库但绝对值偏高，中下游拿货一般。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-08",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "玻璃机构观点(奇货可查)",
+      "summary": "在产产能进一步回落，但市场新增驱动欠缺，行业库存压力依旧偏高；需求端表现尚可，但现货成交力度略有回落，北方降温雨雪限制室外施工，南方或存年底赶工需求，区域表现分化；后续不排除厂家继续调价刺激出货的可能；预计短期期货价格延续底部震荡趋势，短期情绪偏弱，并跟随宏观情绪、商品市场走势及成本变化反复。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-08",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "玻璃机构观点(奇货可查)",
+      "summary": "进入交割月，逻辑更多回归现实，现货有转弱预期；需求且预期悲观，上游库存压力较大，现货承压；低价状态下供应端冷修兑现偏慢；1000元/吨以下玻璃价格已是全产业链亏损，基本面继续大幅下行驱动不强，但盘面还受资金行为影响。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-08",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "玻璃机构观点(奇货可查)",
+      "summary": "供应收缩提供底部支撑，但高库存与淡季需求压制上方空间，盘面维持震荡磨底；深加工企业订单天数仅9.9—10.2天，处近五年同期低位、同比降约7%，北方施工条件进一步受限；产销率虽有阶段性回升但持续性不足，库存绝对水平仍处近五年同期高位，去库斜率放缓；策略上逢高试空。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-08",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "玻璃机构观点(奇货可查)",
+      "summary": "年底淡季压力即将到来，北方降温施工放缓，年底赶工持续性减弱；沙河成交平淡，浮法厂库存略增，湖北旧货优惠加大；技术上空方力量略强，主力合约上方存在890~900压力，维持逢高空思路。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
     },
     {
       "institution": "中泰期货",
@@ -79,15 +115,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%8E%BB%E7%92%83"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-12-07",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "玻璃机构观点(奇货可查)",
-      "summary": "供应低位持稳，库存去化但速度放缓，需求端年底赶工尚可但区域分化将逐步加剧；市场新增驱动欠缺，供应低位、库存去化、现货成交尚可提供现实支撑；需求预期走弱、终端地产持续疲软限制未来想象空间；企业库存绝对水平偏高，厂家出货积极性高，后续以价换量概率仍存。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
-    },
-    {
       "institution": "申银万国",
       "date": "2026-12-07",
       "stance": "neutral",
@@ -95,33 +122,6 @@
       "title": "玻璃机构观点(奇货可查)",
       "summary": "短期供需双向发力，库存缓慢消化；中期供需仍存一定压力；行情逐步进入横向整理，震荡行情以中性策略对待。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%8E%BB%E7%92%83"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-07",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "玻璃机构观点(奇货可查)",
-      "summary": "价格弱势核心在需求且预期悲观，上游库存压力较大，现货承压；沙河天然气涨价抬升成本，预期外冷修增加，日融下滑至13.9万吨附近；1000元/吨以下玻璃已处全产业链亏损，继续大幅下行驱动不强；盘面还受资金行为影响，等待供应端变化。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-07",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "玻璃机构观点(奇货可查)",
-      "summary": "供给端日熔量下降，供应收缩提供底部支撑；深加工企业订单天数处近五年同期低位，冬季北方施工受限，产销率回升持续性不足；库存绝对水平仍处近五年同期高位，去库斜率放缓；高库存与淡季需求压制上方空间，盘面维持震荡磨底，策略上逢高试空。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-07",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "玻璃机构观点(奇货可查)",
-      "summary": "进入12月主力合约面临交割压力，年底淡季压力将至；北方天气转冷刚需减弱，部分库存压力仍大；空方力量略强，前高压力较大，维持逢高空思路。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83"
     },
     {
       "institution": "国联期货",
@@ -248,6 +248,15 @@
       "summary": "产线变动消息扰动但市场对冷修等利好态度谨慎，反弹高度有限；北方入冬室外施工停滞，中下游拿货一般；厂家库存虽去化但绝对值偏高，高库存压力仍存。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83",
       "source": "交易可查"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化：玻璃中期过剩矛盾仍大，12月后仍有下行压力",
+      "summary": "冷修再放缓、短期供需压力不大，但需求同比低于预期、供应减量不足，中期过剩矛盾仍大；现货阶段性有补库预期，12月后淡季仍有下行压力，中期关注降供应带来的反弹机会。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
     },
     {
       "institution": "东方财富期货",
@@ -446,6 +455,24 @@
       "summary": "南华期货12月1日期市早餐认为，玻璃和纯碱短期震荡反复。",
       "url": "https://www.fxbaogao.com/detail/5923657",
       "source": "发现报告"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "期市早餐：玻璃和纯碱短期震荡反复",
+      "summary": "南华期货12月1日期市早餐认为，玻璃和纯碱短期震荡反复。",
+      "url": "https://www.fxbaogao.com/detail/5923657",
+      "source": "发现报告"
+    },
+    {
+      "institution": "银河期货",
+      "date": "2026-11-30",
+      "stance": "neutral",
+      "title": "【银河期货】玻璃纯碱:趋势行情告一段落,产业博弈成为重点(2026年12月月报)",
+      "summary": "冷修从预期走向兑现，月内3条生产线放水、1条点火尚未出玻璃，日熔重降至13.91万吨、逼近14万吨去库阈值；样本企业库存降至6622.96万重箱但同比仍高出6.2%。高库存与北方低价货源南下压制反弹，近月窄幅震荡、易跌难涨，远月移仓换月后价格有一定向上修复动力。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNDEwMTY0NA==&mid=2651995047&idx=6&sn=d2966c4f96702a69e98e959f38ea16ef",
+      "source": "微信公众号"
     },
     {
       "institution": "银河期货",
@@ -1780,6 +1807,24 @@
       "source": "顶端新闻"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-11-14",
+      "stance": "neutral",
+      "title": "南华研究院：玻璃尚未走出熊市，底部正逐步夯实",
+      "summary": "日熔从14.3万吨降至14万吨附近，2026年浮法玻璃产量预计下滑8.5%-8.8%；库存5连降但绝对值仍高，未来一季度现货压力仍存；玻璃尚未走出熊市，低估值与深亏不构成趋势性向上机会，但底部逐步夯实。",
+      "url": "https://m.topnews.cn/news/1451D1E647B94A77",
+      "source": "顶端新闻"
+    },
+    {
+      "institution": "申万期货",
+      "date": "2026-11-14",
+      "stance": "bullish",
+      "title": "申万期货：超跌反弹叠加供给收缩，市场信心恢复",
+      "summary": "本轮反弹首先具备超跌反弹特征，前期价格过度悲观；供给已显著下降、日熔跌至13.77万吨，10-11月消费季供给不增反降，上游库存缓慢消化，市场信心有所恢复。",
+      "url": "https://m.topnews.cn/news/1451D1E647B94A77",
+      "source": "顶端新闻"
+    },
+    {
       "institution": "弘业期货",
       "date": "2026-11-13",
       "stance": "bullish",
@@ -2363,6 +2408,15 @@
       "summary": "短期成本上推价格叠加供需好转观望;长期供应格局仍差,产能快速出清前以'空配'为主,关注计划外规模冷修风险。",
       "url": "http://mp.weixin.qq.com/s?__biz=MzE5MTA0Mjc2OQ==&mid=2247526559&idx=1&sn=4ce6ee962a07189501e08a78120a8e65&chksm=979d74bad26b59146d7425696215c84278b29b5ac3ec8d981ba64c4bef22ea61d00b428bb3c2#rd",
       "source": "websearch全网"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-11-10",
+      "stance": "neutral",
+      "title": "瑞达期货：冷修落地供给收缩增强，日熔回落至14.03万吨",
+      "summary": "浮法产线波动频繁，在产产线由196条降至193条、冷修停产增至100条；周度产量环比-1.61%、同比-12.21%，日熔回落至14.03万吨，供给收缩力度较上期明显增强。",
+      "url": "https://m.cngold.org/home/xw10870331.html",
+      "source": "金投网"
     },
     {
       "institution": "瑞达期货",
