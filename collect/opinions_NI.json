@@ -4,40 +4,76 @@
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国金融信息网 / 交易可查 / 同花顺期货通 / 同花顺财经 / 微信公众号/佛山金控期货 / 微信公众号/国投期货 / 微信公众号（盘前Pro） / 慧博投研资讯 / 慧博投研资讯/中信期货 / 慧博投研资讯/五矿期货 / 新浪财经 / 新浪财经/五矿期货 / 新浪财经/国泰君安期货 / 曲合网 / 网易财经 / 网易财经/新浪财经 / 迈博汇金/大同证券 / 金十期货 / 金股讯 + 多源保留",
   "views": [
     {
-      "institution": "南华期货",
-      "date": "2026-12-08",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "沪镍机构观点(奇货可查)",
-      "summary": "沪镍缩量小跌、持仓小幅增加，空头略有进场；现货跌幅大于盘面，基差以现货下跌完成修复；国内仓单、社会库存与交割库库存延续去化，LME库存持平、注销占比偏高，可交割货源偏紧格局尚未逆转；日度外采路线亏损同步加深，周度现金成本口径MHP路线仍盈利，成本下移与亏损扩大并存，短期可能偏弱震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
-    },
-    {
       "institution": "五矿期货",
-      "date": "2026-12-08",
-      "stance": "bearish",
+      "date": "2026-12-09",
+      "stance": "neutral",
       "intensity": "中等",
       "title": "沪镍机构观点(奇货可查)",
-      "summary": "沪镍日盘收于11.7万元下方，夜盘一度跌破11.6万元，外盘同步承压；金川镍升水回升，但进口镍升水、镍矿及镍铁价格均未跟涨，暂不能视为纯镍需求普遍改善；LME镍库存仍在27.8万吨附近，现货供应压力尚未缓解；印尼提出的2027年镍矿配额目标最终批复和实际执行仍待观察，暂未体现为即期矿价上涨；预计短期镍价震荡偏弱。",
+      "summary": "金川镍升水继续回升，进口镍升水持平、镍铁小幅走弱，现货改善暂集中在部分品牌，尚未传导至原料端；LME镍库存维持高位，现货对三个月合约仍为贴水，海外供应偏宽松；印尼2027年镍矿配额收紧预期对远期价格有一定支撑，但最终批复和实际减量仍待验证，当前矿价也未跟涨；短期关注美联储议息结果，预计镍价延续震荡偏弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-12-08",
-      "stance": "bearish",
+      "institution": "南华期货",
+      "date": "2026-12-09",
+      "stance": "neutral",
       "intensity": "中等",
       "title": "沪镍机构观点(奇货可查)",
-      "summary": "LME镍和沪镍同步下跌，全球显性库存端未能实现正反馈；印尼RKAB配额及实际产量情况仍令市场困惑，后续供应担忧未消；钴价走强和硫磺价格下跌导致最低成本支撑有所下降；需警惕宏观情绪对盘面的扰动。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
+      "summary": "现实供过于求延续，下游不锈钢与新能源行业表现偏弱；LME库存与注册仓单同步转增，偏紧逻辑边际弱化；日度外采路线亏损扩大、周度MHP路线仍盈利，成本与亏损并存。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
     },
     {
       "institution": "长江期货",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "stance": "bearish",
       "intensity": "中等",
       "title": "沪镍机构观点(奇货可查)",
-      "summary": "印尼RKAB配额削减预期为镍价提供底部成本支撑，但镍矿成本支撑边际弱化；精炼镍下游刚需采购，国内及全球显性库存继续累积，压制反弹空间；镍铁方面钢厂压价意愿强，不锈钢需求未出现实质性改善；宏观加息压力仍存，预计偏弱震荡，建议逢高持空。",
+      "summary": "印尼RKAB配额削减提供底部成本支撑，但镍矿成本支撑边际弱化，产业累库及需求偏弱；精炼镍下游刚需采购、成交偏淡，国内及全球显性库存继续累积，压制反弹；不锈钢需求未实质改善，新能源材料需求恢复有限；宏观加息压力仍存，预计偏弱震荡，建议逢高持空。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-09",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "沪镍机构观点(奇货可查)",
+      "summary": "全球显性库存端未能实现正反馈，LME和SHFE库存增加；印尼镍矿配额情况仍让市场困惑，实际产量与获批配额存在不确定性；钴价走强和硫磺价格下跌导致最低成本支撑有所下降；需警惕宏观情绪。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-09",
+      "stance": "neutral",
+      "title": "沪镍机构观点(交易可查)",
+      "summary": "金川镍升水继续回升，进口镍升水持平、镍铁小幅走弱，现货改善暂集中在部分品牌，尚未传导至原料端；LME镍库存维持高位，现货对三个月合约仍为贴水，海外供应偏宽松；印尼2027年镍矿配额收紧预期对远期价格有一定支撑，但最终批复和实际减量仍待验证，当前矿价也未跟涨；短期关注美联储议息结果，预计镍价延续震荡偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-09",
+      "stance": "neutral",
+      "title": "沪镍机构观点(交易可查)",
+      "summary": "现实供过于求延续，下游不锈钢与新能源行业表现偏弱；LME库存与注册仓单同步转增，偏紧逻辑边际弱化；日度外采路线亏损扩大、周度MHP路线仍盈利，成本与亏损并存。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-09",
+      "stance": "bearish",
+      "title": "沪镍机构观点(交易可查)",
+      "summary": "印尼RKAB配额削减提供底部成本支撑，但镍矿成本支撑边际弱化，产业累库及需求偏弱；精炼镍下游刚需采购、成交偏淡，国内及全球显性库存继续累积，压制反弹；不锈钢需求未实质改善，新能源材料需求恢复有限；宏观加息压力仍存，预计偏弱震荡，建议逢高持空。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "source": "交易可查"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-09",
+      "stance": "bearish",
+      "title": "沪镍机构观点(交易可查)",
+      "summary": "全球显性库存端未能实现正反馈，LME和SHFE库存增加；印尼镍矿配额情况仍让市场困惑，实际产量与获批配额存在不确定性；钴价走强和硫磺价格下跌导致最低成本支撑有所下降；需警惕宏观情绪。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "source": "交易可查"
     },
     {
       "institution": "广发期货",
@@ -49,6 +85,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
     },
     {
+      "institution": "广发期货",
+      "date": "2026-12-07",
+      "stance": "neutral",
+      "title": "沪镍机构观点(交易可查)",
+      "summary": "智能指标趋势分析为震荡，报告未给出趋势星级；持仓量减少、成交量活跃。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "source": "交易可查"
+    },
+    {
       "institution": "华泰期货",
       "date": "2026-12-06",
       "stance": "neutral",
@@ -58,112 +103,13 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D"
     },
     {
-      "institution": "五矿期货",
-      "date": "2026-12-04",
+      "institution": "华泰期货",
+      "date": "2026-12-06",
       "stance": "neutral",
-      "title": "有色金属早报",
-      "summary": "12月3日沪镍主力收120120元/吨跌1.40%，进口镍升水200元、金川镍升水1800元降50元；1.6%和1.2%品位印尼内贸红土镍矿到厂价51.8和24美元/湿吨持平，10-12%高镍生铁1036元/镍点涨2元。沪镍冲高后回落至12万元附近，印尼提出将2027年镍矿配额控制在2.25亿-2.50亿湿吨、收紧预期仍有支撑但实际减量有待审批和矿山执行验证；现货镍铁报价延续回升、镍矿价格持平、金川镍升水小幅下降、现货并未全面走强，LME镍库存小幅下降至278040吨、绝对水平仍偏高。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849688980142/index.phtml",
-      "source": "新浪财经/五矿期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "商品研究晨报观点与策略",
-      "summary": "镍:现实与配额预期博弈,低位震荡等待驱动；不锈钢:现实与配额预期博弈,低位震荡等待驱动。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "佛山金控期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "观点精粹:避险情绪抬升金属价格",
-      "summary": "美元指数持续反弹压制，印尼镍矿收紧叠加冶炼厂大幅减产、印尼硫酸厂事故支撑，而基本面持续偏弱压制，周度观点为震荡。",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
-      "source": "微信公众号/佛山金控期货"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "国投期货数智播报·晨间策略 12月4日",
-      "summary": "沪镍震荡、市场交投平淡，国内现货总体趋向过剩、现货升水整体压低，金川升水2150元、进口镍升水150元、电积镍升水150元，高镍生铁1028元每镍点；印尼政策带来的支撑有所衰减、外围宏观压力居于主导；菲律宾北部矿山推动镍矿涨价、南部产区进入季节性降雨阶段可能影响采矿运输装船；纯镍库存降0.4万吨到11.9万吨。沪镍低位震荡、区间思路为主。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTcxNDUwMQ==&mid=2650264930&idx=1&sn=bf032a317e69567f7f1e81f2a6624d3d&chksm=bfcf244702db07dc10736e7a4722762e4360b51e3c522f7bb659979541af8ada6700b747a7b8#rd",
-      "source": "微信公众号/国投期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "有色金属早报",
-      "summary": "12月3日沪镍主力收120120元/吨跌1.40%，进口镍升水200元、金川镍升水1800元降50元；1.6%和1.2%品位印尼内贸红土镍矿到厂价51.8和24美元/湿吨持平，10-12%高镍生铁1036元/镍点涨2元。沪镍冲高后回落至12万元附近，印尼提出将2027年镍矿配额控制在2.25亿-2.50亿湿吨、收紧预期仍有支撑但实际减量有待审批和矿山执行验证；现货镍铁报价延续回升、镍矿价格持平、金川镍升水小幅下降、现货并未全面走强，LME镍库存小幅下降至278040吨、绝对水平仍偏高。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849688980142/index.phtml",
-      "source": "新浪财经/五矿期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "商品研究晨报观点与策略",
-      "summary": "镍:现实与配额预期博弈,低位震荡等待驱动；不锈钢:现实与配额预期博弈,低位震荡等待驱动。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "佛山金控期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "观点精粹:避险情绪抬升金属价格",
-      "summary": "美元指数持续反弹压制，印尼镍矿收紧叠加冶炼厂大幅减产、印尼硫酸厂事故支撑，而基本面持续偏弱压制，周度观点为震荡。",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
-      "source": "微信公众号/佛山金控期货"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "国投期货数智播报·晨间策略 12月4日",
-      "summary": "沪镍震荡、市场交投平淡，国内现货总体趋向过剩、现货升水整体压低，金川升水2150元、进口镍升水150元、电积镍升水150元，高镍生铁1028元每镍点；印尼政策带来的支撑有所衰减、外围宏观压力居于主导；菲律宾北部矿山推动镍矿涨价、南部产区进入季节性降雨阶段可能影响采矿运输装船；纯镍库存降0.4万吨到11.9万吨。沪镍低位震荡、区间思路为主。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTcxNDUwMQ==&mid=2650264930&idx=1&sn=bf032a317e69567f7f1e81f2a6624d3d&chksm=bfcf244702db07dc10736e7a4722762e4360b51e3c522f7bb659979541af8ada6700b747a7b8#rd",
-      "source": "微信公众号/国投期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "有色金属早报",
-      "summary": "12月3日沪镍主力收120120元/吨跌1.40%，进口镍升水200元、金川镍升水1800元降50元；1.6%和1.2%品位印尼内贸红土镍矿到厂价51.8和24美元/湿吨持平，10-12%高镍生铁1036元/镍点涨2元。沪镍冲高后回落至12万元附近，印尼提出将2027年镍矿配额控制在2.25亿-2.50亿湿吨、收紧预期仍有支撑但实际减量有待审批和矿山执行验证；现货镍铁报价延续回升、镍矿价格持平、金川镍升水小幅下降、现货并未全面走强，LME镍库存小幅下降至278040吨、绝对水平仍偏高。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849688980142/index.phtml",
-      "source": "新浪财经/五矿期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "商品研究晨报观点与策略",
-      "summary": "镍:现实与配额预期博弈,低位震荡等待驱动；不锈钢:现实与配额预期博弈,低位震荡等待驱动。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "佛山金控期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "观点精粹:避险情绪抬升金属价格",
-      "summary": "美元指数持续反弹压制，印尼镍矿收紧叠加冶炼厂大幅减产、印尼硫酸厂事故支撑，而基本面持续偏弱压制，周度观点为震荡。",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
-      "source": "微信公众号/佛山金控期货"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "国投期货数智播报·晨间策略 12月4日",
-      "summary": "沪镍震荡、市场交投平淡，国内现货总体趋向过剩、现货升水整体压低，金川升水2150元、进口镍升水150元、电积镍升水150元，高镍生铁1028元每镍点；印尼政策带来的支撑有所衰减、外围宏观压力居于主导；菲律宾北部矿山推动镍矿涨价、南部产区进入季节性降雨阶段可能影响采矿运输装船；纯镍库存降0.4万吨到11.9万吨。沪镍低位震荡、区间思路为主。",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTcxNDUwMQ==&mid=2650264930&idx=1&sn=bf032a317e69567f7f1e81f2a6624d3d&chksm=bfcf244702db07dc10736e7a4722762e4360b51e3c522f7bb659979541af8ada6700b747a7b8#rd",
-      "source": "微信公众号/国投期货"
+      "title": "沪镍机构观点(交易可查)",
+      "summary": "2027年全球原生镍重回过剩，湿法MHP集中放量叠加高库存压制价格弹性；印尼RKAB配额收紧、火法矿成本刚性及上半年冶炼减产预期对镍价形成阶段性支撑；电池耗镍受磷酸铁锂挤压回落，需求端结构性承压；策略建议区间交易，把握上半年供应收缩驱动的阶段性上涨及供应压力下的逢高空配机会。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "source": "交易可查"
     },
     {
       "institution": "五矿期货",
@@ -499,24 +445,6 @@
       "source": "同花顺财经"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "沪镍机构观点(交易可查)",
-      "summary": "供给总体充裕、下游不锈钢及新能源消费转淡，短期偏弱震荡；日度路线利润率仍处亏损；LME库存低位、注销仓单占比偏高，国内库存去化及成本支撑仍在。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沪镍机构观点(交易可查)",
-      "summary": "镍矿价格弱势底部企稳，菲律宾雨季使FOB小幅探涨，印尼内贸矿底部修复，但镍矿成本支撑边际弱化；精炼镍下游刚需采购，国内及全球显性库存继续累积，压制反弹；镍铁钢厂压价意愿强，不锈钢需求以刚需为主，硫酸镍利润深度倒挂，新能源材料需求恢复有限；印尼减产及RKAB收紧预期形成底部支撑，但产业累库、需求偏弱及美国通胀加息压力下预计偏弱震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
-      "source": "交易可查"
-    },
-    {
       "institution": "国泰君安期货",
       "date": "2026-12-03",
       "stance": "neutral",
@@ -533,60 +461,6 @@
       "summary": "镍:减产预期淡化,配额预期支撑,多空博弈；不锈钢:高利润约束弹性,印尼配额预期支撑。镍价在减产预期淡化与配额预期支撑之间多空博弈。",
       "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
       "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "title": "商品研究晨报观点与策略",
-      "summary": "镍:减产预期淡化,配额预期支撑,多空博弈；不锈钢:高利润约束弹性,印尼配额预期支撑。镍价在减产预期淡化与配额预期支撑之间多空博弈。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-03",
-      "stance": "bullish",
-      "title": "盘前Pro丨行情早知道",
-      "summary": "刘显杰（Z0024134）策略观点：沪镍收复12万元关口。印尼能矿部提出2027年镍矿配额目标为2.25亿-2.50亿湿吨，收紧预期对盘面形成支撑。近期LME镍注销仓单占比升至近24%，可供交割货源阶段性收紧。预计镍价短期震荡偏强，沪镍参考运行区间11.8-12.6万元/吨。",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578597&idx=2&sn=c0161c84e84a9bae77bf9ed9af69ddac",
-      "source": "微信公众号（盘前Pro）"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "title": "商品研究晨报观点与策略",
-      "summary": "镍:减产预期淡化,配额预期支撑,多空博弈；不锈钢:高利润约束弹性,印尼配额预期支撑。镍价在减产预期淡化与配额预期支撑之间多空博弈。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-03",
-      "stance": "bullish",
-      "title": "盘前Pro丨行情早知道",
-      "summary": "刘显杰（Z0024134）策略观点：沪镍收复12万元关口。印尼能矿部提出2027年镍矿配额目标为2.25亿-2.50亿湿吨，收紧预期对盘面形成支撑。近期LME镍注销仓单占比升至近24%，可供交割货源阶段性收紧。预计镍价短期震荡偏强，沪镍参考运行区间11.8-12.6万元/吨。",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578597&idx=2&sn=c0161c84e84a9bae77bf9ed9af69ddac",
-      "source": "微信公众号（盘前Pro）"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "title": "商品研究晨报观点与策略",
-      "summary": "镍:减产预期淡化,配额预期支撑,多空博弈；不锈钢:高利润约束弹性,印尼配额预期支撑。镍价在减产预期淡化与配额预期支撑之间多空博弈。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606180295/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-03",
-      "stance": "bullish",
-      "title": "盘前Pro丨行情早知道",
-      "summary": "刘显杰（Z0024134）策略观点：沪镍收复12万元关口。印尼能矿部提出2027年镍矿配额目标为2.25亿-2.50亿湿吨，收紧预期对盘面形成支撑。近期LME镍注销仓单占比升至近24%，可供交割货源阶段性收紧。预计镍价短期震荡偏强，沪镍参考运行区间11.8-12.6万元/吨。",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NTUzMDM4MA==&mid=2247578597&idx=2&sn=c0161c84e84a9bae77bf9ed9af69ddac",
-      "source": "微信公众号（盘前Pro）"
     },
     {
       "institution": "国泰君安期货",
@@ -724,15 +598,6 @@
       "source": "新浪财经"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "沪镍机构观点(交易可查)",
-      "summary": "LME和SHFE镍库存及仓单增加，进口镍升贴水上涨，供应宽松压力仍存；印尼2027年RKAB镍矿产量预期较高，配额预期炒作但当前环境不能与去年同期相比；钴价走强和硫磺价格下跌导致最低成本支撑下降，需警惕宏观情绪。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
-      "source": "交易可查"
-    },
-    {
       "institution": "五矿期货",
       "date": "2026-12-02",
       "stance": "neutral",
@@ -767,87 +632,6 @@
       "summary": "镍观点:镍价偏强运行,持续跟踪配额动态；不锈钢观点:不锈钢偏强运行,关注原料供应预期波动。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b9e6a2084f9c41d2b858ddfedecdb39f",
       "source": "慧博投研资讯/中信期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "五矿期货-有色金属日报-261202",
-      "summary": "沪镍小幅回升、仍在12万元关口下方运行；进口镍升水走低，镍铁报价回升但高品位镍矿价格下调，现货与原料端并未同步走强。印尼镍矿协会预计截至2027年上半年末累计获批镍矿配额将低于3亿湿吨，但该预估并非全年配额上限、也不能直接推导出产量降幅；LME镍库存增加1530吨至277134吨、库存压力尚未缓解。预计镍价延续震荡，沪镍参考11.6-12.3万元/吨。",
-      "url": "http://wap.hibor.org/wap_detail.aspx?id=5fbfc4160a4931afbddf988679dcb614",
-      "source": "慧博投研资讯/五矿期货"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "title": "有色每日报告:悲观情绪缓解,基本金属有望震荡回升-261202",
-      "summary": "镍观点:镍价偏强运行,持续跟踪配额动态；不锈钢观点:不锈钢偏强运行,关注原料供应预期波动。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b9e6a2084f9c41d2b858ddfedecdb39f",
-      "source": "慧博投研资讯/中信期货"
-    },
-    {
-      "institution": "市场资讯（机构研报）",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "title": "沪镍短期延续偏强震荡 沪锡震荡修复缺少驱动",
-      "summary": "机构研报：印尼能矿部表示2027年RKAB镍矿产量配额目标为2.25-2.5亿公吨，低于今年预计的约2.65亿公吨。下游不锈钢排产虽有回升预期，但终端地产与家电数据未见改善；三元前驱体环节更为疲弱，硫酸镍需求缺乏增量支撑，整体预计镍价短期将延续偏强震荡。",
-      "url": "https://dy.163.com/article/LD5783SI05568W0A.html",
-      "source": "网易财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "五矿期货-有色金属日报-261202",
-      "summary": "沪镍小幅回升、仍在12万元关口下方运行；进口镍升水走低，镍铁报价回升但高品位镍矿价格下调，现货与原料端并未同步走强。印尼镍矿协会预计截至2027年上半年末累计获批镍矿配额将低于3亿湿吨，但该预估并非全年配额上限、也不能直接推导出产量降幅；LME镍库存增加1530吨至277134吨、库存压力尚未缓解。预计镍价延续震荡，沪镍参考11.6-12.3万元/吨。",
-      "url": "http://wap.hibor.org/wap_detail.aspx?id=5fbfc4160a4931afbddf988679dcb614",
-      "source": "慧博投研资讯/五矿期货"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "title": "有色每日报告:悲观情绪缓解,基本金属有望震荡回升-261202",
-      "summary": "镍观点:镍价偏强运行,持续跟踪配额动态；不锈钢观点:不锈钢偏强运行,关注原料供应预期波动。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b9e6a2084f9c41d2b858ddfedecdb39f",
-      "source": "慧博投研资讯/中信期货"
-    },
-    {
-      "institution": "市场资讯（机构研报）",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "title": "沪镍短期延续偏强震荡 沪锡震荡修复缺少驱动",
-      "summary": "机构研报：印尼能矿部表示2027年RKAB镍矿产量配额目标为2.25-2.5亿公吨，低于今年预计的约2.65亿公吨。下游不锈钢排产虽有回升预期，但终端地产与家电数据未见改善；三元前驱体环节更为疲弱，硫酸镍需求缺乏增量支撑，整体预计镍价短期将延续偏强震荡。",
-      "url": "https://dy.163.com/article/LD5783SI05568W0A.html",
-      "source": "网易财经"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "五矿期货-有色金属日报-261202",
-      "summary": "沪镍小幅回升、仍在12万元关口下方运行；进口镍升水走低，镍铁报价回升但高品位镍矿价格下调，现货与原料端并未同步走强。印尼镍矿协会预计截至2027年上半年末累计获批镍矿配额将低于3亿湿吨，但该预估并非全年配额上限、也不能直接推导出产量降幅；LME镍库存增加1530吨至277134吨、库存压力尚未缓解。预计镍价延续震荡，沪镍参考11.6-12.3万元/吨。",
-      "url": "http://wap.hibor.org/wap_detail.aspx?id=5fbfc4160a4931afbddf988679dcb614",
-      "source": "慧博投研资讯/五矿期货"
-    },
-    {
-      "institution": "中信期货",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "title": "有色每日报告:悲观情绪缓解,基本金属有望震荡回升-261202",
-      "summary": "镍观点:镍价偏强运行,持续跟踪配额动态；不锈钢观点:不锈钢偏强运行,关注原料供应预期波动。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=b9e6a2084f9c41d2b858ddfedecdb39f",
-      "source": "慧博投研资讯/中信期货"
-    },
-    {
-      "institution": "市场资讯（机构研报）",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "title": "沪镍短期延续偏强震荡 沪锡震荡修复缺少驱动",
-      "summary": "机构研报：印尼能矿部表示2027年RKAB镍矿产量配额目标为2.25-2.5亿公吨，低于今年预计的约2.65亿公吨。下游不锈钢排产虽有回升预期，但终端地产与家电数据未见改善；三元前驱体环节更为疲弱，硫酸镍需求缺乏增量支撑，整体预计镍价短期将延续偏强震荡。",
-      "url": "https://dy.163.com/article/LD5783SI05568W0A.html",
-      "source": "网易财经"
     },
     {
       "institution": "五矿期货",
@@ -1147,42 +931,6 @@
       "source": "迈博汇金/大同证券"
     },
     {
-      "institution": "大同证券",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "有色金属行业周报:紧缩定价边际钝化,供给刚性与政策催化主导",
-      "summary": "镍区间思路，镍的反弹最缺乏基本面支撑，驱动因素是空头回补，现实累库仍是主导因素。",
-      "url": "http://m.microbell.com/wap_detail.aspx?id=5af9e8ca5146d7bd7f80e75ed179258f",
-      "source": "迈博汇金/大同证券"
-    },
-    {
-      "institution": "大同证券",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "有色金属行业周报:紧缩定价边际钝化,供给刚性与政策催化主导",
-      "summary": "镍区间思路，镍的反弹最缺乏基本面支撑，驱动因素是空头回补，现实累库仍是主导因素。",
-      "url": "http://m.microbell.com/wap_detail.aspx?id=5af9e8ca5146d7bd7f80e75ed179258f",
-      "source": "迈博汇金/大同证券"
-    },
-    {
-      "institution": "大同证券",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "有色金属行业周报:紧缩定价边际钝化,供给刚性与政策催化主导",
-      "summary": "镍区间思路，镍的反弹最缺乏基本面支撑，驱动因素是空头回补，现实累库仍是主导因素。",
-      "url": "http://m.microbell.com/wap_detail.aspx?id=5af9e8ca5146d7bd7f80e75ed179258f",
-      "source": "迈博汇金/大同证券"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-11-30",
-      "stance": "neutral",
-      "title": "沪镍机构观点(交易可查)",
-      "summary": "智能指标显示震荡行情，未给出趋势评分；持仓量减少，成交量平稳。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
-      "source": "交易可查"
-    },
-    {
       "institution": "紫金天风",
       "date": "2026-11-27",
       "stance": "neutral",
@@ -1442,60 +1190,6 @@
       "summary": "印尼2027年RKAB收紧从预期升级为密集政策释放，驱动空头集中回补，短期情绪定价压倒高库存现实；但近端宽松未改，政策从信号到实质削减仍有距离，追多性价比有限，短期观望不宜追多。",
       "url": "https://www.jinguxun.com/article/news/11099887",
       "source": "金股讯"
-    },
-    {
-      "institution": "永安研究",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "永安研究丨晨会纪要20261118",
-      "summary": "印尼2027年RKAB收紧从预期升级为密集政策释放，驱动空头集中回补，短期情绪定价压倒高库存现实；但近端宽松未改，政策从信号到实质削减仍有距离，追多性价比有限，短期观望不宜追多。",
-      "url": "https://www.jinguxun.com/article/news/11099887",
-      "source": "金股讯"
-    },
-    {
-      "institution": "永安研究",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "永安研究丨晨会纪要20261118",
-      "summary": "印尼2027年RKAB收紧从预期升级为密集政策释放，驱动空头集中回补，短期情绪定价压倒高库存现实；但近端宽松未改，政策从信号到实质削减仍有距离，追多性价比有限，短期观望不宜追多。",
-      "url": "https://www.jinguxun.com/article/news/11099887",
-      "source": "金股讯"
-    },
-    {
-      "institution": "永安研究",
-      "date": "2026-11-18",
-      "stance": "bearish",
-      "title": "永安研究丨晨会纪要20261118",
-      "summary": "印尼2027年RKAB收紧从预期升级为密集政策释放，驱动空头集中回补，短期情绪定价压倒高库存现实；但近端宽松未改，政策从信号到实质削减仍有距离，追多性价比有限，短期观望不宜追多。",
-      "url": "https://www.jinguxun.com/article/news/11099887",
-      "source": "金股讯"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "【专题报告】加工减产支撑镍价,价格高度须看镍矿供应",
-      "summary": "冶炼端自主减产推高镍价，沪镍反弹至12.5-13万元后冶炼利润修复、下方11-11.5万元有成本支撑；镍供需再平衡依赖矿端限制，若印尼保证全年配额低于3亿吨价格或进一步上行，建议11-13万元区间操作、严格配额下12-15万元逢低做多。",
-      "url": "https://www.163.com/dy/article/LBRGG3R705568W0A.html",
-      "source": "网易财经/新浪财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "【专题报告】加工减产支撑镍价,价格高度须看镍矿供应",
-      "summary": "冶炼端自主减产推高镍价，沪镍反弹至12.5-13万元后冶炼利润修复、下方11-11.5万元有成本支撑；镍供需再平衡依赖矿端限制，若印尼保证全年配额低于3亿吨价格或进一步上行，建议11-13万元区间操作、严格配额下12-15万元逢低做多。",
-      "url": "https://www.163.com/dy/article/LBRGG3R705568W0A.html",
-      "source": "网易财经/新浪财经"
-    },
-    {
-      "institution": "混沌天成研究",
-      "date": "2026-11-16",
-      "stance": "bullish",
-      "title": "【专题报告】加工减产支撑镍价,价格高度须看镍矿供应",
-      "summary": "冶炼端自主减产推高镍价，沪镍反弹至12.5-13万元后冶炼利润修复、下方11-11.5万元有成本支撑；镍供需再平衡依赖矿端限制，若印尼保证全年配额低于3亿吨价格或进一步上行，建议11-13万元区间操作、严格配额下12-15万元逢低做多。",
-      "url": "https://www.163.com/dy/article/LBRGG3R705568W0A.html",
-      "source": "网易财经/新浪财经"
     },
     {
       "institution": "混沌天成研究",
