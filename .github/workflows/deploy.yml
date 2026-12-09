@@ -26,6 +26,14 @@ name: 期货工作台早晚刷新 (GitHub Pages)
 # 注意：本工作流只更新 GitHub 仓库与 GitHub Pages。
 #       WorkBuddy 分享链接（...app.workbuddy.host）是另一套发布通道，其 web/data/
 #       在发布时打包上传，云端 runner 无法触发重新发布，需由 WorkBuddy 客户端手动发布。
+#
+# 2026-12-09 触发链路升级：GitHub 内置 schedule 近期延迟 10~13 小时甚至整天不派发，
+#   改用 cron-job.org 外部定时直接 POST workflow_dispatch（即时建 run，不走排队）。
+#   内置 cron 保留作兜底，但任何来源跑之前先过 dedup job：当天同模式已成功就跳过，
+#   既避免内置 cron 迟到后与外部触发重复跑，也避免批量 push（如 API 提交观点文件）
+#   产生的几十个 push run 各自跑一遍完整主跑。run-name 带 [模式] 标记供去重识别。
+
+run-name: "refresh[${{ inputs.mode || (github.event.schedule == '17 0 * * *' && 'opinion' || 'data') }}]"
 
 on:
   schedule:
@@ -56,17 +64,92 @@ permissions:
   contents: write        # 回写 raw_hist / raw_capflow 历史缓存到仓库
   pages: write           # 部署到 GitHub Pages
   id-token: write
+  actions: read          # dedup job 查询当天已成功的同模式 run
 
 concurrency:
-  # 按触发来源分组：定时 / 手动 / push 各自排队，互不取消。
-  # 原先用单一 group + cancel-in-progress:true，导致 18:00 定时任务晚到时把正在跑的
-  # 手动 run 直接取消（实测手动 run 白跑 20 分钟后被 canceled）。现在同类事件仍串行
-  # （避免同时写仓库冲突），但不同来源不再互相误杀。
-  group: futures-workbench-${{ github.event_name }}
+  # 2026-12-09 起全来源统一串行：schedule / dispatch / push 共用一个 group。
+  # 原因：外部 dispatch 若与 push 或迟到的内置 cron 同时写 raw_capflow / git，会冲突；
+  # cancel-in-progress:false 保证排队不误杀（历史教训：cancel 曾让手动 run 白跑 20 分钟）。
+  # 批量 push 的几十个 run 由 dedup job 秒级跳过，不会真的排队跑完整主跑。
+  group: futures-workbench
   cancel-in-progress: false
 
 jobs:
+  dedup:
+    # 当天同模式已成功刷新则跳过本次，防止重复跑：
+    #   ① 内置 cron 迟到与外部 dispatch 撞车  ② 批量 API 提交触发的几十个 push run
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+      mode: ${{ steps.check.outputs.mode }}
+    steps:
+      - name: 查询当天已成功的同模式 run
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ inputs.mode }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.error
+          from datetime import datetime, timezone, timedelta
+
+          inp    = (os.environ.get("INPUT_MODE") or "").strip()
+          sched  = (os.environ.get("EVENT_SCHEDULE") or "").strip()
+          rid    = os.environ["RUN_ID"]
+          token  = os.environ["GH_TOKEN"]
+          repo   = os.environ["REPO"]
+
+          mode = inp or ("opinion" if sched in ("47 0 * * *", "17 0 * * *", "30 0 * * *") else "data")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"mode={mode}\n")
+          print(f"本次模式={mode}  当前run={rid}")
+
+          # 北京时间当天 00:00 的 UTC 时刻（GitHub API 用 UTC）
+          tz8 = timezone(timedelta(hours=8))
+          since = datetime.now(tz8).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
+          since_s = since.strftime("%Y-%m-%dT%H:%M:%SZ")
+          print(f"查询起点(UTC)={since_s}")
+
+          url = (f"https://api.github.com/repos/{repo}/actions/runs"
+                 f"?per_page=100&status=completed&created=%3E%3D{since_s}")
+          req = urllib.request.Request(url, headers={
+              "Authorization": f"Bearer {token}", "User-Agent": "gh-actions",
+              "Accept": "application/vnd.github+json"})
+          try:
+              data = json.load(urllib.request.urlopen(req, timeout=30))
+          except Exception as e:
+              # 查询失败保守放行：宁可多跑一次，也不能让当天该跑的刷新被误跳
+              print("查询失败，保守放行:", e)
+              with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                  f.write("skip=false\n")
+              sys.exit(0)
+
+          hits = []
+          for r in data.get("workflow_runs", []):
+              if str(r.get("id")) == rid or r.get("conclusion") != "success":
+                  continue
+              title = r.get("display_title") or r.get("name") or ""
+              if f"[{mode}]" in title:
+                  hits.append((r["id"], r.get("created_at"), title))
+          skip = "true" if hits else "false"
+          if hits:
+              print("当天已成功的同模式 run:", hits[:3])
+          else:
+              print("当天无同模式成功 run，继续执行")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"skip={skip}\n")
+          PY
+
+      - name: 跳过标记
+        if: steps.check.outputs.skip == 'true'
+        run: echo "::notice::当天 [$mode] 已成功刷新，本次跳过（外部定时/内置 cron/push 重复触发）"
+
   build:
+    needs: dedup
+    if: needs.dedup.outputs.skip != 'true'
     runs-on: ubuntu-latest
     # 硬超时保护：数据主跑随历史累积与观点库扩大，耗时已从 4.6 分钟涨到 25 分钟。
     # 25 分钟太紧（12-03 险过 24.9 分、12-04 连续两次超时被取消），放宽到 45 分钟；
@@ -178,8 +261,8 @@ jobs:
           if-no-files-found: ignore
 
   deploy:
-    needs: build
-    if: needs.build.outputs.has_dist == 'true'
+    needs: [dedup, build]
+    if: needs.dedup.outputs.skip != 'true' && needs.build.outputs.has_dist == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
