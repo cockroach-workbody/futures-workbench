@@ -33,12 +33,19 @@ name: 期货工作台早晚刷新 (GitHub Pages)
 #   既避免内置 cron 迟到后与外部触发重复跑，也避免批量 push（如 API 提交观点文件）
 #   产生的几十个 push run 各自跑一遍完整主跑。run-name 带 [模式] 标记供去重识别。
 
-run-name: "refresh[${{ inputs.mode || (github.event.schedule == '17 0 * * *' && 'opinion' || 'data') }}]"
+run-name: "refresh[${{ inputs.mode || (contains('5 0 * * *|17 0 * * *|29 0 * * *|47 0 * * *|30 0 * * *', github.event.schedule) && 'opinion' || 'data') }}]"
 
 on:
   schedule:
-    - cron: '17 0 * * *'     # 错峰 北京 08:17 每日：机构观点 / 情绪（避开 08:30 整半点拥堵）
-    - cron: '13 10 * * 1-5'  # 错峰 北京 18:13 工作日：数据主跑（避开 18:00 整点拥堵）
+    # 2026-12-09 加密冗余：GitHub schedule 近期延迟 10~13 小时甚至整天不派发。
+    # 每个时段布 3 个错峰点提高命中率；dedup job 保证当天同模式只真正跑一次，
+    # 其余点秒级跳过。UTC 时间 = 北京 - 8。
+    - cron: '5 0 * * *'      # 北京 08:05 观点（冗余点，避开整半点）
+    - cron: '17 0 * * *'     # 北京 08:17 观点（主点）
+    - cron: '29 0 * * *'     # 北京 08:29 观点（冗余点）
+    - cron: '1 10 * * 1-5'   # 北京 18:01 数据主跑（冗余点）
+    - cron: '13 10 * * 1-5'  # 北京 18:13 数据主跑（主点）
+    - cron: '25 10 * * 1-5'  # 北京 18:25 数据主跑（冗余点）
   # 允许在 Actions 页面手动触发并选择刷新模式，便于验证
   workflow_dispatch:
     inputs:
@@ -102,7 +109,8 @@ jobs:
           token  = os.environ["GH_TOKEN"]
           repo   = os.environ["REPO"]
 
-          mode = inp or ("opinion" if sched in ("47 0 * * *", "17 0 * * *", "30 0 * * *") else "data")
+          OPINION_CRONS = {"5 0 * * *", "17 0 * * *", "29 0 * * *", "47 0 * * *", "30 0 * * *"}
+          mode = inp or ("opinion" if sched in OPINION_CRONS else "data")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"mode={mode}\n")
           print(f"本次模式={mode}  当前run={rid}")
@@ -191,10 +199,10 @@ jobs:
         run: |
           MODE="$INPUT_MODE"
           if [ -z "$MODE" ]; then
-            # 08:17 的观点定时走 opinion；其余（含 18:13 数据定时）走 data。
+            # 观点时段的 3 个冗余点走 opinion；其余（含数据时段）走 data。
             # 保留对旧 cron 串的识别，便于回滚/历史 run 复现。
             case "$EVENT_SCHEDULE" in
-              '47 0 * * *'|'17 0 * * *'|'30 0 * * *') MODE=opinion ;;
+              '5 0 * * *'|'17 0 * * *'|'29 0 * * *'|'47 0 * * *'|'30 0 * * *') MODE=opinion ;;
               *) MODE=data ;;
             esac
           fi
