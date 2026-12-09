@@ -5,39 +5,75 @@
   "views": [
     {
       "institution": "光大期货",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "stance": "neutral",
       "intensity": "中等",
       "title": "沥青机构观点(奇货可查)",
-      "summary": "华东与山东现货价差扩大，山东低价资源南下缓解华东供应缺口，但延缓山东库存累积；北方雨雪降温天气导致户外施工受阻，刚需释放受抑制；炼厂出货改善及非道路需求增加，供应端库存压力低于此前预期；中期需求走弱趋势未变，自身供需偏弱使下行压力较原油更明显；现货高基差存在随价格下调而收窄的压力，冬储远期合同低价有阶段性反弹预期。",
+      "summary": "华东与山东现货价差扩大至550元/吨附近，跨区域运输经济性改善，山东低价资源南下缓解华东供应缺口但延缓山东库存累积；北方雨雪降温天气来临，户外施工受阻，刚需释放受抑制；炼厂出货改善及非道路需求增加，使供应端库存压力低于此前预期；中期需求走弱趋势未变，现货高基差存在随价格下调而收窄的压力；炼厂释放冬储远期合同，部分低价有阶段性反弹预期。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92"
     },
     {
-      "institution": "中泰期货",
-      "date": "2026-12-08",
+      "institution": "东海期货",
+      "date": "2026-12-09",
       "stance": "neutral",
-      "intensity": "弱",
+      "intensity": "中等",
       "title": "沥青机构观点(奇货可查)",
-      "summary": "油价仍是沥青定价核心，成本支撑随油价波动，后续或维持区间波动；地缘冲突未停但油价未获支撑，美方移出部分涉伊朗船只制裁、沙特下调亚洲售价；沥青现货小幅下跌、产量平稳，需求季节性回落且缺乏亮点，月底转为累库，处于冬储未启动的收尾期。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92"
+      "summary": "油价继续企稳，沥青盘面维持低位震荡；需求触及季节性低位，下游项目需求低，库存绝对水平仍在低位但去化幅度放缓，基差开始明显松动；冬储阶段采购情况仍未有明显回升；短期平台震荡，但收基差行情后的回落风险逐渐增加。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92"
     },
     {
       "institution": "南华期货",
-      "date": "2026-12-08",
-      "stance": "bearish",
-      "intensity": "中等",
+      "date": "2026-12-09",
+      "stance": "neutral",
+      "intensity": "弱",
       "title": "沥青机构观点(奇货可查)",
-      "summary": "成本端原油低位震荡、沥青成本支撑弱化，北方施工收尾、南方进入淡季，终端需求持续萎缩而冬储尚未启动；现货尤其山东资源加速补跌、基差大幅收敛，期现共振走弱；炼厂及社会库存处于近年低位、仓单连续注销为零、部分炼厂转产焦化，供应端收缩对近月仍有支撑。",
+      "summary": "成本端原油低位震荡，沥青成本支撑偏弱；北方雨雪降温、道路施工基本停滞，终端需求季节性萎缩，冬储尚未启动；炼厂及社会库存处近年低位、仓单连续第十日为零、部分炼厂转产焦化，供应端收缩对近月仍有支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92"
     },
     {
-      "institution": "东海期货",
-      "date": "2026-12-07",
-      "stance": "bullish",
-      "intensity": "弱",
+      "institution": "中泰期货",
+      "date": "2026-12-09",
+      "stance": "bearish",
+      "intensity": "中等",
       "title": "沥青机构观点(奇货可查)",
-      "summary": "油价企稳将带动沥青进行偏强震荡；需求水平大幅下降，下游项目需求承接力度保持低位；库存绝对水平仍在低位，但库存去化幅度放缓，基差开始明显松动；近期进入冬储准备阶段，需观察采购情况是否回升；收基差行情后回落风险逐渐增加。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92"
+      "summary": "油价仍是沥青定价核心，但在累库与高价格并存下，沥青方向预估偏空；EIA判断全球转向累库，四季度日均增超120万桶，API库存超预期增加223.1万桶；美国对伊朗制裁同步收紧；沥青现货已回落，产量平稳，需求进入季节性回落；12月由降库转累库，冬储尚未启动、刚需收尾；当前价格仍偏高抑制冬储拿货，油价偏高使炼厂累库未加速，炼厂仍有挺价意愿。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-09",
+      "stance": "neutral",
+      "title": "沥青机构观点(交易可查)",
+      "summary": "华东与山东现货价差扩大至550元/吨附近，跨区域运输经济性改善，山东低价资源南下缓解华东供应缺口但延缓山东库存累积；北方雨雪降温天气来临，户外施工受阻，刚需释放受抑制；炼厂出货改善及非道路需求增加，使供应端库存压力低于此前预期；中期需求走弱趋势未变，现货高基差存在随价格下调而收窄的压力；炼厂释放冬储远期合同，部分低价有阶段性反弹预期。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-09",
+      "stance": "neutral",
+      "title": "沥青机构观点(交易可查)",
+      "summary": "油价继续企稳，沥青盘面维持低位震荡；需求触及季节性低位，下游项目需求低，库存绝对水平仍在低位但去化幅度放缓，基差开始明显松动；冬储阶段采购情况仍未有明显回升；短期平台震荡，但收基差行情后的回落风险逐渐增加。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-09",
+      "stance": "neutral",
+      "title": "沥青机构观点(交易可查)",
+      "summary": "成本端原油低位震荡，沥青成本支撑偏弱；北方雨雪降温、道路施工基本停滞，终端需求季节性萎缩，冬储尚未启动；炼厂及社会库存处近年低位、仓单连续第十日为零、部分炼厂转产焦化，供应端收缩对近月仍有支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-09",
+      "stance": "bearish",
+      "title": "沥青机构观点(交易可查)",
+      "summary": "油价仍是沥青定价核心，但在累库与高价格并存下，沥青方向预估偏空；EIA判断全球转向累库，四季度日均增超120万桶，API库存超预期增加223.1万桶；美国对伊朗制裁同步收紧；沥青现货已回落，产量平稳，需求进入季节性回落；12月由降库转累库，冬储尚未启动、刚需收尾；当前价格仍偏高抑制冬储拿货，油价偏高使炼厂累库未加速，炼厂仍有挺价意愿。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
+      "source": "交易可查"
     },
     {
       "institution": "广发期货",
@@ -49,715 +85,418 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92"
     },
     {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
-      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "光大期货能源化工类日报12.4-沥青",
-      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "能源研发中心",
-      "date": "2026-12-04",
-      "stance": "bearish",
-      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
-      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
-      "source": "新浪财经/能源研发中心"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-04",
+      "institution": "广发期货",
+      "date": "2026-12-07",
       "stance": "neutral",
       "title": "沥青机构观点(交易可查)",
-      "summary": "前期成本驱动反弹动能衰减，淡季弱需求与供应回升压力加剧；注册仓单连续第七日为0、产能利用率低位、商业库存低位，近月可交割货源偏紧支撑下方；12月排产显示产能利用率将回升，反弹空间受限，操作不宜追高。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-04",
-      "stance": "neutral",
-      "title": "沥青机构观点(交易可查)",
-      "summary": "油价仍是沥青定价核心，成本支撑随油价波动，后续或维持区间波动；布伦特回落至93美元区域，地缘袭击密度升级但油价反应平淡，美国国会对战争制约尚未落实，伊拉克争取590万桶/日配额，上方空间受限；沥青现货价格小幅下跌，产量平稳，需求季节性回落、缺乏亮点，临近月底转为累库，处于冬储尚未启动的收尾期。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
+      "summary": "智能指标趋势分析为震荡，报告未给出趋势星级；持仓量减少、成交量平稳。。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
       "source": "交易可查"
     },
     {
       "institution": "国泰君安期货",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
       "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
-    },
-    {
-      "institution": "国泰君安期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
-      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
-      "source": "新浪财经/国泰君安期货"
-    },
-    {
-      "institution": "东方财富期货",
-      "date": "2026-12-03",
-      "stance": "bearish",
-      "title": "能化:沥青现货价格仍未见底",
-      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
-      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
-      "source": "东方财富期货"
     },
     {
       "institution": "光大期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "title": "沥青机构观点(交易可查)",
-      "summary": "市场由前期高成本、低供应、低库存的偏紧格局逐步转向供应恢复与需求季节性下降的博弈；重油升贴水下降以及到港资源相对充裕导致成本端支撑有限；12月排产环比回升，需求端进入季节性淡季，北方道路施工受温度影响；供需矛盾将进一步累积，库存对价格的边际支撑正在递减，自身供需偏弱使下行压力较原油更明显。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-03",
-      "stance": "neutral",
-      "title": "沥青机构观点(交易可查)",
-      "summary": "油价小幅上行，沥青价格跟随走高；需求水平下行，下游项目需求承接力度保持低位；库存绝对水平仍在低位，但库存去化幅度放缓，基差开始明显松动；短期油价企稳带动沥青平台偏强震荡，但收基差行情后回落风险逐渐增加。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
-      "source": "交易可查"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "stance": "bearish",
-      "title": "光大期货能源化工类日报12.2-沥青",
-      "summary": "周二BU2701收涨1.5%报4395元/吨。市场由高成本低供应低库存的偏紧格局转向供应恢复与需求季节性下降博弈，重油升贴水下降、到港资源充裕使成本支撑有限，叠加12月排产回升与淡季，多重利空压制现货反弹空间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-02/detail-inkasyrk7018617.d.html",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
       "source": "新浪财经/光大期货"
     },
     {
-      "institution": "广州期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "社库延续去化至较低水平 沥青价格仍有修复空间",
-      "summary": "原油拉涨，国内已完成11月排产计划、炼厂复产使产量继续回升，而出货量下跌、需求平淡。社库延续去化至较低水平提供底部支撑，但供需情况限制上涨空间，涨幅不及原油。",
-      "url": "https://energy.cngold.org/c/2026-12-02/c10917357.html",
-      "source": "金投原油网/广州期货"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "沥青反弹本质是估值修复 盘面仍有修复空间",
-      "summary": "近期反弹由原油地缘溢价和仓单注销导致可交割货源收紧共同推动，本质是估值修复。北方施工淡季、冬储未启动，现货跟涨乏力；排产回升、炼厂复产使累库拐点隐现。短期受成本与低仓单支撑仍有修复空间，基差大概率继续收窄。",
-      "url": "https://energy.cngold.org/c/2026-12-02/c10917357.html",
-      "source": "金投原油网/国投期货"
-    },
-    {
       "institution": "能源研发中心",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "stance": "bearish",
-      "title": "沥燃日报:SC上涨带动沥燃市场反弹,关注上行可持续性",
-      "summary": "BU2701日内涨1.5%但主力大幅减仓逾1万手，反弹更多为跟随成本而非资金主动进攻；山东现货再降至4905元/吨、基差收窄至510元/吨。淡季现货仍在下探，反弹持续性存疑，谨慎对待上方空间。",
-      "url": "https://www.163.com/dy/article/LD4IQ77L05568W0A.html",
-      "source": "网易/能源研发中心"
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "石油沥青日报:基本面矛盾暂有限 盘面跟随原油端反弹",
-      "summary": "沥青整体维持供需两弱格局：炼厂供应增量有限、原料得到补充但成本仍高，需求随季节性下滑且投机需求不足。国内库存处绝对低位、暂未现累库拐点，盘面已从高位大幅回撤，短期压力有限，策略为单边短期中性。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849520405065/index.phtml",
-      "source": "新浪财经/华泰期货"
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
     },
     {
       "institution": "光大期货",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "stance": "bearish",
-      "title": "光大期货能源化工类日报12.2-沥青",
-      "summary": "周二BU2701收涨1.5%报4395元/吨。市场由高成本低供应低库存的偏紧格局转向供应恢复与需求季节性下降博弈，重油升贴水下降、到港资源充裕使成本支撑有限，叠加12月排产回升与淡季，多重利空压制现货反弹空间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-02/detail-inkasyrk7018617.d.html",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
       "source": "新浪财经/光大期货"
     },
     {
-      "institution": "广州期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "社库延续去化至较低水平 沥青价格仍有修复空间",
-      "summary": "原油拉涨，国内已完成11月排产计划、炼厂复产使产量继续回升，而出货量下跌、需求平淡。社库延续去化至较低水平提供底部支撑，但供需情况限制上涨空间，涨幅不及原油。",
-      "url": "https://energy.cngold.org/c/2026-12-02/c10917357.html",
-      "source": "金投原油网/广州期货"
-    },
-    {
-      "institution": "国投期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "沥青反弹本质是估值修复 盘面仍有修复空间",
-      "summary": "近期反弹由原油地缘溢价和仓单注销导致可交割货源收紧共同推动，本质是估值修复。北方施工淡季、冬储未启动，现货跟涨乏力；排产回升、炼厂复产使累库拐点隐现。短期受成本与低仓单支撑仍有修复空间，基差大概率继续收窄。",
-      "url": "https://energy.cngold.org/c/2026-12-02/c10917357.html",
-      "source": "金投原油网/国投期货"
-    },
-    {
       "institution": "能源研发中心",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "stance": "bearish",
-      "title": "沥燃日报:SC上涨带动沥燃市场反弹,关注上行可持续性",
-      "summary": "BU2701日内涨1.5%但主力大幅减仓逾1万手，反弹更多为跟随成本而非资金主动进攻；山东现货再降至4905元/吨、基差收窄至510元/吨。淡季现货仍在下探，反弹持续性存疑，谨慎对待上方空间。",
-      "url": "https://www.163.com/dy/article/LD4IQ77L05568W0A.html",
-      "source": "网易/能源研发中心"
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "石油沥青日报:基本面矛盾暂有限 盘面跟随原油端反弹",
-      "summary": "沥青整体维持供需两弱格局：炼厂供应增量有限、原料得到补充但成本仍高，需求随季节性下滑且投机需求不足。国内库存处绝对低位、暂未现累库拐点，盘面已从高位大幅回撤，短期压力有限，策略为单边短期中性。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849520405065/index.phtml",
-      "source": "新浪财经/华泰期货"
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
     },
     {
       "institution": "光大期货",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "stance": "bearish",
-      "title": "光大期货能源化工类日报12.2-沥青",
-      "summary": "周二BU2701收涨1.5%报4395元/吨。市场由高成本低供应低库存的偏紧格局转向供应恢复与需求季节性下降博弈，重油升贴水下降、到港资源充裕使成本支撑有限，叠加12月排产回升与淡季，多重利空压制现货反弹空间。",
-      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-02/detail-inkasyrk7018617.d.html",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
       "source": "新浪财经/光大期货"
     },
     {
-      "institution": "广州期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "社库延续去化至较低水平 沥青价格仍有修复空间",
-      "summary": "原油拉涨，国内已完成11月排产计划、炼厂复产使产量继续回升，而出货量下跌、需求平淡。社库延续去化至较低水平提供底部支撑，但供需情况限制上涨空间，涨幅不及原油。",
-      "url": "https://energy.cngold.org/c/2026-12-02/c10917357.html",
-      "source": "金投原油网/广州期货"
+      "institution": "能源研发中心",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
     },
     {
-      "institution": "国投期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "沥青反弹本质是估值修复 盘面仍有修复空间",
-      "summary": "近期反弹由原油地缘溢价和仓单注销导致可交割货源收紧共同推动，本质是估值修复。北方施工淡季、冬储未启动，现货跟涨乏力；排产回升、炼厂复产使累库拐点隐现。短期受成本与低仓单支撑仍有修复空间，基差大概率继续收窄。",
-      "url": "https://energy.cngold.org/c/2026-12-02/c10917357.html",
-      "source": "金投原油网/国投期货"
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
     },
     {
       "institution": "能源研发中心",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "stance": "bearish",
-      "title": "沥燃日报:SC上涨带动沥燃市场反弹,关注上行可持续性",
-      "summary": "BU2701日内涨1.5%但主力大幅减仓逾1万手，反弹更多为跟随成本而非资金主动进攻；山东现货再降至4905元/吨、基差收窄至510元/吨。淡季现货仍在下探，反弹持续性存疑，谨慎对待上方空间。",
-      "url": "https://www.163.com/dy/article/LD4IQ77L05568W0A.html",
-      "source": "网易/能源研发中心"
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
     },
     {
-      "institution": "华泰期货",
-      "date": "2026-12-02",
-      "stance": "neutral",
-      "title": "石油沥青日报:基本面矛盾暂有限 盘面跟随原油端反弹",
-      "summary": "沥青整体维持供需两弱格局：炼厂供应增量有限、原料得到补充但成本仍高，需求随季节性下滑且投机需求不足。国内库存处绝对低位、暂未现累库拐点，盘面已从高位大幅回撤，短期压力有限，策略为单边短期中性。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849520405065/index.phtml",
-      "source": "新浪财经/华泰期货"
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "能源研发中心",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "能源研发中心",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "能源研发中心",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "能源研发中心",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "商品研究晨报观点与策略:沥青震荡偏弱",
+      "summary": "国泰君安期货12月4日晨报给出沥青震荡偏弱判断，能化板块整体以区间运行为主，关注成本端原油与供需边际变化。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849694552256/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "光大期货能源化工类日报12.4-沥青",
+      "summary": "周四BU2701收跌1.57%报4395元/吨。11.30当周54家样本出货量31.8万吨环比增8.5%。12月排产环比回升、需求淡季，供需矛盾累积、库存边际支撑递减，下行压力较原油更明显；冬储远期合同释放或带来阶段性反弹。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-04/doc-inkaxtci1868950.shtml",
+      "source": "新浪财经/光大期货"
+    },
+    {
+      "institution": "能源研发中心",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "沥燃日报:基本面相对偏空看待-沥青逢高沽空",
+      "summary": "BU2701跌1.6%且减仓7551手，反弹缺乏成本与资金双重支撑，回落再度验证淡季弱势，谨慎偏弱对待。低库存下下跌空间受限，但淡季需求叠加排产抬升约束反弹高度，观点偏逢高沽空，等待基差回归与冬储订单落地。",
+      "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-04/detail-inkaxhpq8732038.d.html",
+      "source": "新浪财经/能源研发中心"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
+    },
+    {
+      "institution": "国泰君安期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "商品研究晨报:能源化工观点与策略-沥青震荡偏弱",
+      "summary": "国泰君安期货12月3日能化晨报维持沥青震荡偏弱观点，沪胶震荡偏强、PVC区间偏强震荡，甲醇区间运行。",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849606387508/index.phtml",
+      "source": "新浪财经/国泰君安期货"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "能化:沥青现货价格仍未见底",
+      "summary": "来自中东和委内瑞拉的原油到港量回升，国内沥青原料紧缺部分缓解，炼厂排产12月继续回升。伴随传统淡季和价格高企，需求环比回落，推算市场总库存拐点出现，冬储杳无音信，现货价格仍未见底。",
+      "url": "https://qhweb.eastmoney.com/news/202612033946105541.html",
+      "source": "东方财富期货"
     },
     {
       "institution": "光大期货",
@@ -1354,60 +1093,6 @@
       "source": "新浪财经/光大期货"
     },
     {
-      "institution": "迈科期货",
-      "date": "2026-12-01",
-      "stance": "bullish",
-      "title": "沥青供需结构阶段好转 裂解短期偏强维持",
-      "summary": "东北去库明显，因焦化利润增加使部分低硫资源分流焦化；76家社库17.6万吨环比降2.6万吨，华东去库最明显。短期沥青供减需增、库存再度下降，供需结构阶段好转，对裂解存在支撑，裂解短期偏强维持。",
-      "url": "https://m.cngold.org/energy/xw10914630.html",
-      "source": "金投网/迈科期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "能化商品日报-沥青震荡",
-      "summary": "光大期货能化商品日报对沥青给出震荡评级，市场由前期偏紧格局转向供应恢复与需求季节性下降博弈，12月排产回升、淡季需求压制现货反弹，绝对价格随原油宽幅波动。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849527250622/index.phtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "迈科期货",
-      "date": "2026-12-01",
-      "stance": "bullish",
-      "title": "沥青供需结构阶段好转 裂解短期偏强维持",
-      "summary": "东北去库明显，因焦化利润增加使部分低硫资源分流焦化；76家社库17.6万吨环比降2.6万吨，华东去库最明显。短期沥青供减需增、库存再度下降，供需结构阶段好转，对裂解存在支撑，裂解短期偏强维持。",
-      "url": "https://m.cngold.org/energy/xw10914630.html",
-      "source": "金投网/迈科期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "能化商品日报-沥青震荡",
-      "summary": "光大期货能化商品日报对沥青给出震荡评级，市场由前期偏紧格局转向供应恢复与需求季节性下降博弈，12月排产回升、淡季需求压制现货反弹，绝对价格随原油宽幅波动。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849527250622/index.phtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
-      "institution": "迈科期货",
-      "date": "2026-12-01",
-      "stance": "bullish",
-      "title": "沥青供需结构阶段好转 裂解短期偏强维持",
-      "summary": "东北去库明显，因焦化利润增加使部分低硫资源分流焦化；76家社库17.6万吨环比降2.6万吨，华东去库最明显。短期沥青供减需增、库存再度下降，供需结构阶段好转，对裂解存在支撑，裂解短期偏强维持。",
-      "url": "https://m.cngold.org/energy/xw10914630.html",
-      "source": "金投网/迈科期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "能化商品日报-沥青震荡",
-      "summary": "光大期货能化商品日报对沥青给出震荡评级，市场由前期偏紧格局转向供应恢复与需求季节性下降博弈，12月排产回升、淡季需求压制现货反弹，绝对价格随原油宽幅波动。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849527250622/index.phtml",
-      "source": "新浪财经/光大期货"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-12-01",
       "stance": "bullish",
@@ -1453,15 +1138,6 @@
       "source": "新浪财经"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-11-24",
-      "stance": "bearish",
-      "title": "沥青机构观点(交易可查)",
-      "summary": "终端需求步入淡季；炼厂供应增量有限，但若原油持续走低，炼厂利润改善后供应仍有持续空间；回落仍有持续可能。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
-      "source": "交易可查"
-    },
-    {
       "institution": "华泰期货",
       "date": "2026-11-19",
       "stance": "bearish",
@@ -1512,33 +1188,6 @@
       "stance": "neutral",
       "title": "石油沥青日报:终端需求逐步下滑 沥青市场氛围偏弱",
       "summary": "北方大规模降温、道路施工收尾,终端刚需走弱；地炼增量货源集中释放、炼厂累库。自身市场驱动偏弱,策略以震荡偏弱对待,关注BU逢高反套机会。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848398787571/index.phtml",
-      "source": "新浪财经/华泰期货"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-19",
-      "stance": "neutral",
-      "title": "石油沥青日报:终端需求逐步下滑 沥青市场氛围偏弱",
-      "summary": "北方大规模降温、道路施工收尾，终端刚需走弱；地炼增量货源集中释放、炼厂累库。截至11月12日炼厂库存39.5万吨较11月9日增5.9%。自身市场驱动偏弱，策略以震荡偏弱对待，关注BU逢高反套机会。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848398787571/index.phtml",
-      "source": "新浪财经/华泰期货"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-19",
-      "stance": "neutral",
-      "title": "石油沥青日报:终端需求逐步下滑 沥青市场氛围偏弱",
-      "summary": "北方大规模降温、道路施工收尾，终端刚需走弱；地炼增量货源集中释放、炼厂累库。截至11月12日炼厂库存39.5万吨较11月9日增5.9%。自身市场驱动偏弱，策略以震荡偏弱对待，关注BU逢高反套机会。",
-      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848398787571/index.phtml",
-      "source": "新浪财经/华泰期货"
-    },
-    {
-      "institution": "华泰期货",
-      "date": "2026-11-19",
-      "stance": "neutral",
-      "title": "石油沥青日报:终端需求逐步下滑 沥青市场氛围偏弱",
-      "summary": "北方大规模降温、道路施工收尾，终端刚需走弱；地炼增量货源集中释放、炼厂累库。截至11月12日炼厂库存39.5万吨较11月9日增5.9%。自身市场驱动偏弱，策略以震荡偏弱对待，关注BU逢高反套机会。",
       "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/848398787571/index.phtml",
       "source": "新浪财经/华泰期货"
     },
@@ -2839,168 +2488,6 @@
       "source": "同花顺期货通/光大期货"
     },
     {
-      "institution": "大越期货",
-      "date": "2026-11-17",
-      "stance": "bullish",
-      "title": "11月17日沥青最新观点汇总——大越期货:沥青2701在4332-4532区间震荡,短期偏多",
-      "summary": "成本端日度加工沥青利润433.48元/吨环比减少28%，原油走强支撑走强；社会库存25.9万吨环比减7.5%，厂内库存34.2万吨环比增3.01%，港口稀释沥青库存7万吨持平。主力持仓净多、多增，短期偏多。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/大越期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "11月17日沥青最新观点汇总——五矿期货:短期方向性策略无,波动性策略观望",
-      "summary": "沥青(BU)短期方向性策略无，波动性策略观望；隐含波动率维持在均值上方，持仓量PCR位于近一年38.37%水位，以观望对待。",
-      "url": "https://m.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺财经/五矿期货"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "11月17日沥青最新观点汇总——东海期货:价格大概率继续保持平台震荡格局",
-      "summary": "短期油价并未继续下行的基础上，沥青价格大概率继续保持平台震荡格局，成本端方向决定盘面弹性。",
-      "url": "https://m.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺财经/东海期货"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——方正中期期货:沥青走势偏弱,建议逢高空配",
-      "summary": "成本端油价区间震荡、中枢下移，需求进入消费淡季，原料端委内原油进口后期有提升预期，供需松动、走势紧跟油价，建议逢高空配。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/方正中期期货"
-    },
-    {
-      "institution": "海证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——海证期货:沥青价格振荡偏弱运行",
-      "summary": "山东炼厂及贸易商继续放量低价货源，华东个别炼厂沥青减产，需求逐步萎缩；山东下游采购意愿较差，成交重心进一步下移，价格振荡偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/海证期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——光大期货:预计沥青价格重心仍有一定回落压力",
-      "summary": "随着重质原料陆续到港，预计11月沥青实际产出高于排产；北方进入道路施工淡季，供需由偏紧转向宽松、现货重心持续下移。低库存及高成本支撑绝对价格，但需求走弱限制修复幅度。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/光大期货"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-17",
-      "stance": "bullish",
-      "title": "11月17日沥青最新观点汇总——大越期货:沥青2701在4332-4532区间震荡,短期偏多",
-      "summary": "成本端日度加工沥青利润433.48元/吨环比减少28%，原油走强支撑走强；社会库存25.9万吨环比减7.5%，厂内库存34.2万吨环比增3.01%，港口稀释沥青库存7万吨持平。主力持仓净多、多增，短期偏多。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/大越期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "11月17日沥青最新观点汇总——五矿期货:短期方向性策略无,波动性策略观望",
-      "summary": "沥青(BU)短期方向性策略无，波动性策略观望；隐含波动率维持在均值上方，持仓量PCR位于近一年38.37%水位，以观望对待。",
-      "url": "https://m.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺财经/五矿期货"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "11月17日沥青最新观点汇总——东海期货:价格大概率继续保持平台震荡格局",
-      "summary": "短期油价并未继续下行的基础上，沥青价格大概率继续保持平台震荡格局，成本端方向决定盘面弹性。",
-      "url": "https://m.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺财经/东海期货"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——方正中期期货:沥青走势偏弱,建议逢高空配",
-      "summary": "成本端油价区间震荡、中枢下移，需求进入消费淡季，原料端委内原油进口后期有提升预期，供需松动、走势紧跟油价，建议逢高空配。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/方正中期期货"
-    },
-    {
-      "institution": "海证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——海证期货:沥青价格振荡偏弱运行",
-      "summary": "山东炼厂及贸易商继续放量低价货源，华东个别炼厂沥青减产，需求逐步萎缩；山东下游采购意愿较差，成交重心进一步下移，价格振荡偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/海证期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——光大期货:预计沥青价格重心仍有一定回落压力",
-      "summary": "随着重质原料陆续到港，预计11月沥青实际产出高于排产；北方进入道路施工淡季，供需由偏紧转向宽松、现货重心持续下移。低库存及高成本支撑绝对价格，但需求走弱限制修复幅度。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/光大期货"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-17",
-      "stance": "bullish",
-      "title": "11月17日沥青最新观点汇总——大越期货:沥青2701在4332-4532区间震荡,短期偏多",
-      "summary": "成本端日度加工沥青利润433.48元/吨环比减少28%，原油走强支撑走强；社会库存25.9万吨环比减7.5%，厂内库存34.2万吨环比增3.01%，港口稀释沥青库存7万吨持平。主力持仓净多、多增，短期偏多。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/大越期货"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "11月17日沥青最新观点汇总——五矿期货:短期方向性策略无,波动性策略观望",
-      "summary": "沥青(BU)短期方向性策略无，波动性策略观望；隐含波动率维持在均值上方，持仓量PCR位于近一年38.37%水位，以观望对待。",
-      "url": "https://m.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺财经/五矿期货"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-11-17",
-      "stance": "neutral",
-      "title": "11月17日沥青最新观点汇总——东海期货:价格大概率继续保持平台震荡格局",
-      "summary": "短期油价并未继续下行的基础上，沥青价格大概率继续保持平台震荡格局，成本端方向决定盘面弹性。",
-      "url": "https://m.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺财经/东海期货"
-    },
-    {
-      "institution": "方正中期期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——方正中期期货:沥青走势偏弱,建议逢高空配",
-      "summary": "成本端油价区间震荡、中枢下移，需求进入消费淡季，原料端委内原油进口后期有提升预期，供需松动、走势紧跟油价，建议逢高空配。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/方正中期期货"
-    },
-    {
-      "institution": "海证期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——海证期货:沥青价格振荡偏弱运行",
-      "summary": "山东炼厂及贸易商继续放量低价货源，华东个别炼厂沥青减产，需求逐步萎缩；山东下游采购意愿较差，成交重心进一步下移，价格振荡偏弱运行。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/海证期货"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-11-17",
-      "stance": "bearish",
-      "title": "11月17日沥青最新观点汇总——光大期货:预计沥青价格重心仍有一定回落压力",
-      "summary": "随着重质原料陆续到港，预计11月沥青实际产出高于排产；北方进入道路施工淡季，供需由偏紧转向宽松、现货重心持续下移。低库存及高成本支撑绝对价格，但需求走弱限制修复幅度。",
-      "url": "https://goodsfu.10jqka.com.cn/20261117/c681902862.shtml",
-      "source": "同花顺期货通/光大期货"
-    },
-    {
       "institution": "国贸期货",
       "date": "2026-11-16",
       "stance": "bearish",
@@ -3069,60 +2556,6 @@
       "stance": "neutral",
       "title": "先锋期货2026-11-16策略会议纪要——沥青:主连大幅回落,建议观望",
       "summary": "沥青主连大幅回落,建议观望,下方关键支撑3950。利多为开工率仅27%、稀释沥青原料库存处历史极值、基差高达1400元/吨；利空为需求季节性衰减、冬储意愿偏弱。",
-      "url": "https://www.xfqh.cn/dt/317.59586.html",
-      "source": "先锋期货"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "沥青(BU):现货加速坍塌主导沥青补跌,供需边际转弱共振下行-261116",
-      "summary": "IEA将四季度全球油市由缺口修正为过剩约170万桶/日，定价主线切换至供应过剩；11月排产163.5万吨环比+3.7%，产量连续两周回升、开工率25.77%，厂库34.2万吨周增3.01%确认累库。趋势性做多逻辑瓦解，反弹高位仍是布空远月窗口，但集中补跌后追空性价比不佳。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6d01bb3b82f74a5ea61400b4eda189c3",
-      "source": "慧博投研资讯/国贸期货"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "先锋期货2026-11-16策略会议纪要——沥青:主连大幅回落,建议观望",
-      "summary": "沥青主连大幅回落，建议观望，下方关键支撑3950。利多为开工率仅27%、稀释沥青原料库存处历史极值、基差高达1400元/吨；利空为需求季节性衰减、冬储意愿偏弱。",
-      "url": "https://www.xfqh.cn/dt/317.59586.html",
-      "source": "先锋期货"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "沥青(BU):现货加速坍塌主导沥青补跌,供需边际转弱共振下行-261116",
-      "summary": "IEA将四季度全球油市由缺口修正为过剩约170万桶/日，定价主线切换至供应过剩；11月排产163.5万吨环比+3.7%，产量连续两周回升、开工率25.77%，厂库34.2万吨周增3.01%确认累库。趋势性做多逻辑瓦解，反弹高位仍是布空远月窗口，但集中补跌后追空性价比不佳。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6d01bb3b82f74a5ea61400b4eda189c3",
-      "source": "慧博投研资讯/国贸期货"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "先锋期货2026-11-16策略会议纪要——沥青:主连大幅回落,建议观望",
-      "summary": "沥青主连大幅回落，建议观望，下方关键支撑3950。利多为开工率仅27%、稀释沥青原料库存处历史极值、基差高达1400元/吨；利空为需求季节性衰减、冬储意愿偏弱。",
-      "url": "https://www.xfqh.cn/dt/317.59586.html",
-      "source": "先锋期货"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-16",
-      "stance": "bearish",
-      "title": "沥青(BU):现货加速坍塌主导沥青补跌,供需边际转弱共振下行-261116",
-      "summary": "IEA将四季度全球油市由缺口修正为过剩约170万桶/日，定价主线切换至供应过剩；11月排产163.5万吨环比+3.7%，产量连续两周回升、开工率25.77%，厂库34.2万吨周增3.01%确认累库。趋势性做多逻辑瓦解，反弹高位仍是布空远月窗口，但集中补跌后追空性价比不佳。",
-      "url": "https://m.hibor.com.cn/wap_detail.aspx?id=6d01bb3b82f74a5ea61400b4eda189c3",
-      "source": "慧博投研资讯/国贸期货"
-    },
-    {
-      "institution": "先锋期货",
-      "date": "2026-11-16",
-      "stance": "neutral",
-      "title": "先锋期货2026-11-16策略会议纪要——沥青:主连大幅回落,建议观望",
-      "summary": "沥青主连大幅回落，建议观望，下方关键支撑3950。利多为开工率仅27%、稀释沥青原料库存处历史极值、基差高达1400元/吨；利空为需求季节性衰减、冬储意愿偏弱。",
       "url": "https://www.xfqh.cn/dt/317.59586.html",
       "source": "先锋期货"
     },
@@ -3739,33 +3172,6 @@
       "source": "新浪财经/财信期货"
     },
     {
-      "institution": "财信期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "每日期货短评20261113——沥青:震荡",
-      "summary": "山东70#重交沥青5410元/吨环比-225，低价货源集中流入，需求预期走弱。厂库36.3万吨、社库37.8万吨同比仍大降，美伊局势为主要交易逻辑，成本支撑减弱，短期价格震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/roll/2026-11-13/doc-iniyqwtt0968794.shtml",
-      "source": "新浪财经/财信期货"
-    },
-    {
-      "institution": "财信期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "每日期货短评20261113——沥青:震荡",
-      "summary": "山东70#重交沥青5410元/吨环比-225，低价货源集中流入，需求预期走弱。厂库36.3万吨、社库37.8万吨同比仍大降，美伊局势为主要交易逻辑，成本支撑减弱，短期价格震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/roll/2026-11-13/doc-iniyqwtt0968794.shtml",
-      "source": "新浪财经/财信期货"
-    },
-    {
-      "institution": "财信期货",
-      "date": "2026-11-13",
-      "stance": "neutral",
-      "title": "每日期货短评20261113——沥青:震荡",
-      "summary": "山东70#重交沥青5410元/吨环比-225，低价货源集中流入，需求预期走弱。厂库36.3万吨、社库37.8万吨同比仍大降，美伊局势为主要交易逻辑，成本支撑减弱，短期价格震荡运行。",
-      "url": "https://finance.sina.com.cn/money/future/roll/2026-11-13/doc-iniyqwtt0968794.shtml",
-      "source": "新浪财经/财信期货"
-    },
-    {
       "institution": "广州期货",
       "date": "2026-11-13",
       "stance": "neutral",
@@ -4131,87 +3537,6 @@
       "stance": "bearish",
       "title": "沥青波动大,注意控制风险",
       "summary": "美国民主党控制参众两院后和谈预期升温,原油大跌、沥青原料支撑减弱,施工淡季估值偏高仍有压力,预计价格和基差偏弱震荡；美伊零星冲突使地缘仍有反复,谨慎参与。",
-      "url": "https://www.163.com/dy/article/LBHQAUHH05568W0A.html",
-      "source": "网易/市场资讯"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "沥青短期偏弱震荡,成本端是核心压制因素",
-      "summary": "截至11月4日沥青日度开工负荷率26.44%，低开工提供缓冲，但需求季节性走弱、高价负反馈仍在。油价坍塌式回落使成本支撑显著减弱，沥青反弹空间受限，短期偏弱震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185116.shtml",
-      "source": "新浪财经/市场资讯"
-    },
-    {
-      "institution": "迈科期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "沥青裂解不过度偏空对待",
-      "summary": "华南主营供应稳定带动厂库增加，山东消耗库存出货带动社库下降，总库存继续下降但幅度收窄。11月供增需减压制裂解，但低库存和紧供应提供支撑，裂解不过度偏空对待。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185116.shtml",
-      "source": "新浪财经/市场资讯"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "沥青波动大,注意控制风险",
-      "summary": "美国民主党控制参众两院后和谈预期升温，原油大跌、沥青原料支撑减弱，施工淡季估值偏高仍有压力，预计价格和基差偏弱震荡；美伊零星冲突使地缘仍有反复，谨慎参与。",
-      "url": "https://www.163.com/dy/article/LBHQAUHH05568W0A.html",
-      "source": "网易/市场资讯"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "沥青短期偏弱震荡,成本端是核心压制因素",
-      "summary": "截至11月4日沥青日度开工负荷率26.44%，低开工提供缓冲，但需求季节性走弱、高价负反馈仍在。油价坍塌式回落使成本支撑显著减弱，沥青反弹空间受限，短期偏弱震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185116.shtml",
-      "source": "新浪财经/市场资讯"
-    },
-    {
-      "institution": "迈科期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "沥青裂解不过度偏空对待",
-      "summary": "华南主营供应稳定带动厂库增加，山东消耗库存出货带动社库下降，总库存继续下降但幅度收窄。11月供增需减压制裂解，但低库存和紧供应提供支撑，裂解不过度偏空对待。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185116.shtml",
-      "source": "新浪财经/市场资讯"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "沥青波动大,注意控制风险",
-      "summary": "美国民主党控制参众两院后和谈预期升温，原油大跌、沥青原料支撑减弱，施工淡季估值偏高仍有压力，预计价格和基差偏弱震荡；美伊零星冲突使地缘仍有反复，谨慎参与。",
-      "url": "https://www.163.com/dy/article/LBHQAUHH05568W0A.html",
-      "source": "网易/市场资讯"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "沥青短期偏弱震荡,成本端是核心压制因素",
-      "summary": "截至11月4日沥青日度开工负荷率26.44%，低开工提供缓冲，但需求季节性走弱、高价负反馈仍在。油价坍塌式回落使成本支撑显著减弱，沥青反弹空间受限，短期偏弱震荡。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185116.shtml",
-      "source": "新浪财经/市场资讯"
-    },
-    {
-      "institution": "迈科期货",
-      "date": "2026-11-12",
-      "stance": "neutral",
-      "title": "沥青裂解不过度偏空对待",
-      "summary": "华南主营供应稳定带动厂库增加，山东消耗库存出货带动社库下降，总库存继续下降但幅度收窄。11月供增需减压制裂解，但低库存和紧供应提供支撑，裂解不过度偏空对待。",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-12/doc-iniynawz1185116.shtml",
-      "source": "新浪财经/市场资讯"
-    },
-    {
-      "institution": "冠通期货",
-      "date": "2026-11-12",
-      "stance": "bearish",
-      "title": "沥青波动大,注意控制风险",
-      "summary": "美国民主党控制参众两院后和谈预期升温，原油大跌、沥青原料支撑减弱，施工淡季估值偏高仍有压力，预计价格和基差偏弱震荡；美伊零星冲突使地缘仍有反复，谨慎参与。",
       "url": "https://www.163.com/dy/article/LBHQAUHH05568W0A.html",
       "source": "网易/市场资讯"
     },
@@ -5026,33 +4351,6 @@
       "source": "今日头条/永安期货"
     },
     {
-      "institution": "永安期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沥青:成本支撑减弱叠加需求淡季,BU震荡走弱",
-      "summary": "美伊局势缓和、原油大幅回落，成本支撑减弱；沥青库存仍处极低位、供给偏紧延续，但需求步入淡季、现货重心下行。绝对价格偏高、大幅升水，策略上轻仓做空01合约。",
-      "url": "https://www.toutiao.com/article/7706725327497740836",
-      "source": "今日头条/永安期货"
-    },
-    {
-      "institution": "永安期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沥青:成本支撑减弱叠加需求淡季,BU震荡走弱",
-      "summary": "美伊局势缓和、原油大幅回落，成本支撑减弱；沥青库存仍处极低位、供给偏紧延续，但需求步入淡季、现货重心下行。绝对价格偏高、大幅升水，策略上轻仓做空01合约。",
-      "url": "https://www.toutiao.com/article/7706725327497740836",
-      "source": "今日头条/永安期货"
-    },
-    {
-      "institution": "永安期货",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "沥青:成本支撑减弱叠加需求淡季,BU震荡走弱",
-      "summary": "美伊局势缓和、原油大幅回落，成本支撑减弱；沥青库存仍处极低位、供给偏紧延续，但需求步入淡季、现货重心下行。绝对价格偏高、大幅升水，策略上轻仓做空01合约。",
-      "url": "https://www.toutiao.com/article/7706725327497740836",
-      "source": "今日头条/永安期货"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-11-10",
       "stance": "bearish",
@@ -5266,33 +4564,6 @@
       "title": "沥青(BU):地缘溢价加速回吐,成本坍塌主导沥青补跌,供需边际转弱共振下行",
       "summary": "地缘溢价出清,WTI单日暴跌8.29%至88.12美元/桶；11月排产163.5万吨、开工24.5%,需求淡季、厂库去化放缓。低库存限制深跌但不构成做多理由,反弹高位布空远月。",
       "url": "https://m.hibor.com.cn/wap_detail.aspx?id=cdba11e80aabfdbc29fa99344b43b1c3",
-      "source": "慧博投研资讯/国贸期货"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沥青(BU):地缘溢价加速回吐,成本坍塌主导沥青补跌,供需边际转弱共振下行-261109",
-      "summary": "地缘溢价出清，WTI单日暴跌8.29%至88.12美元/桶；11月排产163.5万吨、开工24.5%，需求淡季、厂库去化放缓。低库存限制深跌但不构成做多理由，反弹高位布空远月。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=cdba11e80aabfdbc29fa99344b43b1c3",
-      "source": "慧博投研资讯/国贸期货"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沥青(BU):地缘溢价加速回吐,成本坍塌主导沥青补跌,供需边际转弱共振下行-261109",
-      "summary": "地缘溢价出清，WTI单日暴跌8.29%至88.12美元/桶；11月排产163.5万吨、开工24.5%，需求淡季、厂库去化放缓。低库存限制深跌但不构成做多理由，反弹高位布空远月。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=cdba11e80aabfdbc29fa99344b43b1c3",
-      "source": "慧博投研资讯/国贸期货"
-    },
-    {
-      "institution": "国贸期货",
-      "date": "2026-11-09",
-      "stance": "bearish",
-      "title": "沥青(BU):地缘溢价加速回吐,成本坍塌主导沥青补跌,供需边际转弱共振下行-261109",
-      "summary": "地缘溢价出清，WTI单日暴跌8.29%至88.12美元/桶；11月排产163.5万吨、开工24.5%，需求淡季、厂库去化放缓。低库存限制深跌但不构成做多理由，反弹高位布空远月。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=cdba11e80aabfdbc29fa99344b43b1c3",
       "source": "慧博投研资讯/国贸期货"
     },
     {
