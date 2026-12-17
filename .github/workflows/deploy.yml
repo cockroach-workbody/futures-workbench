@@ -16,6 +16,10 @@ name: 期货工作台早晚刷新 (GitHub Pages)
 # 云端 CI 每次是干净检出（data/ 不入库），opinion 会自动升级为完整主跑，详见 cloud_cron.py。
 #
 # 数据接口：新浪主连与分月合约日线、新浪三榜持仓排名、奇货可查机构观点、东方财富前20。
+# 全网机构观点（2026-12-17 扩大）：refresh_daily.py 3.65 步调 refresh_opinions_web.py，
+#   纯 HTTP 抓「奇货可查 + 曲合网按品种频道（36 品种、带日期/立场/机构名）」双源，
+#   按来源族群合并进入库补丁 _websearch_opinions.json（约 2500 条，含新浪/同花顺/慧博等 15+ 源），
+#   再由 3.7 步 apply_websearch_opinions.py 安全合并进各品种观点库——CI 干净检出也能自主扩大全网范围。
 # 历史累积：collect/raw_hist/ 与 collect/raw_capflow/ 缓存已纳入 git，每次跑完回写仓库。
 # 周末 / 刷新失败：refresh_daily.py 按设计跳过或抓取失败时本次不产出 dist，
 #   此时 build 输出 has_dist=false，deploy 步骤整体跳过，线上保留上一次成功版本。

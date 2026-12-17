@@ -154,7 +154,10 @@ def mode_data():
     WB_ALLOW_WEEKEND=1，透传 --allow-weekend。
     """
     args = ("--allow-weekend",) if os.environ.get("WB_ALLOW_WEEKEND") == "1" else ()
-    rc, _, _ = run("refresh_daily.py", *args)
+    # 完整交易所主跑本身约需 26min，叠加多源全网观点抓取后曾撞满 1800s 被 kill。
+    # 全网源已改为并发抓取（refresh_opinions_web.py），这里再放宽到 2400s 留波动余量；
+    # workflow 的 job timeout-minutes=45（2700s）仍高于此值，不会被 job 先杀掉。
+    rc, _, _ = run("refresh_daily.py", *args, timeout=2400)
     return rc == 0
 
 

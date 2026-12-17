@@ -34,6 +34,7 @@
 最佳努力：单品种/单源失败跳过、保留旧数据；全局不抛异常，由调用方（cloud_cron / CI）吞掉。
 """
 import argparse
+import concurrent.futures
 import datetime
 import json
 import os
@@ -189,10 +190,25 @@ def title_stance(title):
     return "neutral"
 
 
-def parse_quhe(html, variety, code, max_detail=6):
+def _quhe_detail_inst(url):
+    """抓单篇曲合文章详情，提取期货公司/机构名。返回机构名或「曲合网」占位。
+    抽出为独立函数以便外层并发调度（CI 里 41 品种 × 详情页串行会拖垮 1800s 超时）。"""
+    det, _ = fetch_html(url, retries=1, timeout=10)
+    if det:
+        body = re.sub(r"<script.*?</script>|<style.*?</style>", "", det, flags=re.S)
+        body = re.sub(r"<[^>]+>", " ", body)
+        firms = [f for f in FILM_RE.findall(body)
+                 if f not in ("期货公司", "农产品期货", "金属期货", "能源期货",
+                              "化工期货", "金融期货", "红枣期货", "原油期货")]
+        if firms:
+            return firms[0]
+    return "曲合网"
+
+
+def parse_quhe(html, variety, code, detail_insts=None):
     """从曲合网品种频道页抓文章。日期取自 URL 8 位数字，立场取自标题。
-    机构名：优先进前 max_detail 篇详情正文提取期货公司名（提升机构覆盖），
-    其余用「曲合网」占位（仍属真实来源，非编造机构）。"""
+    机构名：detail_insts 为外层并发预取的前 N 篇详情机构名列表（下标对应候选顺序）；
+    未提供时退化为「曲合网」占位（仍属真实来源，非编造机构）。"""
     if not html:
         return []
     seen_url = set()
@@ -212,21 +228,11 @@ def parse_quhe(html, variety, code, max_detail=6):
         cands.append({"title": title, "date": date, "url": url})
 
     out = []
+    detail_insts = detail_insts or []
     for i, c in enumerate(cands):
-        inst = "曲合网"
-        # 仅对前若干篇抓详情提取机构名，控制请求量
-        if i < max_detail:
-            det, _ = fetch_html(c["url"], retries=1, timeout=15)
-            if det:
-                body = re.sub(r"<script.*?</script>|<style.*?</style>", "", det, flags=re.S)
-                body = re.sub(r"<[^>]+>", " ", body)
-                firms = [f for f in FILM_RE.findall(body)
-                         if f not in ("期货公司", "农产品期货", "金属期货", "能源期货",
-                                      "化工期货", "金融期货", "红枣期货", "原油期货")]
-                if firms:
-                    inst = firms[0]
+        inst = detail_insts[i] if i < len(detail_insts) else "曲合网"
         out.append({
-            "institution": inst,
+            "institution": inst or "曲合网",
             "date": c["date"],
             "stance": title_stance(c["title"]),
             "title": c["title"][:120],
@@ -235,6 +241,12 @@ def parse_quhe(html, variety, code, max_detail=6):
             "source": SOURCE_QUHE,
         })
     return out
+
+
+# 每个品种预取详情正文的篇数（提取机构名用）。降到 4 篇 + 并发，显著压缩 CI 耗时。
+QUHE_DETAIL_N = 4
+# 全源抓取的最大并发线程数（奇货可查 + 曲合频道 + 详情）。源站为普通站点，8 线程足够温和。
+FETCH_WORKERS = 8
 
 
 def within_age(v, today):
@@ -295,8 +307,12 @@ def main():
     # 分片缓冲：{part: {code: [views]}}
     parts = {k: {} for k in PARTS}
     stats = []
-    for i, p in enumerate(products, 1):
+
+    def fetch_product(p):
+        """单品种多源抓取（在线程池中并发执行），返回 (code, fresh_views, log_lines)。
+        fetch_html 每次新建 Request、无共享状态，可安全并发；主线程统一写 parts 避免竞态。"""
         code = p["code"]
+        lines = []
         code_views = []
         # --- 源 1：奇货可查 ---
         if args.source in ("qhkch", "all"):
@@ -304,24 +320,44 @@ def main():
             url = QHKCH_VIEWPOINT.format(urllib.parse.quote(variety))
             html, err = fetch_html(url)
             if err or not html:
-                log(f"[{i}/{len(products)}] {code} qhkch 失败: {err}")
+                lines.append(f"{code} qhkch 失败: {err}")
             else:
                 items = [v for v in parse_qhkch(html, variety) if within_age(v, today)]
                 code_views.extend(items)
-                log(f"[{i}/{len(products)}] {code} qhkch {len(items)} 条")
+                lines.append(f"{code} qhkch {len(items)} 条")
         # --- 源 2：曲合网按品种频道 ---
         if args.source in ("quhe", "all") and code in QUHE_SLUG:
             channel = QUHE_CHANNEL.format(QUHE_SLUG[code])
             html, err = fetch_html(channel)
             if err or not html:
-                log(f"[{i}/{len(products)}] {code} 曲合网 失败/无频道: {err}")
+                lines.append(f"{code} 曲合网 失败/无频道: {err}")
             else:
-                items = [v for v in parse_quhe(html, p["name"], code) if within_age(v, today)]
+                # 并发预取前 N 篇详情的机构名（原串行 6 篇/品种 × 41 品种是超时主因）
+                art_urls = []
+                for m in QUHE_ART_RE.finditer(html or ""):
+                    href = m.group("href")
+                    u = href if href.startswith("http") else ("https://www.quheqihuo.com" + href)
+                    if u not in art_urls:
+                        art_urls.append(u)
+                    if len(art_urls) >= QUHE_DETAIL_N:
+                        break
+                detail_insts = []
+                if art_urls:
+                    with concurrent.futures.ThreadPoolExecutor(max_workers=QUHE_DETAIL_N) as dex:
+                        detail_insts = list(dex.map(_quhe_detail_inst, art_urls))
+                items = [v for v in parse_quhe(html, p["name"], code, detail_insts)
+                         if within_age(v, today)]
                 code_views.extend(items)
-                log(f"[{i}/{len(products)}] {code} 曲合网 {len(items)} 条")
-        fresh = dedupe(code_views)
-        part = part_for(p)
-        parts[part][code] = fresh
+                lines.append(f"{code} 曲合网 {len(items)} 条")
+        return code, dedupe(code_views), lines
+
+    # 品种级并发：把 41 品种的频道请求从串行压到 FETCH_WORKERS 并发
+    with concurrent.futures.ThreadPoolExecutor(max_workers=FETCH_WORKERS) as ex:
+        results = list(ex.map(fetch_product, products))
+    for (code, fresh, lines), p in zip(results, products):
+        for ln in lines:
+            log(ln)
+        parts[part_for(p)][code] = fresh
         stats.append((code, len(fresh), ""))
 
     ok = sum(1 for _, n, _ in stats if n > 0)
