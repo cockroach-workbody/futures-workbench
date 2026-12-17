@@ -78,9 +78,10 @@ jobs:
     # 按触发来源分级去重（2026-12-17 重构，取代旧的"当天同模式只跑一次"）：
     #   ① push 一律跳过且不占名额：build 跑完会 git push 回写历史缓存，若放行会
     #      自己触发自己无限循环；批量 API 提交观点文件也会产生几十个 push run。
-    #   ② dispatch 仅与"当天同模式 dispatch 成功"去重：只认 workflow_dispatch，
-    #      push run 一律不算数。这样早上的 push 附带 data 不会挤掉晚上 18:13 的
-    #      准点 data；Cloudflare 与 WorkBuddy 本机兜底撞车时仍只跑一次。
+    #   ② dispatch 用"滑动时间窗口"去重：只统计最近 30 分钟内成功的同模式 dispatch。
+    #      窗口只防多源撞车（Cloudflare 与 WorkBuddy 同一时刻各发一次），不按"当天"
+    #      算——因此早上的 data 补跑不会挤掉晚上 18:13 的正点 data，早晚两次独立刷新
+    #      都能执行。push run 一律不算数。
     runs-on: ubuntu-latest
     outputs:
       skip: ${{ steps.check.outputs.skip }}
@@ -120,12 +121,13 @@ jobs:
                   f.write("skip=true\n")
               sys.exit(0)
 
-          # 规则二：dispatch 按"当天同模式是否已有 dispatch 成功"去重。
-          #   只认 workflow_dispatch 的 run，push run 一律不算数。
-          tz8 = timezone(timedelta(hours=8))
-          since = datetime.now(tz8).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
+          # 规则二：dispatch 用"滑动时间窗口"去重——只统计最近 30 分钟内成功的同模式
+          #   dispatch。窗口只防多源同一时刻撞车，不按"当天"算，因此早上的 data 补跑
+          #   不会挤掉晚上 18:13 的正点 data。push run 一律不算数。
+          WINDOW_MIN = 30
+          since = datetime.now(timezone.utc) - timedelta(minutes=WINDOW_MIN)
           since_s = since.strftime("%Y-%m-%dT%H:%M:%SZ")
-          print(f"查询起点(UTC)={since_s}")
+          print(f"去重窗口(UTC)=近 {WINDOW_MIN} 分钟，起点={since_s}")
 
           url = (f"https://api.github.com/repos/{repo}/actions/runs"
                  f"?per_page=100&status=completed&created=%3E%3D{since_s}")
@@ -152,16 +154,16 @@ jobs:
                   hits.append((r["id"], r.get("created_at"), title))
           skip = "true" if hits else "false"
           if hits:
-              print("当天已成功的同模式 dispatch run:", hits[:3])
+              print(f"近 {WINDOW_MIN} 分钟内已成功的同模式 dispatch run:", hits[:3])
           else:
-              print("当天无同模式 dispatch 成功 run，继续执行")
+              print(f"近 {WINDOW_MIN} 分钟内无同模式 dispatch 成功 run，继续执行")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"skip={skip}\n")
           PY
 
       - name: 跳过标记
         if: steps.check.outputs.skip == 'true'
-        run: echo "::notice::本次 [${{ steps.check.outputs.mode }}] 跳过（push 事件不占名额，或当天同模式 dispatch 已成功）"
+        run: echo "::notice::本次 [${{ steps.check.outputs.mode }}] 跳过（push 事件不占名额，或近 30 分钟内同模式 dispatch 已成功）"
 
   build:
     needs: dedup
