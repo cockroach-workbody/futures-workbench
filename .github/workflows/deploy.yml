@@ -75,19 +75,24 @@ concurrency:
 
 jobs:
   dedup:
-    # 当天同模式已成功刷新则跳过本次，防止重复跑：
-    #   ① 内置 cron 迟到与外部 dispatch 撞车  ② 批量 API 提交触发的几十个 push run
+    # 按触发来源分级去重（2026-12-17 重构，取代旧的"当天同模式只跑一次"）：
+    #   ① push 一律跳过且不占名额：build 跑完会 git push 回写历史缓存，若放行会
+    #      自己触发自己无限循环；批量 API 提交观点文件也会产生几十个 push run。
+    #   ② dispatch 仅与"当天同模式 dispatch 成功"去重：只认 workflow_dispatch，
+    #      push run 一律不算数。这样早上的 push 附带 data 不会挤掉晚上 18:13 的
+    #      准点 data；Cloudflare 与 WorkBuddy 本机兜底撞车时仍只跑一次。
     runs-on: ubuntu-latest
     outputs:
       skip: ${{ steps.check.outputs.skip }}
       mode: ${{ steps.check.outputs.mode }}
     steps:
-      - name: 查询当天已成功的同模式 run
+      - name: 按来源判定是否跳过
         id: check
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           RUN_ID: ${{ github.run_id }}
+          EVENT_NAME: ${{ github.event_name }}
           EVENT_SCHEDULE: ${{ github.event.schedule }}
           INPUT_MODE: ${{ inputs.mode }}
         run: |
@@ -95,6 +100,7 @@ jobs:
           import json, os, sys, urllib.request, urllib.error
           from datetime import datetime, timezone, timedelta
 
+          event  = (os.environ.get("EVENT_NAME") or "").strip()
           inp    = (os.environ.get("INPUT_MODE") or "").strip()
           sched  = (os.environ.get("EVENT_SCHEDULE") or "").strip()
           rid    = os.environ["RUN_ID"]
@@ -105,9 +111,17 @@ jobs:
           mode = inp or ("opinion" if sched in OPINION_CRONS else "data")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"mode={mode}\n")
-          print(f"本次模式={mode}  当前run={rid}")
+          print(f"本次模式={mode}  事件={event}  当前run={rid}")
 
-          # 北京时间当天 00:00 的 UTC 时刻（GitHub API 用 UTC）
+          # 规则一：push 一律跳过，且不算"当天已完成"。
+          if event == "push":
+              print("push 事件：跳过本次，且不占当天刷新名额")
+              with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                  f.write("skip=true\n")
+              sys.exit(0)
+
+          # 规则二：dispatch 按"当天同模式是否已有 dispatch 成功"去重。
+          #   只认 workflow_dispatch 的 run，push run 一律不算数。
           tz8 = timezone(timedelta(hours=8))
           since = datetime.now(tz8).replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
           since_s = since.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -131,21 +145,23 @@ jobs:
           for r in data.get("workflow_runs", []):
               if str(r.get("id")) == rid or r.get("conclusion") != "success":
                   continue
+              if r.get("event") != "workflow_dispatch":
+                  continue
               title = r.get("display_title") or r.get("name") or ""
               if f"[{mode}]" in title:
                   hits.append((r["id"], r.get("created_at"), title))
           skip = "true" if hits else "false"
           if hits:
-              print("当天已成功的同模式 run:", hits[:3])
+              print("当天已成功的同模式 dispatch run:", hits[:3])
           else:
-              print("当天无同模式成功 run，继续执行")
+              print("当天无同模式 dispatch 成功 run，继续执行")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"skip={skip}\n")
           PY
 
       - name: 跳过标记
         if: steps.check.outputs.skip == 'true'
-        run: echo "::notice::当天 [$mode] 已成功刷新，本次跳过（外部定时/内置 cron/push 重复触发）"
+        run: echo "::notice::本次 [${{ steps.check.outputs.mode }}] 跳过（push 事件不占名额，或当天同模式 dispatch 已成功）"
 
   build:
     needs: dedup
