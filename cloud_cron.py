@@ -166,28 +166,35 @@ def _has_dist():
     return bool(glob.glob(os.path.join(BASE, "dist", "*.html")))
 
 
-def _has_snapshot():
-    """是否存在本地快照 data/<板块>/<CODE>/<日期>.json。
+def _has_kline_bundle():
+    """是否存在入库的主连 K线产物 collect/<CODE>_daily.json。
 
-    data/ 不纳入 git（.gitignore），GitHub Actions 每次是干净检出、该目录为空；
-    常驻服务器 / 本机跑过一轮后则会保留。用于 opinion 模式判断能否轻量重建。
+    2026-12-18 早晚解耦：K线产物已解禁入库（.gitignore），由前一晚 18:13 的
+    data 主跑回写。云端干净检出若拿到 K线，opinion 即可纯离线重建页面，
+    无需联网抓 K线/持仓/资金——这是"早晨只抓观点"的关键判据。
     """
+    files = [p for p in glob.glob(os.path.join(COLLECT_DIR, "*_daily.json"))
+             if not os.path.basename(p).startswith("rb0_")]
+    return len(files) >= 30
+
+
+def _has_snapshot():
+    """兼容旧调用：本地 data/ 快照是否存在（非入库，仅本机/常驻服务器有）。"""
     return bool(glob.glob(os.path.join(BASE, "data", "*", "*", "*.json")))
 
 
 def mode_opinion():
-    """机构观点轻量重建（不重抓K线）：qhkch 直抓 + 动态门户观点合并 + 重建。
+    """机构观点轻量重建（只抓观点，不联网抓K线/持仓/资金）。
 
-    云端 CI 每次全新 checkout 且 data/ 不入库，若只做轻量重建会产出空快照、
-    让 GitHub Pages 变成空白页。故无快照时自动降级为一次完整数据主跑，
-    mode_data() 内部已含 build_web.py，直接返回避免重复重建。
-    本地 / 常驻服务器有 data/ 时仍保持原来的轻量行为（约 1 分钟）。
+    2026-12-18 早晚彻底解耦：
+    - 08:17 opinion：抓观点（qhkch + 曲合全网 + 门户补丁合并），然后用入库的
+      K线/持仓/资金缓存纯离线重建 dist。全程不抓 K线、持仓、资金。
+    - 18:13 data：唯一联网抓 K线/持仓/资金的时点，并把产物回写入库。
+    判据从「data/ 快照是否存在」改为「入库 K线产物是否存在」——云端干净检出
+    拿到 K线即走轻量路径。仅当连 K线产物都缺失（异常）才兜底降级为完整主跑。
     """
-    if not _has_snapshot():
-        log("[opinion] 未发现本地快照（云端干净检出），自动升级为完整数据主跑")
-        # 2026-12-08 解耦：08:17 的 opinion 走完整主跑只是为了重建 data/ 快照，
-        # 此时源站逐月日线尚未发布，绝不能联网抓当日日线（会把全月份合计抓成断崖）。
-        # 逐月日线采集只在盘后 data 主跑（18:13）做；这里只读入库缓存重建。
+    if not _has_kline_bundle():
+        log("[opinion] 未发现入库K线产物（异常缺库），兜底升级为完整数据主跑")
         _prev_offline = os.environ.get("WB_CAPFLOW_OFFLINE")
         os.environ["WB_CAPFLOW_OFFLINE"] = "1"
         try:
@@ -198,8 +205,6 @@ def mode_opinion():
             else:
                 os.environ["WB_CAPFLOW_OFFLINE"] = _prev_offline
         if ok and not _has_dist():
-            # 周末主跑会按设计跳过（refresh_daily.py 返回 0），此时没有新产物。
-            # 明确记一句，避免日志看起来「刷新成功」却让 Pages 步骤扑空。
             log("[opinion] 本次未产出 dist（周末跳过刷新），Pages 将复用仓库内最新快照")
         return ok
     # 1) qhkch 每日直抓（最佳努力）

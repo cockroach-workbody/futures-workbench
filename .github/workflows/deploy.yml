@@ -6,14 +6,16 @@ name: 期货工作台早晚刷新 (GitHub Pages)
 # 避免 13MB 单文件整包下载完成前一直显示「加载中…」。
 #
 # 触发时间表（北京时间 UTC+8，由 Cloudflare Worker 云端 cron 准点 POST dispatch）：
-#   每日   08:17 → opinion：机构观点 / 情绪刷新
-#   工作日 18:13 → data   ：交易所直抓数据主跑（K线/前20/仓单/全月份资金/L4打分）
+#   每日   08:17 → opinion：只抓机构观点 / 情绪，用入库K线缓存离线重建（不抓K线/持仓/资金）
+#   工作日 18:13 → data   ：交易所直抓数据主跑（K线/前20/仓单/全月份资金/L4打分），并回写产物入库
+# 早晚彻底解耦（2026-12-18）：K线产物 collect/*_daily.json 已解禁入库，由 18:13 data 主跑回写；
+#   08:17 opinion 干净检出后直接用入库K线离线重建，全程不联网抓行情，两者互不打扰。
 # ⚠ 触发精准度说明（2026-12-16 更新）：
 #   GitHub 内置 schedule 曾是主触发，但实测在高负载下会错乱派发：观点提前到凌晨 02:49、
 #   数据提前到 15:32 抢跑，反而令准点的外部 dispatch 被 dedup 判定重复而跳过。
 #   现 schedule 已全部停用，改由 Cloudflare Worker（云端 cron，不受本机状态影响）
 #   准时 dispatch + WorkBuddy 本机自动化兜底。若两者都异常，可在 Actions 页面手动补跑。
-# 云端 CI 每次是干净检出（data/ 不入库），opinion 会自动升级为完整主跑，详见 cloud_cron.py。
+# 云端 CI 是干净检出（data/ 不入库但 K线产物已入库），opinion 用入库K线离线重建，详见 cloud_cron.py。
 #
 # 数据接口：新浪主连与分月合约日线、新浪三榜持仓排名、奇货可查机构观点、东方财富前20。
 # 全网机构观点（2026-12-17 扩大）：refresh_daily.py 3.65 步调 refresh_opinions_web.py，

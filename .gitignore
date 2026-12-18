@@ -2,7 +2,10 @@
 data/
 web/
 dist/
-collect/*_daily.json
+# 2026-12-18 解禁：主连 K线产物 collect/*_daily.json 必须入库。
+# 早晚解耦后，08:17 opinion 在云端干净检出时不再联网抓 K线，而是直接用
+# 昨晚 18:13 data 主跑回写入库的 K线产物离线重建。若继续排除，云端无 K线，
+# opinion 只能降级为完整主跑（重新抓 K线/持仓/资金），违背"早晚互不打扰"。
 collect/neodata_*.json
 collect/warehouse_*.json
 # collect/opinions_*.json 已解禁入库（2026-12-02）：本机长期累积观点库是情绪总量的数据源，
