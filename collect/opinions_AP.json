@@ -4,6 +4,15 @@
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货频道 / 中信期货 / 交易可查 / 叩富问财 / 同花顺期货通 / 同花顺财经 / 慧博投研资讯 / 新华财经 / 新浪财经 / 曲合网 / 网易财经 / 金十数据 / 金十期货 + 多源保留",
   "views": [
     {
+      "institution": "中泰期货",
+      "date": "2026-12-18",
+      "stance": "neutral",
+      "intensity": "中等",
+      "title": "苹果机构观点(奇货可查)",
+      "summary": "部分产区出库价走弱，市场销售偏慢，期货价格震荡运行；新季苹果进入出库期，出库价格较入库期回落，走货节奏偏慢，库内货源实质性消化尚未启动；消费端延续疲软，电商、销区批发市场、出口订单走货不快；客商入库量少于果农自储量，去库压力向果农端集中；柑橘等应季鲜果集中上市形成替代。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C"
+    },
+    {
       "institution": "格林大华",
       "date": "2026-12-18",
       "stance": "neutral",
@@ -13,219 +22,75 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8B%B9%E6%9E%9C"
     },
     {
-      "institution": "格林大华",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "双旦临近，苹果现货交易未见明显起色，客商主要以挑选价格较低的货源进行采购；中高价货源需求偏弱，行情承压，局部地区价格出现下滑；苹果期货05合约短期缺乏明确驱动，预计延续震荡运行。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "格林大华",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "双旦临近，苹果现货交易未见明显起色，客商主要以挑选价格较低的货源进行采购；中高价货源需求偏弱，行情承压，局部地区价格出现下滑；苹果期货05合约短期缺乏明确驱动，预计延续震荡运行。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "格林大华",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "双旦临近，苹果现货交易未见明显起色，客商主要以挑选价格较低的货源进行采购；中高价货源需求偏弱，行情承压，局部地区价格出现下滑；苹果期货05合约短期缺乏明确驱动，预计延续震荡运行。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "格林大华",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "双旦临近，苹果现货交易未见明显起色，客商主要以挑选价格较低的货源进行采购；中高价货源需求偏弱，行情承压，局部地区价格出现下滑；苹果期货05合约短期缺乏明确驱动，预计延续震荡运行。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "intensity": "中等",
-      "title": "苹果机构观点(奇货可查)",
-      "summary": "部分产区出库价走弱，市场销售偏慢；消费端延续疲软，电商、销区批发、出口订单走货不快；柑橘等应季鲜果集中上市，价格低、供应量大，对苹果形成替代。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C"
-    },
-    {
       "institution": "广发期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "intensity": "中等",
+      "date": "2026-12-18",
+      "stance": "neutral",
+      "intensity": "弱",
       "title": "苹果机构观点(奇货可查)",
-      "summary": "冷库库存处于近五年高位，同比明显抬升；果农自储占比较高，后续出库压力较大；周度去库节奏偏慢，销区走货平淡；柑橘等鲜果集中上市分流消费，操作上建议空单持有。",
+      "summary": "全国苹果冷库库存处于近五年高位；出库节奏显著慢于往年同期，供给压力持续；客商挑拣低价货源，部分果农让价成交；柑橘等应季鲜果冲击，销区走货偏弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "苹果机构观点(奇货可查)",
-      "summary": "冷库库存总量偏高，周度去库节奏偏慢；销区终端需求整体平淡，现货走货难有明显起色；柑橘等鲜果分流消费；前期交割品偏紧预期逐步消化，市场重回高库存主线定价；元旦备货或带来阶段性脉冲，但难以扭转基本面偏弱格局。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C"
-    },
-    {
       "institution": "南华期货",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "stance": "bearish",
       "intensity": "中等",
       "title": "苹果机构观点(奇货可查)",
-      "summary": "冷库库存创五年高位，周去库近乎停滞；销区到车回落，柑橘梨低价分流，元旦备货尚未放量；远月增仓下行，高库存主线定价。",
+      "summary": "移仓换月完成、定价转向远月，近强远弱格局延续；冷库库存同比偏高，各产区出库速度偏缓，需求偏弱；维持弱势寻底判断，远月AP2705下方4681元支撑、上方4823元压力；仓单与车板预报偏低、可交割优果紧缺提供结构性支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "intensity": "弱",
+      "title": "苹果机构观点(奇货可查)",
+      "summary": "冷库库存总量偏高，周度去库偏慢；销区终端需求平淡，客商谨慎采购，柑橘等鲜果分流；产区优质果坚挺但普通货源成交偏弱，高库存主线定价；元旦备货仅带来阶段性脉冲。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C"
+    },
+    {
       "institution": "中泰期货",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "stance": "neutral",
       "title": "苹果机构观点(交易可查)",
-      "summary": "部分产区出库价走弱，市场销售偏慢；消费端延续疲软，电商、销区批发、出口订单走货不快；柑橘等应季鲜果集中上市，价格低、供应量大，对苹果形成替代。",
+      "summary": "部分产区出库价走弱，市场销售偏慢，期货价格震荡运行；新季苹果进入出库期，出库价格较入库期回落，走货节奏偏慢，库内货源实质性消化尚未启动；消费端延续疲软，电商、销区批发市场、出口订单走货不快；客商入库量少于果农自储量，去库压力向果农端集中；柑橘等应季鲜果集中上市形成替代。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存处于近五年高位，同比明显抬升；果农自储占比较高，后续出库压力较大；周度去库节奏偏慢，销区走货平淡；柑橘等鲜果集中上市分流消费，操作上建议空单持有。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存总量偏高，周度去库节奏偏慢；销区终端需求整体平淡，现货走货难有明显起色；柑橘等鲜果分流消费；前期交割品偏紧预期逐步消化，市场重回高库存主线定价；元旦备货或带来阶段性脉冲，但难以扭转基本面偏弱格局。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存创五年高位，周去库近乎停滞；销区到车回落，柑橘梨低价分流，元旦备货尚未放量；远月增仓下行，高库存主线定价。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-17",
+      "institution": "格林大华",
+      "date": "2026-12-18",
       "stance": "neutral",
       "title": "苹果机构观点(交易可查)",
-      "summary": "部分产区出库价走弱，市场销售偏慢；消费端延续疲软，电商、销区批发、出口订单走货不快；柑橘等应季鲜果集中上市，价格低、供应量大，对苹果形成替代。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
+      "summary": "双旦临近，苹果现货交易未见明显起色，客商主要以挑选价格较低的货源进行采购；中高价货源需求偏弱，行情承压，局部地区价格出现下滑；苹果期货05合约短期缺乏明确驱动，预计延续震荡运行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8B%B9%E6%9E%9C",
       "source": "交易可查"
     },
     {
       "institution": "广发期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存处于近五年高位，同比明显抬升；果农自储占比较高，后续出库压力较大；周度去库节奏偏慢，销区走货平淡；柑橘等鲜果集中上市分流消费，操作上建议空单持有。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存总量偏高，周度去库节奏偏慢；销区终端需求整体平淡，现货走货难有明显起色；柑橘等鲜果分流消费；前期交割品偏紧预期逐步消化，市场重回高库存主线定价；元旦备货或带来阶段性脉冲，但难以扭转基本面偏弱格局。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存创五年高位，周去库近乎停滞；销区到车回落，柑橘梨低价分流，元旦备货尚未放量；远月增仓下行，高库存主线定价。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "stance": "neutral",
       "title": "苹果机构观点(交易可查)",
-      "summary": "部分产区出库价走弱，市场销售偏慢；消费端延续疲软，电商、销区批发、出口订单走货不快；柑橘等应季鲜果集中上市，价格低、供应量大，对苹果形成替代。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存处于近五年高位，同比明显抬升；果农自储占比较高，后续出库压力较大；周度去库节奏偏慢，销区走货平淡；柑橘等鲜果集中上市分流消费，操作上建议空单持有。",
+      "summary": "全国苹果冷库库存处于近五年高位；出库节奏显著慢于往年同期，供给压力持续；客商挑拣低价货源，部分果农让价成交；柑橘等应季鲜果冲击，销区走货偏弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存总量偏高，周度去库节奏偏慢；销区终端需求整体平淡，现货走货难有明显起色；柑橘等鲜果分流消费；前期交割品偏紧预期逐步消化，市场重回高库存主线定价；元旦备货或带来阶段性脉冲，但难以扭转基本面偏弱格局。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
       "institution": "南华期货",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "stance": "bearish",
       "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存创五年高位，周去库近乎停滞；销区到车回落，柑橘梨低价分流，元旦备货尚未放量；远月增仓下行，高库存主线定价。",
+      "summary": "移仓换月完成、定价转向远月，近强远弱格局延续；冷库库存同比偏高，各产区出库速度偏缓，需求偏弱；维持弱势寻底判断，远月AP2705下方4681元支撑、上方4823元压力；仓单与车板预报偏低、可交割优果紧缺提供结构性支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
       "source": "交易可查"
     },
     {
-      "institution": "中泰期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "部分产区出库价走弱，市场销售偏慢；消费端延续疲软，电商、销区批发、出口订单走货不快；柑橘等应季鲜果集中上市，价格低、供应量大，对苹果形成替代。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存处于近五年高位，同比明显抬升；果农自储占比较高，后续出库压力较大；周度去库节奏偏慢，销区走货平淡；柑橘等鲜果集中上市分流消费，操作上建议空单持有。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
       "institution": "长江期货",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "stance": "bearish",
       "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存总量偏高，周度去库节奏偏慢；销区终端需求整体平淡，现货走货难有明显起色；柑橘等鲜果分流消费；前期交割品偏紧预期逐步消化，市场重回高库存主线定价；元旦备货或带来阶段性脉冲，但难以扭转基本面偏弱格局。",
+      "summary": "冷库库存总量偏高，周度去库偏慢；销区终端需求平淡，客商谨慎采购，柑橘等鲜果分流；产区优质果坚挺但普通货源成交偏弱，高库存主线定价；元旦备货仅带来阶段性脉冲。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "苹果机构观点(交易可查)",
-      "summary": "冷库库存创五年高位，周去库近乎停滞；销区到车回落，柑橘梨低价分流，元旦备货尚未放量；远月增仓下行，高库存主线定价。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
       "source": "交易可查"
     },
     {
@@ -281,6 +146,24 @@
       "summary": "低价区旬邑、彬县走货相对顺畅，洛川、静宁高价区果农抗价、有价无市，三级果与膜袋货成为成交主力。地面货零星收尾，客商以发自存货、快进快出为主，主动囤货意愿不强。钢联口径华南三大批发市场日到车50-60辆、环比减少，销区走货偏缓。周一放量下挫、远月领跌，去库拐点修复被证伪，盘面重回高库存总量定价，弱势寻底延续。",
       "url": "https://www.quheqihuo.com/news/202612084506186.html",
       "source": "曲合网"
+    },
+    {
+      "institution": "混沌天成期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "6000关口失守 苹果减仓下行：远月大幅反弹后再考虑逢高空",
+      "summary": "产地陆续出库、库存量较大、基本面偏弱，近月交割成本较高，远月大幅反弹后再考虑逢高空，近期关注交割和市场走货情况。",
+      "url": "https://futures.eastmoney.com/a/202612043947514850.html",
+      "source": "东方财富期货频道"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "6000关口失守 苹果减仓下行：缩量减仓跌破6000，弱势未改",
+      "summary": "交割博弈情绪退潮后盘面重回库存定价，弱势未改；下方5900元一线短线支撑、上方6100元压力，核心变量是西部降价能否向核心产区传导以及12月中下旬元旦备货能否放量。",
+      "url": "https://futures.eastmoney.com/a/202612043947514850.html",
+      "source": "东方财富期货频道"
     },
     {
       "institution": "混沌天成期货",
@@ -1534,6 +1417,24 @@
       "source": "中信期货"
     },
     {
+      "institution": "东方财富期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "title": "红枣：产地收购价格走弱 盘面继续探底（苹果部分）",
+      "summary": "苹果西部库内交易一般、走货不快，山东地面交易基本结束、库内交易陆续开始；现货入库基本结束、库存量较大、基本面偏弱，近月交割成本较高，远月大幅反弹后再考虑逢高空，近期关注交割和市场走货。",
+      "url": "https://futures.eastmoney.com/a/202612023944934344.html",
+      "source": "东方财富期货频道"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "今日棉纺果蔬要闻：苹果盘面多空博弈，可交割好货形成支撑",
+      "summary": "苹果主力低开震荡偏强；冷库入库收尾、库存压力仍存，销区应季鲜果分流、走货偏慢，优劣货源价差拉大；可交割好货形成一定支撑但需求未明显回暖，短期区间震荡，跟踪产区出库与节前备货。",
+      "url": "https://www.citicf.com/e-futures/content/000508/827284",
+      "source": "中信期货"
+    },
+    {
       "institution": "华泰期货",
       "date": "2026-12-02",
       "stance": "neutral",
@@ -1658,6 +1559,15 @@
       "summary": "主力放量增仓下行收5656元/吨、跌7.45%领跌商品，空头加仓主导；Mysteel库存989.63万吨同比增216万吨、卓创1018.3万吨。高估修复到位、套保卖出意愿下降，期价跌势或有所收敛但高库存压力未消。",
       "url": "https://m.10jqka.com.cn/20261120/c682042722.shtml",
       "source": "同花顺财经"
+    },
+    {
+      "institution": "一德期货",
+      "date": "2026-11-19",
+      "stance": "bearish",
+      "title": "现货弱势果农入库多 05合约偏空对待",
+      "summary": "盘面大跌，今年整体现货弱势、果农入库多，上方空间有限；近月受成本影响陷入震荡、正套结束，单边对05合约偏空对待。",
+      "url": "https://xnews.jin10.com/webapp/details.html?data_type=0&id=235517&type=news",
+      "source": "金十数据"
     },
     {
       "institution": "一德期货",
@@ -3235,6 +3145,24 @@
       "source": "网易财经"
     },
     {
+      "institution": "格林大华期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "苹果保持偏空思路 反弹新建空单",
+      "summary": "西部产区冷库交易零星、走货偏慢，现货缺乏明确指引，市场暂无集中拿货热情；维持偏弱震荡思路，保持偏空，主力合约反弹新建空单轻仓持有。",
+      "url": "https://www.163.com/dy/article/LBIEBE7405568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-11-12",
+      "stance": "bearish",
+      "title": "近月受仓单影响偏强 远期存有较大压力",
+      "summary": "2026年产季产量抬升、优果率改善，供给宽松是核心主线；终端消费修复有限、替代鲜果分流，盘面仅存阶段性脉冲机会，近月受仓单影响偏强，远期依然有较大压力。",
+      "url": "https://www.163.com/dy/article/LBIEBE7405568W0A.html",
+      "source": "网易财经"
+    },
+    {
       "institution": "混沌天成研究",
       "date": "2026-11-11",
       "stance": "neutral",
@@ -3339,6 +3267,15 @@
       "stance": "bearish",
       "title": "【研报观点】11月10日苹果最新观点汇总",
       "summary": "期价整体维持低位区间预期，前期上涨为情绪修复非反转，增产高库存未变、收购价下移削弱成本支撑；建议关注反弹做空机会，支撑5300-5400、压力6500-6600。",
+      "url": "https://licai.cofool.com/user/guide_view_3528850.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "方正中期期货",
+      "date": "2026-11-10",
+      "stance": "bearish",
+      "title": "期价维持低位区间预期 关注反弹做空机会",
+      "summary": "前期低位上涨是悲观情绪释放后的修复性反弹而非基本面反转；增产与高库存格局未变、收购价下移削弱成本支撑。建议关注反弹做空，支撑5300-5400、压力6500-6600。",
       "url": "https://licai.cofool.com/user/guide_view_3528850.html",
       "source": "叩富问财"
     },
@@ -3788,6 +3725,15 @@
       "date": "2026-11-09",
       "stance": "neutral",
       "title": "苹果单日暴涨后 定价在总量宽松与交割品偏紧间寻找均衡",
+      "summary": "11月6日暴涨是入库数据分歧触发空头踩踏叠加交割品结构性修复，而非增产与高库存格局逆转；库存总量大概率上修至950-980万吨，数据收敛前更可能宽幅震荡而非单边趋势。",
+      "url": "https://www.citicsf.com/e-futures/content/000508/826682",
+      "source": "中信期货"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-11-09",
+      "stance": "neutral",
+      "title": "定价在总量宽松与交割品偏紧间寻找均衡",
       "summary": "11月6日暴涨是入库数据分歧触发空头踩踏叠加交割品结构性修复，而非增产与高库存格局逆转；库存总量大概率上修至950-980万吨，数据收敛前更可能宽幅震荡而非单边趋势。",
       "url": "https://www.citicsf.com/e-futures/content/000508/826682",
       "source": "中信期货"
