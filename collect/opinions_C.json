@@ -1,7 +1,7 @@
 {
   "code": "C",
   "as_of": "2026-12-18",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富 / 中国饲料工业信息网 / 交易可查 / 同花顺 / 同花顺期货通 / 同花顺财经 / 微信公众号 / 慧博投研 / 慧博投研资讯 / 新浪财经 / 曲合网 / 瑞达期货 / 迈博汇金 / 迈科期货 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富 / 中国饲料工业信息网 / 交易可查 / 同花顺 / 同花顺期货通 / 同花顺财经 / 微信公众号 / 慧博投研 / 慧博投研资讯 / 新浪财经 / 瑞达期货 / 迈博汇金 / 迈科期货 + 多源保留",
   "views": [
     {
       "institution": "格林大华",
@@ -20,6 +20,60 @@
       "title": "玉米机构观点(奇货可查)",
       "summary": "新粮丰产，基层售粮进度仅约25%，潜在卖压较大；替代谷物库存高企，供应整体宽松；生猪养殖亏损，饲料企业补库意愿不足；深加工成品累库、加工利润收窄，下游需求疲软；政策端暂无明显托市信号，策略上以逢高偏空为主。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-18",
+      "stance": "bullish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "年底前东北地区季节性卖压后移，现货震荡磨底为主；玉米市场上有供给与库存压制、下有政策托底，中期或维持区间运行；建议等待新粮卖压集中释放后玉米期货盘面超跌后的波段低多机会。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "新粮丰产，基层售粮进度仅约25%，潜在卖压较大；替代谷物库存高企，供应整体宽松；生猪养殖亏损，饲料企业补库意愿不足；深加工成品累库、加工利润收窄，下游需求疲软；政策端暂无明显托市信号，策略上以逢高偏空为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-18",
+      "stance": "bullish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "年底前东北地区季节性卖压后移，现货震荡磨底为主；玉米市场上有供给与库存压制、下有政策托底，中期或维持区间运行；建议等待新粮卖压集中释放后玉米期货盘面超跌后的波段低多机会。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "新粮丰产，基层售粮进度仅约25%，潜在卖压较大；替代谷物库存高企，供应整体宽松；生猪养殖亏损，饲料企业补库意愿不足；深加工成品累库、加工利润收窄，下游需求疲软；政策端暂无明显托市信号，策略上以逢高偏空为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-18",
+      "stance": "bullish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "年底前东北地区季节性卖压后移，现货震荡磨底为主；玉米市场上有供给与库存压制、下有政策托底，中期或维持区间运行；建议等待新粮卖压集中释放后玉米期货盘面超跌后的波段低多机会。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "新粮丰产，基层售粮进度仅约25%，潜在卖压较大；替代谷物库存高企，供应整体宽松；生猪养殖亏损，饲料企业补库意愿不足；深加工成品累库、加工利润收窄，下游需求疲软；政策端暂无明显托市信号，策略上以逢高偏空为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
     },
     {
       "institution": "格林大华",
@@ -130,49 +184,139 @@
       "source": "交易可查"
     },
     {
-      "institution": "曲合网",
+      "institution": "光大期货",
       "date": "2026-12-17",
       "stance": "bullish",
-      "title": "12月17日期市收评：甲醇、聚乙烯、PTA 、对二甲苯主力等收涨停板",
-      "summary": "12月17日期市收评：甲醇、聚乙烯、PTA 、对二甲苯主力等收涨停板",
-      "url": "https://www.quheqihuo.com/news/202612174508224.html",
-      "source": "曲合网"
+      "title": "玉米机构观点(交易可查)",
+      "summary": "中储粮增储收购传言对市场带来上行动力；华北深加工到货量低位，企业小幅提价锁定粮源；基层惜售情绪未瓦解；但东北盘面强现货弱，贸易商建库谨慎，期价仍在震荡寻底，涨跌均缺持续性。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
     },
     {
-      "institution": "曲合网",
+      "institution": "长江期货",
       "date": "2026-12-17",
       "stance": "neutral",
-      "title": "上期所：关于瓦楞原纸期货合约上市挂牌基准价的通知",
-      "summary": "上期所：关于瓦楞原纸期货合约上市挂牌基准价的通知",
-      "url": "https://www.quheqihuo.com/news/202612174508222.html",
-      "source": "曲合网"
+      "title": "玉米机构观点(交易可查)",
+      "summary": "前期玉米售粮进度偏慢，卖压后延，12月中旬至元旦集中上量窗口逼近，后续新作有上量增加预期；全国大面积降温、雨雪天气减少玉米上量，政策端中储粮轮换收购持续、增储收购适时启动，托底信号明确；深加工开机率上升但加工利润亏损、成品累库限制涨幅；生猪养殖亏损企业随采随用，南北港库存高位；26/27年度国内玉米供需结余364万吨，供应较上年度转向宽松，价格中枢缺乏持续上行动力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
     },
     {
-      "institution": "曲合网",
+      "institution": "广发期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "东北稳中偏弱，华北平稳，南方销区偏弱；售粮节奏和政策落地是核心变量；饲料企业库存充足，仅刚需提货；多空交织，行情难有趋势性走强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "东北售粮进度偏慢，港口库存去化与仓单下降形成支撑；深加工企业库存高位累积；美西进口完税利润回升，进口替代压力边际增强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
       "date": "2026-12-17",
       "stance": "bearish",
-      "title": "苯乙烯期价冲上9050 空头进场近万手",
-      "summary": "苯乙烯期价冲上9050 空头进场近万手",
-      "url": "https://www.quheqihuo.com/news/202612174508219.html",
-      "source": "曲合网"
+      "title": "玉米机构观点(交易可查)",
+      "summary": "基层销售进度偏慢，卖压继续后移，增加春节前现货压力；港口库存环比小幅去化但同比仍处高位，库存压力减轻有限；深加工库存重新累积，承接有限，预计卖压兑现后仍以弱势磨底为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
     },
     {
-      "institution": "玉米期货",
-      "date": "2026-12-15",
+      "institution": "光大期货",
+      "date": "2026-12-17",
+      "stance": "bullish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "中储粮增储收购传言对市场带来上行动力；华北深加工到货量低位，企业小幅提价锁定粮源；基层惜售情绪未瓦解；但东北盘面强现货弱，贸易商建库谨慎，期价仍在震荡寻底，涨跌均缺持续性。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-17",
       "stance": "neutral",
-      "title": "玉米：基本面多空交织 盘面暂未看到强驱动",
-      "summary": "玉米：基本面多空交织 盘面暂未看到强驱动",
-      "url": "https://www.quheqihuo.com/news/202612154507459.html",
-      "source": "曲合网"
+      "title": "玉米机构观点(交易可查)",
+      "summary": "前期玉米售粮进度偏慢，卖压后延，12月中旬至元旦集中上量窗口逼近，后续新作有上量增加预期；全国大面积降温、雨雪天气减少玉米上量，政策端中储粮轮换收购持续、增储收购适时启动，托底信号明确；深加工开机率上升但加工利润亏损、成品累库限制涨幅；生猪养殖亏损企业随采随用，南北港库存高位；26/27年度国内玉米供需结余364万吨，供应较上年度转向宽松，价格中枢缺乏持续上行动力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
     },
     {
-      "institution": "玉米期货",
-      "date": "2026-12-09",
+      "institution": "广发期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "东北稳中偏弱，华北平稳，南方销区偏弱；售粮节奏和政策落地是核心变量；饲料企业库存充足，仅刚需提货；多空交织，行情难有趋势性走强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "东北售粮进度偏慢，港口库存去化与仓单下降形成支撑；深加工企业库存高位累积；美西进口完税利润回升，进口替代压力边际增强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-17",
       "stance": "bearish",
-      "title": "玉米：现货压力高企 盘面低位窄幅震荡",
-      "summary": "玉米：现货压力高企 盘面低位窄幅震荡",
-      "url": "https://www.quheqihuo.com/news/202612094506411.html",
-      "source": "曲合网"
+      "title": "玉米机构观点(交易可查)",
+      "summary": "基层销售进度偏慢，卖压继续后移，增加春节前现货压力；港口库存环比小幅去化但同比仍处高位，库存压力减轻有限；深加工库存重新累积，承接有限，预计卖压兑现后仍以弱势磨底为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-17",
+      "stance": "bullish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "中储粮增储收购传言对市场带来上行动力；华北深加工到货量低位，企业小幅提价锁定粮源；基层惜售情绪未瓦解；但东北盘面强现货弱，贸易商建库谨慎，期价仍在震荡寻底，涨跌均缺持续性。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "前期玉米售粮进度偏慢，卖压后延，12月中旬至元旦集中上量窗口逼近，后续新作有上量增加预期；全国大面积降温、雨雪天气减少玉米上量，政策端中储粮轮换收购持续、增储收购适时启动，托底信号明确；深加工开机率上升但加工利润亏损、成品累库限制涨幅；生猪养殖亏损企业随采随用，南北港库存高位；26/27年度国内玉米供需结余364万吨，供应较上年度转向宽松，价格中枢缺乏持续上行动力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "东北稳中偏弱，华北平稳，南方销区偏弱；售粮节奏和政策落地是核心变量；饲料企业库存充足，仅刚需提货；多空交织，行情难有趋势性走强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "东北售粮进度偏慢，港口库存去化与仓单下降形成支撑；深加工企业库存高位累积；美西进口完税利润回升，进口替代压力边际增强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-17",
+      "stance": "bearish",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "基层销售进度偏慢，卖压继续后移，增加春节前现货压力；港口库存环比小幅去化但同比仍处高位，库存压力减轻有限；深加工库存重新累积，承接有限，预计卖压兑现后仍以弱势磨底为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
     },
     {
       "institution": "华泰期货",
@@ -182,6 +326,33 @@
       "title": "玉米机构观点(奇货可查)",
       "summary": "新季玉米集中上市，市场可流通粮源增加，整体供需格局逐步转向宽松；本年度国内玉米继续增产、进口维持低位，新季上市后北方四港和深加工企业库存快速累积，供应压力在四季度体现；需求端缺乏有力向上驱动，深加工企业压价收购，淀粉加工利润转负、开机率回落、产品库存同比大幅增加，采购增量有限；饲料端受养殖亏损压制，企业维持随用随采，小麦、糙米等替代谷物库存充裕，对玉米形成上方压制；下方存在种植成本抬升、政策收储托底以及成本线附近基层惜售等支撑，价格呈现上有顶、下有底区间震荡格局。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-12-05",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "新季玉米集中上市，市场可流通粮源增加，整体供需格局逐步转向宽松；本年度国内玉米继续增产、进口维持低位，新季上市后北方四港和深加工企业库存快速累积，供应压力在四季度体现；需求端缺乏有力向上驱动，深加工企业压价收购，淀粉加工利润转负、开机率回落、产品库存同比大幅增加，采购增量有限；饲料端受养殖亏损压制，企业维持随用随采，小麦、糙米等替代谷物库存充裕，对玉米形成上方压制；下方存在种植成本抬升、政策收储托底以及成本线附近基层惜售等支撑，价格呈现上有顶、下有底区间震荡格局。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-12-05",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "新季玉米集中上市，市场可流通粮源增加，整体供需格局逐步转向宽松；本年度国内玉米继续增产、进口维持低位，新季上市后北方四港和深加工企业库存快速累积，供应压力在四季度体现；需求端缺乏有力向上驱动，深加工企业压价收购，淀粉加工利润转负、开机率回落、产品库存同比大幅增加，采购增量有限；饲料端受养殖亏损压制，企业维持随用随采，小麦、糙米等替代谷物库存充裕，对玉米形成上方压制；下方存在种植成本抬升、政策收储托底以及成本线附近基层惜售等支撑，价格呈现上有顶、下有底区间震荡格局。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "华泰期货",
+      "date": "2026-12-05",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "新季玉米集中上市，市场可流通粮源增加，整体供需格局逐步转向宽松；本年度国内玉米继续增产、进口维持低位，新季上市后北方四港和深加工企业库存快速累积，供应压力在四季度体现；需求端缺乏有力向上驱动，深加工企业压价收购，淀粉加工利润转负、开机率回落、产品库存同比大幅增加，采购增量有限；饲料端受养殖亏损压制，企业维持随用随采，小麦、糙米等替代谷物库存充裕，对玉米形成上方压制；下方存在种植成本抬升、政策收储托底以及成本线附近基层惜售等支撑，价格呈现上有顶、下有底区间震荡格局。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
     },
     {
       "institution": "华泰期货",
@@ -227,6 +398,87 @@
       "summary": "玉米：短期偏弱震荡，关注2180支撑位表现。",
       "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849692592047/index.phtml",
       "source": "新浪财经"
+    },
+    {
+      "institution": "中州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "中州期货期市早报：北港现货继续稳定，玉米期货价格继续震荡",
+      "summary": "截至12月2日锦州港新粮主流价格维持2150元/吨、报价稳定，南通区域2270元/吨、南方港口2280-2310元/吨稳定，华北深加工主流2200-2240元/吨、报价下跌。10月进口玉米到港49万吨、高粱78万吨、大麦143万吨；9月全国工业饲料产量3205万吨、环比增2.6%、同比增2.2%。市场研判：现货报价维持稳定、东北农户卖粮节奏偏慢，短期建议继续观望为主。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjgzODMzNQ==&mid=2247507281&idx=1&sn=1e19d548e252f7c51e09bf191be9f8f9&chksm=e9870825d8e01e2f02504a0676374aed15d483a6d188799dbca2e9e76d913bbabaafa08e0f39#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要：玉米供需宽松格局未变，盘面维持低位震荡",
+      "summary": "整体而言，国内玉米市场供需宽松格局未变。盘面来看，玉米整体维持低位震荡。玉米淀粉方面，北方新季玉米持续供应充裕、淀粉企业生产积极性较好、供应端相对宽松，需求暂无明显增量、走货不快，截至12月2日全国淀粉企业库存139.8万吨、周增0.70万吨、同比增32.64%。",
+      "url": "https://www.rdqh.com/content/show/61/206566",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "广州期货早间策略：玉米维持中性观点，暂以观望为宜",
+      "summary": "玉米现货表现分化，华北稳中有涨、北港持稳、东北产区与南方销区稳中偏弱，期价震荡偏强、各合约小幅收涨。当前近月期价与南方港口折算到北港价格大致持平，高于进口到港成本、低于小麦和陈稻折算价及产区现货价；南方港口库存历史同期高位，外盘带动进口成本下滑，农户销售进度偏慢，市场担忧后期余粮压力、销区或倒逼产区降价。需重点留意农户惜售心理、贸易商库存心态和中下游库存变动。我们维持中性观点，建议暂以观望为宜。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTgxNzQwNA==&mid=2649290579&idx=2&sn=2ded588cd08b99c7390c681732732b2f&chksm=beb6a960ba8ff901569be4e8e14e0a9c676f0fb8e3f8066118206b5ef74c6a359e17479bf450#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "中州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "中州期货期市早报：北港现货继续稳定，玉米期货价格继续震荡",
+      "summary": "截至12月2日锦州港新粮主流价格维持2150元/吨、报价稳定，南通区域2270元/吨、南方港口2280-2310元/吨稳定，华北深加工主流2200-2240元/吨、报价下跌。10月进口玉米到港49万吨、高粱78万吨、大麦143万吨；9月全国工业饲料产量3205万吨、环比增2.6%、同比增2.2%。市场研判：现货报价维持稳定、东北农户卖粮节奏偏慢，短期建议继续观望为主。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjgzODMzNQ==&mid=2247507281&idx=1&sn=1e19d548e252f7c51e09bf191be9f8f9&chksm=e9870825d8e01e2f02504a0676374aed15d483a6d188799dbca2e9e76d913bbabaafa08e0f39#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要：玉米供需宽松格局未变，盘面维持低位震荡",
+      "summary": "整体而言，国内玉米市场供需宽松格局未变。盘面来看，玉米整体维持低位震荡。玉米淀粉方面，北方新季玉米持续供应充裕、淀粉企业生产积极性较好、供应端相对宽松，需求暂无明显增量、走货不快，截至12月2日全国淀粉企业库存139.8万吨、周增0.70万吨、同比增32.64%。",
+      "url": "https://www.rdqh.com/content/show/61/206566",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "广州期货早间策略：玉米维持中性观点，暂以观望为宜",
+      "summary": "玉米现货表现分化，华北稳中有涨、北港持稳、东北产区与南方销区稳中偏弱，期价震荡偏强、各合约小幅收涨。当前近月期价与南方港口折算到北港价格大致持平，高于进口到港成本、低于小麦和陈稻折算价及产区现货价；南方港口库存历史同期高位，外盘带动进口成本下滑，农户销售进度偏慢，市场担忧后期余粮压力、销区或倒逼产区降价。需重点留意农户惜售心理、贸易商库存心态和中下游库存变动。我们维持中性观点，建议暂以观望为宜。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTgxNzQwNA==&mid=2649290579&idx=2&sn=2ded588cd08b99c7390c681732732b2f&chksm=beb6a960ba8ff901569be4e8e14e0a9c676f0fb8e3f8066118206b5ef74c6a359e17479bf450#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "中州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "中州期货期市早报：北港现货继续稳定，玉米期货价格继续震荡",
+      "summary": "截至12月2日锦州港新粮主流价格维持2150元/吨、报价稳定，南通区域2270元/吨、南方港口2280-2310元/吨稳定，华北深加工主流2200-2240元/吨、报价下跌。10月进口玉米到港49万吨、高粱78万吨、大麦143万吨；9月全国工业饲料产量3205万吨、环比增2.6%、同比增2.2%。市场研判：现货报价维持稳定、东北农户卖粮节奏偏慢，短期建议继续观望为主。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjgzODMzNQ==&mid=2247507281&idx=1&sn=1e19d548e252f7c51e09bf191be9f8f9&chksm=e9870825d8e01e2f02504a0676374aed15d483a6d188799dbca2e9e76d913bbabaafa08e0f39#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要：玉米供需宽松格局未变，盘面维持低位震荡",
+      "summary": "整体而言，国内玉米市场供需宽松格局未变。盘面来看，玉米整体维持低位震荡。玉米淀粉方面，北方新季玉米持续供应充裕、淀粉企业生产积极性较好、供应端相对宽松，需求暂无明显增量、走货不快，截至12月2日全国淀粉企业库存139.8万吨、周增0.70万吨、同比增32.64%。",
+      "url": "https://www.rdqh.com/content/show/61/206566",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "广州期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "广州期货早间策略：玉米维持中性观点，暂以观望为宜",
+      "summary": "玉米现货表现分化，华北稳中有涨、北港持稳、东北产区与南方销区稳中偏弱，期价震荡偏强、各合约小幅收涨。当前近月期价与南方港口折算到北港价格大致持平，高于进口到港成本、低于小麦和陈稻折算价及产区现货价；南方港口库存历史同期高位，外盘带动进口成本下滑，农户销售进度偏慢，市场担忧后期余粮压力、销区或倒逼产区降价。需重点留意农户惜售心理、贸易商库存心态和中下游库存变动。我们维持中性观点，建议暂以观望为宜。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTgxNzQwNA==&mid=2649290579&idx=2&sn=2ded588cd08b99c7390c681732732b2f&chksm=beb6a960ba8ff901569be4e8e14e0a9c676f0fb8e3f8066118206b5ef74c6a359e17479bf450#rd",
+      "source": "微信公众号"
     },
     {
       "institution": "中州期货",
@@ -1570,6 +1822,60 @@
       "source": "东方财富"
     },
     {
+      "institution": "迈科期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "2026.12.2早评精要",
+      "summary": "玉米：低温天气利于新粮存储，基层售粮进度同比偏慢显现惜售情绪，供应压力后移；全国13省份售粮进度24%、同比减少6%；需求端持续偏弱，深加工利润缩水、饲料企业按需补库。低位震荡。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38676",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "国投期货：玉米新季惜售卖压后移，中长期05/07合约持续看多",
+      "summary": "今年新季玉米惜售，全国售粮进度20%、5年均值25.2%，差距较大、卖压后移；近期玉米价格下跌使小麦玉米价差扩大至245元/吨，小麦基本无法饲用替代。中储粮加量收购带来较强底部信号、“政策底”初现，种植成本强支撑仍在，主力01继续下跌空间有限，短期底部震荡。中长期来看，未来大连玉米05/07合约持续看多。",
+      "url": "https://futures.eastmoney.com/a/202612023945081652.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "2026.12.2早评精要",
+      "summary": "玉米：低温天气利于新粮存储，基层售粮进度同比偏慢显现惜售情绪，供应压力后移；全国13省份售粮进度24%、同比减少6%；需求端持续偏弱，深加工利润缩水、饲料企业按需补库。低位震荡。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38676",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "国投期货：玉米新季惜售卖压后移，中长期05/07合约持续看多",
+      "summary": "今年新季玉米惜售，全国售粮进度20%、5年均值25.2%，差距较大、卖压后移；近期玉米价格下跌使小麦玉米价差扩大至245元/吨，小麦基本无法饲用替代。中储粮加量收购带来较强底部信号、“政策底”初现，种植成本强支撑仍在，主力01继续下跌空间有限，短期底部震荡。中长期来看，未来大连玉米05/07合约持续看多。",
+      "url": "https://futures.eastmoney.com/a/202612023945081652.html",
+      "source": "东方财富"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "2026.12.2早评精要",
+      "summary": "玉米：低温天气利于新粮存储，基层售粮进度同比偏慢显现惜售情绪，供应压力后移；全国13省份售粮进度24%、同比减少6%；需求端持续偏弱，深加工利润缩水、饲料企业按需补库。低位震荡。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38676",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "国投期货",
+      "date": "2026-12-02",
+      "stance": "bullish",
+      "title": "国投期货：玉米新季惜售卖压后移，中长期05/07合约持续看多",
+      "summary": "今年新季玉米惜售，全国售粮进度20%、5年均值25.2%，差距较大、卖压后移；近期玉米价格下跌使小麦玉米价差扩大至245元/吨，小麦基本无法饲用替代。中储粮加量收购带来较强底部信号、“政策底”初现，种植成本强支撑仍在，主力01继续下跌空间有限，短期底部震荡。中长期来看，未来大连玉米05/07合约持续看多。",
+      "url": "https://futures.eastmoney.com/a/202612023945081652.html",
+      "source": "东方财富"
+    },
+    {
       "institution": "建信期货",
       "date": "2026-12-02",
       "stance": "neutral",
@@ -1606,13 +1912,31 @@
       "source": "迈博汇金"
     },
     {
-      "institution": "玉米期货",
-      "date": "2026-12-02",
+      "institution": "迈科期货",
+      "date": "2026-12-01",
       "stance": "neutral",
-      "title": "玉米：库存历史高位 盘面缺乏有效驱动",
-      "summary": "玉米：库存历史高位 盘面缺乏有效驱动",
-      "url": "https://www.quheqihuo.com/news/202612024505106.html",
-      "source": "曲合网"
+      "title": "2026.12.1早评精要",
+      "summary": "玉米：基层售粮偏慢、惜售情绪显现，供应压力后移；港口库存环比增加、外运缓慢，需求端偏弱，深加工利润缩水，饲料企业按需补库，平均库存26.37天。低位震荡。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38662",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "2026.12.1早评精要",
+      "summary": "玉米：基层售粮偏慢、惜售情绪显现，供应压力后移；港口库存环比增加、外运缓慢，需求端偏弱，深加工利润缩水，饲料企业按需补库，平均库存26.37天。低位震荡。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38662",
+      "source": "迈科期货"
+    },
+    {
+      "institution": "迈科期货",
+      "date": "2026-12-01",
+      "stance": "neutral",
+      "title": "2026.12.1早评精要",
+      "summary": "玉米：基层售粮偏慢、惜售情绪显现，供应压力后移；港口库存环比增加、外运缓慢，需求端偏弱，深加工利润缩水，饲料企业按需补库，平均库存26.37天。低位震荡。",
+      "url": "https://www.mkqh.com/front/serviceinfo/38662",
+      "source": "迈科期货"
     },
     {
       "institution": "迈科期货",
@@ -1885,24 +2209,6 @@
       "source": "新浪财经"
     },
     {
-      "institution": "玉米期货",
-      "date": "2026-11-25",
-      "stance": "neutral",
-      "title": "玉米：卖压仍存现货调整 盘面缺乏有效驱动",
-      "summary": "玉米：卖压仍存现货调整 盘面缺乏有效驱动",
-      "url": "https://www.quheqihuo.com/news/202611254503796.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "曲合网",
-      "date": "2026-11-23",
-      "stance": "neutral",
-      "title": "11月23日玉米走势分析：接近2141元前低，下方空间还有多少？",
-      "summary": "11月23日玉米走势分析：接近2141元前低，下方空间还有多少？",
-      "url": "https://www.quheqihuo.com/news/202611234503526.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "长安期货",
       "date": "2026-11-20",
       "stance": "neutral",
@@ -1919,24 +2225,6 @@
       "summary": "玉米2701日K线震荡，日内区间2170-2190，操作建议偏空短差。",
       "url": "http://mp.weixin.qq.com/s?__biz=MzA3OTE1OTAzNQ==&mid=2651622812&idx=1&sn=7136cfc8f121a742ec1280ce37f2f0ee",
       "source": "微信公众号"
-    },
-    {
-      "institution": "曲合网",
-      "date": "2026-11-18",
-      "stance": "bullish",
-      "title": "玉米反弹收涨 持仓却砍掉近5万手",
-      "summary": "玉米反弹收涨 持仓却砍掉近5万手",
-      "url": "https://www.quheqihuo.com/news/202611184502727.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "曲合网",
-      "date": "2026-11-18",
-      "stance": "neutral",
-      "title": "玉米：现货跌势放缓 盘面谨慎看待",
-      "summary": "玉米：现货跌势放缓 盘面谨慎看待",
-      "url": "https://www.quheqihuo.com/news/202611184502486.html",
-      "source": "曲合网"
     },
     {
       "institution": "光大期货",
@@ -2108,6 +2396,114 @@
       "summary": "上有供给与库存压制、下有政策托底，2701合约压力2230至2250验证、支撑2150至2170，关注卖压集中释放后超跌波段低多机会。",
       "url": "https://licai.cofool.com/user/guide_view_3532677.html",
       "source": "叩富问财"
+    },
+    {
+      "institution": "格林大华期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "玉米市场周报·2026年第46周：格林大华关注低多机会",
+      "summary": "上量压力仍存，玉米关注低多机会。主力C2701自10/19低点2183元累计反弹约44元，周四盘中2238元刷新一个半月新高；北方售粮偏慢、上冻惜售支撑，关注低多布局机会。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "玉米市场周报·2026年第46周：五矿期货关注1-5月差",
+      "summary": "短期玉米具备阶段性偏强运行基础，重点关注1-5月差与下游补库兑现；1-5月差走强（远月贴水收窄＝现货走强预期升温信号）。现货升水结构下产业套保盘成为天然卖方，是压制反弹高度的机制性因素。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "秣宝网",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "玉米市场周报·2026年第46周：秣宝网区间思路",
+      "summary": "C2701以区间思路操作，2180以下逐步布局多单、2260以上止盈离场。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "同花顺短评",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "玉米市场周报·2026年第46周：同花顺短评定性底部震荡",
+      "summary": "底部震荡、反弹受高库存压制；盘面特征为偏强震荡、重心稳步上移，但上方2230-2240一线套保盘压力显现，趋势性单边行情尚未形成。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "格林大华期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "玉米市场周报·2026年第46周：格林大华关注低多机会",
+      "summary": "上量压力仍存，玉米关注低多机会。主力C2701自10/19低点2183元累计反弹约44元，周四盘中2238元刷新一个半月新高；北方售粮偏慢、上冻惜售支撑，关注低多布局机会。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "玉米市场周报·2026年第46周：五矿期货关注1-5月差",
+      "summary": "短期玉米具备阶段性偏强运行基础，重点关注1-5月差与下游补库兑现；1-5月差走强（远月贴水收窄＝现货走强预期升温信号）。现货升水结构下产业套保盘成为天然卖方，是压制反弹高度的机制性因素。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "秣宝网",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "玉米市场周报·2026年第46周：秣宝网区间思路",
+      "summary": "C2701以区间思路操作，2180以下逐步布局多单、2260以上止盈离场。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "同花顺短评",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "玉米市场周报·2026年第46周：同花顺短评定性底部震荡",
+      "summary": "底部震荡、反弹受高库存压制；盘面特征为偏强震荡、重心稳步上移，但上方2230-2240一线套保盘压力显现，趋势性单边行情尚未形成。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "格林大华期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "玉米市场周报·2026年第46周：格林大华关注低多机会",
+      "summary": "上量压力仍存，玉米关注低多机会。主力C2701自10/19低点2183元累计反弹约44元，周四盘中2238元刷新一个半月新高；北方售粮偏慢、上冻惜售支撑，关注低多布局机会。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-11-13",
+      "stance": "bullish",
+      "title": "玉米市场周报·2026年第46周：五矿期货关注1-5月差",
+      "summary": "短期玉米具备阶段性偏强运行基础，重点关注1-5月差与下游补库兑现；1-5月差走强（远月贴水收窄＝现货走强预期升温信号）。现货升水结构下产业套保盘成为天然卖方，是压制反弹高度的机制性因素。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "秣宝网",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "玉米市场周报·2026年第46周：秣宝网区间思路",
+      "summary": "C2701以区间思路操作，2180以下逐步布局多单、2260以上止盈离场。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
+    },
+    {
+      "institution": "同花顺短评",
+      "date": "2026-11-13",
+      "stance": "neutral",
+      "title": "玉米市场周报·2026年第46周：同花顺短评定性底部震荡",
+      "summary": "底部震荡、反弹受高库存压制；盘面特征为偏强震荡、重心稳步上移，但上方2230-2240一线套保盘压力显现，趋势性单边行情尚未形成。",
+      "url": "http://www.chinafeed.com.cn/siliaoyuanliao/show-121968.html",
+      "source": "中国饲料工业信息网"
     },
     {
       "institution": "格林大华期货",
@@ -3856,15 +4252,6 @@
       "source": "慧博投研资讯"
     },
     {
-      "institution": "曲合网",
-      "date": "2026-11-11",
-      "stance": "bearish",
-      "title": "玉米：市场担忧供应压力后移 盘面承压下行",
-      "summary": "玉米：市场担忧供应压力后移 盘面承压下行",
-      "url": "https://www.quheqihuo.com/news/202611114501233.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "方正中期期货",
       "date": "2026-11-10",
       "stance": "neutral",
@@ -3962,15 +4349,6 @@
       "summary": "玉米期现止跌反弹，降温利于存储、基层惜售；但新粮供应压力传至港口、南北港库存增加，养殖利润承压、建库不足，缺乏明显向上驱动，短期低位偏强震荡。",
       "url": "https://licai.cofool.com/user/guide_view_3528521.html",
       "source": "叩富问财"
-    },
-    {
-      "institution": "曲合网",
-      "date": "2026-11-10",
-      "stance": "neutral",
-      "title": "玉米期现背离：现货涨、期货跌破2200，为什么涨不动了？",
-      "summary": "玉米期现背离：现货涨、期货跌破2200，为什么涨不动了？",
-      "url": "https://www.quheqihuo.com/news/202611104501186.html",
-      "source": "曲合网"
     },
     {
       "institution": "光大期货",
@@ -4702,15 +5080,6 @@
       "source": "五矿期货"
     },
     {
-      "institution": "曲合网",
-      "date": "2026-11-05",
-      "stance": "neutral",
-      "title": "玉米仓单激增1.4万手 淀粉仓单纹丝不动",
-      "summary": "玉米仓单激增1.4万手 淀粉仓单纹丝不动",
-      "url": "https://www.quheqihuo.com/news/202611054500429.html",
-      "source": "曲合网"
-    },
-    {
       "institution": "华泰期货",
       "date": "2026-11-04",
       "stance": "neutral",
@@ -4781,15 +5150,6 @@
       "summary": "前期集中上市深加工压价、农户惜售升温近期到货环比回落；饲料企业谷物替代库存充裕、养殖端持续亏损补库谨慎随用随采，短期玉米价格维持区间震荡走势。",
       "url": "https://dy.163.com/article/LASU0IOE05568W0A.html",
       "source": "网易/新浪财经(华泰期货)"
-    },
-    {
-      "institution": "曲合网",
-      "date": "2026-11-04",
-      "stance": "neutral",
-      "title": "玉米持仓龙虎榜：6家空翻多压过4家多翻空",
-      "summary": "玉米持仓龙虎榜：6家空翻多压过4家多翻空",
-      "url": "https://www.quheqihuo.com/news/202611044500153.html",
-      "source": "曲合网"
     },
     {
       "institution": "南华期货",

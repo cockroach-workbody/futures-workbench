@@ -571,6 +571,35 @@ def load_opinions(code):
     return out
 
 
+def load_news(code):
+    """读取 collect/news_<CODE>.json（曲合网品种新闻，按品种归档，不进入观点情绪）。
+    返回 [{source,title,date,summary,url}]，按日期倒序。"""
+    p = os.path.join(BASE, "collect", f"news_{code}.json")
+    if not os.path.exists(p):
+        return []
+    try:
+        data = json.load(open(p, encoding="utf-8"))
+    except Exception:
+        return []
+    items = data.get("news") or []
+    out = []
+    seen = set()
+    for n in items:
+        if not isinstance(n, dict):
+            continue
+        key = (n.get("url") or "", n.get("title") or "")
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({"source": n.get("source") or "曲合网",
+                    "title": n.get("title") or "",
+                    "date": n.get("date") or "",
+                    "summary": n.get("summary") or "",
+                    "url": n.get("url") or ""})
+    out.sort(key=lambda x: x.get("date", ""), reverse=True)
+    return out
+
+
 def moving_average(values, window):
     out = []
     for i in range(len(values)):
@@ -924,13 +953,17 @@ def build_product(cfg):
         _op_series = opinion_series_for_history(web_views, top20["history"])
         if _op_series:
             top20["opinion_series"] = _op_series
+    product_news = load_news(cfg["code"])
     opinion = {"wind_alice": {"opinion": None, "daily": None, "quant": None, "available": False,
                 "reason": "wind-finance 连接器未连接；连接后于 WorkBuddy 会话内运行三技能并落盘。"},
                "qualitative_view": cfg.get("qualitative_view") or {},
                "public_opinions": (cfg.get("public_opinions") or []) + web_views,
                "web_opinions_count": len(web_views),
                "stance_summary": stance_summary,
-               "web_opinions_as_of": opinion_as_of_of(cfg["code"])}
+               "web_opinions_as_of": opinion_as_of_of(cfg["code"]),
+               # 新闻与观点严格分离：曲合网等频道文章只进这里，不参与多空情绪统计。
+               "news": product_news,
+               "news_count": len(product_news)}
 
 
     capital_flow = load_capflow(cfg["code"], kline, main_meta=main_meta)

@@ -1714,6 +1714,16 @@
           <span class="hint" id="opCount"></span>
         </div>
         <div id="opList"></div>
+        <div style="margin-top:12px">
+          <b class="muted" style="font-size:12px">相关新闻（按品种归档 · 不计入观点情绪）</b>
+          ${(op.news || []).length ? `<ul class="list" style="margin-top:6px">${op.news.slice(0, 8).map(n => `
+            <li class="op-item">
+              <div class="op-head"><span class="pill flat">资讯</span><span class="t">${escHtml(n.title || "（无标题）")}</span></div>
+              <div class="op-date"><b>${escHtml(n.source || "曲合网")}</b> · ${escHtml(n.date || "—")}</div>
+              ${n.summary ? `<div class="muted" style="font-size:12px;margin-top:4px;line-height:1.5">${escHtml(n.summary)}</div>` : ""}
+              ${n.url ? `<div style="margin-top:4px"><a href="${escHtml(n.url)}" target="_blank" rel="noopener" class="op-link">查看原文 ↗</a></div>` : ""}
+            </li>`).join("")}</ul>` : '<div class="note">暂无归品种新闻。</div>'}
+        </div>
       </div>`;
     return card("⑫ 机构观点详情", "Opinion", "span8", body, ms.label, "cardOpinion");
   }

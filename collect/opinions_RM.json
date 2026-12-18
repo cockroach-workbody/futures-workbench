@@ -1,7 +1,7 @@
 {
   "code": "RM",
   "as_of": "2026-12-18",
-  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货频道 / 交易可查 / 发现报告 / 同花顺 / 同花顺期货通 / 同花顺财经 / 微信公众号 / 慧博投研资讯 / 新浪财经 / 曲合网 / 瑞达期货 / 迈博汇金 + 多源保留",
+  "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货频道 / 交易可查 / 发现报告 / 同花顺 / 同花顺期货通 / 同花顺财经 / 微信公众号 / 慧博投研资讯 / 新浪财经 / 瑞达期货 / 迈博汇金 + 多源保留",
   "views": [
     {
       "institution": "五矿期货",
@@ -11,6 +11,33 @@
       "title": "菜粕机构观点(奇货可查)",
       "summary": "蛋白粕整体震荡偏空，南美大豆增产预期及国内库存压力施压；样本油厂菜籽库存同比大幅增加，供应端压力明显；策略上逢高做空，套利关注5-9月差反套。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "蛋白粕整体震荡偏空，南美大豆增产预期及国内库存压力施压；样本油厂菜籽库存同比大幅增加，供应端压力明显；策略上逢高做空，套利关注5-9月差反套。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "蛋白粕整体震荡偏空，南美大豆增产预期及国内库存压力施压；样本油厂菜籽库存同比大幅增加，供应端压力明显；策略上逢高做空，套利关注5-9月差反套。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "蛋白粕整体震荡偏空，南美大豆增产预期及国内库存压力施压；样本油厂菜籽库存同比大幅增加，供应端压力明显；策略上逢高做空，套利关注5-9月差反套。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
     },
     {
       "institution": "五矿期货",
@@ -94,6 +121,114 @@
       "source": "交易可查"
     },
     {
+      "institution": "格林大华",
+      "date": "2026-12-17",
+      "stance": "bullish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "双粕盘面低价出现后现货积极点价和买入基差，报告建议前期空单离场、可少量买进多单；华南颗粒粕库存偏紧、贸易商有惜售心理，福建油厂停机致现货库存清零、以远月报价为主；进口油菜籽库存大幅增加，菜粕库存虽降但仍需观察需求；等待新一轮巴西天气升水炒作带来的上涨。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "远月买船到港形成供应压力；国内菜粕库存28万吨，周度下降且仍处年内低位；禽料中菜粕添加比例大幅攀升，表观需求逆季节性超预期；短期在到船增加预期与底部支撑之间拉锯。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-17",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "国内水产淡季叠加养殖利润回落；豆菜价差走缩削弱菜粕替代需求；供需平稳，低库存、榨利亏损限制开机及远月布局形成托底；预计同步豆粕行情维持偏弱运行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-17",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "12月-2月进口菜籽预估到港约58万吨，供应转宽；水产淡季刚需走弱，现货成交清淡；豆菜粕现货价差偏高对替代有支撑，但难带来明显增量。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-17",
+      "stance": "bullish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "双粕盘面低价出现后现货积极点价和买入基差，报告建议前期空单离场、可少量买进多单；华南颗粒粕库存偏紧、贸易商有惜售心理，福建油厂停机致现货库存清零、以远月报价为主；进口油菜籽库存大幅增加，菜粕库存虽降但仍需观察需求；等待新一轮巴西天气升水炒作带来的上涨。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "远月买船到港形成供应压力；国内菜粕库存28万吨，周度下降且仍处年内低位；禽料中菜粕添加比例大幅攀升，表观需求逆季节性超预期；短期在到船增加预期与底部支撑之间拉锯。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-17",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "国内水产淡季叠加养殖利润回落；豆菜价差走缩削弱菜粕替代需求；供需平稳，低库存、榨利亏损限制开机及远月布局形成托底；预计同步豆粕行情维持偏弱运行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-17",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "12月-2月进口菜籽预估到港约58万吨，供应转宽；水产淡季刚需走弱，现货成交清淡；豆菜粕现货价差偏高对替代有支撑，但难带来明显增量。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-17",
+      "stance": "bullish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "双粕盘面低价出现后现货积极点价和买入基差，报告建议前期空单离场、可少量买进多单；华南颗粒粕库存偏紧、贸易商有惜售心理，福建油厂停机致现货库存清零、以远月报价为主；进口油菜籽库存大幅增加，菜粕库存虽降但仍需观察需求；等待新一轮巴西天气升水炒作带来的上涨。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-17",
+      "stance": "neutral",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "远月买船到港形成供应压力；国内菜粕库存28万吨，周度下降且仍处年内低位；禽料中菜粕添加比例大幅攀升，表观需求逆季节性超预期；短期在到船增加预期与底部支撑之间拉锯。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-17",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "国内水产淡季叠加养殖利润回落；豆菜价差走缩削弱菜粕替代需求；供需平稳，低库存、榨利亏损限制开机及远月布局形成托底；预计同步豆粕行情维持偏弱运行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-17",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "12月-2月进口菜籽预估到港约58万吨，供应转宽；水产淡季刚需走弱，现货成交清淡；豆菜粕现货价差偏高对替代有支撑，但难带来明显增量。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-15",
       "stance": "bullish",
@@ -101,6 +236,33 @@
       "title": "菜粕机构观点(奇货可查)",
       "summary": "量化指标研判列为偏多。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-15",
+      "stance": "bullish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "量化指标研判列为偏多。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-15",
+      "stance": "bullish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "量化指标研判列为偏多。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-15",
+      "stance": "bullish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "量化指标研判列为偏多。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
     },
     {
       "institution": "中泰期货",
@@ -130,6 +292,33 @@
       "source": "交易可查"
     },
     {
+      "institution": "光大期货",
+      "date": "2026-12-14",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "全球菜粕增产且累库压力明显大于豆粕，供应偏宽松；杂粕替代分流豆粕需求，但豆菜粕价差倾向走扩，菜粕相对豆粕偏弱；黑海物流和替代需求提供扰动，单边下行确定性有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-14",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "全球菜粕增产且累库压力明显大于豆粕，供应偏宽松；杂粕替代分流豆粕需求，但豆菜粕价差倾向走扩，菜粕相对豆粕偏弱；黑海物流和替代需求提供扰动，单边下行确定性有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-14",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "全球菜粕增产且累库压力明显大于豆粕，供应偏宽松；杂粕替代分流豆粕需求，但豆菜粕价差倾向走扩，菜粕相对豆粕偏弱；黑海物流和替代需求提供扰动，单边下行确定性有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
       "institution": "申银万国",
       "date": "2026-12-11",
       "stance": "bearish",
@@ -146,6 +335,87 @@
       "summary": "报告称夜盘豆菜粕偏弱震荡；蛋白粕整体承压，豆粕供应宽松对粕类形成拖累。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E8%8F%9C%E7%B2%95",
       "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-11",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "报告称夜盘豆菜粕偏弱震荡；蛋白粕整体承压，豆粕供应宽松对粕类形成拖累。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-11",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "报告称夜盘豆菜粕偏弱震荡；蛋白粕整体承压，豆粕供应宽松对粕类形成拖累。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-11",
+      "stance": "bearish",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "报告称夜盘豆菜粕偏弱震荡；蛋白粕整体承压，豆粕供应宽松对粕类形成拖累。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "观点精粹：菜粕外盘油籽下跌、水产淡季，上方压力较大",
+      "summary": "外盘油籽价格下跌、水产养殖处于淡季，菜粕近期持续反弹，上方面临较大压力；周度观点震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "晨会纪要：菜粕供需逐步转松，宽幅震荡",
+      "summary": "年末菜粕和菜籽进口量仍将保持高位、供应宽松预期升温，随着温度下滑进入季节性消费淡季、刚需支撑减弱，供需逐步转松；隔夜菜粕2701收跌0.47%，后市维持宽幅震荡。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "观点精粹：菜粕外盘油籽下跌、水产淡季，上方压力较大",
+      "summary": "外盘油籽价格下跌、水产养殖处于淡季，菜粕近期持续反弹，上方面临较大压力；周度观点震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "晨会纪要：菜粕供需逐步转松，宽幅震荡",
+      "summary": "年末菜粕和菜籽进口量仍将保持高位、供应宽松预期升温，随着温度下滑进入季节性消费淡季、刚需支撑减弱，供需逐步转松；隔夜菜粕2701收跌0.47%，后市维持宽幅震荡。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "观点精粹：菜粕外盘油籽下跌、水产淡季，上方压力较大",
+      "summary": "外盘油籽价格下跌、水产养殖处于淡季，菜粕近期持续反弹，上方面临较大压力；周度观点震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NDc0MTkzNw==&mid=2247521382&idx=1&sn=93dc8bbee4dc4faa094e1f41e8ac932d&chksm=ce684bbbb5e4329a88ba29ed46ca39cde7409fac94545596ef99710b63b1d63d0a472c79e9f6#rd",
+      "source": "微信公众号"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "晨会纪要：菜粕供需逐步转松，宽幅震荡",
+      "summary": "年末菜粕和菜籽进口量仍将保持高位、供应宽松预期升温，随着温度下滑进入季节性消费淡季、刚需支撑减弱，供需逐步转松；隔夜菜粕2701收跌0.47%，后市维持宽幅震荡。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
     },
     {
       "institution": "佛山金控期货",
@@ -994,22 +1264,31 @@
       "source": "东方财富期货频道"
     },
     {
-      "institution": "弘业期货",
-      "date": "2026-12-02",
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
       "stance": "neutral",
-      "title": "12月2日期市收评研报观点汇总：菜粕震荡反弹",
-      "summary": "曲合网统计国内商品期货研报观点，弘业期货对菜粕给出震荡反弹观点。",
-      "url": "https://www.quheqihuo.com/news/202612024505343.html",
-      "source": "曲合网"
+      "title": "粕类：成本支撑与南美丰产并存，短期偏强但不宜追高",
+      "summary": "菜粕RM2703收2303元涨0.79%；菜粕库存2.44万吨周增0.61万吨，低库存仍有支撑但水产淡季及远月到港预期限制需求，成本支撑与南美丰产预期并存，短期偏强但不宜追高。",
+      "url": "https://futures.eastmoney.com/a/202612033946307744.html",
+      "source": "东方财富期货频道"
     },
     {
-      "institution": "长安期货",
-      "date": "2026-12-02",
-      "stance": "bullish",
-      "title": "12月2日商品期货早间看盘：菜籽粕谨慎追涨，日K线偏多",
-      "summary": "长安期货早间看盘建议菜籽粕谨慎追涨，日K线趋势偏多。",
-      "url": "https://www.quheqihuo.com/news/202612024505132.html",
-      "source": "曲合网"
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "粕类：成本支撑与南美丰产并存，短期偏强但不宜追高",
+      "summary": "菜粕RM2703收2303元涨0.79%；菜粕库存2.44万吨周增0.61万吨，低库存仍有支撑但水产淡季及远月到港预期限制需求，成本支撑与南美丰产预期并存，短期偏强但不宜追高。",
+      "url": "https://futures.eastmoney.com/a/202612033946307744.html",
+      "source": "东方财富期货频道"
+    },
+    {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "粕类：成本支撑与南美丰产并存，短期偏强但不宜追高",
+      "summary": "菜粕RM2703收2303元涨0.79%；菜粕库存2.44万吨周增0.61万吨，低库存仍有支撑但水产淡季及远月到港预期限制需求，成本支撑与南美丰产预期并存，短期偏强但不宜追高。",
+      "url": "https://futures.eastmoney.com/a/202612033946307744.html",
+      "source": "东方财富期货频道"
     },
     {
       "institution": "中信期货",
@@ -1273,31 +1552,31 @@
       "source": "微信公众号"
     },
     {
-      "institution": "弘业期货",
+      "institution": "国元期货",
       "date": "2026-12-01",
       "stance": "neutral",
-      "title": "12月1日商品期货行情观点汇总：菜粕震荡反弹",
-      "summary": "曲合网统计国内商品期货行情观点，弘业期货对菜粕给出震荡反弹观点。",
-      "url": "https://m.quheqihuo.com/news/202612014504878.html",
-      "source": "曲合网"
+      "title": "【蛋白粕】豆粕菜粕联袂走强，花生粕独自滞涨",
+      "summary": "菜粕价格加速拉升，当周均价自2379升至2482元/吨、涨4.3%。库存结构极端分化赋予现货定价权：压榨厂库存2.44万吨不足一日用量，华南港口0.9万吨近清零、华东累至20万吨创新高；水产淡季但低库存下提货增加，盘面高位震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDc3NDg2MQ==&mid=2247732937&idx=1&sn=a62960e8cc2ff92d090b80deef3d94a7&chksm=cf1ca2df20226dc4b9c68dbe6dc459487578b1597ae6bec0fcd0e002e40e29d3e5de9c3ed63f#rd",
+      "source": "微信公众号"
     },
     {
-      "institution": "瑞达期货",
+      "institution": "国元期货",
       "date": "2026-12-01",
       "stance": "neutral",
-      "title": "外盘成本传导领涨 菜籽粕期价短期震荡偏强（瑞达期货）",
-      "summary": "国内菜粕当前库存压力不大，但年末菜粕和菜籽进口量仍保持高位，供应宽松预期升温；随温度下滑进入季节性消费淡季，刚需支撑减弱、供需逐步转松。受美豆走强提振近日菜粕明显走强，后市预计维持震荡运行。",
-      "url": "https://m.quheqihuo.com/news/202612014504895.html",
-      "source": "曲合网"
+      "title": "【蛋白粕】豆粕菜粕联袂走强，花生粕独自滞涨",
+      "summary": "菜粕价格加速拉升，当周均价自2379升至2482元/吨、涨4.3%。库存结构极端分化赋予现货定价权：压榨厂库存2.44万吨不足一日用量，华南港口0.9万吨近清零、华东累至20万吨创新高；水产淡季但低库存下提货增加，盘面高位震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDc3NDg2MQ==&mid=2247732937&idx=1&sn=a62960e8cc2ff92d090b80deef3d94a7&chksm=cf1ca2df20226dc4b9c68dbe6dc459487578b1597ae6bec0fcd0e002e40e29d3e5de9c3ed63f#rd",
+      "source": "微信公众号"
     },
     {
-      "institution": "宁证期货",
+      "institution": "国元期货",
       "date": "2026-12-01",
-      "stance": "bullish",
-      "title": "外盘成本传导领涨 菜籽粕期价短期震荡偏强（宁证期货）",
-      "summary": "近强远弱延续，近月供给偏紧预期未改，下游按需采购为主。短线跟随豆粕延续偏强格局；后市重点关注中加贸易政策变化、上游开停机、菜籽买船洗船、蛋白替代及下游采购库存。",
-      "url": "https://m.quheqihuo.com/news/202612014504895.html",
-      "source": "曲合网"
+      "stance": "neutral",
+      "title": "【蛋白粕】豆粕菜粕联袂走强，花生粕独自滞涨",
+      "summary": "菜粕价格加速拉升，当周均价自2379升至2482元/吨、涨4.3%。库存结构极端分化赋予现货定价权：压榨厂库存2.44万吨不足一日用量，华南港口0.9万吨近清零、华东累至20万吨创新高；水产淡季但低库存下提货增加，盘面高位震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDc3NDg2MQ==&mid=2247732937&idx=1&sn=a62960e8cc2ff92d090b80deef3d94a7&chksm=cf1ca2df20226dc4b9c68dbe6dc459487578b1597ae6bec0fcd0e002e40e29d3e5de9c3ed63f#rd",
+      "source": "微信公众号"
     },
     {
       "institution": "南华期货",
@@ -1325,6 +1604,33 @@
       "summary": "菜粕价格加速拉升，当周均价自2379升至2482元/吨、涨4.3%。库存结构极端分化赋予现货定价权：压榨厂库存2.44万吨不足一日用量，华南港口0.9万吨近清零、华东累至20万吨创新高；水产淡季但低库存下提货增加，盘面高位震荡。",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MDc3NDg2MQ==&mid=2247732937&idx=1&sn=a62960e8cc2ff92d090b80deef3d94a7&chksm=cf1ca2df20226dc4b9c68dbe6dc459487578b1597ae6bec0fcd0e002e40e29d3e5de9c3ed63f#rd",
       "source": "微信公众号"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "油料产业周报：报告利多兑现 双粕冲高回落",
+      "summary": "菜粕受仓单集中注销与沿海低库存支撑短期相对偏强，但远月到港与澳籽放开限制上行高度；加拿大菜籽收割结束、远月供应转宽，水产养殖进入淡季刚需走弱，菜粕01震荡区间2100-2300附近。",
+      "url": "https://www.fxbaogao.com/detail/5892108",
+      "source": "发现报告"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "油料产业周报：报告利多兑现 双粕冲高回落",
+      "summary": "菜粕受仓单集中注销与沿海低库存支撑短期相对偏强，但远月到港与澳籽放开限制上行高度；加拿大菜籽收割结束、远月供应转宽，水产养殖进入淡季刚需走弱，菜粕01震荡区间2100-2300附近。",
+      "url": "https://www.fxbaogao.com/detail/5892108",
+      "source": "发现报告"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-11-18",
+      "stance": "bearish",
+      "title": "油料产业周报：报告利多兑现 双粕冲高回落",
+      "summary": "菜粕受仓单集中注销与沿海低库存支撑短期相对偏强，但远月到港与澳籽放开限制上行高度；加拿大菜籽收割结束、远月供应转宽，水产养殖进入淡季刚需走弱，菜粕01震荡区间2100-2300附近。",
+      "url": "https://www.fxbaogao.com/detail/5892108",
+      "source": "发现报告"
     },
     {
       "institution": "南华期货",
@@ -3226,168 +3532,6 @@
       "source": "叩富问财"
     },
     {
-      "institution": "安粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "11/12月进口菜籽船期集中到港,预估四季度到港总量较大,远月供应较为充足。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "菜粕受水产淡季与菜系弱势拖累再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "后续随着豆粕供应收紧,预计菜粕需求可能继续维持良好,下行深度有限,主要跟随豆粕运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/银河期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "11/12月进口菜籽船期集中到港,预估四季度到港总量较大,远月供应较为充足。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "菜粕受水产淡季与菜系弱势拖累再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "后续随着豆粕供应收紧,预计菜粕需求可能继续维持良好,下行深度有限,主要跟随豆粕运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/银河期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "11/12月进口菜籽船期集中到港,预估四季度到港总量较大,远月供应较为充足。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "菜粕受水产淡季与菜系弱势拖累再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "后续随着豆粕供应收紧,预计菜粕需求可能继续维持良好,下行深度有限,主要跟随豆粕运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/银河期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "11/12月进口菜籽船期集中到港,预估四季度到港总量较大,远月供应较为充足。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "菜粕受水产淡季与菜系弱势拖累再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "后续随着豆粕供应收紧,预计菜粕需求可能继续维持良好,下行深度有限,主要跟随豆粕运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/银河期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "11/12月进口菜籽船期集中到港,预估四季度到港总量较大,远月供应较为充足。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "菜粕受水产淡季与菜系弱势拖累再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "后续随着豆粕供应收紧,预计菜粕需求可能继续维持良好,下行深度有限,主要跟随豆粕运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/银河期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "11/12月进口菜籽船期集中到港,预估四季度到港总量较大,远月供应较为充足。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "菜粕受水产淡季与菜系弱势拖累再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "后续随着豆粕供应收紧,预计菜粕需求可能继续维持良好,下行深度有限,主要跟随豆粕运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/银河期货"
-    },
-    {
       "institution": "瑞达期货",
       "date": "2026-11-03",
       "stance": "bearish",
@@ -3487,13 +3631,13 @@
       "source": "慧博投研资讯/大越期货"
     },
     {
-      "institution": "中财期货",
+      "institution": "大越期货",
       "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌刷新新低",
-      "summary": "加菜籽丰产兑现、AAFC大幅上调期末库存，四季度每月约58万吨菜籽集中到港，水产淡季，核心矛盾近端低库存、远端宽松，价格再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
+      "stance": "neutral",
+      "title": "菜粕早报：区间震荡",
+      "summary": "菜粕受加总理访华及中加贸易改善和豆粕影响回归震荡，进口油菜籽到港高位回落、需求进入淡季，供需两淡维持区间震荡，RM2701看2160-2220。",
+      "url": "http://m.hibor.net/wap_detail.aspx?id=b6035aa9f0ce627443c3663d59f0d913",
+      "source": "慧博投研资讯/大越期货"
     },
     {
       "institution": "大越期货",
@@ -3505,15 +3649,6 @@
       "source": "慧博投研资讯/大越期货"
     },
     {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌刷新新低",
-      "summary": "加菜籽丰产兑现、AAFC大幅上调期末库存，四季度每月约58万吨菜籽集中到港，水产淡季，核心矛盾近端低库存、远端宽松，价格再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
       "institution": "大越期货",
       "date": "2026-11-03",
       "stance": "neutral",
@@ -3523,15 +3658,6 @@
       "source": "慧博投研资讯/大越期货"
     },
     {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌刷新新低",
-      "summary": "加菜籽丰产兑现、AAFC大幅上调期末库存，四季度每月约58万吨菜籽集中到港，水产淡季，核心矛盾近端低库存、远端宽松，价格再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
       "institution": "大越期货",
       "date": "2026-11-03",
       "stance": "neutral",
@@ -3539,114 +3665,6 @@
       "summary": "菜粕受加总理访华及中加贸易改善和豆粕影响回归震荡，进口油菜籽到港高位回落、需求进入淡季，供需两淡维持区间震荡，RM2701看2160-2220。",
       "url": "http://m.hibor.net/wap_detail.aspx?id=b6035aa9f0ce627443c3663d59f0d913",
       "source": "慧博投研资讯/大越期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌刷新新低",
-      "summary": "加菜籽丰产兑现、AAFC大幅上调期末库存，四季度每月约58万吨菜籽集中到港，水产淡季，核心矛盾近端低库存、远端宽松，价格再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "大越期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕早报：区间震荡",
-      "summary": "菜粕受加总理访华及中加贸易改善和豆粕影响回归震荡，进口油菜籽到港高位回落、需求进入淡季，供需两淡维持区间震荡，RM2701看2160-2220。",
-      "url": "http://m.hibor.net/wap_detail.aspx?id=b6035aa9f0ce627443c3663d59f0d913",
-      "source": "慧博投研资讯/大越期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌刷新新低",
-      "summary": "加菜籽丰产兑现、AAFC大幅上调期末库存，四季度每月约58万吨菜籽集中到港，水产淡季，核心矛盾近端低库存、远端宽松，价格再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "加菜籽丰产兑现、四季度菜籽到港放量、水产转入淡季三因素压制；瑞达认为阶段性供应端压力较大，中财判断再探低位，银河提示下行深度或有限。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/瑞达期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕受水产淡季与菜系弱势拖累再探低位",
-      "summary": "近端低库存、远端宽松供应的核心矛盾下，丰产与到港放量叠加水产淡季，菜粕增仓下跌刷新阶段新低。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "加菜籽丰产兑现、四季度菜籽到港放量、水产转入淡季三因素压制；瑞达认为阶段性供应端压力较大，中财判断再探低位，银河提示下行深度或有限。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/瑞达期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕受水产淡季与菜系弱势拖累再探低位",
-      "summary": "近端低库存、远端宽松供应的核心矛盾下，丰产与到港放量叠加水产淡季，菜粕增仓下跌刷新阶段新低。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "瑞达期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低",
-      "summary": "加菜籽丰产兑现、四季度菜籽到港放量、水产转入淡季三因素压制；瑞达认为阶段性供应端压力较大，中财判断再探低位，银河提示下行深度或有限。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/瑞达期货"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕受水产淡季与菜系弱势拖累再探低位",
-      "summary": "近端低库存、远端宽松供应的核心矛盾下，丰产与到港放量叠加水产淡季，菜粕增仓下跌刷新阶段新低。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网/中财期货"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低,丰产+到港放量+水产淡季压制(南华期货)",
-      "summary": "加菜籽丰产基本兑现、供应预期上调；四季度菜籽到港放量、远月压力较大；下游水产转入淡季、刚需逐步转弱；南华期货指出需求端水产需求旺季结束、菜粕需求支撑进一步减弱。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网(引南华期货)"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "菜粕增仓下跌、刷新阶段新低(中财期货)",
-      "summary": "中财期货判断菜粕受水产淡季与菜系弱势拖累再探低位。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网(引中财期货)"
-    },
-    {
-      "institution": "银河期货",
-      "date": "2026-11-03",
-      "stance": "neutral",
-      "title": "菜粕增仓下跌、刷新阶段新低(银河期货)",
-      "summary": "银河期货提示后续随着豆粕供应收紧，预计菜粕需求可能继续维持良好，下行深度可能有限，主要跟随豆粕运行为主。",
-      "url": "https://www.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网(引银河期货)"
     },
     {
       "institution": "国金期货",
@@ -3740,24 +3758,6 @@
     },
     {
       "institution": "安粮期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "四季度菜籽到港集中 远月供应充足",
-      "summary": "11/12月进口菜籽船期集中到港，预估四季度菜籽到港总量较大、远月供应较为充足，菜粕增仓下跌刷新阶段新低。",
-      "url": "https://m.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "中财期货",
-      "date": "2026-11-03",
-      "stance": "bearish",
-      "title": "水产淡季与菜系弱势拖累 再探低位",
-      "summary": "菜粕受水产淡季与菜系弱势拖累再探低位，供应宽松与需求转淡共振压制期价。",
-      "url": "https://m.quheqihuo.com/news/202611034499906.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "安粮期货",
       "date": "2026-11-02",
       "stance": "neutral",
       "title": "菜粕短线震荡调整,关注下方价格平台",
@@ -3794,51 +3794,6 @@
       "institution": "安粮期货",
       "date": "2026-11-02",
       "stance": "neutral",
-      "title": "菜油、菜粕短线震荡调整",
-      "summary": "加新季菜籽收割、11/12月进口船期集中到港，远月供应充足；需求转入淡季；油厂库存低位、集中在贸易环节，总库存去化但供应增量持续释放。",
-      "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "菜油、菜粕短线震荡调整",
-      "summary": "加新季菜籽收割、11/12月进口船期集中到港，远月供应充足；需求转入淡季；油厂库存低位、集中在贸易环节，总库存去化但供应增量持续释放。",
-      "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "菜油、菜粕短线震荡调整",
-      "summary": "加新季菜籽收割、11/12月进口船期集中到港，远月供应充足；需求转入淡季；油厂库存低位、集中在贸易环节，总库存去化但供应增量持续释放。",
-      "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "菜油、菜粕短线震荡调整",
-      "summary": "加新季菜籽收割、11/12月进口船期集中到港，远月供应充足；需求转入淡季；油厂库存低位、集中在贸易环节，总库存去化但供应增量持续释放。",
-      "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "菜油、菜粕短线震荡调整",
-      "summary": "加新季菜籽收割、11/12月进口船期集中到港，远月供应充足；需求转入淡季；油厂库存低位、集中在贸易环节，总库存去化但供应增量持续释放。",
-      "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
-      "source": "曲合网/安粮期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
       "title": "菜油、菜粕短线震荡调整 四季度菜籽到港总量较大",
       "summary": "菜粕四季度菜籽到港总量大、远月供应充足，需求转入淡季；油厂库存低位、库存集中贸易环节，短线关注2611合约下方价格平台表现。",
       "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
@@ -3861,15 +3816,6 @@
       "summary": "菜粕四季度菜籽到港总量大、远月供应充足，需求转入淡季；油厂库存低位、库存集中贸易环节，短线关注2611合约下方价格平台表现。",
       "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
       "source": "安粮期货"
-    },
-    {
-      "institution": "安粮期货",
-      "date": "2026-11-02",
-      "stance": "neutral",
-      "title": "菜油、菜粕短线震荡调整 四季度菜籽到港总量较大(菜粕)",
-      "summary": "四季度菜籽到港总量大、远月供应充足，需求转入淡季；油厂库存低位、库存主要集中在贸易流通环节，总库存去化中但后市供应增量持续释放；短线关注2611合约下方价格平台表现。",
-      "url": "https://www.quheqihuo.com/qhyb/2026110232596.html",
-      "source": "曲合网(安粮期货)"
     },
     {
       "institution": "国贸期货",

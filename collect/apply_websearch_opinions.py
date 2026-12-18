@@ -79,16 +79,18 @@ def is_qhkch_view(v):
 
 def is_fresh_view(v):
     src = v.get("source") or ""
-    if src.startswith(WS_TAG):
+    if src.startswith(WS_TAG) or src.startswith("曲合网"):
         return True
     return src in FRESH_SOURCES
 
 
 def family_of(v):
-    """把来源归一成「族群」：websearch 系列→websearch全网；其余→原样 source。"""
+    """把来源归一成「族群」：websearch 系列→websearch全网；曲合网/XX→曲合网；其余原样。"""
     src = v.get("source") or ""
     if src.startswith(WS_TAG):
         return WS_TAG
+    if src.startswith("曲合网"):
+        return "曲合网"
     return src
 
 
@@ -103,7 +105,7 @@ def load_existing(code):
         return None
 
 
-def merge_into(old, new_views, today, force_source=None):
+def merge_into(old, new_views, today, force_source=None, patch_families=None):
     """old: 已有 opinions dict 或 None；new_views: 本次补丁新抓列表。
     返回合并后的新 dict：
       qhkch(永久) + 多源(永久) + 其他动态族群(保留) + 本次补丁(替换同族群)。"""
@@ -138,8 +140,9 @@ def merge_into(old, new_views, today, force_source=None):
             "source": src,
         })
 
-    # 本次补丁覆盖的族群：仅替换这些族群的旧动态观点
-    patch_families = {family_of(v) for v in fresh_new}
+    # 本次补丁覆盖的族群：以原始补丁为准（即使本次抓到 0 条，也要清掉该族群的旧观点）
+    if patch_families is None:
+        patch_families = {family_of(v) for v in fresh_new}
     fresh_kept = [v for v in old_views
                   if is_fresh_view(v) and family_of(v) not in patch_families]
 
@@ -161,15 +164,23 @@ def merge_into(old, new_views, today, force_source=None):
 
 def apply_patch(patch, today, force_source=None):
     summary = []
+    # 抓取器写入的族群覆盖提示：即使某品种本次抓到 0 条，也清掉该族群旧观点
+    families_hint = set(patch.get("__families__") or []) if isinstance(patch, dict) else set()
     for code, new_views in patch.items():
-        code = code.strip().upper()
+        if str(code).startswith("__"):
+            continue
+        code = str(code).strip().upper()
         if not isinstance(new_views, list):
             continue
         path = os.path.join(COLLECT_DIR, f"opinions_{code}.json")
         old = load_existing(code)
         # 写回前断言：qhkch 条数不减少
         old_qhkch = len([v for v in (old or {}).get("views", []) if is_qhkch_view(v)]) if old else 0
-        merged = merge_into(old, new_views, today, force_source=force_source)
+        # 按原始补丁（而非合并后的新条目）确定覆盖族群：抓到 0 条也要清掉旧族群。
+        raw_families = ({force_source} if force_source else
+                        {family_of(v) for v in new_views if isinstance(v, dict)}) | families_hint
+        merged = merge_into(old, new_views, today, force_source=force_source,
+                            patch_families=raw_families)
         if merged["code"] == "":
             merged["code"] = code
         new_qhkch = len([v for v in merged["views"] if is_qhkch_view(v)])

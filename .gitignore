@@ -51,6 +51,8 @@ run_report.json
 # ============ 但保留：前20净持仓历史曲线 + 人工维护的观点补丁 ============
 !collect/raw_hist/
 !collect/_websearch_opinions.json
+# 曲合网按品种归档的新闻补丁：与观点严格分离，CI 干净检出也需要读它重建 news 字段
+!collect/_websearch_news.json
 # 金十期货 / 东方财富期货资讯 机构观点补丁：人工/自动化采集落盘，纳入版本库
 # 使每日 CI（qhkch 覆盖式直抓）重建后，这两路门户观点不丢失。
 !collect/_jin10_opinions.json
