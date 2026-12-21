@@ -6,10 +6,12 @@ name: 期货工作台早晚刷新 (GitHub Pages)
 # 避免 13MB 单文件整包下载完成前一直显示「加载中…」。
 #
 # 触发时间表（北京时间 UTC+8，由 Cloudflare Worker 云端 cron 准点 POST dispatch）：
-#   每日   08:17 → opinion：只抓机构观点 / 情绪，用入库K线缓存离线重建（不抓K线/持仓/资金）
+#   每日   09:00 → opinion 主跑：只抓机构观点 / 情绪，用入库K线缓存离线重建（不抓K线/持仓/资金）
+#   每日   11:00 → opinion 补跑：同上，补抓 10 点后晚发的机构观点（源站发布晚，08:17 太早）
 #   工作日 18:13 → data   ：交易所直抓数据主跑（K线/前20/仓单/全月份资金/L4打分），并回写产物入库
 # 早晚彻底解耦（2026-12-18）：K线产物 collect/*_daily.json 已解禁入库，由 18:13 data 主跑回写；
-#   08:17 opinion 干净检出后直接用入库K线离线重建，全程不联网抓行情，两者互不打扰。
+#   09:00 / 11:00 opinion 干净检出后直接用入库K线离线重建，全程不联网抓行情，两者互不打扰。
+# 两次 opinion 相隔 2 小时，远超 dedup 的 30 分钟窗口，不会被判重复而跳过。
 # ⚠ 触发精准度说明（2026-12-16 更新）：
 #   GitHub 内置 schedule 曾是主触发，但实测在高负载下会错乱派发：观点提前到凌晨 02:49、
 #   数据提前到 15:32 抢跑，反而令准点的外部 dispatch 被 dedup 判定重复而跳过。
@@ -34,7 +36,7 @@ name: 期货工作台早晚刷新 (GitHub Pages)
 #
 # 2026-12-16 触发链路最终形态：GitHub 内置 schedule 因高负载会错乱派发（实测观点提前到
 #   凌晨 02:49、数据提前到 15:32 抢跑，把准点的外部 dispatch 挤掉），已全部停用。
-#   现仅保留两个准点外部触发：Cloudflare Worker（云端 cron，08:17 opinion / 18:13 data）
+#   现仅保留三个准点外部触发：Cloudflare Worker（云端 cron，09:00/11:00 opinion / 18:13 data）
 #   与 WorkBuddy 本机自动化兜底，二者均 POST workflow_dispatch，即时建 run 不走排队。
 #   任何来源跑之前先过 dedup job：当天同模式已成功就跳过，既避免重复跑，也避免
 #   批量 push（如 API 提交观点文件）产生的几十个 push run 各自跑一遍完整主跑。
@@ -114,7 +116,7 @@ jobs:
           token  = os.environ["GH_TOKEN"]
           repo   = os.environ["REPO"]
 
-          OPINION_CRONS = {"5 0 * * *", "17 0 * * *", "29 0 * * *", "47 0 * * *", "30 0 * * *"}
+          OPINION_CRONS = {"0 1 * * *", "0 3 * * *", "5 0 * * *", "17 0 * * *", "29 0 * * *", "47 0 * * *", "30 0 * * *"}
           mode = inp or ("opinion" if sched in OPINION_CRONS else "data")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"mode={mode}\n")
@@ -215,10 +217,10 @@ jobs:
         run: |
           MODE="$INPUT_MODE"
           if [ -z "$MODE" ]; then
-            # 观点时段的 3 个冗余点走 opinion；其余（含数据时段）走 data。
+            # 09:00 / 11:00 两个观点点走 opinion；其余（含数据时段）走 data。
             # 保留对旧 cron 串的识别，便于回滚/历史 run 复现。
             case "$EVENT_SCHEDULE" in
-              '5 0 * * *'|'17 0 * * *'|'29 0 * * *'|'47 0 * * *'|'30 0 * * *') MODE=opinion ;;
+              '0 1 * * *'|'0 3 * * *'|'5 0 * * *'|'17 0 * * *'|'29 0 * * *'|'47 0 * * *'|'30 0 * * *') MODE=opinion ;;
               *) MODE=data ;;
             esac
           fi

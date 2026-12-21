@@ -5,9 +5,11 @@
  * 触发后由 deploy.yml 的 dedup job 自动去重，不与 GitHub 内置 cron / 批量 push 重复跑。
  *
  * Cloudflare Cron 只接受 UTC：
- *   17 0 * * *        = 北京 08:17 -> opinion（每日）
+ *   0 1 * * *         = 北京 09:00 -> opinion 主跑（每日）
+ *   0 3 * * *         = 北京 11:00 -> opinion 补跑（每日，补抓晚发观点）
  *   13 10 * * MON-FRI = 北京 18:13 -> data（工作日 Mon-Fri）
  * ⚠ Cloudflare 星期编号 1=周日、7=周六，旧写法 1-5 = 周日到周四，漏掉周五。
+ * 两次 opinion 都只抓观点，不抓 K线/持仓/资金；相隔 2h 远超 dedup 的 30 分钟窗口。
  *
  * 必设 Secret：
  *   GH_TOKEN       GitHub Token（futures-workbench 仓库 Actions: Read and write）
@@ -20,9 +22,11 @@ const WORKFLOW = 'deploy.yml';
 const DISPATCH_URL = `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/dispatches`;
 
 const CRON_MODES = {
-  '17 0 * * *': 'opinion',
+  '0 1 * * *': 'opinion',
+  '0 3 * * *': 'opinion',
   '13 10 * * MON-FRI': 'data',
   // 兼容旧写法（若云端 Cron 尚未更新，仍能正确识别，避免触发后被判未知而跳过）
+  '17 0 * * *': 'opinion',
   '13 10 * * 1-5': 'data',
   '13 10 * * 2-6': 'data',
 };
@@ -33,6 +37,8 @@ function decideMode(cronExpr) {
   // 兜底：按「小时+分钟」识别，避免 Cloudflare 回传大小写/写法差异导致漏跑
   const parts = expr.split(/\s+/);
   if (parts.length === 5 && parts[0] === '13' && parts[1] === '10') return 'data';
+  // 分钟在前、小时在后：0 1 = UTC 01:00 = 京 09:00；0 3 = UTC 03:00 = 京 11:00
+  if (parts.length === 5 && parts[0] === '0' && (parts[1] === '1' || parts[1] === '3')) return 'opinion';
   if (parts.length === 5 && parts[0] === '17' && parts[1] === '0') return 'opinion';
   return null;
 }

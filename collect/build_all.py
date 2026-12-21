@@ -524,7 +524,7 @@ def opinion_series_for_history(views, hist):
 def opinion_as_of_of(code):
     """读取 collect/opinions_<CODE>.json 顶层 as_of（观点入库日）。
 
-    情绪/观点汇总的日期应跟观点库走，而不是 K 线快照日：观点每日 08:17 刷新，
+    情绪/观点汇总的日期应跟观点库走，而不是 K 线快照日：观点每日 09:00/11:00 刷新，
     K线要收盘才出。该值写入快照 opinion.web_opinions_as_of，供线上版（web/
     不含 collect/）的前端与后端 API 取用。
     """
