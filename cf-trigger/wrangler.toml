@@ -1,0 +1,28 @@
+name = "wb-futures-trigger"
+main = "worker.js"
+compatibility_date = "2026-12-09"
+
+# Cloudflare Cron 只接受 UTC。北京时间 = UTC+8：
+#   00:17 UTC = 08:17 北京 -> opinion（每日）
+#   10:13 UTC = 18:13 北京 -> data（工作日 Mon-Fri）
+# ⚠ Cloudflare 的星期编号是 1=周日、7=周六（不同于 Linux cron 的 0=周日）。
+#   旧写法 "13 10 * * 1-5" 实际是「周日到周四」，导致周五 18:13 从未触发
+#   （2026-12-11、12-18 两个周五漏跑，12-20 周日反而跑了）。
+#   按 Cloudflare 官方示例改用 MON-FRI，等价数字写法是 2-6。
+[triggers]
+crons = [
+  "17 0 * * *",
+  "13 10 * * MON-FRI",
+]
+
+# Secret 不写在这里，部署后用命令设置：
+#   wrangler secret put GH_TOKEN
+#     值 = GitHub Token（futures-workbench 仓库 Actions: Read and write）
+#   wrangler secret put TRIGGER_SECRET
+#     值 = 手动 HTTP 触发口令；Cron 不需要，但 fetch 入口必须校验
+#
+# 部署：
+#   npx wrangler deploy --config wrangler.toml
+# 若 API Token 无法自动识别账号，可显式加 account_id = "..."
+# 手动验证：
+#   curl -H "X-Trigger-Token: <TRIGGER_SECRET>" "https://<worker>/?mode=opinion"

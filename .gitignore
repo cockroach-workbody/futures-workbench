@@ -112,3 +112,9 @@ collect/_ima_report_*.md
 
 # 观点刷新临时备份（不入库）
 collect/_websearch_opinions.bak.json
+
+# ============ Cloudflare Worker 触发器 ============
+# 配置与源码入库，便于追溯周五 cron 漏跑这类问题；
+# 但部署凭证与 wrangler 本地缓存绝不入库。
+cf-trigger/.wrangler/
+cf-trigger/trigger_secret.txt
