@@ -190,6 +190,24 @@
       "source": "华安期货"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "淡季需求下降快于供应收缩，去库放缓，供需平衡接近淡季累库拐点；低产量和双焦成本支撑限制下跌空间，弱需求压制反弹高度；钢厂亏损和减产约束继续下行空间，短期低位宽幅震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "五大品种钢材表观消费量环比回落，需求延续弱势；钢厂库存连续两周累积；钢厂仍处亏损状态，下游无力承接原料涨价；产量环比回落，供给端亦有收缩。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
       "institution": "格林大华",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -205,6 +223,15 @@
       "title": "螺纹钢机构观点(交易可查)",
       "summary": "双焦走弱拖累钢材；钢联数据显示供需双降、去库放缓，即将面临累库拐点；螺纹产量跟随表需下降，表需季节性下滑；1月焦炭焦煤价格有走弱迹象，钢材或跟随趋弱；操作上建议偏空。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "螺纹钢机构观点(交易可查)",
+      "summary": "螺纹钢产量、需求、库存三低，基本面驱动不足；需求季节性走弱，库存小幅去化；螺纹钢期货价格高于电炉谷电成本、低于电炉平电与长流程成本，静态估值偏低；宏观扰动暂缓，在低估值、弱驱动背景下，价格涨跌空间均有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
       "source": "交易可查"
     },
     {
@@ -226,15 +253,6 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "螺纹钢机构观点(交易可查)",
-      "summary": "产量、需求、库存三低，基本面驱动不足；需求季节性走弱，库存小幅去化；期货价格高于电炉谷电成本、低于电炉平电与长流程成本，静态估值偏低；宏观扰动暂缓，低估值弱驱动下涨跌空间有限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
-      "source": "交易可查"
-    },
-    {
       "institution": "国联期货",
       "date": "2026-12-18",
       "stance": "neutral",
@@ -253,30 +271,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "螺纹钢机构观点(交易可查)",
-      "summary": "淡季需求持续走弱，螺纹表需回落幅度更大，厂库转增；低库存只能提供底部支撑，不能证明需求强劲；成本端支撑有所减弱，铁水止跌尚不足以扭转供应宽松；预计短期钢价偏弱震荡，趋势性反弹需等待需求企稳和厂库重新下降。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
-      "source": "交易可查"
-    },
-    {
       "institution": "华泰期货",
       "date": "2026-12-16",
       "stance": "neutral",
       "title": "螺纹钢机构观点(交易可查)",
       "summary": "下游需求偏弱：房地产新开工面积持续收缩，基建项目实物工作量增速放缓，建筑钢材消费进一步下滑；市场对来年春季需求预期谨慎，贸易商多年冬储收益不佳，主动囤货意愿低，冬储作为市场蓄水池功能弱化，预计2027年冬储延续偏弱趋势；螺纹产量受产业政策与钢厂盈利压力影响处于相对低位，社会库存、厂内库存偏低，产业链倾向低库存运营、随需采购；全年价格呈“出口定高度，成本定支撑”格局，在成本支撑底与出口利润顶之间区间震荡，跟随成本中枢缓步下移；钢厂深度亏损后检修减产增多，原料价格见顶回落，钢材成本支撑松动；2026年1-10月制造业固定资产投资累计同比-2.9%，较2025年全年+0.6%回落3.5个百分点，内需走弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%8E%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-15",
-      "stance": "neutral",
-      "title": "螺纹钢机构观点(交易可查)",
-      "summary": "11月金融数据弱于预期，叠加会议预期落地，市场避险情绪增加；五大品种表观消费量回落17万吨，基本面继续偏弱；焦炭提涨制造供给紧张叙事，但钢厂仍亏损，下游无力承接原料涨价。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%9E%BA%E7%BA%B9%E9%92%A2",
       "source": "交易可查"
     }
   ],
@@ -588,12 +588,30 @@
       "source": "发现报告"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "热卷机构观点(交易可查)",
+      "summary": "热卷增产而需求下降，库存去化放缓，供需边际转弱；弱需求、热卷增产及铁矿高库存压制反弹高度；钢厂亏损减产和成本支撑限制下跌空间，短期低位宽幅震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "热卷机构观点(交易可查)",
-      "summary": "热卷产量逐步回升，需求若转弱则去库斜率明显放缓甚至累库；前期出口接单回暖本周回落，需求持续性不足；地产端需求持续走弱，海外估值压制；铁水下滑、钢厂盈利率低位。",
+      "summary": "热卷产量增加，表观需求微降，库存去化速度放缓；热卷的库存和库销比均处于近五年同期高位，供需格局偏弱；热卷期货收盘价相对现货生产成本处于偏低水平，静态估值偏低；在低估值、弱驱动背景下，价格涨跌空间有限，关注库存去化情况。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "热卷机构观点(交易可查)",
+      "summary": "热卷产量逐步回升，需求若转弱则去库斜率明显放缓甚至累库；前期出口接单回暖本周回落，需求持续性不足；地产端需求持续走弱，海外估值压制；铁水下滑、钢厂盈利率低位。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7",
       "source": "交易可查"
     },
     {
@@ -606,30 +624,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "热卷机构观点(交易可查)",
-      "summary": "热卷产量增、表观需求微降，库存持续去化；热卷库存、库销比处于近五年同期高位，供需格局偏弱；期货静态估值处于偏低水平，低估值弱驱动下价格涨跌空间有限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7",
-      "source": "交易可查"
-    },
-    {
       "institution": "国联期货",
       "date": "2026-12-18",
       "stance": "neutral",
       "title": "热卷机构观点(交易可查)",
       "summary": "国内宏观总体基调偏暖，货币政策宽松，房地产政策陆续出台；26年产能置换新政和双碳评价等供给面有压减期望；出口整体好于预期；现货利润低、铁水下降、盈利率低、绝对价格低；秋冬季大气因素可能带来减产，天气不佳也可能影响运输；国际形势多变，美联储加息、缩表未来仍可能有负面影响；国内宏观政策未有超预期，房地产基建的时代已然过去；中钢协称将严格实施出口许可证制度，反倾销压力不减，钢坯出口也可能受到限制，出口可能回落；整体需求不旺，冬季季节性不利，矿石整体供过于求；冷热价差较小，热卷带钢价差较大。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "热卷机构观点(交易可查)",
-      "summary": "热卷产量增幅明显高于需求增量，后续供应压力上升；淡季需求走弱，五大材呈现供需双降、去库放缓特征；低库存和钢厂亏损可能带来阶段性反复，但趋势性反弹仍需等待需求企稳。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%83%AD%E5%8D%B7",
       "source": "交易可查"
     },
     {
@@ -860,12 +860,39 @@
       "source": "东方财富期货"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "铁矿石机构观点(交易可查)",
+      "summary": "铁水再度回落，港口重新累库，供需边际转弱；目前基差偏高，低价仍有补库支撑；供给宽松预期下总体维持区间震荡，关注FMG谈判进展。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "铁矿石机构观点(交易可查)",
+      "summary": "铁水产量及钢材盈利占比再度回落，矿石需求处于低位；全球发运量环比小幅回升，到港量回落；按发货量推算后续到港量仍有回落可能。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "铁矿石机构观点(交易可查)",
       "summary": "智能指标技术分析综合评分显示趋势看跌；持仓量增加而价格趋势偏空。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "铁矿石机构观点(交易可查)",
+      "summary": "高炉盈利率仍在低位，日均铁水产量再度下降，铁矿需求偏弱；铁矿发运量高位波动、到港量仍在高位，港口、钢厂双双增库；铁矿供需格局宽松，中长线压力仍然较大；下方支撑在于钢厂低库存下的潜在补库需求，因此反弹做空为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
       "source": "交易可查"
     },
     {
@@ -896,39 +923,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "铁矿石机构观点(交易可查)",
-      "summary": "铁水再度回落，港口重新累库，供需边际转弱；目前基差偏高，低价仍有补库支撑；供给宽松预期下，总体维持区间震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "铁矿石机构观点(交易可查)",
-      "summary": "报告宏观资产观点称钢材铁矿震荡；操作上对黑色系谨慎观望。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
-      "source": "交易可查"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-12-18",
       "stance": "bearish",
       "title": "铁矿石机构观点(交易可查)",
       "summary": "铁水产量明显下降，铁矿淡季供需宽松格局未改；港口库存累积至高位；钢厂盈利率回落，需求端支撑走弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "铁矿石机构观点(交易可查)",
-      "summary": "高炉盈利率仍在低位，日均铁水产量再度下降；发运量高位波动、到港量仍在高位，港口、钢厂双双增库；铁矿供需格局宽松，中长线压力仍然较大；下方支撑在于钢厂低库存下的潜在补库需求，关注向下可能。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%93%81%E7%9F%BF%E7%9F%B3",
       "source": "交易可查"
     },
     {
@@ -1136,8 +1136,26 @@
       "date": "2026-12-21",
       "stance": "bullish",
       "title": "焦炭机构观点(交易可查)",
-      "summary": "煤焦期价短期或震荡整理，建议观望为主；独立焦企吨焦利润维持亏损状态，开工积极性及焦炭日产量稳定；钢厂盈利率仍维持低位，铁水产量下降，对煤焦需求支撑减弱；12月底之前煤焦市场继续维持供需双弱局面。",
+      "summary": "铁水回落超预期，焦炭前期上行幅度较大，需求端拖累明显；焦炭第一轮提涨落地，但下游对第二轮提涨承接能力有限；焦炭全样本库存延续去化，仍处近四年同期最低水平，但需求承压。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%82%AD",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "焦炭机构观点(交易可查)",
+      "summary": "焦炭第一轮提涨落地，焦化厂仍处于亏损状态；焦炭产量自低位小幅回升，但焦炭库存继续下降，产业链焦炭库存已处于低位；焦炭供需格局尚好，利空来自焦煤供给恢复带来的成本走弱预期；因此预计焦炭期货宽幅震荡运行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%82%AD",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "焦炭机构观点(交易可查)",
+      "summary": "煤焦期价短期或震荡整理，建议观望为主；独立焦企吨焦利润维持亏损状态，开工积极性及焦炭日产量稳定；钢厂盈利率仍维持低位，铁水产量下降，对煤焦需求支撑减弱；12月底之前煤焦市场继续维持供需双弱局面。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%82%AD",
       "source": "交易可查"
     },
     {
@@ -1159,21 +1177,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "焦炭机构观点(交易可查)",
-      "summary": "焦炭第一轮提涨开启，焦企共识继续限产挺价；焦炭全样本库存延续去化，处于近四年同期最低水平；铁水走弱、需求端持续走弱，上方存在压力，中长期供需宽松预期未改。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%82%AD",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
+      "institution": "东海期货",
       "date": "2026-12-16",
-      "stance": "bearish",
+      "stance": "bullish",
       "title": "焦炭机构观点(交易可查)",
       "summary": "宏观金融部分明确称焦炭偏强；黑色链整体弱势背景下焦炭相对偏强；但报告建议谨慎观望，未给出具体驱动细节。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%82%AD",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%82%AD",
       "source": "交易可查"
     },
     {
@@ -1449,6 +1458,24 @@
       "source": "新浪财经"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "铁水产量下行幅度略超预期，需求端整体承压；煤矿产量整体微降，但蒙煤进口量回升、1月新产能指标预期支撑生产；供需缓和预期下，本轮双焦上行行情或接近尾声。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "国内焦煤产量仍在低位，最新一期产量再度回落；蒙煤通关仍偏低，通关情况有待观察；焦煤总库存环比小幅增加；当下焦煤基差处于高位，期货价格下跌空间有限；上涨空间受焦化厂、钢厂低利润压制；重点关注国内煤矿复产与蒙煤通关情况。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -1485,30 +1512,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "国内焦煤产量仍在低位，蒙煤通关偏低；焦煤基差处于高位，期货下跌空间有限；上涨空间受焦化厂、钢厂低利润压制。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-12-18",
       "stance": "neutral",
       "title": "焦煤机构观点(交易可查)",
       "summary": "年末部分煤矿年度任务收尾、工作面问题停减产，产量释放受限；口岸通关维持千车附近，蒙煤市场偏弱；钢厂铁水延续回落、绝对水平仍偏低，冬储补库以刚需、分批为主，放量不足；现货指数连日回升、竞拍全部成交支撑盘面，但主力换月后近月大幅减仓。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "竞拍成交可观、上游去库力度加大、焦炭提涨及大雪运输受阻支撑；需求端持续走弱，铁水跌破225万吨，上方存在压力；中长期供需宽松预期未改，焦煤主力波动区间1280-1400。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
       "source": "交易可查"
     },
     {
@@ -1739,12 +1748,39 @@
       "source": "发现报告"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "玻璃机构观点(交易可查)",
+      "summary": "1000元/吨以下玻璃价格已处全产业链亏损，继续大幅下行驱动不强；需求预期悲观、上游库存压力较大，现货承压；冷修和点火并存，冷修兑现偏慢，等待供应端变化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "玻璃机构观点(交易可查)",
       "summary": "玻璃库存持续去库、产销维持平衡，但现货价格弱稳，没有上涨驱动；今年底至明年初沙河及湖北尚有1-2条线有冷修预期，至年底预计日熔维持在13.8wt/d上下；当前旺季尾端，刚需托底，但北方逐渐入冬，室外施工将逐渐停滞；厂家库存虽去库但绝对值依然偏高，中下游拿货表现一般，价差结构使中游缺乏拿货动力；供应端暂无持续大幅减量基础，未来需求收缩预期下多空交织，延续区间波动。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "玻璃机构观点(交易可查)",
+      "summary": "中期产能退出仍是行情主线，盘面处于相对低位面临反弹风险，预计宽幅震荡；供给端日熔量小幅下降，多条产线冷修，华中前期产量缩减效果显现，供给收缩预期支撑盘面；区域库存下降较快，华南、沙河、湖北厂库明显去化，沙河中游库存偏低，当地及山东需求尚可；需求端偏弱：北方降温施工放缓，需求向华南、华东集中，年底赶工持续性减弱；下游深加工订单谨慎，加工厂随用随采、主动备货意愿不强；三种工艺毛利均为负，行业亏损对价格形成底部支撑；地产数据仍在走弱，竣工同比-36%、新开工-30%，拖累浮法玻璃终端需求。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "玻璃机构观点(交易可查)",
+      "summary": "短期供需双向发力，库存缓慢消化；估值处于低位，支撑横盘运行；中期存量待消化仍有一定压力；玻璃纯碱均处于供需修复长周期，后市逐步进入横向整理，宜中性策略对待。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%8E%BB%E7%92%83",
       "source": "交易可查"
     },
     {
@@ -1790,33 +1826,6 @@
       "title": "玻璃机构观点(交易可查)",
       "summary": "供需两弱，低位震荡；绝对价格低、自身利润差、估值不高，成本抬升，已有多条生产线冷修，日熔量继续走低；宏观基调偏暖，房地产边际改善，明年或出现拐点；发改委发文反对低价无序竞争；需求低迷、库存较高、季节性弱势，点火及复产产线仍在进行。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "玻璃机构观点(交易可查)",
-      "summary": "年底淡季压力即将到来，需求赶工持续性减弱；北方降温施工放缓，需求向华南、华东集中；技术上空方力量强于多方，湖北雨雪天气影响物流与情绪。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "玻璃机构观点(交易可查)",
-      "summary": "需求预期悲观，上游库存压力较大，现货承压；低价状态下供应端冷修兑现偏慢；1000元/吨以下全产业链亏损，继续大幅下行驱动不强；盘面更多受资金行为影响，等待供应端变化。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%BB%E7%92%83",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "玻璃机构观点(交易可查)",
-      "summary": "短期玻璃供需双向发力，库存缓慢消化，中期供需仍存一定压力；后市行情逐步进入横向整理状态，震荡行情中以中性策略对待。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%8E%BB%E7%92%83",
       "source": "交易可查"
     },
     {
@@ -2101,12 +2110,39 @@
       "source": "交易可查"
     },
     {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "纯碱机构观点(交易可查)",
+      "summary": "供给依然反复；库存压力短期难有完全消化；中期处于供需修复长周期，需要时间；后市行情逐步进入横向整理，震荡过程中以中性策略对待。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%BA%AF%E7%A2%B1",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "纯碱机构观点(交易可查)",
+      "summary": "行业产能过剩，但长期低价促使相当量长期停车、降负荷；近期库存下降主要因远兴一期检修，推算即便远兴复产，供需依然相当，总库存或趋于走平；当前价格仅头部两家企业微利或无利，相对当前均衡状态或偏低估。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "纯碱机构观点(交易可查)",
       "summary": "纯碱龙头企业检修结束逐步恢复，其他部分企业基于利润压力开工调整；主要终端成品利润偏弱、玻璃日熔下滑影响终端需求；趋势供需矛盾暂难扭转；产业链运行受能源价格预期及商品整体氛围影响。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "纯碱机构观点(交易可查)",
+      "summary": "近期去库略超预期对价格有一定支撑，但中长期高产能背景下检修无法扭转过剩预期；纯碱市场库存较为充足，价格弹性有限；已突破氨碱法联碱法成本，成本支撑逻辑偏弱，消费端缺乏长期反弹驱动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1",
       "source": "交易可查"
     },
     {
@@ -2137,39 +2173,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "纯碱机构观点(交易可查)",
-      "summary": "行业产能过剩，但长期低价促使长期停车、降负荷；库存下降主要因远兴一期检修，即便复产供需仍相当、库存或走平；当前价格仅头部两家企业微利或无利，其余装置亏损，估值或偏低估。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1",
-      "source": "交易可查"
-    },
-    {
       "institution": "国联期货",
       "date": "2026-12-18",
       "stance": "bearish",
       "title": "纯碱机构观点(交易可查)",
       "summary": "供过于求，中长期需要产能出清，保持逢高空配的思路；长期产能增加，供求宽松，库存高企，联碱生产利润改善；需求端浮法玻璃和光伏玻璃都不理想；宏观基调偏暖，生产利润低，海外产能退出，出口量不低，静态估值不高；厂商开会讨论限产，且有产能永久性退出，发改委发文反对低价无序竞争，近期供给干扰明显。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "纯碱机构观点(交易可查)",
-      "summary": "高产能背景下阶段性检修无法扭转过剩预期，库存较为充足；市场一致预期过剩，产能未退出前难以给到企业利润；价格已突破氨碱法联碱法成本，成本支撑逻辑偏弱；光伏与浮法需求均过剩，仅出口有所支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%BA%AF%E7%A2%B1",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "纯碱机构观点(交易可查)",
-      "summary": "纯碱开工率本周下降，库存进一步消化，盘面价格回升；供给端修复仍需时间，后市逐步进入横向整理，震荡行情以中性策略对待。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%BA%AF%E7%A2%B1",
       "source": "交易可查"
     },
     {
@@ -2409,21 +2418,21 @@
       "source": "迈博汇金"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "豆一机构观点(交易可查)",
+      "summary": "东北产区余粮渐薄，基层挺价惜售，中储粮收购托底；仓单持续去化，空头回补延续，期价续涨；销区跟涨乏力，高价对终端接受度的考验仍在，基差收敛，追涨需谨慎。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E4%B8%80",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "豆一机构观点(交易可查)",
       "summary": "智能指标技术分析综合评分显示趋势看跌。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E4%B8%80",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "豆一机构观点(交易可查)",
-      "summary": "东北产区余粮渐薄，基层挺价惜售，中储粮收购托底；仓单持续去化构成支撑，期价大幅反弹显示情绪修复与空头回补；销区跟涨乏力、高价对终端接受度考验仍在，追涨需谨慎；预计维持高位区间偏强震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E4%B8%80",
       "source": "交易可查"
     },
     {
@@ -2699,12 +2708,30 @@
       "source": "交易可查"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "售粮偏慢、港口库存低位与仓单持稳形成支撑；深加工企业库存高位累积压制上方空间；预计维持低位区间震荡，反弹持续性待需求验证。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "玉米机构观点(交易可查)",
       "summary": "售粮滞后带来的后移卖压、港口库存与深加工库存共同压制上方空间；种植成本线、基层惜售心理价位与政策收储预期构筑底部支撑；深加工消费回升但承接力度不足，利润亏损制约采购意愿；春节前备货与饲料企业同比偏低库存有望带来阶段性补库；进口替代谷物持续分流需求弹性；政策托底存在预期但力度边际减弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "玉米机构观点(交易可查)",
+      "summary": "26/27年度国产玉米同比增产，供需由紧张转为宽松，年度结余转正，价格中枢缺乏持续上行动力；当前售粮进度偏慢、卖压后移，12月中旬至元旦传统集中上量窗口已至，后续上量增加令价格承压；深加工开机率回升但加工利润亏损、淀粉库存高位，终端承接不足，继续提开机空间受限；生猪养殖仍深度亏损，饲料企业维持低库存、随采随用，需求改善持续性受制约；中储粮轮换收购持续并称增储收购将适时启动，政策托底信号明确，短期03合约预计低位震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
       "source": "交易可查"
     },
     {
@@ -2732,24 +2759,6 @@
       "title": "玉米机构观点(交易可查)",
       "summary": "中储粮增储传言对市场带来上行动力，期货端强势收复前期跌幅；东北基层惜售情绪未瓦解，华北到货量低位支撑价格；但产区现货报价松动、贸易商建库谨慎，现货降价预期仍存；期价处于震荡寻底阶段，仅建议短线多参与。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "玉米机构观点(交易可查)",
-      "summary": "售粮偏慢、港口库存去化与仓单持稳形成支撑；深加工库存加速累积、进口利润回升压制上方空间；预计维持低位区间震荡，反弹持续性待需求验证。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "玉米机构观点(交易可查)",
-      "summary": "售粮进度偏慢、卖压后延，12月中旬至元旦集中上量窗口临近；深加工利润亏损且成品累库限制涨幅，生猪养殖亏损随采随用；雨雪天气减少上量与中储粮收储政策提供托底；短期03合约反弹受限，期价延续震荡磨底。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%8E%89%E7%B1%B3",
       "source": "交易可查"
     }
   ],
@@ -3083,8 +3092,26 @@
       "date": "2026-12-21",
       "stance": "bullish",
       "title": "棉花机构观点(交易可查)",
-      "summary": "新棉加工持续推进，轧花厂挺价意愿较强，对期价底部形成成本支撑；纺织终端订单偏弱，纺企维持刚需采购，持续性补库需求尚未显现，盘面上方驱动不足；短期外盘波动扰动情绪，郑棉暂无明确趋势，大概率延续震荡偏强；后续跟踪仓单、基差、下游开机率及成品库存变化。",
+      "summary": "USDA继续上调全球消费、下调全球产量，全球期末库存处于近年低位；印度产量或明显下降，利多外棉，内外价差有望进一步收窄；国内旺季成色不足、步入淡季，纱线企业因库存高企有降负行为，消费偏弱压制上涨空间。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%A3%89%E8%8A%B1",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "棉花机构观点(交易可查)",
+      "summary": "新棉加工持续推进，轧花厂挺价意愿较强，对期价底部形成成本支撑；纺织终端订单偏弱，纺企维持刚需采购，持续性补库需求尚未显现，盘面上方驱动不足；短期外盘波动扰动情绪，郑棉暂无明确趋势，大概率延续震荡偏强；后续跟踪仓单、基差、下游开机率及成品库存变化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E6%A3%89%E8%8A%B1",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "棉花机构观点(交易可查)",
+      "summary": "外盘托底与低仓单支撑下，郑棉下方较为稳固；国内高库存、低开机、累库压力使反弹空间受限；预计维持区间震荡，关注仓单有效预报转化和纺企放假节奏。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%A3%89%E8%8A%B1",
       "source": "交易可查"
     },
     {
@@ -3112,24 +3139,6 @@
       "title": "棉花机构观点(交易可查)",
       "summary": "供需格局仍相对宽松，未见明显好转；移仓换月逐步进行，市场对近月担忧缓解；纺织企业开机负荷环比下降，但织厂原料库存可用天数回升，需关注持续性；短期郑棉缺乏破局驱动，预计区间震荡运行。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%A3%89%E8%8A%B1",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "棉花机构观点(交易可查)",
-      "summary": "长期看全球棉花产量调降、消费调增、期末库存降至近年低位，供需格局扭转；中期国内消费市场萎靡，新疆棉产量预计超700万吨，内需转弱压制市场；外棉受印度、美国产量下降支撑偏强，但国内销售不佳，呈外强内弱；收购成本基本固化，市场转入供需主导；仓单注册较少，市场预期基差修复；下游纺企开机回落、纱线销售遇冷、库存持续上升，需求端支撑不足。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%A3%89%E8%8A%B1",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "棉花机构观点(交易可查)",
-      "summary": "USDA调降美棉与印度棉产量，全球供需预期收紧，棉价下方支撑加强；国内仍处新棉公检高峰期，工商业库存同比显著增加，新棉销售压力渐显；仓单注册量持续偏低，近月合约交割支撑较强；上方面临套保压力，国内高库存、低销售、弱需求压制反弹空间。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%A3%89%E8%8A%B1",
       "source": "交易可查"
     },
     {
@@ -3720,6 +3729,24 @@
       "source": "交易可查"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "巴西天气扰动加剧，东北部干旱、南部过度潮湿，若干旱持续巴西产量存减产风险，全球供需边际收紧；巴西升贴水回落后农民惜售情绪增强，升贴水趋稳；俄乌局势加剧支撑美麦、美玉米价格，进而支撑美豆价格；美豆种植成本上升至1232美分/蒲，底部支撑较强；国内豆粕跟随美豆偏强为主，短期价格偏强运行；国内12-2月受养殖利润亏损及生猪存栏去化影响，饲料豆粕需求环比预计回落，限制上行空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "豆粕机构观点(交易可查)",
+      "summary": "外盘大豆反弹形成成本支撑，但现货成交大幅缩量限制反弹高度；南美丰产预期仍在，但巴西南部降水过多、中北部降雨减少使天气升水交易有升温可能；中方采购延续，EUDR生效后部分巴西对欧出口或转向美国，边际利多美豆出口与压榨需求。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -3738,15 +3765,6 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "豆粕机构观点(交易可查)",
-      "summary": "原油反弹带动美豆止跌反弹，巴西农户惜售、升贴水企稳；巴西东北部干旱加剧、南部洪涝预期增强，天气扰动支撑美豆；国内现货成交转好、现货逐步企稳；12-3月国内大豆货权较为单一，关注阶段性供需错配。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
-      "source": "交易可查"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-12-18",
       "stance": "neutral",
@@ -3762,15 +3780,6 @@
       "title": "豆粕机构观点(交易可查)",
       "summary": "量化指标研判列示偏空；报告未给出该品种基本面细节。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "title": "豆粕机构观点(交易可查)",
-      "summary": "美豆出口需求与南美丰产竞争供应博弈；巴西南部降水过多引发锈病担忧，天气升水有升温可能；远月基差放量、低价买盘承接，但开机率回升限制反弹。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E7%B2%95",
       "source": "交易可查"
     },
     {
@@ -4073,6 +4082,15 @@
       "source": "东方财富"
     },
     {
+      "institution": "广发期货",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "棕榈油机构观点(交易可查)",
+      "summary": "MPOB 11月创纪录高库存落地后呈利空出尽；马来进入季节性减产周期，产量环比下降；12月上半月出口高频环比回暖，2027年1月出口关税下调；原油阶段性企稳、产地干旱与强厄尔尼诺远期叙事；国内港口食用棕油库存仍处同期高位、冬季消费淡季、现货深度贴水，近月弱现实未扭转，因此仅看远月修复。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
       "institution": "格林大华",
       "date": "2026-12-21",
       "stance": "bullish",
@@ -4082,12 +4100,21 @@
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "棕榈油机构观点(交易可查)",
+      "summary": "MPOB11月报告累库370万吨低于市场预估376万吨，市场已交易累库，利空出尽；12月马来减产加剧同时出口转好，供减需增下库存拐点有望当月出现；MPOB下调2027年1月出口税，有助提高马来棕榈油出口竞争力并帮助去库；印尼B50全面执行、2027年生柴配额继续上调；马棕油产地减产和出口增加使其在三大油脂中表现最强；但马来库存仍处历年高位、国内棕油库存126.18万吨也处历史高位，短期供应压力限制反弹高度；中长期受厄尔尼诺滞后减产、印尼B50锁流及生柴原油溢价支撑，运行区间上移。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "棕榈油机构观点(交易可查)",
-      "summary": "智能指标显示震荡行情，趋势星级不予评分。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9",
+      "summary": "马棕连涨后获利了结，去库未确认前反弹高度受限；国内库存同比接近翻倍，现货深度贴水；前期上涨多来自成本抬升与减产预期，现实供应压力仍存。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9",
       "source": "交易可查"
     },
     {
@@ -4097,24 +4124,6 @@
       "title": "棕榈油机构观点(交易可查)",
       "summary": "宏观情绪偏鹰、原油价格回落；油脂高库存压制，短期油脂价格预计偏弱运行；马来西亚棕榈油月末库存连续第八个月增加并创历史新高；中期全球生物柴油消费量持续增加，若厄尔尼诺引发干旱导致2027年二季度后棕榈油实质性减产，价格仍有上行空间。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "棕榈油机构观点(交易可查)",
-      "summary": "12月1-15日马棕油减产超预期，出口环比增加，市场交易12月马棕油库存见顶回落；原油止跌反弹带动，棕油带领油脂整体反弹；国内外油脂库存高位限制反弹高度；棕油因马来去库预期表现偏强。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "棕榈油机构观点(交易可查)",
-      "summary": "马棕上半月减产幅度扩大且出口回暖，成本上移；棕榈油是三油中最强的一环，受产地减产与出口回暖支撑；国内库存同比接近翻倍、现货深度贴水，上涨更多依靠成本与预期推动；产地库存拐点仍需月底数据确认。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%A3%95%E6%A6%88%E6%B2%B9",
       "source": "交易可查"
     },
     {
@@ -4498,6 +4507,15 @@
       "source": "新浪财经"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "白糖机构观点(交易可查)",
+      "summary": "进口大幅收缩与欧盟减产提供底部支撑；广西、云南新糖集中上市压制上方空间；春节前备货尚未放量，维持区间整理、重心趋稳。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96",
+      "source": "交易可查"
+    },
+    {
       "institution": "格林大华",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -4540,15 +4558,6 @@
       "title": "白糖机构观点(交易可查)",
       "summary": "北半球阶段性生产数据陆续发布，印度、泰国累计产糖同比均大幅增长，阶段性供应压力限制糖价上方空间；国内新糖供应充裕压制上方空间；现货成交一般，静待基本面引领；广西持续低温阴雨，需关注低温对甘蔗的影响。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "白糖机构观点(交易可查)",
-      "summary": "新糖集中上市压制现货，但11月进口处近十年同期低位，进口收缩对冲部分压力；原糖止跌回升，配额外进口深度倒挂的底部支撑仍在；维持区间整理判断，下方5085元支撑、上方5180元压力。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%99%BD%E7%B3%96",
       "source": "交易可查"
     },
     {
@@ -4941,6 +4950,33 @@
       "source": "同花顺财经"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "豆油机构观点(交易可查)",
+      "summary": "美豆出口需求好转，中国采购速度明显加快、美豆压榨需求强劲；巴西北部持续干旱、南部降水过多，天气炒作风险升温；国内豆油库存开始去化，大豆通关放缓令11-12月大豆到港下滑；压榨利润亏损或将抑制油厂开机，叠加冬季消费旺季，豆油将进入去化通道；但南美丰产预期尚未改变，压制上方空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "豆油机构观点(交易可查)",
+      "summary": "油厂压榨量大幅回升，豆油去库可能中断，短期相对偏弱；美豆成本上移与压榨深度亏损限制下方空间；油脂短期在地缘溢价退潮后重新回到库存与供应现实定价。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "豆油机构观点(交易可查)",
+      "summary": "NOPA 11月豆油库存超预期升至五个月高位，美豆油能源溢价被抽离；D4 RINs价格走弱叠加美国生柴政策不确定性，CBOT豆油回落形成成本拖累；国内豆油库存仍在高位，周度仅小幅去化；下游节前备货启动偏慢，现货刚需为主、基差稳中偏弱；油厂压榨利润与开机预期博弈，反弹缺乏需求端配合。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -4959,39 +4995,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-21",
-      "stance": "bearish",
-      "title": "豆油机构观点(交易可查)",
-      "summary": "智能指标技术分析综合评分显示趋势看跌，星级偏低。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "豆油机构观点(交易可查)",
-      "summary": "原油走强带动美豆油上涨，三大油脂现货上涨；国内外油脂库存仍处高位，限制反弹高度；中长期受厄尔尼诺滞后减产与生柴需求支撑，区间上移。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-12-18",
       "stance": "neutral",
       "title": "豆油机构观点(交易可查)",
       "summary": "国内油脂跟随外盘走高，大宗商品普涨带动；豆油库存下降，但现货基差小幅走弱、终端采购谨慎；后市关注高库存去化、进口成本变化和终端消费。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "豆油机构观点(交易可查)",
-      "summary": "原油跳涨与进口成本高位支撑豆油；美豆油库存高企与油厂开机回升拖累，涨幅落后；国内豆油去库缓慢，支撑主要来自进口成本。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%B1%86%E6%B2%B9",
       "source": "交易可查"
     },
     {
@@ -5349,20 +5358,20 @@
     },
     {
       "institution": "广发期货",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "stance": "bearish",
       "title": "苹果机构观点(交易可查)",
-      "summary": "入库量同比增加明显，供给宽松；冷库去库偏慢，出库价格较入库期回落，实质性消化尚未启动；消费端疲软，电商、销区批发、出口走货均不快，下游以刚需采购为主；柑橘等应季鲜果集中上市，价格偏低、供应量大，替代效应增强；收购价同比下跌明显，市场替代水果价格偏低；客商库存消化不畅导致果农货销售窗口后移，后期去库压力向果农端集中。",
+      "summary": "好货价格相对坚挺但普通货源成交偏慢，客商以刚需采购为主，囤货意愿有限；新季入库基本收尾，库存总量近年中等水平，优质果占比偏低、差货承压明显；终端消费恢复力度有限，缺乏强驱动，但产区成本与去库预期提供下方支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
+      "institution": "中泰期货",
+      "date": "2026-12-19",
       "stance": "bearish",
       "title": "苹果机构观点(交易可查)",
-      "summary": "产区冷库出货节奏分化，普通货源成交偏慢，客商采购以刚需为主，囤货意愿有限；新季入库基本收尾，库存总量处于近年中等水平，优质果占比偏低，结构性矛盾仍存，差货承压明显；终端消费恢复力度有限，批发市场走货平稳，电商及商超采购未出现集中放量，短期缺乏强驱动；柑橘类水果处于上市旺季，低价货源对苹果形成明显替代，终端消费向低价水果分流；中转库基本满库，渠道去库压力偏大，贸易商随用随补，缺乏主动建库意愿；销区与产区价差收窄，客商发运利润偏薄，抑制产地采购积极性；下方受产区成本与库存去化预期支撑，但盘面资金情绪偏谨慎，上方压力仍存。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
+      "summary": "入库量同比增加明显，供给宽松；冷库去库偏慢，出库价格较入库期回落，实质性消化尚未启动；消费端疲软，电商、销区批发、出口走货均不快，下游以刚需采购为主；柑橘等应季鲜果集中上市，价格偏低、供应量大，替代效应增强；收购价同比下跌明显，市场替代水果价格偏低；客商库存消化不畅导致果农货销售窗口后移，后期去库压力向果农端集中。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E8%8B%B9%E6%9E%9C",
       "source": "交易可查"
     },
     {
@@ -5765,10 +5774,10 @@
     },
     {
       "institution": "长江期货",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "stance": "bearish",
       "title": "红枣机构观点(交易可查)",
-      "summary": "产区新季货源陆续入库，加工环节开工平稳，市场供给端货源总量充足；产区农户及贸易商出货意愿尚可，但下游批发市场采购多以刚需补库为主，囤货积极性偏弱；终端消费回暖节奏有限，现货成交未出现持续放量，节日备货尚未启动；产区及销区库存仍有一定压力，短期去库速度偏慢，对盘面形成一定压制；新季原料收购价格延续下调，内地销区成品价格下调幅度大于原料端，上下游价差收窄，销区理论利润回落；原料成本、加工成本及节前备货预期仍对价格构成底部支撑。",
+      "summary": "新季货源陆续入库，供给端货源总量充足，产区农户及贸易商出货意愿尚可；下游批发市场以刚需补库为主，囤货积极性偏弱，终端消费回暖有限；产区及销区库存仍有一定压力，短期去库偏慢压制盘面；原料与加工成本、节前备货预期构成底部支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%BA%A2%E6%9E%A3",
       "source": "交易可查"
     },
@@ -6144,12 +6153,30 @@
       "source": "交易可查"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "鸡蛋期货冲高回落并跌破2800元关口，现货反弹未能有效传导至盘面；期价弱势格局延续，2850元上方压力明显；现货续涨、基差高企，但终端对高价承接仍待观察。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "鸡蛋机构观点(交易可查)",
       "summary": "新开产逐步增多但绝对数量仍有限，老鸡淘汰增多但存量规模依旧偏大；消费受替代物价格偏低抑制，但基础消费仍在；春节前蛋价以弱势整理、逐步向成本回归为主；盘面近端贴水偏大但驱动向下，反弹抛空为主，不宜追空；远端因前期补栏偏大，中期产能不断增加预期暂无法证伪，空头思路。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "供应整体依旧充裕，老鸡出栏以消化前期压栏大日龄鸡为主，集中性大规模淘汰尚未兑现，延淘现象仍存；前期补栏鸡苗持续进入开产周期，新鸡增量对冲老鸡淘汰减量，中长期供应宽松主线难以扭转；低价补货和降雪前置采购带来脉冲反弹，但下游以短线补库为主，大规模囤货意愿不足，反弹持续性有限；猪价仍处低位，蛋白替代压制依旧存在，元旦备货尚未进入集中阶段；策略为近月不追多、反弹择机试空，远月维持偏空。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
       "source": "交易可查"
     },
     {
@@ -6162,30 +6189,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "鸡蛋机构观点(交易可查)",
-      "summary": "食品厂节前备货启动及河南、山东内销好转，走货加快，现货蓄力反弹；7月补栏鸡苗12月集中开产环比减少但仍处同期偏高水平；养殖利润仍存下延淘仍存，淘汰日龄下行缓慢；替代品猪肉、蔬菜价低限制支撑，远月宜反弹偏空对待。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
-      "source": "交易可查"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-12-18",
       "stance": "neutral",
       "title": "鸡蛋机构观点(交易可查)",
       "summary": "北方降雪影响运输，鸡蛋现货价格短期反弹；元旦前节前备货周期临近，需求对现货形成支撑；养殖端压栏仍对供应产生不利影响，淘汰意愿扰动蛋价；后期关注节前备货需求和养殖端出栏意愿变化。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "鸡蛋机构观点(交易可查)",
-      "summary": "元旦、春节临近，食品厂及商超节日备货逐步启动，需求边际改善；养殖利润续修复，期货深贴水结构下空头需警惕超跌反抽；在产蛋鸡存栏仍处高位，供给宽松中期约束未变；预计短期低位震荡、重心小幅上移，追多需等待现货走强确认。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
       "source": "交易可查"
     },
     {
@@ -6560,12 +6569,39 @@
       "source": "金十期货"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "供给宽松、冻品偏高、出栏均重偏大的约束仍在主导；腌腊旺季支撑边际减弱，白条走货放缓，需求承接不足；现货阶段性反弹已证伪，期货连创新低，重心仍有下移压力。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "养殖端出栏稳中略增，成交一般，屠企收购顺畅；市场供需双增，但需求提振有限，预计震荡调整；临近冬至各省宰量不同程度增加，但整体增幅低于去年；华南等地受阴雨影响腌腊不及预期，需求增量受限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "生猪机构观点(交易可查)",
       "summary": "猪价短期面临春节前、周期尾部下行风险；供应端体重明显偏大，基础供应量仍未达峰；需求端消费降级背景下腌腊等集中消费不及预期；节后库存消化取决于节前屠宰放量及体重下降程度，节后猪价存在惯性回落风险；近端反弹抛空为主。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "短期供应矛盾未消，12月至次年1月供应总量偏充裕，盘面仍承压；出栏均重仍处高位、冻品库存仍有压力，12月中下旬余压释放；春节前备货需求弹性受宏观消费修复偏弱、屠宰利润承压及冻品库存高限制；03合约持仓较拥挤，策略为反弹偏空，追空谨慎；中长期能繁母猪存栏降至正常保有量以下，产能去化预期对远月有一定支撑，远月谨慎追空并关注探底企稳后的低多机会。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
       "source": "交易可查"
     },
     {
@@ -6587,39 +6623,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "生猪机构观点(交易可查)",
-      "summary": "12月至次年1月供应总量偏充裕，散户及二次育肥猪源集中释放；出栏均重偏高、冻品库存有压力，年后为季节性淡季，猪价面临二次探底；产能去化强化明年二季度后供给收缩预期，07、09下跌空间有限；03合约维持反弹偏空思路，07、09追空谨慎、轻仓低多。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "生猪机构观点(交易可查)",
-      "summary": "供给宽松大格局未变，前期压栏产能仍待释放，出栏均重偏高；冻品库容率仍处历史偏高位置，高库存压制上方；现货反弹属腌腊旺季驱动、缺乏趋势反转基础；预计生猪期货短期弱势震荡、重心仍有下移压力，反弹不追高。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
-      "source": "交易可查"
-    },
-    {
       "institution": "东海期货",
       "date": "2026-12-17",
       "stance": "neutral",
       "title": "生猪机构观点(交易可查)",
       "summary": "市场供给仍充裕，肥标价差走缩，压栏情绪减弱；短期降温天气叠加冬至需求增量，部分区域雨雪天气运输受阻，现货阶段性反弹；本周北方宰量高位回落，反弹受阻；期货贴水现货幅度较深，悲观预期充分，处于磨底行情。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "生猪机构观点(交易可查)",
-      "summary": "养殖端出栏有增有降，成交一般；屠企收购顺畅、计划够用，市场供应相对稳定；需求提振一般，仅个别地区好转，整体需求未明显提升；各地宰量表现不一：北方稳中略增、南方暂稳，辽宁、河南变动不大，山东微增，四川受外地白条冲击，湖南有抬升；后续随气温降低、季节性需求释放，宰量或有提升空间，但报告未给出明确方向性交易建议。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%94%9F%E7%8C%AA",
       "source": "交易可查"
     },
     {
@@ -6922,21 +6931,39 @@
       "source": "交易可查"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "菜油机构观点(交易可查)",
+      "summary": "加拿大统计局下调26/27年度菜籽产量至2029万吨，该国压榨、出口需求旺盛，新作加菜籽期末库存偏紧预期支撑国际价格；但USDA11月报告上调全球菜籽期末库存，影响利空；国内菜籽到港量充裕，原料供应充裕促使开机率提升和菜油产出增加；前期菜油供应偏紧的强现实正逐步缓解，近月合约补跌，菜油在三大油脂中表现最弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "菜油机构观点(交易可查)",
+      "summary": "远月菜籽集中到港、储备轮换预期与盘面榨利反复，三油中压力最大；沿海菜籽库存增加，近月压榨偏低与远月到港宽松并存；短期跟随油脂板块转弱，但中长期偏强逻辑未变。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "菜油机构观点(交易可查)",
+      "summary": "ICE菜籽整体宽松，成本端托底力度有限；菜油相对豆棕的溢价出现收敛；市场开始计价后续菜籽到港与油厂开机回升，高升水、低仓单支撑边际弱化；库存绝对水平仍不高，深跌需供应实质放量验证，维持高位震荡后重心下移。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "菜油机构观点(交易可查)",
       "summary": "宏观情绪偏鹰、原油价格回落；油脂高库存压制，短期油脂价格预计偏弱运行；菜油库存同比增加。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "菜油机构观点(交易可查)",
-      "summary": "三大油脂现货上涨带动，跟随棕油反弹；国内开始累库，表现相对偏弱；05合约短期延续反弹，可逢低布局多单。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
       "source": "交易可查"
     },
     {
@@ -6949,30 +6976,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "菜油机构观点(交易可查)",
-      "summary": "进口菜籽集中到港与储备轮换预期升温，前期低库存抗跌逻辑瓦解；菜油随板块止跌，但反弹动能依然最弱；菜棕价差收敛至低位后的反复值得跟踪。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
       "institution": "东海期货",
       "date": "2026-12-17",
       "stance": "neutral",
       "title": "菜油机构观点(交易可查)",
       "summary": "低库存仍对基差构成支撑；库存回升叠加进口菜籽到港预期，高基差松动。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "title": "菜油机构观点(交易可查)",
-      "summary": "原油、植物油及ICE油菜籽下跌拖累内盘；港口油厂开机率偏低，贸易商及油厂以交货为主；菜油现货基差维持，多空驱动有限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
       "source": "交易可查"
     },
     {
@@ -7239,6 +7248,15 @@
       "source": "交易可查"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "菜粕机构观点(交易可查)",
+      "summary": "进口菜籽12月-2月预估到港约58万吨，澳大利亚菜籽进口逐渐放开，一季度菜系供应转宽；水产淡季刚需走弱，需求难有明显放量；豆菜粕现货价差830元/吨处近一年偏高水平，高价差对菜粕替代有支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -7263,15 +7281,6 @@
       "title": "菜粕机构观点(交易可查)",
       "summary": "国内水产淡季叠加养殖利润回落；豆菜价差走缩削弱菜粕替代需求；供需平稳，低库存、榨利亏损限制开机及远月布局形成托底；预计同步豆粕行情维持偏弱运行。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-17",
-      "stance": "bearish",
-      "title": "菜粕机构观点(交易可查)",
-      "summary": "12月-2月进口菜籽预估到港约58万吨，供应转宽；水产淡季刚需走弱，现货成交清淡；豆菜粕现货价差偏高对替代有支撑，但难带来明显增量。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E7%B2%95",
       "source": "交易可查"
     },
     {
@@ -7592,6 +7601,15 @@
       "source": "同花顺期货通"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沥青机构观点(交易可查)",
+      "summary": "供应端因炼厂停产继续收缩，但需求受雨雪冰冻与淡季拖累走弱；商业库存累积，厂库仓单连续大增，可交割资源膨胀压制反弹；供需双弱格局下成本仍是主导变量，追高需谨慎。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -7607,15 +7625,6 @@
       "title": "沥青机构观点(交易可查)",
       "summary": "原料到港逐渐增加及升贴水下降，成本支撑减弱；北方施工需求逐渐结束，南方以赶工为主，冬储尚未集中放量，终端消费与炼厂出货同步大幅下降；自身供需偏弱使其下行压力较原油更为明显，但绝对库存水平偏低；现货加速下跌后此前高基差已出现收敛迹象，低价可能刺激贸易商冬储采购，存在阶段性反弹预期。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "沥青机构观点(交易可查)",
-      "summary": "成本端原油强劲反弹带动沥青走强，但现货跟涨乏力；山东基差由正转负，期现结构由现货升水转为期货升水；商业库存累积、厂库仓单大增，华中华东降雪导致终端施工受阻；操作上以成本驱动反弹思路对待、不宜追高。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%A5%E9%9D%92",
       "source": "交易可查"
     },
     {
@@ -7873,12 +7882,48 @@
       "source": "新浪财经"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "聚烯烃短期受装置检修带动供给收缩、库存去化，对近月形成支撑；下游处于需求淡季，成交偏弱仅刚需采购，难以推动趋势上涨；成本端受原油及中东地缘扰动，远月计价新产能释放预期，维持震荡区间反复。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "原油区间震荡、动力煤延续弱势，原料端成本支撑整体偏弱；行业新增产能投放多数延后，近端供应压力阶段性缓释；现货普遍上涨但基差处于低位，开工回升、下游下滑、总库存累积限制上方空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "原油对化工影响仍在延续，油价反弹带动聚烯烃同步；后续需关注实际聚烯烃需求兑现程度；中东局势热度对能化估值有潜在影响；策略上总体以中性为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "塑料机构观点(交易可查)",
       "summary": "国内现货供应紧张状况虽然略有松动，但未根本性扭转；行情受市场情绪影响较大，临近交割，近月合约基差修复也会影响行情走势；现货价格上涨以后成交转差，下游接受度不高，盘面气氛转弱；建议谨慎对待。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "塑料机构观点(交易可查)",
+      "summary": "装置运行以稳为主，新产能释放有限，进口到港偏紧，供应压力不大；季节性淡季显现，下游开工回落、新增订单减少；采购以阶段性逢低补库为主，向上驱动力不足。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
       "source": "交易可查"
     },
     {
@@ -7909,33 +7954,6 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "塑料机构观点(交易可查)",
-      "summary": "现货整体低位反弹，基差大幅收窄或限制盘面上方空间；生产企业开工率维持相对低位，下游平均开工继续下滑；总库存延续累积，去库压力集中在生产环节；新增装置延后至一季度，近端产能投放压力有所缓释。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "塑料机构观点(交易可查)",
-      "summary": "油价上涨带动聚乙烯价格反弹，但基本面仍偏弱，谨防冲高回落；供应端生产稳定，检修及开车有限，新装置放量不足，进口偏紧，库存低位、累库推迟，供应无压但推涨乏力；需求季节性走弱，下游开工下滑、新单减少，仅逢低补库。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "title": "塑料机构观点(交易可查)",
-      "summary": "装置检修带动供给收缩、库存去化，对近月形成支撑；下游处于需求淡季，成交偏弱仅刚需采购，难以推动趋势上涨；成本端受原油及中东地缘扰动，远月计价新产能释放预期。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E5%A1%91%E6%96%99",
-      "source": "交易可查"
-    },
-    {
       "institution": "格林大华",
       "date": "2026-12-15",
       "stance": "bearish",
@@ -7943,33 +7961,6 @@
       "summary": "原油下跌带动烯烃系列走弱；12月为化工品需求淡季，短期供需双弱延续；化工品价格持续上行受到压制，中期建议反弹布空。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E5%A1%91%E6%96%99",
       "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "塑料机构观点(交易可查)",
-      "summary": "原油对化工影响仍在延续，但油价回落，后期或回归供需关注；市场关注聚烯烃实际需求兑现程度；短期聚烯烃反弹进入阻力区；基差与估值双重修复仍受多因素制约；需关注中东局势对能化估值的潜在影响。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E5%A1%91%E6%96%99",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-29",
-      "stance": "neutral",
-      "title": "塑料一周涨4.4% 但成本驱动修复受阻于供强需弱",
-      "summary": "线性LL，中石化平稳，中石油平稳。拉丝PP，中石化平稳，中石油部分上调100。基本面角度，原油对于化工影响仍在延续。目前，油价受到美伊博弈的进程，目前暂时止跌反弹，对于聚烯烃止跌有所帮助。回到聚烯烃自身，目前市场关注实际需求兑现程度，以及逐步积累有待消化的存量。盘中化工品整体大幅反弹，市场关注基差以及估值的双重修复，不过修复程度依然受到多因素的制约。",
-      "url": "https://www.quheqihuo.com/news/202611294504385.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-29",
-      "stance": "neutral",
-      "title": "塑料一周涨4.4% 但成本驱动修复受阻于供强需弱",
-      "summary": "聚烯烃中期供强需弱格局不变，短期供需双弱，但低产量、高基差带来一定支撑，成本端驱动为主，价格或震荡为主。 曲合网总结：本周塑料反弹由油价反弹、低产量与高基差修复驱动，但放量减仓、移仓换月，机构均提示中期供强需弱，反弹持续性存疑。",
-      "url": "https://www.quheqihuo.com/news/202611294504385.html",
-      "source": "曲合网"
     }
   ],
   "MA": [
@@ -8208,12 +8199,39 @@
       "source": "慧博投研资讯"
     },
     {
+      "institution": "格林大华",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "甲醇机构观点(交易可查)",
+      "summary": "中东局势不稳定性带来供应风险，但美联储持续加息预期形成扰动；伊朗甲醇装置基本全停，10月进口量维持低位；本周港口小幅去库，下游终端刚需支撑；地缘扰动下甲醇宽幅震荡，报告给出参考区间3000-3350，核心观点为观望。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%94%B2%E9%86%87",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "甲醇机构观点(交易可查)",
       "summary": "中东航运风险持续，能源价格反弹对化工形成支撑，国内政策托底，但终端需求仍弱；国产开工维持高位，伊朗主要装置停车，冬季限气制约复产，进口补充偏慢；港口MTO复产带动外采需求回升，传统下游进入淡季，高价承接有限；港口总库存下降，但可流通货源小幅增加；平衡表预计12月去库，2027年1—2月转为累库，3月随需求恢复再度去库；煤制利润仍处较高水平，港口MTO利润承压，期货贴水已有所修复，继续追涨赔率下降；短期震荡偏强但推荐观望。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "甲醇机构观点(交易可查)",
+      "summary": "国产高供应但进口偏低，下游MTO重启带来需求增量；库存下降、基差月差走强，强Back结构下低库存支撑难深跌；原油等能化品种价格修复带动估值走高；预期宽松和下游需求承接有限压制上行空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "甲醇机构观点(交易可查)",
+      "summary": "西南气头装置限气停车及西北部分装置延期重启，供应阶段性收缩；沿海及山东部分烯烃装置重启预期增强，叠加内地烯烃厂询价外采，提振拿货情绪；港口库存大幅去库，企业库存小幅下降；传统下游持续疲软，醋酸、MTBE开工下滑，对高价接货谨慎，多压价刚需采购；动力煤价格高位运行，煤制甲醇利润较好。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
       "source": "交易可查"
     },
     {
@@ -8226,6 +8244,15 @@
       "source": "交易可查"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "甲醇机构观点(交易可查)",
+      "summary": "进口补充不足叠加部分下游MTO装置恢复，港口库存再度去化；沿海现货偏紧格局延续，对价格形成支撑；国内供应仍处高位，外采MTO亏损尚未明显改善，上涨空间有限，谨慎追涨。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -8235,57 +8262,21 @@
       "source": "交易可查"
     },
     {
+      "institution": "国联期货",
+      "date": "2026-12-19",
+      "stance": "neutral",
+      "title": "甲醇机构观点(交易可查)",
+      "summary": "供应端国内产量维持高位，12月预计产量约836.79万吨，供应端尚未明显宽松；海外开工率同比仍处低位，进口恢复受到运输限制约束，进口量预估45万吨左右；需求端传统下游利润持续承压、加权开工率维持低位；MTO联泓二期计划停车、渤化重启推迟，烯烃需求边际走弱；本周到港量降至7.87万吨，低到港叠加烯烃提货及出口需求支撑，港口库存明显去化，预计仍有去库空间；成本端动力煤走强（秦皇岛Q5500平仓价涨至1043元/吨），发运成本抬升对甲醇成本形成支撑；美国高利率环境制约全球经济增长、化工品终端需求及市场流动性，风险资产估值承压；伊朗打击红海方向运输船只，抬升地缘风险溢价并增加进口供应不确定性；宏观与需求偏弱限制上行空间；短期多空因素交织，推荐MA2703参考区间3000-3500，建议关注伊朗局势、进口到港及MTO装置运行变化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
+      "source": "交易可查"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-18",
       "stance": "neutral",
       "title": "甲醇机构观点(交易可查)",
       "summary": "受美伊局势影响，进口到港量将长期保持较低水平，伊朗供应持续低位；沿海主力外采甲醇MTO装置基本停产，需求维持极低水平，后续伴随利润修复存重启预期；预计港口库存在低位震荡，甲醇在基差修复后跟随烯烃价格波动。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "甲醇机构观点(交易可查)",
-      "summary": "基差持续走弱；供应双减、需求微增，库存小涨；港口受美伊对峙、进口低及去库支撑，下周MTO放量、传统修复，需求增速或超供应；内地开工高位放量，下游亏损及雨雪物流致累库；内地弱港口强，01上行受阻、下方有支撑，高位震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "甲醇机构观点(交易可查)",
-      "summary": "港口库存同比偏低，沿海MTO复产对现货有支撑；内地厂库偏高，西北发运恢复后新单跟进弱则产区报价或承压；短期甲醇以区间运行为主，关注富德负荷、华东到卸港及提货节奏。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "甲醇机构观点(交易可查)",
-      "summary": "下游MTO需求一般，部分装置或延续关停，传统下游压价采购；港口库存提升，价格震荡回落；供应端内地检修增多、开工偏低，进口受美伊协议未落地限制。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
-      "source": "交易可查"
-    },
-    {
-      "institution": "格林大华",
-      "date": "2026-12-17",
-      "stance": "bullish",
-      "title": "甲醇机构观点(交易可查)",
-      "summary": "美国商业原油库存下降、结束五连涨，叠加霍尔木兹海峡周边油轮遭袭增多，推升供应担忧并带动国际油价上涨；供应端伊朗甲醇装置基本全停，10月进口量37.62万吨维持低位；本周港口小幅去库，下游终端刚需支撑；宏观和地缘扰动下甲醇宽幅震荡，报告建议观望或短多操作。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E7%94%B2%E9%86%87",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "甲醇机构观点(交易可查)",
-      "summary": "供需维持紧平衡，12月产量预计约841万吨，国内供应维持高位，但海外开工率同比偏低、进口供应存在约束；富德、鲁西MTO装置相继重启，烯烃需求边际改善，港口提货回升、库存小幅去化；传统下游利润恶化、开工率偏低，对甲醇需求支撑有限；美国高利率环境及原油估值回落限制化工品上行空间，伊朗出口不确定性对进口供应形成潜在支撑；短期基本面与宏观估值因素相互博弈，推荐MA2701参考区间3000-3500。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%94%B2%E9%86%87",
       "source": "交易可查"
     },
     {
@@ -8615,12 +8606,48 @@
       "source": "新浪财经"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "聚烯烃短期受装置检修带动供给收缩、库存去化，对近月形成支撑；下游处于需求淡季，成交偏弱仅刚需采购，难以推动趋势上涨；成本端受原油及中东地缘扰动，远月计价新产能释放预期，盘面区间反复。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "PP机构观点(交易可查)",
       "summary": "智能指标显示震荡行情，趋势星级不予评分；多因子策略本周持有多头仓位，与指标信号存在分歧。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "原油对化工影响仍在延续，油价反弹带动聚烯烃同步；后续需关注实际聚烯烃需求兑现程度；中东局势热度对能化估值有潜在影响；策略上总体以中性为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "PP机构观点(交易可查)",
+      "summary": "行业装置检修集中，供应端扰动增加，社会、港口及贸易商库存全面去化；现货走强但基差大幅收窄，盘面上行驱动或受制约；开工率与下游开工同步回落，BOPP降幅居前。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PP",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "PP机构观点(交易可查)",
+      "summary": "装置后续重启，进口到港稳定，预计库存小幅上涨；下游需求水平虽低但相对稳定，供需格局稳定；远月需求走低和投产压制价格。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=PP",
       "source": "交易可查"
     },
     {
@@ -8642,24 +8669,6 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "PP机构观点(交易可查)",
-      "summary": "原油区间整理、丙烷高位，成本重心下移带动各工艺利润修复；金能化学、中韩石化及福建联合等装置集中检修，供应扰动与成本变化交织；短期成本下移叠加利润修复，盘面高位追涨动力或减弱；中期检修与重启节奏主导供应波动。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PP",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "PP机构观点(交易可查)",
-      "summary": "检修少、进口到港增加，且淡季需求弱、补仓有限，供需略宽松压制价格；中景石化二期一线60万吨/年PP装置重启，福建联合一线33万吨/年、惠州立拓15万吨/年停车检修；原油反弹PP被动走高，待原油稳定预计价格震荡偏弱。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=PP",
-      "source": "交易可查"
-    },
-    {
       "institution": "五矿期货",
       "date": "2026-12-18",
       "stance": "bearish",
@@ -8667,42 +8676,6 @@
       "summary": "供应端2026年四季度产能投放计划较多，压力凸显；需求端下游开工率在季节性淡季无亮点；成本端EIA月报指出四季度温和增产，供应过剩幅度或将缓解；短期地缘冲突影响回归，长期矛盾从成本端主导行情转移至投产错配。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=PP",
       "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "title": "PP机构观点(交易可查)",
-      "summary": "装置检修带动供给收缩、库存去化，对近月形成支撑；下游处于需求淡季，成交偏弱仅刚需采购，难以推动趋势上涨；成本端受原油及中东地缘扰动，远月计价新产能释放预期。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PP",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "PP机构观点(交易可查)",
-      "summary": "原油对化工影响仍在延续，但油价回落，后期或回归供需关注；市场关注聚烯烃实际需求兑现程度；短期聚烯烃反弹进入阻力区；基差与估值双重修复仍受多因素制约；需关注中东局势对能化估值的潜在影响。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PP",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国期货",
-      "date": "2026-11-29",
-      "stance": "neutral",
-      "title": "塑料一周涨4.4% 但成本驱动修复受阻于供强需弱",
-      "summary": "线性LL，中石化平稳，中石油平稳。拉丝PP，中石化平稳，中石油部分上调100。基本面角度，原油对于化工影响仍在延续。目前，油价受到美伊博弈的进程，目前暂时止跌反弹，对于聚烯烃止跌有所帮助。回到聚烯烃自身，目前市场关注实际需求兑现程度，以及逐步积累有待消化的存量。盘中化工品整体大幅反弹，市场关注基差以及估值的双重修复，不过修复程度依然受到多因素的制约。",
-      "url": "https://www.quheqihuo.com/news/202611294504385.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "华联期货",
-      "date": "2026-11-29",
-      "stance": "neutral",
-      "title": "塑料一周涨4.4% 但成本驱动修复受阻于供强需弱",
-      "summary": "聚烯烃中期供强需弱格局不变，短期供需双弱，但低产量、高基差带来一定支撑，成本端驱动为主，价格或震荡为主。 曲合网总结：本周塑料反弹由油价反弹、低产量与高基差修复驱动，但放量减仓、移仓换月，机构均提示中期供强需弱，反弹持续性存疑。",
-      "url": "https://www.quheqihuo.com/news/202611294504385.html",
-      "source": "曲合网"
     }
   ],
   "RU": [
@@ -8981,8 +8954,17 @@
       "date": "2026-12-21",
       "stance": "bullish",
       "title": "天然橡胶机构观点(交易可查)",
-      "summary": "海内外上游原料价格维持高位，国内停割叠加海外物候扰动，短期天胶支撑坚挺；全钢胎样本企业开机率环比小幅回落，半钢胎小幅回升但同比降幅明显；成本压力未缓解和冬季传统淡季下，行业整体开工率或仍承压；天胶社会库存环比上涨，云南延续大量入库，整体库存或延续季节性累库；基本面中性略强，技术层面信号偏强，但预计仍以宽幅震荡运行为主。",
+      "summary": "国内产区进入停割收尾期，海外产区天气反复干扰，原料价格易涨难跌，成本支撑偏强；国内社会库存总量不高，青岛港口库存持续去化，低位仍显支撑；下游对高价接受有限，仅刚需小单采购，高成本低库存与弱需求博弈。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E5%A4%A9%E7%84%B6%E6%A9%A1%E8%83%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "天然橡胶机构观点(交易可查)",
+      "summary": "海内外上游原料价格维持高位，国内停割叠加海外物候扰动，短期天胶支撑坚挺；全钢胎样本企业开机率环比小幅回落，半钢胎小幅回升但同比降幅明显；成本压力未缓解和冬季传统淡季下，行业整体开工率或仍承压；天胶社会库存环比上涨，云南延续大量入库，整体库存或延续季节性累库；基本面中性略强，技术层面信号偏强，但预计仍以宽幅震荡运行为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E5%A4%A9%E7%84%B6%E6%A9%A1%E8%83%B6",
       "source": "交易可查"
     },
     {
@@ -9004,12 +8986,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
+      "institution": "国联期货",
+      "date": "2026-12-19",
       "stance": "bullish",
       "title": "天然橡胶机构观点(交易可查)",
-      "summary": "海外存天气扰动、云南停割海南临近停割，原料产出收缩、价格坚挺；社会库存温和回升但总量仍处低位，青岛港口库存持续去化；下游制品利润承压，对高价原料承接偏弱，轮胎厂采购跟进降温；短期成本与低库存支撑，价格高位博弈、重心小幅上移。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%A4%A9%E7%84%B6%E6%A9%A1%E8%83%B6",
+      "summary": "国内产区渐入停割期，海外泰北橡胶树黄叶落叶持续，供应端有收缩预期；原料成本支撑，天胶利润仍亏损（-188元/吨），泰标胶利润-45美元/吨；世界气象组织预计厄尔尼诺在2026年12月至2027年1月达到顶峰，天气扰动向上；推荐策略为逢大跌买RU2705，月图低点或在11月已出现；但需求端轮胎开工仍低于上年同期，社库环比增加，全乳对主力基差走弱至-452元/吨，21000元/吨对RU压制明显，需盘整巩固数月。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%A4%A9%E7%84%B6%E6%A9%A1%E8%83%B6",
       "source": "交易可查"
     },
     {
@@ -9348,6 +9330,33 @@
       "source": "交易可查"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "PTA机构观点(交易可查)",
+      "summary": "原油大幅波动，地缘消息、供需预期及宏观情绪共同影响油价，成本端扰动明显增强；PTA自身供应维持高位，部分装置负荷回升后供给压力增加；需求端聚酯开工整体平稳，终端织造改善有限，聚酯产品库存仍有压力，下游以刚需采购为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PTA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "PTA机构观点(交易可查)",
+      "summary": "PTA供需双降、趋于累库，对价格形成压制；现货市场商谈氛围一般，递盘偏少，基差走弱且持续震荡回落；聚酯受终端需求不佳影响停车降负增多，负荷继续回落；绝对价格跟随成本波动为主，需关注成本和上下游装置变化；装置按计划检修，PTA负荷处于相对低位但环比小幅回升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PTA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "PTA机构观点(交易可查)",
+      "summary": "PTA华东市场流通货源增加，现货基差继续大幅走弱；下游聚酯减产持续推进，PTA后续仍面临累库压力；加工费有所修复但仍有压缩空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PTA",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -9384,21 +9393,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
+      "institution": "国联期货",
       "date": "2026-12-18",
       "stance": "neutral",
       "title": "PTA机构观点(交易可查)",
-      "summary": "成本端原油偏震荡，PX集中检修带来阶段性支撑，但PTA加工费偏高存在压缩空间；聚酯现金流偏弱、瓶片与长丝减产，聚酯负荷下行；终端织造订单偏弱、刚需采购，库存逐步转向累库。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PTA",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "PTA机构观点(交易可查)",
-      "summary": "成本端PX上涨带动PTA走强，但现货涨幅不及原料；基差及现货加工费继续回落，华东现货供应紧张有所缓解；终端订单偏弱，聚酯工厂持续补货动力有限；供应降幅有限、聚酯需求走弱，加工费仍有压缩压力。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PTA",
+      "summary": "产业链需求偏弱，聚酯开工率下降；PTA供应小幅上升，社会库存增加且累库速度加快；PTA基差明显走弱，加工费虽偏高但明显回落；成本端反弹对价格形成支撑，但成本推动料难持续。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=PTA",
       "source": "交易可查"
     },
     {
@@ -9408,24 +9408,6 @@
       "title": "PTA机构观点(交易可查)",
       "summary": "原油下跌带动芳烃系品种跟跌；12月为化工品需求淡季，短期供需双弱延续；部分品种低库存和现货高基差提供下方支撑，但价格上行受压制。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=PTA",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "PTA机构观点(交易可查)",
-      "summary": "新增装置检修计划，负荷回落，PTA供需双降；下游聚酯因终端需求和利润不佳，装置减停产增多，负荷回落；部分供应商和贸易商出货，供需面趋于宽松对价格形成压制；绝对价格跟随成本震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=PTA",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-11",
-      "stance": "bearish",
-      "title": "PTA机构观点(交易可查)",
-      "summary": "成本端国际油价偏弱，拖累PTA价格；PTA开工率和周产量下降，累库速度放缓，供应端存利多；聚酯、织机开工率下降，需求偏弱；PTA现货加工费处于高位，估值支撑有限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=PTA",
       "source": "交易可查"
     },
     {
@@ -9516,24 +9498,6 @@
       "title": "聚酯减产旺季预期落空 PTA需求疲软上方受限",
       "summary": "终端织造开工下滑，聚酯结构性降负，企业加工利润修复，但需求整体低于往年。目前PTA装置负荷较高，市场供应偏宽松，库存累积但压力可控，基差高位回落，关注12月计划外检修。当前地缘局势反复，隔夜原油价格回撤，成本端情绪走弱，PTA估值水平偏高。短期PTA跟随成本宽幅震荡运行，关注油价走势。建议单边跟随成本，逢高尝试做缩加工费。",
       "url": "https://www.quheqihuo.com/news/202612064505704.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "广州期货",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "加工费偏高累库预期 PTA上方承压震荡运行",
-      "summary": "前期检修装置陆续重启，PTA社会库存呈累积趋势，供应端无明显缺口，行情缺乏独立上涨逻辑，主要跟随成本端波动。短期受地缘情绪、PX估值修复及低温季节性刚需支撑，呈弱修复偏强震荡格局；中期新增产能持续投放，叠加纺织终端缺乏强复苏动力，供需格局偏向宽松。",
-      "url": "https://www.quheqihuo.com/news/202612014504898.html",
-      "source": "曲合网"
-    },
-    {
-      "institution": "国信期货",
-      "date": "2026-12-01",
-      "stance": "neutral",
-      "title": "加工费偏高累库预期 PTA上方承压震荡运行",
-      "summary": "终端织造开工下滑，聚酯负荷结构性提升，涤纶长丝环比去库，PTA需求边际改善。目前装置负荷较高，PTA供应持续宽松，库存累积但压力可控，基差维持高位，关注12月计划外检修。当前地缘局势反复，原油价格震荡整理，成本趋势指引不足， PTA加工费 水平偏高。短期PTA跟随成本震荡运行，关注油价走势。建议逢高尝试做缩加工费。",
-      "url": "https://www.quheqihuo.com/news/202612014504898.html",
       "source": "曲合网"
     }
   ],
@@ -9786,8 +9750,26 @@
       "date": "2026-12-21",
       "stance": "bullish",
       "title": "尿素机构观点(交易可查)",
-      "summary": "内需、出口、化工品期货价格波动是扰动尿素期货盘面的重要情绪因素；期货价格涨至高位后多头持仓信心尚不充足，出口市场依旧存在期待但需关注出口数量；当前煤炭价格强劲，出口价格重心小幅上移；国内尿素现货市场成交氛围尚可，下游采购意愿转强，复合肥企业存在备货准备开工生产的情况；市场对后期现货市场价格上涨存有一定乐观预期，期货价格偏强运行给予现货市场信心。",
+      "summary": "国内尿素日均产量继续回落，气头企业开工负荷率明显下降，供应短期压力缓解；成本端无烟块煤价格稳中小幅波动，对尿素价格下沿形成支撑；企业库存由增转降，库存压力减轻；复合肥开工率明显回升，经销商持续提货，需求预期1月集中释放；板材等工业需求仍偏弱，限制反弹高度。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E5%B0%BF%E7%B4%A0",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "尿素机构观点(交易可查)",
+      "summary": "内需、出口、化工品期货价格波动是扰动尿素期货盘面的重要情绪因素；期货价格涨至高位后多头持仓信心尚不充足，出口市场依旧存在期待但需关注出口数量；当前煤炭价格强劲，出口价格重心小幅上移；国内尿素现货市场成交氛围尚可，下游采购意愿转强，复合肥企业存在备货准备开工生产的情况；市场对后期现货市场价格上涨存有一定乐观预期，期货价格偏强运行给予现货市场信心。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E5%B0%BF%E7%B4%A0",
+      "source": "交易可查"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "尿素机构观点(交易可查)",
+      "summary": "日产量维持高位，供应充足；企业小幅去库，采购主力为储备企业及中间商；印标最低标价高于市场预期，短期区间偏强震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E5%B0%BF%E7%B4%A0",
       "source": "交易可查"
     },
     {
@@ -9800,39 +9782,21 @@
       "source": "交易可查"
     },
     {
+      "institution": "国联期货",
+      "date": "2026-12-19",
+      "stance": "bullish",
+      "title": "尿素机构观点(交易可查)",
+      "summary": "气头装置季节性检修持续兑现，周检修损失量升至同期高位，供应压力阶段性缓解；复合肥开工率继续回升、三聚氰胺产能利用率小幅提升，工业需求边际改善；印度新一轮150万吨招标，国际价格中枢有望上移，中国FOB与印度CFR存在价差，出口预期改善对国内市场形成外部支撑；企业库存小幅去化，但绝对库存仍处高位，去库持续性有待观察；农业需求处于季节性淡季、冬储推进偏缓，煤头装置开工仍高，国内供需宽松格局尚未根本改变；成本端动力煤走强，短期煤价偏强运行，成本支撑中性偏强。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%B0%BF%E7%B4%A0",
+      "source": "交易可查"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-18",
       "stance": "bullish",
       "title": "尿素机构观点(交易可查)",
       "summary": "供应端日产小幅回升但仍处20万吨以下，月底前气头企业负荷或继续下降，日产有进一步下降空间；企业库存由增转降，对市场情绪形成一定支撑；国内需求跟进不足，印标结果初步公布后市场期待值降低；预计短期期货盘面延续坚挺震荡趋势。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E5%B0%BF%E7%B4%A0",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "尿素机构观点(交易可查)",
-      "summary": "国内开工率降低但现货供应充裕；煤炭价格短期下调但中枢同比上移，成本下沿支撑提升；农业需求分散、复合肥与板材开工偏弱；企业库存延续累库，港口库存去库加快。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E5%B0%BF%E7%B4%A0",
-      "source": "交易可查"
-    },
-    {
-      "institution": "格林大华",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "尿素机构观点(交易可查)",
-      "summary": "尿素日产量维持在20-21万吨附近，供应较充足；尿素企业小幅去库，但下游需求仍偏弱；10月尿素出口环比下降，但印标预期对市场形成支撑；短期尿素区间偏强震荡，参考区间1730-1850，核心观点观望。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E5%B0%BF%E7%B4%A0",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "尿素机构观点(交易可查)",
-      "summary": "供应端阶段性收缩，检修损失量增加，下周日产预计下降，但整体供应仍处相对高位；农业需求处于季节性淡季，冬储推进缓慢，经销商备货谨慎，需求尚未集中释放；复合肥开工率回升对需求形成一定支撑，但成品走货及新单跟进一般，工业需求改善有限；印度招标两度延期，中国FOB报价走弱，国际供应恢复可能压缩出口空间，出口增量仍待验证；库存能否持续去化存在不确定性，短期缺乏单边驱动。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%B0%BF%E7%B4%A0",
       "source": "交易可查"
     },
     {
@@ -10162,6 +10126,24 @@
       "source": "慧博投研资讯"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "PVC机构观点(交易可查)",
+      "summary": "供应逻辑以及去库态势对价格仍有一定支撑，震荡区间有所上移；内需持续疲弱，去库本质和需求恢复仍存疑；中期核心矛盾是内需偏弱，靠减产检修无法形成趋势性驱动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PVC",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "PVC机构观点(交易可查)",
+      "summary": "电石法与乙烯法开工率同步提升，供应小幅增加；电石法、乙烯法利润均深度亏损，山东综合氯碱利润为负，成本端存在支撑；房地产竣工面积与开发投资累计同比下滑，终端需求偏弱，下游制品开工分化；社会库存连续窄幅去库，期现价格低位企稳。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PVC",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -10186,24 +10168,6 @@
       "title": "PVC机构观点(交易可查)",
       "summary": "PVC供应维持低位，内需逐步放缓，出口增量不多；将围绕国内需求季节性交易；基差和月差结构在国内供应收缩背景下逐步恢复，库存同比降幅较多，对价格有支撑。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=PVC",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "PVC机构观点(交易可查)",
-      "summary": "电石法开工率降低，供应小幅收缩；两种工艺深度亏损形成成本支撑，但山东综合氯碱利润为正削弱挤出效应；终端需求缺乏实质改善，社会库存窄幅去库；预计主力合约4600-5300元/吨区间运行。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=PVC",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "PVC机构观点(交易可查)",
-      "summary": "低供应仍在支撑PVC价格，社会库存去化；内需持续疲弱，去库本质与需求恢复仍存疑；供应恢复以及库存路径是后续风险，供需双弱格局仍存在；尚不能定性为趋势性反转行情。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=PVC",
       "source": "交易可查"
     },
     {
@@ -10533,6 +10497,24 @@
       "source": "新浪财经"
     },
     {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "美元指数反弹、美债收益率高位、加息预期升温压制；中东地缘升温与避险及央行购金提供支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "美元走强和美联储鹰派表态压制贵金属；实际利率高企，估值端承压；地缘风险和ETF持仓增加提供一定支撑，短期震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
       "institution": "格林大华",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -10542,12 +10524,21 @@
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
+      "institution": "长江期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "沪银机构观点(交易可查)",
       "summary": "金融和工业属性双重打压，投机空头加仓，金银比回升影响偏空；国内珠宝消费加速下行，光伏电池产量仍负增长，伦敦拆借利率回落显示现货供应相对宽松；库存续创新低、ETF资金流出缓和及低位实物消费回暖限制跌幅，短期跟随黄金窄幅波动，建议保持逢高空思路。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "沪银机构观点(交易可查)",
+      "summary": "白银兼具金融与工业双重属性，整体跟随贵金属板块运行；核心通胀粘性及美联储紧缩预期支撑美元和美债利率高位，压制贵金属走势；夜盘贵金属走弱，白银价格承压；向上弹性打开依赖工业需求的配合。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%93%B6",
       "source": "交易可查"
     },
     {
@@ -10560,21 +10551,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "东海期货",
-      "date": "2026-12-18",
+      "institution": "国联期货",
+      "date": "2026-12-20",
       "stance": "neutral",
       "title": "沪银机构观点(交易可查)",
-      "summary": "美元指数回落、美股风险偏好回升后逢低买盘重返；中东地缘避险与原油上涨提供支撑，白银弹性更大；10年期美债收益率逼近5%、美联储加息预期仍在，限制反弹高度；全球央行购金提供中长期支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "沪银机构观点(交易可查)",
-      "summary": "美元回落与风险资产反弹支撑金银逢低反弹；美联储官员密集偏鹰、美债收益率上行限制上行空间；贵金属整体上行环境尚不具备，短期或维持震荡筑底。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
+      "summary": "美联储加息预期高企，贵金属整体依旧承压，反弹以阶段性修复看待；美元指数连涨八周测试长期下降阻力线，方向未明前贵金属难有趋势性突破；均线汇集、底部多空胶着，尚未形成向上突破强度；假期临近流动性偏薄，需防范突发事件带来的大幅波动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
       "source": "交易可查"
     },
     {
@@ -10587,30 +10569,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
+      "institution": "光大期货",
       "date": "2026-12-14",
-      "stance": "bearish",
+      "stance": "bullish",
       "title": "沪银机构观点(交易可查)",
       "summary": "2027年白银仍以黄金为锚，跟随黄金修复的可能性较大，且在黄金修复阶段弹性放大、金银比由高位回落；2027年白银市场预计由短缺转为约1160吨“理论性过剩”，光伏“节银化”加速压制工业需求，难走出独立性上涨行情；黄金压制窗口中白银受风险偏好和工业属性拖累更明显，金银比易走阔；美股AI估值重估和全球增长放缓可能阶段性拖累工业需求；基本面短缺及库存流动性风险仍是中期支撑，但边际紧张已缓和。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-13",
-      "stance": "neutral",
-      "title": "沪银机构观点(交易可查)",
-      "summary": "美联储加息预期未出现实质性转向前，白银整体仍处承压格局；宏观鹰派预期、美元指数及加息节奏重估主导行情，反弹更多以阶段性修复看待；美国通胀黏性强化进一步加息预期，对银价形成压制；AI基础设施融资担忧引发全球风险资产脆弱，流动性冲击带来脉冲性下跌风险；报告建议观望为主。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "bearish",
-      "title": "沪银机构观点(交易可查)",
-      "summary": "白银兼具金融与工业双重属性，整体跟随贵金属板块运行；美联储紧缩预期使贵金属承压，向上弹性需工业需求配合。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%93%B6",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%B6",
       "source": "交易可查"
     },
     {
@@ -11021,21 +10985,48 @@
       "source": "交易可查"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪铝机构观点(交易可查)",
+      "summary": "国内铝锭和铝棒社会库存低位、LME现货升水高位支撑价格；国内三地现货升水回落，下游综合开工下降；高供应与淡季需求制约反弹。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪铝机构观点(交易可查)",
+      "summary": "美国、印度新建或扩建铝产能，海外冶炼产能大幅扩张；中东复产推进快于预期，印尼新投产能释放；海外显性库存未累库，但存在突然大幅增加的可能；若产能投放不及预期，铝价存在修复可能。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "stance": "bearish",
       "title": "沪铝机构观点(交易可查)",
-      "summary": "量化指标研判列示偏多；报告未给出该品种基本面细节。",
+      "summary": "宏观环境偏空，急跌后短期铝价或仍有反复；几内亚散货矿价格环比下降，市场对2027年一季度铝土矿价格看跌预期较强；氧化铝运行产能与库存双升，成本端支撑削弱；电解铝运行产能小幅下降，新疆个别铝厂检修，海外以投复产为主；淡季背景下铝下游龙头开工率整体延续下行，铝锭社会库存周内累库；再生铝合金受需求观望与亏损压力抑制，仍建议企业维持卖出套保思路。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
+      "institution": "中泰期货",
       "date": "2026-12-18",
-      "stance": "neutral",
+      "stance": "bullish",
       "title": "沪铝机构观点(交易可查)",
-      "summary": "国内铝锭及铝棒库存下降、铝锭出库回升及LME现货升水回升支撑价格；国内供应维持高位，厂内库存增加及淡季需求制约反弹；预计2702合约短期震荡，参考区间18800—20000元/吨。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
+      "summary": "量化指标研判列示偏多；报告未给出该品种基本面细节。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
+      "source": "交易可查"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-12-18",
+      "stance": "bearish",
+      "title": "沪铝机构观点(交易可查)",
+      "summary": "铝材整体开工率环比继续下滑，下周预计继续偏弱运行，需求端承压；海外铝产量预计显著增加，供应端存在增量预期；电解铝运行产能受限，产量周环比仅增0.01万吨至87.45万吨，供应端弹性有限；电解铝现货库存回升但仍处低位，铝棒现货库存续减，LME铝库存同比仍处低位，库存对价格仍有支撑；铝进口倒挂幅度仍大，内外格局对国内价格形成一定支撑；下游逢低按需采购，现货成交一般，终端地产投资同比降22.1%、家电排产增减分化。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
       "source": "交易可查"
     },
     {
@@ -11045,33 +11036,6 @@
       "title": "沪铝机构观点(交易可查)",
       "summary": "市场视角由宏观转向基本面，对远期供给过剩给出悲观情绪定价；LME进一步收紧规则，多头离场并带动内盘跟跌；现货高升水结构坍塌，铝锭即将累库，利多点消失殆尽；短期难以出现情绪反转，铝价跌入预测区间下沿后进一步深跌空间有限，延续偏弱盘整。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "沪铝机构观点(交易可查)",
-      "summary": "下游加工龙头开工率环比下降，淡季开工分化；铝锭社会库存去化，季节性累库尚未到来；宏观扰动明显，短期铝价仍有反复，建议维持卖出套保思路。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "title": "沪铝机构观点(交易可查)",
-      "summary": "中东持续复产、印尼新投产能释放，海外产能投放确定性较高；海外显性库存未累库，但后续不排除库存突然大幅增加的可能；LME铝锭0-3月升贴水大幅下降但仍处偏高水平，海外供需趋紧但未过于紧张；若产能投放不及预期，铝价存在修复可能性。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-12",
-      "stance": "bearish",
-      "title": "沪铝机构观点(交易可查)",
-      "summary": "海外宏观偏空；明年海外铝预计过剩；本周沪铝盘面明显走弱；消费淡季、需求不足，铝材整体开工率环比下降，对盘面形成拖累；电解铝运行产能受限、产量周环比小降，国内电解铝现货库存低位去库，LME铝库存续减且同比低位，对价格有支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9D",
       "source": "交易可查"
     },
     {
@@ -11392,6 +11356,33 @@
       "source": "发现报告"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪金机构观点(交易可查)",
+      "summary": "美国11月核心PPI环比超预期，核心通胀粘性仍存，美联储及欧央行12月均加息25基点；美联储12月点阵图偏鹰，市场对连续加息预期显著升温，官员发言偏鹰；中东局势再度升级、美伊局势具不确定性，但市场对美国财政状况和美联储独立性存担忧；央行购金与去美元化趋势未改变，对金价形成中长期支撑；库存下降、CFTC投机基金净多小幅增加，供需与持仓面变动有限。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪金机构观点(交易可查)",
+      "summary": "美元指数反弹、10年期美债收益率高位运行，美联储加息预期升温；日央行加息、全球紧缩共振与美股风险偏好回升压制无息资产；中东地缘升温、霍尔木兹油轮遇袭及全球央行购金提供支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪金机构观点(交易可查)",
+      "summary": "美元指数创21个月新高，美联储官员密集鹰派，贵金属估值承压；高环比核心通胀和AI投资通胀风险仍存，上行环境尚不具备；地缘风险提供底部支撑，短期围绕均线震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
+      "source": "交易可查"
+    },
+    {
       "institution": "格林大华",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -11410,6 +11401,15 @@
       "source": "交易可查"
     },
     {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "沪金机构观点(交易可查)",
+      "summary": "核心CPI和核心PPI高企，核心通胀粘性阻碍通胀回落速度；高通胀环境下美联储紧缩预期支撑美债利率和美元指数维持高位，压制贵金属走势；夜盘贵金属走弱，短期价格承压；长期看美债信用重定价、去美元化持续，央行购金形成底部支撑。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%87%91",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -11419,30 +11419,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "东海期货",
-      "date": "2026-12-18",
+      "institution": "国联期货",
+      "date": "2026-12-20",
       "stance": "neutral",
       "title": "沪金机构观点(交易可查)",
-      "summary": "美元指数回落、美股风险偏好回升后逢低买盘重返；中东地缘避险与原油上涨提供支撑；10年期美债收益率逼近5%、美联储加息预期仍在，限制反弹高度；全球央行购金提供中长期支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "沪金机构观点(交易可查)",
-      "summary": "美国通胀具有粘性，美联储加息预期升温；美联储12月点阵图偏鹰、官员发言偏鹰派；中东局势升级、美伊局势不确定；央行购金和去美元化未改变。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "沪金机构观点(交易可查)",
-      "summary": "核心通胀环比偏强、同比存翘尾风险，美联储鹰派立场仍待扭转；美债实际利率高企，贵金属上行环境尚不具备，1月CPI前大概率维持筑底；美元回落支撑短线反弹，但官员密集偏鹰限制上行空间。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
+      "summary": "美联储加息预期依然高企，官员周内密集释放鹰派信号，贵金属整体承压；11月核心PPI环比+0.4%，通胀由能源向核心服务扩散且黏性凸显；美元指数两年来首次连涨八周并测试2022年9月以来长期下降阻力线，后续方向待抉择，重点关注107点多空转换；均线汇集，尚未震荡充分，未形成足够向上突破强度，反弹仅以阶段性修复判断；圣诞元旦假期临近，交易意愿回落、流动性偏薄，需警惕突发事件引发大幅波动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
       "source": "交易可查"
     },
     {
@@ -11461,24 +11443,6 @@
       "title": "沪金机构观点(交易可查)",
       "summary": "2027年黄金预计呈“前段承压、中段抬升、后段修复”的运行结构，全年核心区间3400—4800美元/盎司，均价中枢约4000美元/盎司；上半年财政收窄与美联储适度鹰派共振压制金价，但财政僵局、经济下行和通胀回落将推动“加息转降息”预期，实际利率下行打开金价空间；美国财政可持续性、债务付息压力和全球储备多元化趋势未逆转，央行购金和军事威慑力边际衰减提供中长期底部支撑；沃什修复美元信誉是“相对修复”而非美元强势周期重启，黄金难现2025年盛景，用时间换取空间。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-13",
-      "stance": "neutral",
-      "title": "沪金机构观点(交易可查)",
-      "summary": "美联储加息预期未出现实质性转向前，黄金整体仍处承压格局；宏观鹰派预期、美元指数及加息节奏重估主导行情，反弹更多以阶段性修复看待；美国通胀黏性强化进一步加息预期，对金价形成压制；AI基础设施融资担忧引发全球风险资产脆弱，流动性冲击带来脉冲性下跌风险；报告建议观望为主。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%87%91",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "沪金机构观点(交易可查)",
-      "summary": "美联储加息预期未明显降温前，美元指数和美债利率高位运行，贵金属预计维持区间震荡；此前贵金属大幅调整受美联储加息预期和流动性抛售共同影响；长期美债信用重定价、去美元化持续及央行购金形成底部支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%87%91",
       "source": "交易可查"
     },
     {
@@ -11880,6 +11844,33 @@
       "source": "发现报告"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪铜机构观点(交易可查)",
+      "summary": "美联储官员继续放鹰，美元指数持续走强压制铜价；铜矿端供应偏紧格局延续，刚果（金）出口限制或加剧全球铜市紧张；冶炼环节压力加大，主流铜冶炼企业倡议严控新增产能并主动减产10%以上；国内需求处于淡季，线缆开工阶段性走弱，但铜箔等新兴产业需求保持韧性；社会库存累库加快，后续美铜到港可能进一步抬升国内库存；受美国科技股交易回暖带动，铜作为算力金属跟涨，中长期维持逢高持空思路。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪铜机构观点(交易可查)",
+      "summary": "宏观压制与产业强支撑拉锯，短期低位震荡；美联储加息周期延续、美元偏强，消费淡季高铜价抑制下游；国内交易所库存与现货库存低位，现货升水创纪录，矿端TC深度负值制约精铜供应。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪铜机构观点(交易可查)",
+      "summary": "美联储官员偏鹰，货币政策对铜价构成压制；矿端依然偏紧但供需边际修复，现货TC持续回升；科布雷铜矿若复产将缓解全球铜精矿偏紧格局；美国铜关税政策不确定性高，加税落空或致积压库存流向国内；美股技术态势偏弱，可能拖累有色金属。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -11895,6 +11886,15 @@
       "title": "沪铜机构观点(交易可查)",
       "summary": "智能指标技术分析综合评分显示趋势看跌。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "bearish",
+      "title": "沪铜机构观点(交易可查)",
+      "summary": "铜精矿供应延续紧张，冶炼利润处于盈亏边缘，冶炼产量环比回落；电源光伏和风电新增装机负增长，汽车产销和地产负增长，家电排产微降，下游需求疲弱；美联储加息及铜下游需求疲弱，铜价趋势偏弱；近期铜价快速回落，市场悲观情绪得到释放，铜价可能阶段性企稳。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%93%9C",
       "source": "交易可查"
     },
     {
@@ -11916,48 +11916,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "东海期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "沪铜机构观点(交易可查)",
-      "summary": "矿端依然偏紧，但供需边际修复，近期现货TC持续回升；泰国对部分废金属征收50%关税，抬升冶炼企业成本；科布雷铜矿若复产将缓解全球铜精矿偏紧格局；市场预估27年铜精矿产量增速将显著提高至3%；美国铜关税政策不确定性较高，若加税预期落空积压库存或流向国内；铜价同时面临宏观货币政策压制、外部关税预期扰动、矿端供给变量以及进口增量冲击，行情博弈加剧。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "沪铜机构观点(交易可查)",
-      "summary": "美联储官员偏鹰、美元走强压制铜价；国内库存抬升、社会库存转为垒库；铜矿端供应偏紧、刚果（金）出口限制及非美库存紧张提供下方支撑；预计铜价偏弱震荡运行。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-17",
-      "stance": "neutral",
-      "title": "沪铜机构观点(交易可查)",
-      "summary": "单边急跌后转入宽幅震荡，关注91500-92000元区域争夺；LME库存连续增加、消费淡季和空调排产下滑压制；高升水与上期所仓单减少提供近端支撑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
-      "source": "交易可查"
-    },
-    {
       "institution": "国联期货",
-      "date": "2026-12-12",
+      "date": "2026-12-18",
       "stance": "bearish",
       "title": "沪铜机构观点(交易可查)",
-      "summary": "海外宏观偏空，美联储12月加息25基点、点阵图转鹰，美国核心CPI创14个月新高，通胀顽固；基本面支撑减弱，铜精矿TC继续回升，12月检修尾声且新投产企业爬产，电解铜产量预计回升；铜进口窗口打开，高月差且进口货源到货，铜现货升贴水走弱；需求端分化，线缆订单增加、精铜杆开工率回升，但光伏组件排产下滑、家用空调排产同比减少；库存略增但仍低、LME去库，铜价暂呈震荡，跌幅受低库存约束。",
+      "summary": "海外宏观偏空，美国通胀仍有韧性，欧央行和日央行加息，外部流动性环境偏紧；铜精矿TC虽回升但仍处深度负值，进口铜矿砂同比下降，原料端存在扰动；国内电解铜产量预计回升，进口窗口打开，现货库存回升，供应端支撑有限；下游精铜杆开工下降、新订单偏缓，虽然需求偏强但边际驱动不足。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%9C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "bearish",
-      "title": "沪铜机构观点(交易可查)",
-      "summary": "精矿供应延续紧张，冶炼利润处于盈亏边缘，冶炼产量环比回落；电源光伏和风电新增装机负增长，汽车产销和地产负增长，家电排产微降，下游需求疲弱；美联储加息以及铜下游需求疲弱，铜价趋势偏弱；近期铜价快速回落，市场悲观情绪得到释放，铜价可能阶段性企稳。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%93%9C",
       "source": "交易可查"
     },
     {
@@ -12224,21 +12188,30 @@
       "source": "新浪财经"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪镍机构观点(交易可查)",
+      "summary": "LME库存去化延续，但上期所交割库与纯镍社会库存仍处高位；印尼RKAB配额与冶炼需求缺口持续，矿端供给收缩预期反复；外采路线利润分化、成本支撑有限，预计低位区间震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "沪镍机构观点(交易可查)",
-      "summary": "日本央行加息，美元指数回升，10年期美债收益率维持高位，全球主要央行货币政策偏紧，高利率环境压制有色金属估值；印尼2027年镍矿RKAB配额仍处审批阶段，拟批准规模约2.5亿湿吨，但预计自菲律宾进口镍矿超2500万湿吨，进口矿补充或部分缓解当地矿石供应压力；印尼火法矿及高镍生铁价格小幅回升，但硫磺价格回落削弱湿法冶炼成本支撑；LME镍库存减少，但上期所镍仓单增加，金川镍升水上涨而进口镍升水维持低位，现货偏紧集中于部分品牌；精炼镍供应宽松及下游消费偏弱限制反弹空间，预计镍价维持震荡偏弱。",
+      "summary": "印尼2027年RKAB配额预计为2.25-2.5亿吨，明显低于企业申报总量及下游冶炼需求，矿端提供底部支撑；菲律宾主产区雨季持续，矿山出货受限，矿价整体僵持；下游维持刚需采购，逢低补库为主，新能源材料端需求恢复有限；国内库存周度下降但全球显性库存整体仍处高位，压制反弹空间；不锈钢厂年底刚需补库但压价意愿较强，高镍生铁价格小幅走弱；美联储鹰派加息、美元指数持续走高，预计镍价偏弱震荡，建议逢高持空。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
+      "institution": "五矿期货",
+      "date": "2026-12-21",
+      "stance": "bearish",
       "title": "沪镍机构观点(交易可查)",
-      "summary": "LME库存续减去化延续，但上期所交割库与纯镍社会库存仍处高位；印尼RKAB配额使用率偏低、进口镍矿放量令矿端供应宽松预期未改；外采路线利润分化、成本支撑有限，预计低位区间震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
+      "summary": "日本央行加息，美元指数回升，10年期美债收益率维持高位，全球主要央行货币政策偏紧，高利率环境压制有色金属估值；印尼2027年镍矿RKAB配额仍处审批阶段，拟批准规模约2.5亿湿吨，但预计自菲律宾进口镍矿超2500万湿吨，进口矿补充或部分缓解当地矿石供应压力；印尼火法矿及高镍生铁价格小幅回升，但硫磺价格回落削弱湿法冶炼成本支撑；LME镍库存减少，但上期所镍仓单增加，金川镍升水上涨而进口镍升水维持低位，现货偏紧集中于部分品牌；精炼镍供应宽松及下游消费偏弱限制反弹空间，预计镍价维持震荡偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
       "source": "交易可查"
     },
     {
@@ -12248,15 +12221,6 @@
       "title": "沪镍机构观点(交易可查)",
       "summary": "印尼2027年RKAB配额审批仍令市场困惑；全球显性库存端未能实现正反馈；钴价走强和硫磺价格下跌导致最低成本支撑有所下降；后续建议持续关注配额消息，并警惕宏观情绪。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
-      "title": "沪镍机构观点(交易可查)",
-      "summary": "印尼RKAB配额低于下游冶炼需求，但矿端成本固化提供底部支撑；产业累库、需求偏弱，下游刚需采购成交偏淡；美联储鹰派加息，美元指数突破新高压制金属价格。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%95%8D",
       "source": "交易可查"
     }
   ],
@@ -12496,12 +12460,30 @@
       "source": "新浪财经"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪铅机构观点(交易可查)",
+      "summary": "矿端供应持续偏紧，原生铅冶炼厂生产动力受抑；冬季北方环保要求增加，部分小型铅合金企业停产，供应释放受限；再生铅综合开工率小幅抬升但成品库存大增，冶炼利润环比回落；终端消费季节性偏淡，铅蓄电池综合开工率继续回落；内外盘库存同步去化且绝对水平极低，现货升水结构维持，对铅价形成底部支撑；总体呈现矿端紧平衡、供需双弱格局，预计短期区间震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%85",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "沪铅机构观点(交易可查)",
       "summary": "铅精矿港口库存抬升，工厂库存下滑；原生铅开工率延续下滑，再生铅原料库存边际去库、再生冶炼开工下降；下游铅蓄企业开工率下滑，产业供需开工双弱；国内铅锭社会库存维持低位；近期商品与权益市场情绪转暖，预计短期铅价宽幅震荡。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%85",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪铅机构观点(交易可查)",
+      "summary": "再生铅冶炼利润逼近盈亏平衡线，铅价进一步下跌空间受压缩；供应端原生铅亏损扩大、再生铅供应或收缩，但需求偏弱限制反弹；国内铅锭社会库存低位，近月Back结构走阔，近端货源偏紧。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%85",
       "source": "交易可查"
     },
     {
@@ -12520,24 +12502,6 @@
       "title": "沪铅机构观点(交易可查)",
       "summary": "消费偏弱限制铅价反弹空间，高价对需求的压制逐步兑现；供应边际恢复，但铅精矿加工费处于绝对低位、矿端紧张制约冶炼开工，构成底部支撑；再生铅成本与废电瓶价格成为核心成本变量，原料紧缺贯穿全年形成成本支撑；低库存结构限制下跌的流畅性，价格上下空间均受限；环保管控阶段性扰动供应与运输，引发区域性现货紧张。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%85",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
-      "title": "沪铅机构观点(交易可查)",
-      "summary": "原生铅开工率及周度产量明显下降，再生铅周度产量同步回落；废电瓶价格上涨、冶炼利润压缩，再生铅成本支撑强化；国内铅锭社会库存重新去化，近月Back结构继续走阔；消费淡季限制上行空间，预计短期震荡偏强。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%85",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-14",
-      "stance": "neutral",
-      "title": "沪铅机构观点(交易可查)",
-      "summary": "原生铅企业规模性检修接近尾声，再生铅炼厂开工率中性偏低，整体供应增量受限；铅蓄电池周度开工率连续六周下行，终端消费季节性偏淡，现货需求疲软；宏观情绪压制有色板块，供需双弱格局下沪铅短期呈弱势震荡；报告建议在15100-15700之间区间操作。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%93%85",
       "source": "交易可查"
     }
   ],
@@ -12831,6 +12795,15 @@
       "source": "同花顺财经"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪锡机构观点(交易可查)",
+      "summary": "美国通胀粘性超预期，加息预期升温，费城半导体指数持续调整；国内锡矿供应偏紧，再生锡供应减少，需关注海外原料供应扰动；云锡已结束检修复产，11月精锡产量环比大幅增加；半导体行业中下游积极采购，10月国内集成电路产量同比增速21.9%；国内外交易所库存及国内社会库存处于中等水平且周度下降；预计锡价延续震荡调整，建议区间交易。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -12840,39 +12813,30 @@
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-18",
-      "stance": "bearish",
+      "institution": "东海期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
       "title": "沪锡机构观点(交易可查)",
-      "summary": "国内锡矿供应偏紧，再生锡供应减少；下游半导体积极采购，交易所及社会库存中等且小幅减少；美国通胀粘性超预期、费城半导体指数持续调整，建议区间谨慎交易。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
+      "summary": "矿端边际收紧，加工费小幅下降，冶炼端出现亏损；锡锭消费逐步向淡季过渡，传统消费不佳；国内锡锭社会库存降至历史同期最低，仓单处于极低位；印尼政策扰动仍在，海外升水维持高位。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
       "source": "交易可查"
     },
     {
       "institution": "南华期货",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "stance": "neutral",
       "title": "沪锡机构观点(交易可查)",
-      "summary": "仓单连续三日下降、单日降幅扩大，对近端价格提供支撑；现货升水持平、成交一般，尚未形成需求同步转强证据；进口盈利继续扩大，后续到货兑现可能缓解货源压力；短线维持反弹中观察思路。",
+      "summary": "锡锭社库一周减少近三分之一，仓单连续四日下降，近月货源偏紧；现货对1月合约升水上下限均回落，下游采购以刚需为主；进口盈利扩大，若进口货源到港可能补充国内现货。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
       "source": "交易可查"
     },
     {
-      "institution": "中泰期货",
+      "institution": "广发期货",
       "date": "2026-12-18",
-      "stance": "neutral",
+      "stance": "bearish",
       "title": "沪锡机构观点(交易可查)",
       "summary": "量化指标研判显示偏多与偏空分歧；报告未给出该品种基本面细节。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
-      "source": "交易可查"
-    },
-    {
-      "institution": "东海期货",
-      "date": "2026-12-17",
-      "stance": "bullish",
-      "title": "沪锡机构观点(交易可查)",
-      "summary": "锡精矿加工费再度下降，供应边际收紧；缅甸佤邦锡矿全面复产推迟；国内锡锭连续三周大幅去库，绝对库存位置很低；AI服务器、先进封装带动高端焊料需求高增，但传统消费与光伏装机走弱形成拖累；印尼锡锭出口改善，临近年底需注意政策端扰动。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%9C%E6%B5%B7%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%A1",
       "source": "交易可查"
     },
     {
@@ -13202,6 +13166,33 @@
       "source": "东方财富期货"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "矿端紧缺格局延续，TC深度负值下冶炼亏损加剧，部分炼厂减产，12月精炼锌产量预计环比下降；传统淡季特征持续，镀锌受北方环保扰动与订单偏弱压制开工下滑；终端逢低刚需采购，缺乏主动补库意愿；国内锌锭库存去化主要源于炼厂减产而非消费改善；LME累库预期与传统淡季需求转弱限制反弹空间；美联储鹰派加息、美元强势压制金属价格，建议区间交易。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "部分冶炼厂计划2027年一季度减产，矿端紧张格局短期难缓解；上期所仓单大幅下降，LME注销仓单占比上升，可交割货源持续收紧；价格快速修复后供应收缩及库存去化逻辑已得到一定定价。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "沪锌机构观点(交易可查)",
+      "summary": "锌精矿加工费持续低位，精矿供应阶段性紧张；国内锌冶炼产量月度小幅下降；镀锌板库存总体高位；基建投资累计增速负增长，汽车产销和地产负增长，家电排产微降；近期锌价快速回落，市场悲观情绪得到释放，锌价可能阶段性企稳。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%94%8C",
+      "source": "交易可查"
+    },
+    {
       "institution": "广发期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -13226,33 +13217,6 @@
       "title": "沪锌机构观点(交易可查)",
       "summary": "矿端加工费坍塌至负值，冶炼亏损构筑锌价刚性成本底部，但大规模减产始终未兑现，供给收缩弹性有限；地产与基建用锌需求全年缺席，表观消费明显负增长，铝代锌替代增多，下游对高价接受度极低；社会库存长期高于往年同期，每一次成本驱动的反弹在需求压制下缺乏持续性；冶炼亏损下减产预期升温、社会库存延续去化对沪锌形成支撑，但终端消费走弱限制价格表现；海外美元高位、加息预期升温对伦锌形成压制，中东地缘风险扰动能源供应又提供一定支撑，内外多空交织。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "沪锌机构观点(交易可查)",
-      "summary": "国内仓单持续去化、社会库存重新下降，强化供应偏紧逻辑；秘鲁矿端减产、LME注销仓单占比大幅提升，供应约束支撑；价格快速回升后现货升水涨势暂缓、近月Back未同步走强，不宜盲目追高；短期以震荡修复思路对待。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-14",
-      "stance": "neutral",
-      "title": "沪锌机构观点(交易可查)",
-      "summary": "矿端紧缺格局延续，国产和进口锌精矿TC维持深度负值，冶炼端持续亏损，为锌价提供底部支撑；荷兰Budel冶炼厂停产收紧欧洲本地供应，但边际减量相对有限；传统淡季特征持续，镀锌受环保扰动与订单偏弱压制，终端刚需采购、缺乏主动补库；国内社库延续去化，但海外隐性库存交仓预期和鹰派加息压制，报告预计偏弱震荡并建议区间交易。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E6%B2%AA%E9%94%8C",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-11",
-      "stance": "bearish",
-      "title": "沪锌机构观点(交易可查)",
-      "summary": "锌精矿加工费持续低位，精矿供应阶段性紧张；国内锌冶炼产量月度小幅下降；镀锌板库存总体高位；基建投资累计增速负增长，汽车产销和地产负增长，家电排产微降，下游需求偏弱；近期锌价快速回落，市场悲观情绪得到释放，锌价可能阶段性企稳。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E6%B2%AA%E9%94%8C",
       "source": "交易可查"
     }
   ],
@@ -13582,6 +13546,15 @@
       "source": "金十数据"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "bullish",
+      "title": "碳酸锂机构观点(交易可查)",
+      "summary": "近期矿端扰动频发，津巴布韦明确2027年1月1日起禁止锂精矿出口，江西云母矿检修传闻发酵；进口锂辉石精矿CIF价周度上涨，部分企业受原料供应紧张和成本过高出现小幅减量；碳酸锂产量与锂盐厂开工率环比下降，供给端部分收缩；下游正极材料厂及电芯企业延续去库，动力及储能订单释放节奏偏缓，欧盟混动汽车配额制落地使海外出口预期承压；12月锂电产业链排产预计环比继续下滑，需求端偏弱；库存延续去化但斜率放缓，技术上呈圆弧底，建议回落后布局多单。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "bullish",
@@ -13600,6 +13573,15 @@
       "source": "交易可查"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "碳酸锂机构观点(交易可查)",
+      "summary": "津巴布韦锂精矿出口配额年底到期、明年仅允许出口硫酸锂，原料收紧担忧；仓单持续去化，多头情绪延续；年末去库与资金回笼压力叠加，下游按需采买，连续上行后高位分歧加大。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82",
+      "source": "交易可查"
+    },
+    {
       "institution": "中泰期货",
       "date": "2026-12-21",
       "stance": "neutral",
@@ -13609,12 +13591,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
+      "institution": "国联期货",
+      "date": "2026-12-19",
       "stance": "bullish",
       "title": "碳酸锂机构观点(交易可查)",
-      "summary": "产业链淡季不淡，阶段性供需表现好于市场预期，前期偏空情绪逐步修复；碳酸锂样本库存延续去库，磷酸铁锂厂库存同步回落；盘面已较充分计价悲观预期，估值进一步下探空间有限；终端需求兑现力度与津巴布韦政策仍待观察。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82",
+      "summary": "国内周度产量环比继续下降，辉石端和盐湖端减量明显；需求悲观预期有所修复，新能源汽车抢出口及以旧换新政策优化带来淡季不淡；碳酸锂持续去库、仓单下降，平衡表预计12月至次年1月仍去库；外采原料盘面利润仍在盈亏平衡附近，基差走强；但锂矿可售库存增加、进口整体平稳及海外供给扰动限制上行空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82",
       "source": "交易可查"
     },
     {
@@ -13624,24 +13606,6 @@
       "title": "碳酸锂机构观点(交易可查)",
       "summary": "供给端周度产量环比减少，价格压力下锂辉石减产、盐湖季节性放缓；碳酸锂周度库存环比下降，去库速度小幅抬升，上游、正极厂、贸易商、电芯厂各环节均去库；津巴布韦政策扰动导致理论可流通供给宽松的同时成本抬升，锂辉石精矿价格上涨；但近端持仓库存比重新抬升需要关注，上方压力犹在；需警惕当前宏观对市场情绪和流动性的压力。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "neutral",
-      "title": "碳酸锂机构观点(交易可查)",
-      "summary": "进口锂辉石价格下跌，海外产能远期释放，供给宽松预期仍存；锂盐厂开工率下降、正极材料排产预计环比下滑，需求订单释放偏缓；库存延续去化但斜率放缓，部分散单惜售；受多晶硅限产传闻影响盘面增仓反弹，持续性待观察。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-12",
-      "stance": "neutral",
-      "title": "碳酸锂机构观点(交易可查)",
-      "summary": "供应端国内周度产量环比下降，辉石端、盐湖端减量明显，但外矿复产/扩产增量预期仍在；需求总体预期仍减弱，欧盟对进口混合动力乘用车实施临时保障措施并设置出口配额，或下调明年动力需求预期；库存端持续去库但去库放缓，锂矿可售库存周环比微增，仓单回增；外采原料盘面利润仍在盈亏平衡附近，估值支撑有限；策略上建议观察原料价格企稳迹象，适时卖看跌期权（2705），整体价格延续震荡。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%A2%B3%E9%85%B8%E9%94%82",
       "source": "交易可查"
     },
     {
@@ -14016,6 +13980,15 @@
       "source": "交易可查"
     },
     {
+      "institution": "国联期货",
+      "date": "2026-12-20",
+      "stance": "neutral",
+      "title": "钯机构观点(交易可查)",
+      "summary": "美联储加息预期高企，贵金属整体依旧承压；美元指数关键位置未破，钯金跟随贵金属板块等待方向指引；市场交易意愿回落、流动性偏薄，需警惕突发事件引起大幅波动。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E9%92%AF",
+      "source": "交易可查"
+    },
+    {
       "institution": "光大期货",
       "date": "2026-12-14",
       "stance": "bearish",
@@ -14355,8 +14328,17 @@
       "date": "2026-12-21",
       "stance": "bullish",
       "title": "多晶硅机构观点(交易可查)",
-      "summary": "供应收缩预期及市场情绪改善推动盘面上涨，部分企业后续可能进一步检修；明年行业产量调控预期升温，但政策安排及执行力度仍需跟踪；12月硅片排产环比下降，下游采购积极性偏弱；行业整体库存压力较大，期货价格已逐步转向升水；预计短期维持宽幅震荡。",
+      "summary": "12月多家硅料企业继续响应减产号召下调月度排产，行业整体开工率维持30%左右，产量继续下降；多晶硅周度产量环比大幅减少至1.8万吨，12月排产预计由8.94万吨降至8.2万吨；周内多晶硅限产传闻推动价格大幅反弹；下游硅片、电池片、组件12月排产环比继续减少，需求端偏弱；前期多单可以考虑逐步逢高减仓。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "多晶硅机构观点(交易可查)",
+      "summary": "供应收缩预期及市场情绪改善推动盘面上涨，部分企业后续可能进一步检修；明年行业产量调控预期升温，但政策安排及执行力度仍需跟踪；12月硅片排产环比下降，下游采购积极性偏弱；行业整体库存压力较大，期货价格已逐步转向升水；预计短期维持宽幅震荡。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
       "source": "交易可查"
     },
     {
@@ -14369,21 +14351,21 @@
       "source": "交易可查"
     },
     {
-      "institution": "长江期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
       "title": "多晶硅机构观点(交易可查)",
-      "summary": "西南地区枯水期减产预期发酵；行业自律限产及收储传闻扰动，远期供应收缩预期升温；下游硅片及光伏企业刚性采购尚可；低价货源减少带动挺价情绪。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
+      "summary": "供给端持续收缩，行业开工率降至29%左右；需求受市场情绪带动采购活跃度提升，但终端偏弱格局未实质扭转；盘面消息扰动频发、剧烈波动，社会总库存仍处高位。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
+      "institution": "国联期货",
+      "date": "2026-12-20",
       "stance": "neutral",
       "title": "多晶硅机构观点(交易可查)",
-      "summary": "减产持续落地但执行力度不及预期，行业仍受高库存压制；下游硅片企业低价承压亏损，仅刚需采购；市场情绪减退，行情逐步回归基本面，趋势性上行动力有限。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
+      "summary": "强预期与弱现实博弈：供给收缩传闻（限制35%产能、关停闲置产能、下发不可转让产量指标）与现货端冷清、监管政策冲突，此前同类传闻均未证实；行业减产仍停留在“计划”层面，落地时间在明年1月，收储方案仍停留在闭门讨论，趋势性上行缺乏基本面钥匙；供给侧减产延续：12月多家硅料企业下调排产，开工率降至29%左右，产量由11月8.94万吨回落至12月8.2万吨；需求端与下游持续偏弱：硅片企业深陷亏损、压价情绪重，电池片与组件需求收缩、库存高企；多晶硅社会总库存仍处高位，库存结构分化，高库存主体压力仍存；生产成本抬升，企业处于净亏损状态。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
       "source": "交易可查"
     },
     {
@@ -14393,15 +14375,6 @@
       "title": "多晶硅机构观点(交易可查)",
       "summary": "减产传闻和光伏大会召开提振市场情绪，空头减仓带动盘面修复；现货成交未见改善且价格僵持，全市场库存口径持续累库，对近月持续施压；广期所对远月开仓限额，盘面资金流动性收缩后需警惕突发消息引发波动率抬升。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "多晶硅机构观点(交易可查)",
-      "summary": "供给收缩边际力度被复产与检修推迟稀释，12月排产继续下降但兑现不足；库存端没有松动，厂家库存仍处高位且多数企业延续累库，高库存制约报价弹性；下游硅片、电池片、组件亏损到累库再到降价的负反馈仍在自我强化，对硅料采购仅维持刚需甚至收缩；价格已穿现金成本，追空空间有限，但大涨暂时缺乏基本面配合，可期待小幅回暖；策略以震荡磨底行情对待。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%A4%9A%E6%99%B6%E7%A1%85",
       "source": "交易可查"
     }
   ],
@@ -14719,6 +14692,15 @@
       "title": "铂机构观点(交易可查)",
       "summary": "铂金市场连续第三年结构性短缺，供需基本面上偏多且价格相对黄金仍有低估，中长期有望上行；宏观金融属性压制且上方存在多根均线压力，短期广期所风控加强、多头获利止盈可能引发双向波动；报告建议节前暂时观望、多头及时锁仓，短期可逢高卖出虚值看涨期权或逢低做多铂钯比。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E9%93%82",
+      "source": "交易可查"
+    },
+    {
+      "institution": "国联期货",
+      "date": "2026-12-20",
+      "stance": "neutral",
+      "title": "铂机构观点(交易可查)",
+      "summary": "在美联储加息预期未出现实质性转向之前，贵金属整体承压；美元指数走向未定，贵金属震荡尚未充分，缺乏向上突破强度；假期交易意愿回落、流动性偏薄，波动风险上升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E9%93%82",
       "source": "交易可查"
     },
     {
@@ -15075,12 +15057,30 @@
       "source": "交易可查"
     },
     {
+      "institution": "长江期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "工业硅机构观点(交易可查)",
+      "summary": "周度产量环比减少，开炉小幅减少，云南1家硅企全部停炉、新疆复产3台、内蒙古减少两台；厂库周度环比增加，三大港口库存环比减少；多晶硅及下游光伏各环节12月排产继续减少，需求端走弱；有机硅单体厂开工率小幅上升，但12月行业减排预期40%力度放宽，部分企业减产执行不及预期；再生与原生铝合金龙头开工率均环比下降；原料价格平稳叠加冬季北方运力紧张、运费抬升，价格支撑坚实，建议底部区间交易。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-21",
       "stance": "neutral",
       "title": "工业硅机构观点(交易可查)",
       "summary": "西南减产及生产成本支撑，叠加多晶硅盘面走强带来情绪提振；下游有机硅终端消费平淡，以刚需采购为主；多晶硅行业开工低位、产量调控预期升温，压低远期需求预期；铝合金需求增量有限，现货成交改善有限；显性库存延续小幅去化。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
+      "source": "交易可查"
+    },
+    {
+      "institution": "南华期货",
+      "date": "2026-12-21",
+      "stance": "neutral",
+      "title": "工业硅机构观点(交易可查)",
+      "summary": "减产消息及下游多晶硅偏强带动价格小幅回升；现货整体成交放量有限，需求端仍偏弱；西南枯水期减产，新疆大厂复产，整体减量大于增量，库存小幅去库。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
       "source": "交易可查"
     },
     {
@@ -15093,12 +15093,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-18",
-      "stance": "bullish",
+      "institution": "国联期货",
+      "date": "2026-12-20",
+      "stance": "neutral",
       "title": "工业硅机构观点(交易可查)",
-      "summary": "行业成本支撑、西南减产与交割库低位支撑价格；新疆头部企业复产炉台落地，供给端增量兑现，但弱需求压制上方；短期预计偏强震荡、现货持稳，关注新疆开炉、石河子环保与甘肃减产。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
+      "summary": "西南枯水期减产基本定型，进一步减量空间耗尽；新疆头部企业复产炉台周内已全部落地，供给增量由预期走向兑现，但北方部分炉子有检修计划，减产与需求疲软持续博弈；下游需求疲软无缓冲：多晶硅周产继续下降、减产持续压制，有机硅与铝合金仅按需采购，无法承接复产增量；库存高位、去化缓慢，期货可交割库存持平，需重点关注仓单去化情况；成本端坚挺（硅石、炭电极平稳，冬季北方运力紧张、运费抬升，西南电价上调），叠加西南减产与交割库低位，对盘面下方形成支撑；现货报价坚挺但成交偏弱，本周现货价格小幅上行后整体弱稳，市场由情绪与资金主导、减仓上行。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
       "source": "交易可查"
     },
     {
@@ -15108,24 +15108,6 @@
       "title": "工业硅机构观点(交易可查)",
       "summary": "新疆大厂再度少量复产，但西部基地出现停电风险，市场对12月复产与否仍有分歧；基差跟随成本小幅走强，工业硅短期底部支撑相对坚挺；若复产兑现盘面可能反转，若停电消息发酵或有向上脉冲空间。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-14",
-      "stance": "bullish",
-      "title": "工业硅机构观点(交易可查)",
-      "summary": "工业硅周度产量和厂库均环比增加，新疆大厂复产炉台落地，弱现实仍压制价格；后续重污染天气预警可能带来环保管控减产，甘肃某大厂因电价压力规划减产；多晶硅产量和排产继续下降，反内卷有望继续推进；报告建议底部区间交易，当前位置可考虑适度布局多单。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
-      "source": "交易可查"
-    },
-    {
-      "institution": "国联期货",
-      "date": "2026-12-11",
-      "stance": "neutral",
-      "title": "工业硅机构观点(交易可查)",
-      "summary": "供给端西南枯水期减量空间接近耗尽，西北新疆大厂复产已落地，供给收缩边际力量减弱；需求端多晶硅、有机硅、铝合金三大下游同步偏弱，采购以刚需为主，难以承接复产带来的供给增量；库存端显性去库更多是仓单注销后的内部流转，厂库端未同步改善；成本端12月电价公布、原料价格稳固及冬季运费偏高，对现货底部形成支撑，价格下跌空间有限；短期多空博弈，缺乏趋势性驱动，策略以区间震荡对待。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E5%B7%A5%E4%B8%9A%E7%A1%85",
       "source": "交易可查"
     },
     {
