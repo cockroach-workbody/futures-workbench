@@ -1,8 +1,44 @@
 {
   "code": "LH",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 中国经济网 / 交易可查 / 华安期货 / 同花顺 / 同花顺期货通 / 同花顺财经 / 慧博投研资讯 / 新浪财经 / 曲合网 / 猪好多网 / 瑞达期货 / 网易财经 / 迈博汇金 / 金十期货 + 多源保留",
   "views": [
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-22",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "生猪机构观点(奇货可查)",
+      "summary": "市场进入供需双增阶段，养殖端节前出栏相对集中，供应压力大；冬至备货兑现，屠宰量增加，但西南、华南腌腊需求不及预期；现货价格震荡，期货价格震荡偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-22",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "生猪机构观点(奇货可查)",
+      "summary": "猪价短期面临春节前、周期尾部下行风险；供应端最突出矛盾是体重明显偏大、基础供应量仍未达峰；需求端消费降级背景下腌腊等集中消费不及预期，脉冲式爆发后重回平淡；中期面临春节后库存是否消化完毕，节后猪价存在惯性回落风险；近端反弹抛空为主，月差反套参与。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-22",
+      "stance": "bearish",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "市场进入供需双增阶段，养殖端节前出栏相对集中，供应压力大；冬至备货兑现，屠宰量增加，但西南、华南腌腊需求不及预期；现货价格震荡，期货价格震荡偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-22",
+      "stance": "bearish",
+      "title": "生猪机构观点(交易可查)",
+      "summary": "猪价短期面临春节前、周期尾部下行风险；供应端最突出矛盾是体重明显偏大、基础供应量仍未达峰；需求端消费降级背景下腌腊等集中消费不及预期，脉冲式爆发后重回平淡；中期面临春节后库存是否消化完毕，节后猪价存在惯性回落风险；近端反弹抛空为主，月差反套参与。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
+      "source": "交易可查"
+    },
     {
       "institution": "南华期货",
       "date": "2026-12-21",
@@ -31,15 +67,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA"
     },
     {
-      "institution": "五矿期货",
-      "date": "2026-12-21",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "生猪机构观点(奇货可查)",
-      "summary": "猪价短期面临春节前、周期尾部下行风险；供应端体重明显偏大，基础供应量仍未达峰；需求端消费降级背景下腌腊等集中消费不及预期；节后库存消化取决于节前屠宰放量及体重下降程度，节后猪价存在惯性回落风险；近端反弹抛空为主。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA"
-    },
-    {
       "institution": "长江期货",
       "date": "2026-12-21",
       "stance": "bearish",
@@ -47,15 +74,6 @@
       "title": "生猪机构观点(奇货可查)",
       "summary": "短期供应矛盾未消，12月至次年1月供应总量偏充裕，盘面仍承压；出栏均重仍处高位、冻品库存仍有压力，12月中下旬余压释放；春节前备货需求弹性受宏观消费修复偏弱、屠宰利润承压及冻品库存高限制；03合约持仓较拥挤，策略为反弹偏空，追空谨慎；中长期能繁母猪存栏降至正常保有量以下，产能去化预期对远月有一定支撑，远月谨慎追空并关注探底企稳后的低多机会。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-21",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "生猪机构观点(奇货可查)",
-      "summary": "需求集中放量，供应节奏加快，现货价格震荡，期货价格震荡偏弱；养殖端担忧冬至后现货价格下跌，节前出栏相对集中，市场供应压力大；冬至备货兑现，屠宰量增加，但西南、华南腌腊需求不及预期；市场进入供需双增阶段，期货盘面下滑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA"
     },
     {
       "institution": "南华期货",
@@ -85,30 +103,12 @@
       "source": "交易可查"
     },
     {
-      "institution": "五矿期货",
-      "date": "2026-12-21",
-      "stance": "bearish",
-      "title": "生猪机构观点(交易可查)",
-      "summary": "猪价短期面临春节前、周期尾部下行风险；供应端体重明显偏大，基础供应量仍未达峰；需求端消费降级背景下腌腊等集中消费不及预期；节后库存消化取决于节前屠宰放量及体重下降程度，节后猪价存在惯性回落风险；近端反弹抛空为主。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
-      "source": "交易可查"
-    },
-    {
       "institution": "长江期货",
       "date": "2026-12-21",
       "stance": "bearish",
       "title": "生猪机构观点(交易可查)",
       "summary": "短期供应矛盾未消，12月至次年1月供应总量偏充裕，盘面仍承压；出栏均重仍处高位、冻品库存仍有压力，12月中下旬余压释放；春节前备货需求弹性受宏观消费修复偏弱、屠宰利润承压及冻品库存高限制；03合约持仓较拥挤，策略为反弹偏空，追空谨慎；中长期能繁母猪存栏降至正常保有量以下，产能去化预期对远月有一定支撑，远月谨慎追空并关注探底企稳后的低多机会。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-21",
-      "stance": "bearish",
-      "title": "生猪机构观点(交易可查)",
-      "summary": "需求集中放量，供应节奏加快，现货价格震荡，期货价格震荡偏弱；养殖端担忧冬至后现货价格下跌，节前出栏相对集中，市场供应压力大；冬至备货兑现，屠宰量增加，但西南、华南腌腊需求不及预期；市场进入供需双增阶段，期货盘面下滑。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%94%9F%E7%8C%AA",
       "source": "交易可查"
     },
     {
@@ -182,6 +182,33 @@
       "summary": "三季度末能繁母猪存栏3602万头同比降10.7%支撑猪价，但出栏依旧偏多、压制上行幅度；供应宽松格局下生猪期价偏强受限。",
       "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
       "source": "网易财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "晨会纪要：短期震荡中重心略有上移",
+      "summary": "12月计划出栏1461.57万头环比跌4.47%，短期供应放缓但均重偏高、冻品库容高位；腌腊灌肠逐步启动但高峰期未至，供应偏松与终端承接有限制约上涨，短期震荡中重心略有上移。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "华安早盘速览：供应宽松格局，生猪期价偏强受限",
+      "summary": "三季度末能繁母猪存栏3602万头同比降10.7%支撑猪价，但出栏依旧偏多、压制上行幅度；供应宽松格局下生猪期价偏强受限。",
+      "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "华安期货早盘策略分析2026-12-04（生猪）",
+      "summary": "12月3日全国外三元生猪出栏均价9.88元/公斤、环比下调0.05元。能繁母猪存栏同比降10.7%支撑猪价，但出栏依旧偏多压制上行幅度，政策端利好；市场展望为供应宽松格局、生猪期价偏强受限。",
+      "url": "https://www.haqh.com/col11/18649.html",
+      "source": "华安期货"
     },
     {
       "institution": "瑞达期货",
@@ -1660,6 +1687,15 @@
       "source": "华安期货"
     },
     {
+      "institution": "华安期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "华安期货早盘策略分析2026-12-02（生猪）",
+      "summary": "12月1日全国外三元均价9.86元/公斤。三季度末能繁母猪存栏3602万头同比降10.7%、为正常保有量96%，支撑猪价；但出栏依旧偏多压制上行幅度，政策端利好。市场展望：供应宽松格局，期价偏强受限。",
+      "url": "https://www.haqh.com/col11/18646.html",
+      "source": "华安期货"
+    },
+    {
       "institution": "华泰期货",
       "date": "2026-12-02",
       "stance": "neutral",
@@ -1730,6 +1766,15 @@
       "summary": "供应减少支撑现货但需求淡季回升，预计本周供应有所减少、需求低位回升，猪价短期低位反弹后或回归区间震荡；LH2703在9400-9800附近区间震荡，中性。",
       "url": "https://wap.microbell.cn/data/f79a3d2244e792dd06e1145a4b80eb83.html",
       "source": "迈博汇金"
+    },
+    {
+      "institution": "紫金天风期货",
+      "date": "2026-11-19",
+      "stance": "neutral",
+      "title": "阶段性反弹 但压力仍在",
+      "summary": "近期气温走低带动需求回暖、二次育肥进场意愿上升推动现货企稳回升，但属超跌后技术性修复而非反转；11月出栏量环比增加、高位冻品库存待消化，猪肉并不紧缺，短期反弹不意味转入供给偏紧。",
+      "url": "https://www.ce.cn/cysc/sp/info/202611/t20261119_3299263.shtml",
+      "source": "中国经济网"
     },
     {
       "institution": "紫金天风期货",
@@ -2269,6 +2314,42 @@
       "summary": "截至9月官方口径累计去化已达11%，高于2023年和2021年底部周期；生产效率提升边际放缓，去化净值优于上一轮，打破悲观预期、大周期去化蓄势。",
       "url": "https://news.10jqka.com.cn/deep-topic/topic/dt_01M7KGQM3H7XZCYXPJ98KBWTK4",
       "source": "同花顺财经"
+    },
+    {
+      "institution": "华泰证券",
+      "date": "2026-11-14",
+      "stance": "bullish",
+      "title": "产能去化或超预期 重申生猪板块布局机会",
+      "summary": "猪价二次探底超市场与产业预期、四季度旺季不旺基本确立；随着猪价与仔猪价格刷新前低、现金流亏损加剧，或带动能繁母猪产能去化超预期，为远期猪价弹性打开空间。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
+    },
+    {
+      "institution": "申万宏源",
+      "date": "2026-11-14",
+      "stance": "bullish",
+      "title": "本轮去化约11% 2027年均价有望同比上升30%",
+      "summary": "本轮能繁母猪自2025年中高点已累计去化约11%、幅度超前两轮周期；中性假设下2027年猪肉产量同比下降约5%，下半年供给明显收缩，全年生猪均价有望同比上升30%。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
+    },
+    {
+      "institution": "卓创资讯",
+      "date": "2026-11-14",
+      "stance": "bearish",
+      "title": "11月上旬冲量集中 猪价或继续下探",
+      "summary": "11月上旬规模场冲量集中释放、腌腊尚未全面开启，猪价或继续下探；下旬随气温回落与腌腊启动才有望回暖，月内均价或维持在8.9元/公斤左右，整体呈小幅上涨。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
+    },
+    {
+      "institution": "信达期货",
+      "date": "2026-11-14",
+      "stance": "bullish",
+      "title": "猪周期拐点或出现在2027年二季度",
+      "summary": "根据能繁母猪月均减少约60万头的速度推算，猪周期拐点或出现在2027年二季度；机构对产能持续去化、底部临近判断趋于一致，分歧在反转时点。",
+      "url": "https://www.yangzhu360.com/toutiao/20261114/908853.html",
+      "source": "猪好多网"
     },
     {
       "institution": "华泰证券",
