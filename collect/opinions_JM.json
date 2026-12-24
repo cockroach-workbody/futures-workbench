@@ -1,6 +1,6 @@
 {
   "code": "JM",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货资讯 / 中国金融信息网 / 交易可查 / 同花顺期货通 / 同花顺财经 / 慧博投研 / 慧博投研资讯 / 新华财经 / 新浪财经 / 金十期货 + 多源保留",
   "views": [
     {
@@ -13,12 +13,138 @@
     },
     {
       "institution": "中泰期货",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stance": "neutral",
       "intensity": "中等",
       "title": "焦煤机构观点(奇货可查)",
-      "summary": "煤焦期价短期或震荡整理，建议观望；国内焦煤供应边际转向宽松，蒙煤通关维持1000车之上；山西晋中灵石县事故新增停产8座煤矿，对煤焦价格形成支撑；焦煤冬储需求阶段性提振价格；钢厂盈利率低位、铁水产量降至225万吨附近，需求支撑减弱。",
+      "summary": "煤焦市场供需双弱，焦煤冬储需求阶段性提振价格；国内焦煤供应边际转向宽松，焦煤总库存增加；铁水产量降至225万吨附近，对煤焦需求支撑减弱。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "蒙煤通关收缩预期、安监偏严与冬储补库预期共振，短期偏强震荡；煤矿产量供给边际修复，仍处增产趋势；铁水产量下降，需求偏弱；产业整体库存提升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "焦煤机构观点(奇货可查)",
+      "summary": "12月焦煤产量恢复偏缓、整体处同期低位，但1月可能存在阶段性产量集中恢复风险；蒙煤通关中枢维持1000-1100车，后续进入1月仍有继续冲高风险，供给大概率边际回升；钢厂利润低下、铁水产量低位，需求端对原材料支撑偏弱；冬储补库力度及意愿一般，未能带来明显额外需求增量；后续焦煤远月合约供求结构仍往恶化边际发展，焦煤端利润份额最高，显著不利于远期焦煤价格。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "煤焦市场供需双弱，焦煤冬储需求阶段性提振价格；国内焦煤供应边际转向宽松，焦煤总库存增加；铁水产量降至225万吨附近，对煤焦需求支撑减弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "蒙煤通关收缩预期、安监偏严与冬储补库预期共振，短期偏强震荡；煤矿产量供给边际修复，仍处增产趋势；铁水产量下降，需求偏弱；产业整体库存提升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-24",
+      "stance": "bearish",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "12月焦煤产量恢复偏缓、整体处同期低位，但1月可能存在阶段性产量集中恢复风险；蒙煤通关中枢维持1000-1100车，后续进入1月仍有继续冲高风险，供给大概率边际回升；钢厂利润低下、铁水产量低位，需求端对原材料支撑偏弱；冬储补库力度及意愿一般，未能带来明显额外需求增量；后续焦煤远月合约供求结构仍往恶化边际发展，焦煤端利润份额最高，显著不利于远期焦煤价格。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "煤焦市场供需双弱，焦煤冬储需求阶段性提振价格；国内焦煤供应边际转向宽松，焦煤总库存增加；铁水产量降至225万吨附近，对煤焦需求支撑减弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "蒙煤通关收缩预期、安监偏严与冬储补库预期共振，短期偏强震荡；煤矿产量供给边际修复，仍处增产趋势；铁水产量下降，需求偏弱；产业整体库存提升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-24",
+      "stance": "bearish",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "12月焦煤产量恢复偏缓、整体处同期低位，但1月可能存在阶段性产量集中恢复风险；蒙煤通关中枢维持1000-1100车，后续进入1月仍有继续冲高风险，供给大概率边际回升；钢厂利润低下、铁水产量低位，需求端对原材料支撑偏弱；冬储补库力度及意愿一般，未能带来明显额外需求增量；后续焦煤远月合约供求结构仍往恶化边际发展，焦煤端利润份额最高，显著不利于远期焦煤价格。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "煤焦市场供需双弱，焦煤冬储需求阶段性提振价格；国内焦煤供应边际转向宽松，焦煤总库存增加；铁水产量降至225万吨附近，对煤焦需求支撑减弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "蒙煤通关收缩预期、安监偏严与冬储补库预期共振，短期偏强震荡；煤矿产量供给边际修复，仍处增产趋势；铁水产量下降，需求偏弱；产业整体库存提升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-24",
+      "stance": "bearish",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "12月焦煤产量恢复偏缓、整体处同期低位，但1月可能存在阶段性产量集中恢复风险；蒙煤通关中枢维持1000-1100车，后续进入1月仍有继续冲高风险，供给大概率边际回升；钢厂利润低下、铁水产量低位，需求端对原材料支撑偏弱；冬储补库力度及意愿一般，未能带来明显额外需求增量；后续焦煤远月合约供求结构仍往恶化边际发展，焦煤端利润份额最高，显著不利于远期焦煤价格。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "中泰期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "煤焦市场供需双弱，焦煤冬储需求阶段性提振价格；国内焦煤供应边际转向宽松，焦煤总库存增加；铁水产量降至225万吨附近，对煤焦需求支撑减弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "蒙煤通关收缩预期、安监偏严与冬储补库预期共振，短期偏强震荡；煤矿产量供给边际修复，仍处增产趋势；铁水产量下降，需求偏弱；产业整体库存提升。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-24",
+      "stance": "bearish",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "12月焦煤产量恢复偏缓、整体处同期低位，但1月可能存在阶段性产量集中恢复风险；蒙煤通关中枢维持1000-1100车，后续进入1月仍有继续冲高风险，供给大概率边际回升；钢厂利润低下、铁水产量低位，需求端对原材料支撑偏弱；冬储补库力度及意愿一般，未能带来明显额外需求增量；后续焦煤远月合约供求结构仍往恶化边际发展，焦煤端利润份额最高，显著不利于远期焦煤价格。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
     },
     {
       "institution": "南华期货",
@@ -57,30 +183,39 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "intensity": "弱",
-      "title": "焦煤机构观点(奇货可查)",
-      "summary": "安监预期偏严与冬储补库预期共振，短期盘面偏强震荡；煤矿产量供给边际修复，产业整体库存提升；钢厂铁水低位、利润偏低，待冬储补库规模性启动后择机布空。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-23",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "焦煤机构观点(奇货可查)",
-      "summary": "1月存在阶段性产量集中恢复风险；蒙煤通关中枢维持高位且后续有继续冲高风险，蒙煤仓单对盘面压力增大；铁水回落至低位，需求端支撑偏弱；冬储补库力度和意愿一般，未带来明显额外需求；焦煤是板块中利润份额最高品种，远期基本面边际恶化不利远月价格。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4"
-    },
-    {
-      "institution": "中泰期货",
+      "institution": "南华期货",
       "date": "2026-12-23",
       "stance": "neutral",
       "title": "焦煤机构观点(交易可查)",
-      "summary": "煤焦期价短期或震荡整理，建议观望；国内焦煤供应边际转向宽松，蒙煤通关维持1000车之上；山西晋中灵石县事故新增停产8座煤矿，对煤焦价格形成支撑；焦煤冬储需求阶段性提振价格；钢厂盈利率低位、铁水产量降至225万吨附近，需求支撑减弱。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "summary": "西北环保限产升级，焦化减产，叠加钢厂高炉集中检修，铁水产量或进一步回落，需求受抑；煤矿年末安监高压，短期供给难有明显增量，冬储补库持续；焦煤竞拍流拍率回升，部分现货煤价下调，供需缓和预期下本轮上行行情或接近尾声；焦煤主力波动区间1280-1400。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-23",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "国内焦煤产量仍在低位，蒙煤通关偏低；焦煤基差处于高位，期货下跌空间有限；上涨空间受焦化厂、钢厂低利润压制。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "申银万国",
+      "date": "2026-12-23",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "内外供应均偏紧态势有所缓解但仍处同期偏低水平，焦煤整体库存环比增加但仍同期低位；下游假期补库预期和碳元素库存低位是最大支撑；终端需求淡季、钢厂低利润、铁水产量下行，刚需偏弱制约上行高度。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%84%A6%E7%85%A4",
+      "source": "交易可查"
+    },
+    {
+      "institution": "光大期货",
+      "date": "2026-12-23",
+      "stance": "neutral",
+      "title": "焦煤机构观点(交易可查)",
+      "summary": "现货情绪转弱、流拍回升与铁水下降预期压制盘面；停产矿扰动与冬储补库预期提供支撑；进口边际宽松，甘其毛都口岸监管区持续累库；钢厂陆续公布冬季检修计划，铁水有进一步下降预期，焦企采购以刚需、分批为主。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
       "source": "交易可查"
     },
     {
@@ -120,33 +255,6 @@
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "安监预期偏严与冬储补库预期共振，短期盘面偏强震荡；煤矿产量供给边际修复，产业整体库存提升；钢厂铁水低位、利润偏低，待冬储补库规模性启动后择机布空。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-23",
-      "stance": "bearish",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "1月存在阶段性产量集中恢复风险；蒙煤通关中枢维持高位且后续有继续冲高风险，蒙煤仓单对盘面压力增大；铁水回落至低位，需求端支撑偏弱；冬储补库力度和意愿一般，未带来明显额外需求；焦煤是板块中利润份额最高品种，远期基本面边际恶化不利远月价格。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "煤焦期价短期或震荡整理，建议观望；国内焦煤供应边际转向宽松，蒙煤通关维持1000车之上；山西晋中灵石县事故新增停产8座煤矿，对煤焦价格形成支撑；焦煤冬储需求阶段性提振价格；钢厂盈利率低位、铁水产量降至225万吨附近，需求支撑减弱。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
       "institution": "南华期货",
       "date": "2026-12-23",
       "stance": "neutral",
@@ -183,33 +291,6 @@
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "安监预期偏严与冬储补库预期共振，短期盘面偏强震荡；煤矿产量供给边际修复，产业整体库存提升；钢厂铁水低位、利润偏低，待冬储补库规模性启动后择机布空。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-23",
-      "stance": "bearish",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "1月存在阶段性产量集中恢复风险；蒙煤通关中枢维持高位且后续有继续冲高风险，蒙煤仓单对盘面压力增大；铁水回落至低位，需求端支撑偏弱；冬储补库力度和意愿一般，未带来明显额外需求；焦煤是板块中利润份额最高品种，远期基本面边际恶化不利远月价格。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "煤焦期价短期或震荡整理，建议观望；国内焦煤供应边际转向宽松，蒙煤通关维持1000车之上；山西晋中灵石县事故新增停产8座煤矿，对煤焦价格形成支撑；焦煤冬储需求阶段性提振价格；钢厂盈利率低位、铁水产量降至225万吨附近，需求支撑减弱。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
       "institution": "南华期货",
       "date": "2026-12-23",
       "stance": "neutral",
@@ -243,87 +324,6 @@
       "title": "焦煤机构观点(交易可查)",
       "summary": "现货情绪转弱、流拍回升与铁水下降预期压制盘面；停产矿扰动与冬储补库预期提供支撑；进口边际宽松，甘其毛都口岸监管区持续累库；钢厂陆续公布冬季检修计划，铁水有进一步下降预期，焦企采购以刚需、分批为主。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "安监预期偏严与冬储补库预期共振，短期盘面偏强震荡；煤矿产量供给边际修复，产业整体库存提升；钢厂铁水低位、利润偏低，待冬储补库规模性启动后择机布空。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-23",
-      "stance": "bearish",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "1月存在阶段性产量集中恢复风险；蒙煤通关中枢维持高位且后续有继续冲高风险，蒙煤仓单对盘面压力增大；铁水回落至低位，需求端支撑偏弱；冬储补库力度和意愿一般，未带来明显额外需求；焦煤是板块中利润份额最高品种，远期基本面边际恶化不利远月价格。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "中泰期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "煤焦期价短期或震荡整理，建议观望；国内焦煤供应边际转向宽松，蒙煤通关维持1000车之上；山西晋中灵石县事故新增停产8座煤矿，对煤焦价格形成支撑；焦煤冬储需求阶段性提振价格；钢厂盈利率低位、铁水产量降至225万吨附近，需求支撑减弱。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "南华期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "西北环保限产升级，焦化减产，叠加钢厂高炉集中检修，铁水产量或进一步回落，需求受抑；煤矿年末安监高压，短期供给难有明显增量，冬储补库持续；焦煤竞拍流拍率回升，部分现货煤价下调，供需缓和预期下本轮上行行情或接近尾声；焦煤主力波动区间1280-1400。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "国内焦煤产量仍在低位，蒙煤通关偏低；焦煤基差处于高位，期货下跌空间有限；上涨空间受焦化厂、钢厂低利润压制。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "申银万国",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "内外供应均偏紧态势有所缓解但仍处同期偏低水平，焦煤整体库存环比增加但仍同期低位；下游假期补库预期和碳元素库存低位是最大支撑；终端需求淡季、钢厂低利润、铁水产量下行，刚需偏弱制约上行高度。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E7%94%B3%E9%93%B6%E4%B8%87%E5%9B%BD&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "现货情绪转弱、流拍回升与铁水下降预期压制盘面；停产矿扰动与冬储补库预期提供支撑；进口边际宽松，甘其毛都口岸监管区持续累库；钢厂陆续公布冬季检修计划，铁水有进一步下降预期，焦企采购以刚需、分批为主。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-23",
-      "stance": "neutral",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "安监预期偏严与冬储补库预期共振，短期盘面偏强震荡；煤矿产量供给边际修复，产业整体库存提升；钢厂铁水低位、利润偏低，待冬储补库规模性启动后择机布空。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
-      "source": "交易可查"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-23",
-      "stance": "bearish",
-      "title": "焦煤机构观点(交易可查)",
-      "summary": "1月存在阶段性产量集中恢复风险；蒙煤通关中枢维持高位且后续有继续冲高风险，蒙煤仓单对盘面压力增大；铁水回落至低位，需求端支撑偏弱；冬储补库力度和意愿一般，未带来明显额外需求；焦煤是板块中利润份额最高品种，远期基本面边际恶化不利远月价格。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
       "source": "交易可查"
     },
     {
@@ -415,6 +415,15 @@
       "summary": "受矿难影响，国内煤炭供给下降，整体产量低于矿难前；蒙煤通关虽有增加但仍处低水平；供给下降导致整体库存下降；焦煤盘面期货价格仍低于现货；未来海煤到港将下降；冬天下雪或影响运输；但国家发改委等部门加快推进煤炭稳产保供，复产加快，海运煤前期进口较多，中美会晤后将恢复从美国进口焦煤，蒙煤通关稳步增加，因此只适宜逢低参与。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%9B%BD%E8%81%94%E6%9C%9F%E8%B4%A7&variety=%E7%84%A6%E7%85%A4",
       "source": "交易可查"
+    },
+    {
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
+      "stance": "neutral",
+      "title": "【月报 黑色金属】反弹不是反转,上方空间或有限(2026年12月)",
+      "summary": "内矿供给恢复节奏缓慢、难以回到矿难前水平，蒙煤供给小幅增加；下游钢厂和焦企以刚需补库为主、煤价反弹流拍率下调，焦煤库存维持低位。焦煤供给仍紧张但保供和钢价限制煤炭空间，不建议追高，维持震荡看待。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881021&idx=5&sn=4cd42a713149dea535da76a971d7873e",
+      "source": "微信公众号"
     },
     {
       "institution": "佛山金控期货",
@@ -1335,6 +1344,15 @@
       "source": "我的钢铁网"
     },
     {
+      "institution": "广发期货",
+      "date": "2026-12-03",
+      "stance": "bearish",
+      "title": "广发期货:焦炭短期或偏强震荡,中长期延续震荡偏弱",
+      "summary": "焦煤12月2日偏强震荡，安监压制复产预期与冬储补库预期叠加交割月基差修复驱动共振；山西五市停产矿31座、蒙煤成交好转、通关车数提升，总库存3630.5万吨(-31.5)。观点观望，反弹后择机布空，关注蒙煤通关与冬储。",
+      "url": "https://news.mysteel.com/a/26120309/2E3D562A0F8BB3BA.html",
+      "source": "我的钢铁网"
+    },
+    {
       "institution": "信达期货",
       "date": "2026-12-03",
       "stance": "bullish",
@@ -1378,6 +1396,24 @@
       "summary": "临近年底部分煤矿完成年度配额主动控产，叠加检修与安监趋严，供给弹性受限；铁水产量加速下探、刚需支撑减弱、采购维持低位。预计短期焦煤价格弱稳运行，2701参考1500-1550区间操作。",
       "url": "https://www.dyqh.info/yjbg/234213.jhtml",
       "source": "大越期货官网"
+    },
+    {
+      "institution": "大越期货",
+      "date": "2026-12-02",
+      "stance": "neutral",
+      "title": "研究报告",
+      "summary": "临近年底部分煤矿完成年度配额主动控产，叠加检修与安监趋严，供给弹性受限；铁水产量加速下探、刚需支撑减弱、采购维持低位。预计短期焦煤价格弱稳运行，2701参考1500-1550区间操作。",
+      "url": "https://www.dyqh.info/yjbg/234213.jhtml",
+      "source": "大越期货官网"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "title": "焦煤观望，反弹后择机布空",
+      "summary": "焦煤盘面偏强震荡受移仓换月、安监及冬储预期影响；建议观望，反弹后择机布空，关注蒙煤通关与冬储启动情况。",
+      "url": "https://news.mysteel.com/article/p-3578-------------1.html",
+      "source": "我的钢铁网"
     },
     {
       "institution": "大越期货",
