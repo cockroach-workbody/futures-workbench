@@ -31,6 +31,15 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%B8%AD%E6%B3%B0%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "鸡蛋机构观点(奇货可查)",
+      "summary": "节日备货及低温对走货的支撑边际显现；在产蛋鸡存栏仍处相对宽松，蛋价缺乏趋势性上行动力；期货连续反弹后在2900上方遇阻回落，基本面驱动偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-24",
       "stance": "bearish",
@@ -38,6 +47,15 @@
       "title": "鸡蛋机构观点(奇货可查)",
       "summary": "新开产逐步增多但绝对数量有限，老鸡淘汰增多但存量规模依旧偏大；消费受替代物价格偏低抑制，但基础消费仍在；春节前蛋价以弱势整理、逐步向成本回归为主，阶段性备货支撑反弹；反弹抛空为主，远端空头思路。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
+    },
+    {
+      "institution": "长江期货",
+      "date": "2026-12-24",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "鸡蛋机构观点(奇货可查)",
+      "summary": "食品厂节前备货及部分地区内销启动，走货偏快，短期现货蓄力反弹，盘面跟随偏强；2026年7月补栏鸡苗12月集中开产，环比减少但处于历史同期偏高水平，小码蛋增多，整体供给逐步恢复；养殖有利润导致延淘，淘汰日龄下行缓慢；替代品猪肉、蔬菜价低对鸡蛋支撑有限；等待反弹做空为主，远月开产增多、存栏预期修复宜反弹偏空。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
       "institution": "格林大华",
@@ -67,6 +85,15 @@
       "source": "交易可查"
     },
     {
+      "institution": "南华期货",
+      "date": "2026-12-24",
+      "stance": "neutral",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "节日备货及低温对走货的支撑边际显现；在产蛋鸡存栏仍处相对宽松，蛋价缺乏趋势性上行动力；期货连续反弹后在2900上方遇阻回落，基本面驱动偏弱。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
+    },
+    {
       "institution": "五矿期货",
       "date": "2026-12-24",
       "stance": "bearish",
@@ -77,12 +104,12 @@
     },
     {
       "institution": "长江期货",
-      "date": "2026-12-23",
-      "stance": "bullish",
-      "intensity": "弱",
-      "title": "鸡蛋机构观点(奇货可查)",
-      "summary": "2026年7月补栏鸡苗于12月集中开产，但环比减少，小码蛋货源增多；9月以来屠宰开工正常，淘汰较为顺畅；需求端走货加快，整体需求较前期好转；关注终端实质性需求启动及盘面反弹可能。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
+      "date": "2026-12-24",
+      "stance": "bearish",
+      "title": "鸡蛋机构观点(交易可查)",
+      "summary": "食品厂节前备货及部分地区内销启动，走货偏快，短期现货蓄力反弹，盘面跟随偏强；2026年7月补栏鸡苗12月集中开产，环比减少但处于历史同期偏高水平，小码蛋增多，整体供给逐步恢复；养殖有利润导致延淘，淘汰日龄下行缓慢；替代品猪肉、蔬菜价低对鸡蛋支撑有限；等待反弹做空为主，远月开产增多、存栏预期修复宜反弹偏空。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
+      "source": "交易可查"
     },
     {
       "institution": "光大期货",
@@ -94,24 +121,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-23",
-      "stance": "bearish",
-      "intensity": "弱",
-      "title": "鸡蛋机构观点(奇货可查)",
-      "summary": "供给宽松的中期约束未变，在产蛋鸡存栏仍处相对宽松；现货低位企稳，节日备货支撑边际减弱，蛋鸡养殖利润低位徘徊；期货连续反弹更多是超跌后的技术性修复，基本面驱动偏弱；追多需谨慎，关注2900至2930区间压力。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B"
-    },
-    {
-      "institution": "长江期货",
-      "date": "2026-12-23",
-      "stance": "bullish",
-      "title": "鸡蛋机构观点(交易可查)",
-      "summary": "2026年7月补栏鸡苗于12月集中开产，但环比减少，小码蛋货源增多；9月以来屠宰开工正常，淘汰较为顺畅；需求端走货加快，整体需求较前期好转；关注终端实质性需求启动及盘面反弹可能。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E9%95%BF%E6%B1%9F%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
-      "source": "交易可查"
-    },
-    {
       "institution": "光大期货",
       "date": "2026-12-23",
       "stance": "neutral",
@@ -121,15 +130,6 @@
       "source": "交易可查"
     },
     {
-      "institution": "南华期货",
-      "date": "2026-12-23",
-      "stance": "bearish",
-      "title": "鸡蛋机构观点(交易可查)",
-      "summary": "供给宽松的中期约束未变，在产蛋鸡存栏仍处相对宽松；现货低位企稳，节日备货支撑边际减弱，蛋鸡养殖利润低位徘徊；期货连续反弹更多是超跌后的技术性修复，基本面驱动偏弱；追多需谨慎，关注2900至2930区间压力。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E9%B8%A1%E8%9B%8B",
-      "source": "交易可查"
-    },
-    {
       "institution": "中信期货",
       "date": "2026-12-04",
       "stance": "bearish",
@@ -164,6 +164,33 @@
       "summary": "10月末在产蛋鸡存栏12.45亿只环比减少0.64%，但淘汰日龄497天偏高、养殖盈利-0.56元/斤，成本支撑有限，供应宽松格局下蛋价偏强受限。",
       "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
       "source": "网易财经"
+    },
+    {
+      "institution": "中信期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "淡季磨底，鸡蛋：躺平也是一种态度",
+      "summary": "低库存更多是贸易商不敢囤、不愿囤的谨慎结果而非走货加快，生产端小幅累库说明货源由紧转松，一旦备货证伪库存或继续往2天靠，淡季磨底。",
+      "url": "https://www.citicsf.com/e-futures/content/000508/827261",
+      "source": "中信期货"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "华安早盘速览：供应宽松格局，蛋价偏强受限",
+      "summary": "10月末在产蛋鸡存栏12.45亿只环比减少0.64%，但淘汰日龄497天偏高、养殖盈利-0.56元/斤，成本支撑有限，供应宽松格局下蛋价偏强受限。",
+      "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
+      "source": "网易财经"
+    },
+    {
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "瑞达期货晨会纪要观点20261204：鸡蛋震荡略偏弱",
+      "summary": "10月在产蛋鸡存栏量虽降至年内最低，仍处五年同期偏高水平；老母鸡出栏减少、气温下降产蛋率提高使产能保持高位，替代品价格低、终端需求一般。双十二与元旦备货预期或限制跌幅，预计震荡略偏弱。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
     },
     {
       "institution": "中信期货",
@@ -1460,6 +1487,15 @@
       "summary": "终端需求边际回暖但贸易商采购趋观望，需求反弹空间受限；在供需基本面出现明确改善信号前市场预期偏谨慎，鸡蛋价格或维持震荡格局，策略中性。",
       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-03/doc-inkaviwn9126711.shtml",
       "source": "新浪财经"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-02",
+      "stance": "bearish",
+      "title": "华安期货早盘策略分析2026-12-02（鸡蛋）",
+      "summary": "10月末在产蛋鸡存栏约12.45亿只环比减少0.64%，高位有所缓解；但养殖成本3.42元/斤处历年低位、支撑有限，淘汰日龄偏高加大供应压力。市场展望：供应宽松格局，蛋价偏强受限。",
+      "url": "https://www.haqh.com/col11/18646.html",
+      "source": "华安期货"
     },
     {
       "institution": "华安期货",
