@@ -1,8 +1,62 @@
 {
   "code": "OI",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "source": "奇货可查(qhkch)每日直抓 + websearch全网 / 东方财富期货频道 / 交易可查 / 叩富问财 / 同花顺期货通 / 同花顺财经 / 微信公众号 / 慧博投研 / 慧博投研资讯 / 新浪财经 / 瑞达期货 / 网易财经 / 迈博汇金 + 多源保留",
   "views": [
+    {
+      "institution": "格林大华",
+      "date": "2026-12-25",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "菜油机构观点(奇货可查)",
+      "summary": "市场传言部分澳菜籽进华或被取消或延迟装运，盘面扭跌为涨；中粮系菜油提货较为顺畅，澳加需排队七天以上，市场陆续增加1月和2月合同，但以刚需成交为主；前期利空题材充分交易，预计跌幅相对受限；终端库存偏低，年前有补库要求；报告结论为菜籽油振荡为主、短多。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8F%9C%E6%B2%B9"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-25",
+      "stance": "neutral",
+      "intensity": "弱",
+      "title": "菜油机构观点(奇货可查)",
+      "summary": "多头资金撤退后盘面回调；中东地缘风险缓和、美元走强和美国原油库存增加；现货市场报价较少，临近年终市场相对冷清；嘉吉澄清仅油菜籽装运港变更，原合同条款不变。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-25",
+      "stance": "bearish",
+      "intensity": "中等",
+      "title": "菜油机构观点(奇货可查)",
+      "summary": "短期宏观情绪偏鹰、原油价格回落，叠加油脂高库存压制，油脂价格预计偏弱运行；中期全球生物柴油消费量持续增加；若厄尔尼诺引发干旱导致2027年二季度后棕榈油实质性减产，油脂价格仍有上行空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9"
+    },
+    {
+      "institution": "格林大华",
+      "date": "2026-12-25",
+      "stance": "neutral",
+      "title": "菜油机构观点(交易可查)",
+      "summary": "市场传言部分澳菜籽进华或被取消或延迟装运，盘面扭跌为涨；中粮系菜油提货较为顺畅，澳加需排队七天以上，市场陆续增加1月和2月合同，但以刚需成交为主；前期利空题材充分交易，预计跌幅相对受限；终端库存偏低，年前有补库要求；报告结论为菜籽油振荡为主、短多。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8F%9C%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
+      "institution": "广发期货",
+      "date": "2026-12-25",
+      "stance": "neutral",
+      "title": "菜油机构观点(交易可查)",
+      "summary": "多头资金撤退后盘面回调；中东地缘风险缓和、美元走强和美国原油库存增加；现货市场报价较少，临近年终市场相对冷清；嘉吉澄清仅油菜籽装运港变更，原合同条款不变。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
+      "source": "交易可查"
+    },
+    {
+      "institution": "五矿期货",
+      "date": "2026-12-25",
+      "stance": "bearish",
+      "title": "菜油机构观点(交易可查)",
+      "summary": "短期宏观情绪偏鹰、原油价格回落，叠加油脂高库存压制，油脂价格预计偏弱运行；中期全球生物柴油消费量持续增加；若厄尔尼诺引发干旱导致2027年二季度后棕榈油实质性减产，油脂价格仍有上行空间。",
+      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
+      "source": "交易可查"
+    },
     {
       "institution": "中泰期货",
       "date": "2026-12-24",
@@ -31,15 +85,6 @@
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9"
     },
     {
-      "institution": "五矿期货",
-      "date": "2026-12-24",
-      "stance": "bearish",
-      "intensity": "中等",
-      "title": "菜油机构观点(奇货可查)",
-      "summary": "短期宏观情绪偏鹰、原油价格回落，叠加油脂高库存压制；样本油厂菜油库存同比增加；中期生物柴油消费增加及棕榈油潜在减产预期提供上行空间。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9"
-    },
-    {
       "institution": "中泰期货",
       "date": "2026-12-24",
       "stance": "bullish",
@@ -64,15 +109,6 @@
       "title": "菜油机构观点(交易可查)",
       "summary": "超跌反弹与榨利修复带动相对抗跌；华东与沿海库存同步累积、进口菜籽集中到港制约反弹持续性；短期等待库存拐点确认。",
       "url": "https://x.qhkch.com/reports/broker?broker=%E5%8D%97%E5%8D%8E%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "五矿期货",
-      "date": "2026-12-24",
-      "stance": "bearish",
-      "title": "菜油机构观点(交易可查)",
-      "summary": "短期宏观情绪偏鹰、原油价格回落，叠加油脂高库存压制；样本油厂菜油库存同比增加；中期生物柴油消费增加及棕榈油潜在减产预期提供上行空间。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E4%BA%94%E7%9F%BF%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
       "source": "交易可查"
     },
     {
@@ -112,58 +148,22 @@
       "source": "交易可查"
     },
     {
-      "institution": "广发期货",
-      "date": "2026-12-22",
-      "stance": "bullish",
-      "intensity": "弱",
-      "title": "菜油机构观点(奇货可查)",
-      "summary": "外盘油菜籽上涨提振，技术面显示站稳9350元后或上行至9500元；华南转一菜缺货现象严重，贸易商挺价出售；需关注其他油脂滞涨是否带来关联承压。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9"
-    },
-    {
-      "institution": "格林大华",
-      "date": "2026-12-22",
-      "stance": "bullish",
-      "intensity": "弱",
-      "title": "菜油机构观点(奇货可查)",
-      "summary": "近期市场4-6月成交持续放量，部分贸易商为储备油还储做准备；部分华南贸易商现货三级菜油库存见底后停止报价，市场三菜货源少量减少；但菜油库存周度明显增加，预计下周华南两家油厂开机后市场供应有所增加，多单谨慎持有。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8F%9C%E6%B2%B9"
-    },
-    {
-      "institution": "广发期货",
-      "date": "2026-12-22",
-      "stance": "bullish",
-      "title": "菜油机构观点(交易可查)",
-      "summary": "外盘油菜籽上涨提振，技术面显示站稳9350元后或上行至9500元；华南转一菜缺货现象严重，贸易商挺价出售；需关注其他油脂滞涨是否带来关联承压。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%B9%BF%E5%8F%91%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "格林大华",
-      "date": "2026-12-22",
-      "stance": "bullish",
-      "title": "菜油机构观点(交易可查)",
-      "summary": "近期市场4-6月成交持续放量，部分贸易商为储备油还储做准备；部分华南贸易商现货三级菜油库存见底后停止报价，市场三菜货源少量减少；但菜油库存周度明显增加，预计下周华南两家油厂开机后市场供应有所增加，多单谨慎持有。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E6%A0%BC%E6%9E%97%E5%A4%A7%E5%8D%8E&variety=%E8%8F%9C%E6%B2%B9",
-      "source": "交易可查"
-    },
-    {
-      "institution": "光大期货",
-      "date": "2026-12-11",
+      "institution": "佛山金控期货",
+      "date": "2026-12-04",
       "stance": "neutral",
-      "intensity": "弱",
-      "title": "菜油机构观点(奇货可查)",
-      "summary": "加菜籽上涨，跟随周边市场走强；；USDA 12月报告下调加拿大油菜籽产量，全球油菜籽产量下调130万吨，出口和库存相应下调，确认供应下降利多；；国内油脂偏强运行，空头回补推动期货大涨，但现货变化不大、基差走弱。。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9"
+      "title": "观点精粹：菜油库存偏低基差坚挺，三大油脂中相对较强",
+      "summary": "菜油反弹至压力区间、止涨回落，目前菜油库存偏低、基差坚挺，在三大油脂中相对较强；周度观点震荡。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTY3NTUxMw==&mid=2651881041&idx=1&sn=c5d8497419350b1d32902bab7b0c68d1&chksm=bd1a44f89f88abef7e3fc4158afe0b2be585040a0d6bce33ef8a5c9ee97f3cb42ae07475278e#rd",
+      "source": "微信公众号"
     },
     {
-      "institution": "光大期货",
-      "date": "2026-12-11",
+      "institution": "瑞达期货",
+      "date": "2026-12-04",
       "stance": "neutral",
-      "title": "菜油机构观点(交易可查)",
-      "summary": "加菜籽上涨，跟随周边市场走强；；USDA 12月报告下调加拿大油菜籽产量，全球油菜籽产量下调130万吨，出口和库存相应下调，确认供应下降利多；；国内油脂偏强运行，空头回补推动期货大涨，但现货变化不大、基差走弱。。",
-      "url": "https://x.qhkch.com/reports/broker?broker=%E5%85%89%E5%A4%A7%E6%9C%9F%E8%B4%A7&variety=%E8%8F%9C%E6%B2%B9",
-      "source": "交易可查"
+      "title": "晨会纪要：菜油短期宽幅震荡运行",
+      "summary": "ICE菜籽收低、菜油2701隔夜收跌1.20%；加拿大菜籽出口旺季、澳新季油菜籽收获，油脂弱现实依旧但原油高位支撑；国内三大油脂库存压力偏高、菜油库存压力不大，短期宽幅震荡。",
+      "url": "https://www.rdqh.com/content/show/61/206568",
+      "source": "瑞达期货"
     },
     {
       "institution": "佛山金控期货",
@@ -200,6 +200,15 @@
       "summary": "ICE菜籽收低、菜油2701隔夜收跌1.20%；加拿大菜籽出口旺季、澳新季油菜籽收获，油脂弱现实依旧但原油高位支撑；国内三大油脂库存压力偏高、菜油库存压力不大，短期宽幅震荡。",
       "url": "https://www.rdqh.com/content/show/61/206568",
       "source": "瑞达期货"
+    },
+    {
+      "institution": "华安期货",
+      "date": "2026-12-04",
+      "stance": "bearish",
+      "title": "华安早盘速览2026.12.4：油脂短期或回调",
+      "summary": "钢联调研显示菜籽油厂开机率偏低、现货供应偏紧、油厂挺价基差偏强震荡，但近期成交清淡、缺乏实质上行动力；后续进口菜籽到港较多，菜油供应有望从紧平衡转向宽松，远月价格预计承压。油脂短期或回调。",
+      "url": "https://www.163.com/dy/article/LD9SST0M05568W0A.html",
+      "source": "网易财经"
     },
     {
       "institution": "佛山金控期货",
@@ -1984,6 +1993,15 @@
       "source": "东方财富期货频道"
     },
     {
+      "institution": "东方财富期货",
+      "date": "2026-12-03",
+      "stance": "neutral",
+      "title": "油脂：减产与政策预期推动反弹 但库存拐点仍需验证",
+      "summary": "菜油OI2701收10337元涨1.75%，华东库存下降；减产与政策预期推动反弹，但库存拐点仍需验证。",
+      "url": "https://futures.eastmoney.com/a/202612033946307744.html",
+      "source": "东方财富期货频道"
+    },
+    {
       "institution": "建信期货",
       "date": "2026-12-02",
       "stance": "bullish",
@@ -2664,6 +2682,33 @@
       "stance": "bearish",
       "title": "郑菜油由抗跌转为补跌 下周偏弱运行",
       "summary": "郑菜油由前期抗跌转为补跌，短线指标、中线指标偏空，长期指标偏多，下周油脂偏弱运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3527647.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "东证期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "菜油短期市场集中博弈下行预期",
+      "summary": "菜油短期市场集中博弈下行预期，原油下挫削弱生柴需求、油脂板块整体承压，进口菜籽集中到港及澳籽采购增多使远月供应宽松预期升温。",
+      "url": "https://licai.cofool.com/user/guide_view_3527647.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "国信期货",
+      "date": "2026-11-09",
+      "stance": "bearish",
+      "title": "郑菜油由抗跌转为补跌 下周偏弱运行",
+      "summary": "郑菜油由前期抗跌转为补跌，短线指标、中线指标偏空，长期指标偏多，下周油脂偏弱运行。",
+      "url": "https://licai.cofool.com/user/guide_view_3527647.html",
+      "source": "叩富问财"
+    },
+    {
+      "institution": "中银期货",
+      "date": "2026-11-09",
+      "stance": "bullish",
+      "title": "菜籽油高位分化抗跌 短期偏强震荡",
+      "summary": "郑油OI01维持在10000-10200元/吨偏强震荡、为三大油脂中最抗跌；华南油厂开机率仅25%左右、全国主要油厂库存53.42万吨近年低位、现货偏紧，但远月买船及到港宽松压制远端。",
       "url": "https://licai.cofool.com/user/guide_view_3527647.html",
       "source": "叩富问财"
     },
