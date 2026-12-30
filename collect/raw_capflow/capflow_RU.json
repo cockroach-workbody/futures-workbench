@@ -606,25 +606,6 @@
   "summary": "截至2026-12-02，前5席位合计净持仓 1,736 手（净多），当日净持仓变化 +419 手；其余 26 个席位合计净持仓 -557 手（净空），当日净持仓变化 -381 手。净持仓变化 = 多头增仓 − 空头增仓；两组席位方向相反，分歧加大。",
   "net_history": [
     {
-      "date": "20261130",
-      "net": -4909,
-      "long_total": 120818,
-      "short_total": 125727,
-      "long_chg": 1915,
-      "short_chg": 4559,
-      "net_chg": -2644,
-      "seat_count": 48,
-      "contract": "RU2701",
-      "months_with_rank": [
-        "RU2701",
-        "RU2705",
-        "RU2709"
-      ],
-      "total_oi": 189605,
-      "seat_share": 65.0154,
-      "net_share": -2.5891
-    },
-    {
       "date": "20261201",
       "net": -5166,
       "long_total": 119317,
@@ -639,9 +620,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 188985,
-      "seat_share": 64.5025,
-      "net_share": -2.7336
+      "total_oi": 74818,
+      "seat_share": 162.9287,
+      "net_share": -6.9048
     },
     {
       "date": "20261202",
@@ -658,9 +639,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 202931,
-      "seat_share": 63.9456,
-      "net_share": -2.6773
+      "total_oi": 73942,
+      "seat_share": 175.4963,
+      "net_share": -7.3477
     },
     {
       "date": "20261203",
@@ -677,9 +658,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 201135,
-      "seat_share": 64.09,
-      "net_share": -1.7088
+      "total_oi": 70428,
+      "seat_share": 183.0344,
+      "net_share": -4.8802
     },
     {
       "date": "20261204",
@@ -696,9 +677,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 192548,
-      "seat_share": 64.2032,
-      "net_share": -3.1743
+      "total_oi": 63542,
+      "seat_share": 194.5516,
+      "net_share": -9.6188
     },
     {
       "date": "20261207",
@@ -715,9 +696,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 221321,
-      "seat_share": 63.7029,
-      "net_share": -4.4487
+      "total_oi": 62365,
+      "seat_share": 226.0691,
+      "net_share": -15.7877
     },
     {
       "date": "20261208",
@@ -734,9 +715,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 227356,
-      "seat_share": 62.8954,
-      "net_share": -4.2317
+      "total_oi": 59385,
+      "seat_share": 240.7957,
+      "net_share": -16.2011
     },
     {
       "date": "20261209",
@@ -753,9 +734,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 217702,
-      "seat_share": 63.0906,
-      "net_share": -4.4506
+      "total_oi": 56284,
+      "seat_share": 244.0294,
+      "net_share": -17.2145
     },
     {
       "date": "20261210",
@@ -772,9 +753,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 228944,
-      "seat_share": 62.3454,
-      "net_share": -4.2176
+      "total_oi": 57147,
+      "seat_share": 249.7699,
+      "net_share": -16.8968
     },
     {
       "date": "20261211",
@@ -791,9 +772,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 220488,
-      "seat_share": 63.2286,
-      "net_share": -4.2329
+      "total_oi": 55037,
+      "seat_share": 253.305,
+      "net_share": -16.9577
     },
     {
       "date": "20261214",
@@ -810,9 +791,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 225227,
-      "seat_share": 63.2582,
-      "net_share": -3.413
+      "total_oi": 54599,
+      "seat_share": 260.9471,
+      "net_share": -14.079
     },
     {
       "date": "20261215",
@@ -829,9 +810,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 238822,
-      "seat_share": 62.7243,
-      "net_share": -1.9592
+      "total_oi": 54277,
+      "seat_share": 275.9908,
+      "net_share": -8.6206
     },
     {
       "date": "20261216",
@@ -848,9 +829,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 235067,
-      "seat_share": 62.9931,
-      "net_share": -2.4436
+      "total_oi": 52152,
+      "seat_share": 283.9316,
+      "net_share": -11.014
     },
     {
       "date": "20261217",
@@ -867,9 +848,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 235517,
-      "seat_share": 63.1065,
-      "net_share": -5.0158
+      "total_oi": 51525,
+      "seat_share": 288.4551,
+      "net_share": -22.9267
     },
     {
       "date": "20261218",
@@ -886,9 +867,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 233426,
-      "seat_share": 63.3702,
-      "net_share": -3.8578
+      "total_oi": 50645,
+      "seat_share": 292.0772,
+      "net_share": -17.7806
     },
     {
       "date": "20261221",
@@ -905,9 +886,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 228929,
-      "seat_share": 63.9989,
-      "net_share": -5.6611
+      "total_oi": 49251,
+      "seat_share": 297.4803,
+      "net_share": -26.3142
     },
     {
       "date": "20261222",
@@ -924,9 +905,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 227018,
-      "seat_share": 64.2231,
-      "net_share": -4.6032
+      "total_oi": 48358,
+      "seat_share": 301.4972,
+      "net_share": -21.6097
     },
     {
       "date": "20261223",
@@ -943,9 +924,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 225081,
-      "seat_share": 64.216,
-      "net_share": -5.6362
+      "total_oi": 47430,
+      "seat_share": 304.7396,
+      "net_share": -26.7468
     },
     {
       "date": "20261224",
@@ -962,9 +943,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 243001,
-      "seat_share": 63.3997,
-      "net_share": -0.9531
+      "total_oi": 48701,
+      "seat_share": 316.3426,
+      "net_share": -4.7555
     },
     {
       "date": "20261225",
@@ -981,9 +962,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 236793,
-      "seat_share": 63.5359,
-      "net_share": -3.9473
+      "total_oi": 47257,
+      "seat_share": 318.3624,
+      "net_share": -19.7791
     },
     {
       "date": "20261228",
@@ -1000,9 +981,9 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 242742,
-      "seat_share": 63.5778,
-      "net_share": -5.0366
+      "total_oi": 44173,
+      "seat_share": 349.3763,
+      "net_share": -27.6775
     },
     {
       "date": "20261229",
@@ -1019,16 +1000,34 @@
         "RU2705",
         "RU2709"
       ],
-      "total_oi": 247707,
-      "seat_share": 62.8491,
-      "net_share": -2.5026
+      "total_oi": 42824,
+      "seat_share": 363.538,
+      "net_share": -14.4755
+    },
+    {
+      "date": "20261230",
+      "net": -181,
+      "long_total": 27901,
+      "short_total": 28082,
+      "long_chg": -861,
+      "short_chg": -587,
+      "net_chg": -274,
+      "seat_count": 46,
+      "contract": "RU2701",
+      "months_with_rank": [
+        "RU2701",
+        "RU2709"
+      ],
+      "total_oi": 40983,
+      "seat_share": 68.3003,
+      "net_share": -0.4416
     }
   ],
   "net_history_note": "数据源为品种全部挂牌月份合约：合计净持仓 = 全部有榜单月份的多单榜持买合计 − 空单榜持卖合计，会员席位按三榜跨月同名累加合并后去重。占总持仓占比 = (持买+持卖)/(2×当日全月份合计持仓)，净持仓占比 = 合计净持仓/当日全月份合计持仓；两条占比分子分母严格同日。分母已覆盖全部月份，故不再有主力换月造成的持仓跳变；交易所仅对部分活跃合约公布会员排名，占比为相对全品种总持仓的下限。价格不可加总，价格对照曲线仍取主力/主连收盘价。",
   "score_history": [
     {
       "code": "RU",
-      "date": "20261130",
+      "date": "20261201",
       "score": 54,
       "label": "中性",
       "tone": "muted",
@@ -1039,52 +1038,6 @@
           "v": 0.40950000000000003,
           "w": 0.35,
           "contrib": 0.143325
-        },
-        {
-          "k": "前5席位净变化",
-          "v": 0.41452668352582317,
-          "w": 0.25,
-          "contrib": 0.10363167088145579
-        },
-        {
-          "k": "分层一致性",
-          "v": -0.5,
-          "w": 0.2,
-          "contrib": -0.1
-        },
-        {
-          "k": "大单动向",
-          "v": -0.3463979966222119,
-          "w": 0.2,
-          "contrib": -0.06927959932444237
-        }
-      ],
-      "quad": "价涨仓减 · 空头回补推动",
-      "band": {
-        "px": 0.3555734141604148,
-        "oi": 1.1715943388217187
-      },
-      "volTag": "缩量减仓 · 离场尾声",
-      "horizon": 5,
-      "rollover": null,
-      "score_adj": 54,
-      "contract": "RU2701",
-      "close": 19085.0,
-      "chg_pct": 0.9788
-    },
-    {
-      "code": "RU",
-      "date": "20261201",
-      "score": 55,
-      "label": "中性",
-      "tone": "muted",
-      "confirm": 2,
-      "parts": [
-        {
-          "k": "价·量·仓配合",
-          "v": 0.47025,
-          "w": 0.35,
-          "contrib": 0.1645875
         },
         {
           "k": "前5席位净变化",
@@ -1108,21 +1061,21 @@
       "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3555734141604148,
-        "oi": 1.1610514817814386
+        "oi": 1.426325162817362
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
       "rollover": {
         "level": "confirmed",
-        "fade": 0.17,
+        "fade": 0.54,
         "days": 45,
-        "oi5": -5.05,
-        "decDays": 4,
+        "oi5": -31.96,
+        "decDays": 5,
         "dual": true,
         "contract": "RU2701",
         "delivery": "2027-01"
       },
-      "score_adj": 54,
+      "score_adj": 52,
       "contract": "RU2701",
       "close": 19110.0,
       "chg_pct": 0.131
@@ -1130,16 +1083,16 @@
     {
       "code": "RU",
       "date": "20261202",
-      "score": 58,
-      "label": "偏多",
-      "tone": "up",
+      "score": 48,
+      "label": "中性",
+      "tone": "muted",
       "confirm": 2,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1160,15 +1113,24 @@
           "contrib": 0.013301153124161972
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.359679199880415,
-        "oi": 1.185166255190487
+        "oi": 1.426325162817362
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 58,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.2,
+        "days": 44,
+        "oi5": -28.46,
+        "decDays": 5,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 48,
       "contract": "RU2701",
       "close": 19555.0,
       "chg_pct": 2.3286
@@ -1176,16 +1138,16 @@
     {
       "code": "RU",
       "date": "20261203",
-      "score": 87,
+      "score": 79,
       "label": "强偏多",
       "tone": "up",
       "confirm": 4,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 0.865,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.30274999999999996
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1206,15 +1168,24 @@
           "contrib": 0.1136493018537878
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.359679199880415,
-        "oi": 1.1610514817814386
+        "oi": 1.426325162817362
       },
-      "volTag": "缩量增仓 · 轻仓试探",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 87,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.17,
+        "days": 43,
+        "oi5": -24.05,
+        "decDays": 5,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 74,
       "contract": "RU2701",
       "close": 19485.0,
       "chg_pct": -0.358
@@ -1222,16 +1193,16 @@
     {
       "code": "RU",
       "date": "20261204",
-      "score": 50,
-      "label": "中性",
-      "tone": "muted",
+      "score": 40,
+      "label": "偏空",
+      "tone": "down",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1252,15 +1223,24 @@
           "contrib": -0.13188548864758146
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3754428671573779,
-        "oi": 1.1941942691301517
+        "oi": 1.5128738638501376
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 50,
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.45,
+        "days": 42,
+        "oi5": -25.42,
+        "decDays": 5,
+        "dual": true,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 45,
       "contract": "RU2701",
       "close": 19220.0,
       "chg_pct": -1.36
@@ -1268,16 +1248,16 @@
     {
       "code": "RU",
       "date": "20261207",
-      "score": 72,
-      "label": "强偏多",
+      "score": 62,
+      "label": "偏多",
       "tone": "up",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1298,15 +1278,24 @@
           "contrib": -0.02688882871115217
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3791610763458396,
-        "oi": 1.2087063564864584
+        "oi": 1.511695881174807
       },
-      "volTag": "放量增仓 · 增量资金确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 72,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.15,
+        "days": 39,
+        "oi5": -22.04,
+        "decDays": 5,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 60,
       "contract": "RU2701",
       "close": 19945.0,
       "chg_pct": 3.7721
@@ -1314,16 +1303,16 @@
     {
       "code": "RU",
       "date": "20261208",
-      "score": 83,
+      "score": 73,
       "label": "强偏多",
       "tone": "up",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1344,15 +1333,24 @@
           "contrib": -0.014814499478512589
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3754428671573779,
-        "oi": 1.2087063564864584
+        "oi": 1.4731174735404735
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 83,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.14,
+        "days": 38,
+        "oi5": -20.63,
+        "decDays": 5,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 70,
       "contract": "RU2701",
       "close": 20050.0,
       "chg_pct": 0.5264
@@ -1360,16 +1358,16 @@
     {
       "code": "RU",
       "date": "20261209",
-      "score": 76,
-      "label": "强偏多",
+      "score": 65,
+      "label": "偏多",
       "tone": "up",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1390,15 +1388,24 @@
           "contrib": 0.011724622789465147
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3941553407296001,
-        "oi": 1.2331275439773257
+        "oi": 1.4598689965777893
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 76,
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.43,
+        "days": 37,
+        "oi5": -23.88,
+        "decDays": 5,
+        "dual": true,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 59,
       "contract": "RU2701",
       "close": 19830.0,
       "chg_pct": -1.0973
@@ -1406,16 +1413,16 @@
     {
       "code": "RU",
       "date": "20261210",
-      "score": 67,
-      "label": "偏多",
-      "tone": "up",
+      "score": 57,
+      "label": "中性",
+      "tone": "muted",
       "confirm": 2,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1436,15 +1443,24 @@
           "contrib": -0.010478201598460345
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3998256213073647,
-        "oi": 1.23552374345837
+        "oi": 1.4598689965777893
       },
-      "volTag": "放量增仓 · 增量资金确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 67,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.13,
+        "days": 36,
+        "oi5": -18.86,
+        "decDays": 4,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 56,
       "contract": "RU2701",
       "close": 20220.0,
       "chg_pct": 1.9667
@@ -1452,16 +1468,16 @@
     {
       "code": "RU",
       "date": "20261211",
-      "score": 81,
+      "score": 70,
       "label": "强偏多",
       "tone": "up",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1482,15 +1498,24 @@
           "contrib": -0.016792874798917095
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3998256213073647,
-        "oi": 1.23552374345837
+        "oi": 1.4193359445657923
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 81,
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.28,
+        "days": 35,
+        "oi5": -13.38,
+        "decDays": 4,
+        "dual": true,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 64,
       "contract": "RU2701",
       "close": 19990.0,
       "chg_pct": -1.1375
@@ -1528,15 +1553,24 @@
           "contrib": 0.02944582948901671
         }
       ],
-      "quad": "价平仓增 · 分歧蓄势",
+      "quad": "价平仓减 · 资金离场",
       "band": {
         "px": 0.3791610763458396,
-        "oi": 1.2292953681814014
+        "oi": 1.3635058949375098
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 56,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.09,
+        "days": 32,
+        "oi5": -12.45,
+        "decDays": 4,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 55,
       "contract": "RU2701",
       "close": 19995.0,
       "chg_pct": 0.025
@@ -1544,16 +1578,16 @@
     {
       "code": "RU",
       "date": "20261215",
-      "score": 92,
+      "score": 82,
       "label": "强偏多",
       "tone": "up",
       "confirm": 4,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1574,15 +1608,24 @@
           "contrib": 0.13364742079707703
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3852685169133445,
-        "oi": 1.2624381555301147
+        "oi": 1.2804541578310273
       },
-      "volTag": "放量增仓 · 增量资金确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 92,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.06,
+        "days": 31,
+        "oi5": -8.6,
+        "decDays": 4,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 80,
       "contract": "RU2701",
       "close": 20225.0,
       "chg_pct": 1.1503
@@ -1590,16 +1633,16 @@
     {
       "code": "RU",
       "date": "20261216",
-      "score": 83,
+      "score": 73,
       "label": "强偏多",
       "tone": "up",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1620,15 +1663,24 @@
           "contrib": -0.041102166372144776
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3762002227643406,
-        "oi": 1.2304249304144625
+        "oi": 1.2837371431750422
       },
-      "volTag": "放量增仓 · 增量资金确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 83,
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.2,
+        "days": 30,
+        "oi5": -7.34,
+        "decDays": 4,
+        "dual": true,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 68,
       "contract": "RU2701",
       "close": 20175.0,
       "chg_pct": -0.2472
@@ -1666,15 +1718,24 @@
           "contrib": -0.2
         }
       ],
-      "quad": "价平仓增 · 分歧蓄势",
+      "quad": "价平仓减 · 资金离场",
       "band": {
         "px": 0.3762002227643406,
-        "oi": 1.2419356591467448
+        "oi": 1.289406306394148
       },
-      "volTag": "放量增仓 · 增量资金确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 33,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.07,
+        "days": 29,
+        "oi5": -9.84,
+        "decDays": 5,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 34,
       "contract": "RU2701",
       "close": 20225.0,
       "chg_pct": 0.2478
@@ -1682,16 +1743,16 @@
     {
       "code": "RU",
       "date": "20261218",
-      "score": 57,
+      "score": 46,
       "label": "中性",
       "tone": "muted",
       "confirm": 2,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1712,15 +1773,24 @@
           "contrib": 0.10024946336369439
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.37333330246531243,
-        "oi": 1.2304249304144625
+        "oi": 1.2063545692876654
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 57,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.05,
+        "days": 28,
+        "oi5": -7.98,
+        "decDays": 5,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 46,
       "contract": "RU2701",
       "close": 20245.0,
       "chg_pct": 0.0989
@@ -1758,14 +1828,23 @@
           "contrib": -0.017954193787644342
         }
       ],
-      "quad": "价平仓增 · 分歧蓄势",
+      "quad": "价平仓减 · 资金离场",
       "band": {
         "px": 0.3921217620865414,
-        "oi": 1.2087063564864584
+        "oi": 1.2063545692876654
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.23,
+        "days": 25,
+        "oi5": -9.8,
+        "decDays": 5,
+        "dual": true,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
       "score_adj": 50,
       "contract": "RU2701",
       "close": 19940.0,
@@ -1774,16 +1853,16 @@
     {
       "code": "RU",
       "date": "20261222",
-      "score": 55,
+      "score": 56,
       "label": "中性",
       "tone": "muted",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": -0.47025,
+          "v": -0.40950000000000003,
           "w": 0.35,
-          "contrib": -0.1645875
+          "contrib": -0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1807,21 +1886,21 @@
       "quad": "价跌仓减 · 多头离场",
       "band": {
         "px": 0.3921217620865414,
-        "oi": 1.2124374059132947
+        "oi": 1.1435521873089172
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
       "rollover": {
         "level": "watch",
-        "fade": 0.03,
+        "fade": 0.07,
         "days": 24,
-        "oi5": -4.94,
-        "decDays": 4,
+        "oi5": -10.91,
+        "decDays": 5,
         "dual": false,
         "contract": "RU2701",
         "delivery": "2027-01"
       },
-      "score_adj": 55,
+      "score_adj": 56,
       "contract": "RU2701",
       "close": 20020.0,
       "chg_pct": 0.4012
@@ -1829,16 +1908,16 @@
     {
       "code": "RU",
       "date": "20261223",
-      "score": 48,
+      "score": 50,
       "label": "中性",
       "tone": "muted",
       "confirm": 2,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": -0.47025,
+          "v": -0.40950000000000003,
           "w": 0.35,
-          "contrib": -0.1645875
+          "contrib": -0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1862,21 +1941,21 @@
       "quad": "价跌仓减 · 多头离场",
       "band": {
         "px": 0.3852685169133445,
-        "oi": 1.2253766527388645
+        "oi": 1.0538781927560654
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
       "rollover": {
         "level": "watch",
-        "fade": 0.03,
+        "fade": 0.06,
         "days": 23,
-        "oi5": -4.25,
-        "decDays": 4,
+        "oi5": -9.05,
+        "decDays": 5,
         "dual": false,
         "contract": "RU2701",
         "delivery": "2027-01"
       },
-      "score_adj": 48,
+      "score_adj": 50,
       "contract": "RU2701",
       "close": 19865.0,
       "chg_pct": -0.7742
@@ -1884,16 +1963,16 @@
     {
       "code": "RU",
       "date": "20261224",
-      "score": 90,
+      "score": 80,
       "label": "强偏多",
       "tone": "up",
       "confirm": 3,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -1914,15 +1993,24 @@
           "contrib": 0.2
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3852685169133445,
-        "oi": 1.2253766527388645
+        "oi": 1.0538781927560654
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 90,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.04,
+        "days": 22,
+        "oi5": -5.48,
+        "decDays": 4,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 79,
       "contract": "RU2701",
       "close": 20340.0,
       "chg_pct": 2.3911
@@ -1960,15 +2048,24 @@
           "contrib": -0.2
         }
       ],
-      "quad": "价平仓增 · 分歧蓄势",
+      "quad": "价平仓减 · 资金离场",
       "band": {
         "px": 0.3791610763458396,
-        "oi": 1.1929874202803006
+        "oi": 1.0538781927560654
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 22,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.05,
+        "days": 21,
+        "oi5": -6.69,
+        "decDays": 4,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 23,
       "contract": "RU2701",
       "close": 20255.0,
       "chg_pct": -0.4179
@@ -1976,16 +2073,16 @@
     {
       "code": "RU",
       "date": "20261228",
-      "score": 61,
-      "label": "偏多",
-      "tone": "up",
+      "score": 50,
+      "label": "中性",
+      "tone": "muted",
       "confirm": 2,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -2006,15 +2103,24 @@
           "contrib": -0.09798730019042128
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.3762002227643406,
-        "oi": 1.2124374059132947
+        "oi": 1.1237735661691344
       },
-      "volTag": "放量增仓 · 增量资金确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 61,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.07,
+        "days": 18,
+        "oi5": -10.31,
+        "decDays": 4,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 50,
       "contract": "RU2701",
       "close": 20385.0,
       "chg_pct": 0.6418
@@ -2022,16 +2128,16 @@
     {
       "code": "RU",
       "date": "20261229",
-      "score": 85,
+      "score": 74,
       "label": "强偏多",
       "tone": "up",
       "confirm": 4,
       "parts": [
         {
           "k": "价·量·仓配合",
-          "v": 1,
+          "v": 0.40950000000000003,
           "w": 0.35,
-          "contrib": 0.35
+          "contrib": 0.143325
         },
         {
           "k": "前5席位净变化",
@@ -2052,18 +2158,82 @@
           "contrib": 0.17160612723275126
         }
       ],
-      "quad": "价涨仓增 · 多头主动建仓",
+      "quad": "价涨仓减 · 空头回补推动",
       "band": {
         "px": 0.37333330246531243,
-        "oi": 1.2087063564864584
+        "oi": 1.0538781927560654
       },
-      "volTag": "量能平稳 · 常规确认",
+      "volTag": "缩量减仓 · 离场尾声",
       "horizon": 5,
-      "rollover": null,
-      "score_adj": 85,
+      "rollover": {
+        "level": "watch",
+        "fade": 0.08,
+        "days": 17,
+        "oi5": -11.44,
+        "decDays": 4,
+        "dual": false,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 72,
       "contract": "RU2701",
       "close": 20640.0,
       "chg_pct": 1.2509
+    },
+    {
+      "code": "RU",
+      "date": "20261230",
+      "score": 60,
+      "label": "偏多",
+      "tone": "up",
+      "confirm": 3,
+      "parts": [
+        {
+          "k": "价·量·仓配合",
+          "v": 0.40950000000000003,
+          "w": 0.35,
+          "contrib": 0.143325
+        },
+        {
+          "k": "前5席位净变化",
+          "v": 0.015521924718665115,
+          "w": 0.25,
+          "contrib": 0.0038804811796662787
+        },
+        {
+          "k": "分层一致性",
+          "v": 0.5,
+          "w": 0.2,
+          "contrib": 0.1
+        },
+        {
+          "k": "大单动向",
+          "v": -0.19697726138065627,
+          "w": 0.2,
+          "contrib": -0.039395452276131254
+        }
+      ],
+      "quad": "价涨仓减 · 空头回补推动",
+      "band": {
+        "px": 0.3574117631431117,
+        "oi": 1.0289756594025432
+      },
+      "volTag": "缩量减仓 · 离场尾声",
+      "horizon": 5,
+      "rollover": {
+        "level": "confirmed",
+        "fade": 0.29,
+        "days": 16,
+        "oi5": -13.59,
+        "decDays": 4,
+        "dual": true,
+        "contract": "RU2701",
+        "delivery": "2027-01"
+      },
+      "score_adj": 57,
+      "contract": "RU2701",
+      "close": 20650.0,
+      "chg_pct": 0.0484
     }
   ],
   "score_history_note": "近1月 L4「四维共振读数」逐日回溯：数据源为品种全部挂牌月份合约，每个交易日把全部有榜单月份的多单/空单/成交量三榜按会员跨月累加合并，复原当日四档 tiers / 前5席位 / 大单动向；并取截止该交易日的合成行情（价格为主力/主连收盘价，量仓为全月份合计）计算价量仓、量能与自适应噪音带；分数由页面同一份 capFlowAnalytics 公式计算（Node 桥接），与当日读数口径完全一致，不使用未来数据。权重：价·量·仓配合 35% / 前5席位净变化 25% / 分层一致性 20% / 大单动向 20%；50 中性，≥58 偏多、≤42 偏空。每个点同时附上同一交易日主连收盘价与当日涨跌幅，仅作价格对照（右轴、独立刻度），不参与打分。临近交割移仓窗口按「距交割月 ≤45 天 + 近5日总持仓连续下降 ≥3 天且降幅 ≥3% + 多空席位双边同步减仓」识别，落盘 rollover（距交割月天数 / 近5日持仓变化 / 连续下降天数 / 双边减仓）与 score_adj 校正参考读数；校正仅按 fade 向中性 50 收敛，不改原四维打分公式，历史读数口径保持稳定。分母已覆盖全部月份，读数不再受主力换月跳变影响；交易所仅对部分活跃月份公布会员排名，榜单覆盖月份数因品种而异；不同月份价格不可加总，价格对照曲线仍取主力/主连收盘价。读数仅供横向比较，非交易信号。"
